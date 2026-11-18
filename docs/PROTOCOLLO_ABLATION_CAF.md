@@ -59,6 +59,8 @@ semantico:
 | SPC-002 | `{target_specs}` | `target_id` su `total_elements` |
 | CNA-001 | `{colors}` | solo se la richiesta nomina un colore: **si riporta come applicata a un sottoinsieme**, non a tutti gli item |
 
+**Misurato il 18 nov** (`python ablation_caf.py`, che costruisce i prompt col motore di `caf_engine/` senza spendere): sui 216 item zero-shot entrano **10 clausole su 11, tutte su tutti gli item**, e **CNA-001 non entra mai** (0/216), perche' nessuna richiesta del corpus nomina un colore: le EDIT chiedono di cambiare la palette senza dire quale. Nel paper si dichiara cosi': il braccio Control applica dieci clausole, e la precisione sugli attributi di colore resta non misurata su questo materiale.
+
 ## 5. Il loop Fix
 
 Un fix alla volta, una variante nuova per fix, al massimo **3 iterazioni**, come la

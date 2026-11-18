@@ -1,0 +1,207 @@
+# PROTOCOLLO_USER_STUDY.md · lo studio utente della piattaforma
+
+Scritto il **18 novembre 2026**. Modello: `USER_STUDY_2026.md` di UnrealVisReborn (un task per
+funzione, istruzioni passo a passo, ogni task chiude con una **risposta misurata**, SUS a 10 item
+verbatim) e `TraVIS.md` per il tono. Il form si genera da `build_user_study_form.gs`: non si
+edita a mano, si edita lo script e si riesegue.
+
+**Stato: proposta.** Tre cose restano da decidere con l'autore e il prof (§9); il resto e'
+pronto da eseguire.
+
+---
+
+## 1. Cosa lo studio deve dimostrare
+
+> Un designer che modifica un mockup di visualizzazione in linguaggio naturale **converge a
+> quello che ha chiesto** in meno iterazioni, e sa dire **quando il modello ha sbagliato**,
+> se lavora con le regole CAF invece che senza.
+
+Tre conseguenze vincolanti per gli item, prese dal protocollo di UnrealVis:
+
+- **Si misura una conclusione, non un click.** Niente item nella forma "sono riuscito a usare
+  la funzione X". Ogni task chiude con una domanda la cui risposta sta nei dati: quante
+  richieste, quale famiglia di errore, quale variante accettata.
+- **Un task deve poter fallire.** Il Task 2 e' costruito sul risultato che abbiamo gia':
+  **Delete e' l'operazione piu' difficile** (Bar-Delete 1,33/4, `docs/GEMINI_EXPERIMENT.md`).
+  Se tutti i task finissero bene, lo studio dimostrerebbe che l'interfaccia e' usabile, non
+  che CAF serve.
+- **I numeri vengono dalla piattaforma.** Le iterazioni, i tempi, gli avvisi Avoid alzati e
+  seguiti, i fix applicati e i revert stanno in `events.jsonl` di ogni progetto. Il form
+  raccoglie quello che solo la persona puo' dire; il resto si legge dal log, non si chiede.
+
+## 2. Disegno
+
+- **Within-subject, due condizioni**: `baseline` (la stessa app senza Control, senza avvisi
+  Avoid e senza pulsante Fix) e `caf`. Stesso codice, condizione scelta alla creazione del
+  progetto (`cafstudio/service.py`), e i controlli girano in silenzio anche nel baseline
+  (`CHECK_IN_BASELINE=1`), cosi' i log delle due condizioni sono confrontabili.
+- **Ordine controbilanciato** dal codice partecipante: codice pari `baseline` poi `caf`,
+  codice dispari `caf` poi `baseline`. L'ordine si registra nel form e nel progetto.
+- **Due mockup equivalenti** (bar e pie dalla stessa famiglia del corpus), uno per condizione,
+  cosi' nessuno rifa' lo stesso compito due volte. L'assegnazione mockup-condizione si
+  incrocia con l'ordine: quattro combinazioni, assegnate per codice (1-4, 5-8, ...).
+- **Remoto, asincrono**: la persona apre l'app, esegue i task leggendo il form e risponde man
+  mano. Durata annunciata **40-50 minuti**, da ricalibrare sul dry run (§8). La durata
+  annunciata va misurata, non stimata: sulla crowd l'avevamo sottostimata del doppio.
+- **Codice partecipante**: stringa breve (`P01`, `P02`) data dall'autore, scritta sia nel form
+  sia nel campo *participant* dell'app. E' l'unica chiave che unisce form e log, e non e' un
+  dato personale.
+
+## 3. Cosa si registra
+
+| dove | misura | serve a |
+|---|---|---|
+| `events.jsonl` | richieste per task, **iterazioni fino all'accettazione**, tempo per task, varianti generate, revert | la tesi: CAF converge in meno giri |
+| `events.jsonl` | avvisi Avoid alzati, e quanti sono stati **seguiti** (richiesta riscritta dopo l'avviso) | Avoid misurato, non dichiarato |
+| `events.jsonl` | fix applicati per famiglia, esito del giro di fix | Fix: una correzione alla volta, funziona? |
+| form | la **risposta misurata** di ogni task (quale famiglia, quante richieste, esito) | cosa la persona ha concluso |
+| form | Likert a 4 per task, osservazioni libere | dove l'interfaccia ha ostacolato |
+| form | **SUS a 10 item**, scala 1-5, verbatim | usabilita' confrontabile con la letteratura |
+| form | Likert su Control, Avoid e Fix separati | quale delle tre parti di CAF la persona ha percepito utile |
+
+Gli zip dei progetti si scaricano dall'endpoint di export (`/p/<id>/export`), uno per
+condizione: contengono stato ed eventi.
+
+## 4. I task
+
+Un task per funzione, come nel form vecchio di UnrealVis. **Sei task piu' il Task 0.** Ogni
+task: funzione provata, cosa fa la persona, risposta attesa, cosa chiude nella tesi.
+
+### Task 0 · Panoramica (nessuna misura)
+Apre il progetto, guarda il pannello Elements (parse semantico con ID stabili), la canvas, la
+casella della richiesta, la history. Serve a orientarsi e a far caricare tutto.
+
+### Task 1 · Una modifica semplice
+**Funzione**: richiesta, varianti, accettazione. Operazione EDIT (ricolorare una categoria),
+quella che il corpus dice piu' facile. **Misurato**: quante richieste prima di accettare
+(dal log e dichiarato nel form), quale variante. **Chiude**: il giro base funziona in
+entrambe le condizioni, ed e' il riferimento per leggere i task difficili.
+
+### Task 2 · Previsione, poi una cancellazione
+**Previsione prima di toccare l'app** (sezione a se', stesse opzioni della domanda finale):
+*quale delle tre operazioni verra' eseguita peggio?* add, recolor, delete. Poi la persona
+chiede di **cancellare un elemento specifico**. **Atteso**: delete e' la piu' difficile
+(1,33/4 su bar nello studio Gemini); molti prevedono add. **Misurato**: l'elemento e'
+sparito (si, in parte, no), quante richieste, quale famiglia di errore riporta lo strumento.
+**Chiude**: il task che puo' fallire, e il baseline della previsione, cioe' cosa la persona
+concludeva **senza** lo strumento. Si legge come *"X su N prevedevano male, Y su N concludono
+giusto dopo"*. Se le previsioni sono gia' giuste si riporta cosi': lo strumento conferma
+invece di correggere, esito piu' debole e onesto.
+
+### Task 3 · Avoid, con una formulazione vaga data dal form
+**Funzione**: il linter. Il form **detta la frase** da incollare, in modo che l'avviso sia lo
+stesso per tutti: *"make it pop a bit and highlight the important part"*. **Misurato**:
+quanti avvisi compaiono e **quale regola** (il form chiede gli ID, per esempio AVA-001),
+poi la persona riscrive la richiesta e dice se il risultato e' migliorato. **Chiude**: Avoid
+e' l'unica parte di CAF non ablabile sul corpus (`docs/AUDIT_CAF.md`): qui si misura.
+*Solo condizione `caf`*: nel baseline gli avvisi non si vedono, e il task si salta dichiarandolo.
+
+### Task 4 · Control, acceso e spento
+**Funzione**: la toolbar Control e il prompt visibile. La persona guarda il prompt inviato,
+spegne **una** regola (SPC-003, quella che impone di non toccare nulla fuori dal target),
+rilancia la stessa richiesta. **Misurato**: quale clausola e' sparita dal prompt, e se il
+risultato e' cambiato (si, no, non lo so). **Chiude**: il buco trovato dall'audit, cioe' che
+nessuna clausola Control imponeva l'esecuzione (NOACT): qui si vede se la persona nota la
+differenza. *Solo condizione `caf`*.
+
+### Task 5 · Fix su un difetto noto
+**Funzione**: il pannello Fix, una correzione alla volta. Il form porta la persona su una
+variante che ha un difetto della famiglia **LGND** (legenda non aggiornata), scelta perche'
+e' frequente e visibile. **Misurato**: quale famiglia riporta lo strumento, se un solo giro
+di Fix ha risolto (si, in parte, no), quante correzioni servite. **Chiude**: la heatmap
+prima/dopo Fix e il +0,21/4 misurato su campione piccolo, che resta da confermare.
+*Solo condizione `caf`*.
+
+### Task 6 · Esplorazione libera
+**Funzione**: tutto. La persona ha 10 minuti e un mockup a scelta fra quelli forniti, e lo
+porta dove vuole. **Misurato**: iterazioni fino all'accettazione (log), accettato o
+abbandonato, e una domanda aperta: *che cosa hai provato a ottenere e dove si e' fermato*.
+**Chiude**: il pezzo esplorativo che l'autore vuole, e la fonte dei casi da raccontare nel
+paper.
+
+**Calibrazione, come su UnrealVis**: i task si costruiscono sulle celle misurate col
+contrasto piu' grande (delete su bar, edit di colore), **ma le domande non suggeriscono la
+risposta**: nessun item nomina l'esito atteso, e gli esempi di formato sono numeri qualunque.
+Nel paper si dichiara che i task sono costruiti su celle note e che si verifica se la persona
+**ci arriva** usando lo strumento.
+
+## 5. Item per task, forma fissa
+
+Ogni task, nell'ordine: istruzioni passo a passo, immagine (facoltativa), **una domanda con
+risposta misurata**, un Likert a 4 (`Strongly Agree`, `Agree`, `Disagree`, `Strongly
+Disagree`), e il campo osservazioni (*"Please tell us if you have any recommendations or
+observations."*). Testo esatto: `build_user_study_form.gs`, che e' la fonte.
+
+Likert specifici di CAF, alla fine e solo per chi ha fatto la condizione `caf`:
+
+- *The constraints added to my request made the result closer to what I asked.* (Control)
+- *The warnings on my wording pointed at a real problem.* (Avoid)
+- *The correction panel repaired the defect I had noticed.* (Fix)
+- *I could tell, from the interface, why a result was wrong.* (trasparenza, tesi US-D5)
+
+## 6. SUS
+
+I dieci item standard, **verbatim**, scala 1-5 da *Strongly disagree* a *Strongly agree*,
+con "system" sostituito da "tool" come nel form di UnrealVis. Vanno nei supplementari.
+Punteggio con la formula di Brooke 1996: item dispari meno 1, item pari cinque meno il valore,
+somma per 2,5. Con N inferiore a 12 si riporta **mediana e intervallo**, non media e
+deviazione standard.
+
+## 7. Analisi
+
+Un comando, `python studio_gui_summary.py --form <csv> --logs <cartella>`:
+
+1. unisce le risposte del form e gli `events.jsonl` sul codice partecipante;
+2. per ogni task e condizione: iterazioni fino all'accettazione (mediana e intervallo), tempo,
+   avvisi Avoid alzati e seguiti, fix applicati;
+3. previsione contro conclusione del Task 2, nella forma *"X su N prevedevano male"*;
+4. SUS per partecipante e mediana;
+5. una tabella `.tex` per il paper e un CSV per ogni numero citato.
+
+Statistica: **nessun test d'ipotesi**. Con 8-12 partecipanti within-subject si riportano
+mediane, intervalli e i singoli punti; i confronti fra condizioni sono descrittivi, e il paper
+lo dice. Quello che regge a questo N e' il confronto appaiato partecipante per partecipante
+(ogni persona e' il proprio controllo), riportato come conteggio: *"in K su N partecipanti le
+iterazioni sono scese passando a CAF"*.
+
+## 8. Prima dei partecipanti: dry run tecnico
+
+Lo fa l'autore, da solo, sul pacchetto che riceveranno. Scopo: trovare i bug, non raccogliere
+dati. Ogni riga e' un `[x]` o un bug aperto.
+
+- [ ] L'app parte su una macchina pulita, `pip install -r requirements.txt` e `python run.py`.
+- [ ] Modalita' vera (non mock) con `OPENAI_API_KEY`: una modifica reale costa pochi centesimi
+      e va provata, perche' i tempi veri dipendono dal modello.
+- [ ] I due progetti, `baseline` e `caf`, si creano col codice partecipante nel campo giusto.
+- [ ] Nel baseline non si vedono ne' avvisi ne' toolbar, e nel log i controlli silenziosi
+      compaiono comunque.
+- [ ] Il task 3 produce davvero gli avvisi attesi con la frase dettata dal form.
+- [ ] Spegnere SPC-003 cambia il prompt mostrato, e il cambiamento si vede nel log.
+- [ ] L'export zip contiene `events.jsonl` e lo stato.
+- [ ] Si misura la **durata vera** del giro completo, e il form la dichiara.
+
+## 9. Aperto, decide l'autore col prof
+
+1. **N**: proposta **8-12** esperti (TraVIS ne aveva 5). Sotto 8 i confronti appaiati non si
+   leggono; sopra 12 il costo di reclutamento in due settimane non e' realistico.
+2. **Vista User**: dentro o fuori. Proposta: **fuori** dallo studio principale, perche'
+   richiede due persone per sessione; se entra, diventa un task a se' con una persona
+   complice che manda il feedback.
+3. **Mockup**: forniti da noi (proposta) oppure portati dai partecipanti. Portati dai
+   partecipanti rende i task non confrontabili, ma e' piu' vicino al loro lavoro: se si
+   sceglie quella strada, il Task 6 e' il posto giusto, non i task misurati.
+
+## 10. Limiti da dichiarare nel paper
+
+- **Google Forms permette di tornare indietro** e cambiare la previsione del Task 2 dopo aver
+  visto il risultato. L'istruzione chiede di non farlo e il limite si dichiara, come su
+  UnrealVis.
+- **Ordine e apprendimento**: controbilanciato, ma con N piccolo il bilanciamento non e'
+  perfetto; si riporta la distribuzione degli ordini.
+- **Esecuzione non osservata**: in remoto non sappiamo se i passi sono stati seguiti. Ogni
+  task ha una domanda di aderenza (`Yes`, `Mostly`, `No`) e le risposte `No` si riportano a
+  parte.
+- **Tre task girano solo nella condizione `caf`** (Avoid, Control, Fix): per costruzione, e
+  non sono confronti fra condizioni ma misure sulle tre parti del framework.
+- **I task sono costruiti su celle note** del corpus: lo studio verifica se la persona ci
+  arriva, non scopre quali celle sono difficili.
