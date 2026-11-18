@@ -180,16 +180,26 @@ dati. Ogni riga e' un `[x]` o un bug aperto.
 - [ ] L'export zip contiene `events.jsonl` e lo stato.
 - [ ] Si misura la **durata vera** del giro completo, e il form la dichiara.
 
-## 9. Aperto, decide l'autore col prof
+## 9. Scelte del 18 novembre 2026
 
-1. **N**: proposta **8-12** esperti (TraVIS ne aveva 5). Sotto 8 i confronti appaiati non si
-   leggono; sopra 12 il costo di reclutamento in due settimane non e' realistico.
-2. **Vista User**: dentro o fuori. Proposta: **fuori** dallo studio principale, perche'
-   richiede due persone per sessione; se entra, diventa un task a se' con una persona
-   complice che manda il feedback.
-3. **Mockup**: forniti da noi (proposta) oppure portati dai partecipanti. Portati dai
-   partecipanti rende i task non confrontabili, ma e' piu' vicino al loro lavoro: se si
-   sceglie quella strada, il Task 6 e' il posto giusto, non i task misurati.
+Decise dall'autore su proposta di Claude, **da confermare col prof** prima di invitare i
+partecipanti. Se una cambia, cambia qui e nel `.gs`, non a voce.
+
+1. **N = 10 esperti.** Ognuno fa **entrambe** le condizioni, quindi 20 sessioni da circa 45
+   minuti. Dieci regge il confronto appaiato (si riporta "in K su 10 le iterazioni sono
+   scese": con K di 8 o 9 il segnale si vede, con K di 6 e' rumore), da' una mediana SUS
+   riportabile, e raddoppia il precedente dello stesso autore (TraVIS ne aveva 5).
+   **Costo del disegno**: le quattro combinazioni ordine-mockup non si dividono in parti
+   uguali, restano 3, 3, 2, 2. Con 12 partecipanti sarebbero 3 per combinazione: se il
+   reclutamento va meglio del previsto si arriva a 12 e il bilanciamento e' perfetto, ma il
+   protocollo non dipende da quei due.
+2. **Vista User: fuori** dallo studio principale. Richiede due persone per sessione, e
+   raddoppiare il reclutamento per un task non e' il compromesso giusto a due settimane dalla
+   submission. Resta nel paper come parte della piattaforma, descritta e non misurata, e lo si
+   dice.
+3. **Mockup: forniti da noi.** Due mockup equivalenti (bar e pie), uno per condizione, cosi' i
+   task restano confrontabili fra partecipanti. Chi vuole portare il proprio dato lo fa nel
+   **Task 6**, l'esplorazione libera, che non entra nei confronti misurati.
 
 ## 10. Limiti da dichiarare nel paper
 
