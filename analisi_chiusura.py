@@ -32,8 +32,8 @@ import pandas as pd
 ROOT = os.path.dirname(os.path.abspath(__file__))
 
 # Piano §2: chiusura fissa, in UTC (il server salva `created` in UTC).
-# 25 novembre 2026, 23:59:59 ora di Roma = 22:59:59 UTC.
-CUTOFF_UTC = "2026-11-25 22:59:59"
+# 27 novembre 2026, 23:59:59 ora di Roma = 22:59:59 UTC (piano 2, deviazione del 18 nov).
+CUTOFF_UTC = "2026-11-27 22:59:59"
 
 # Piano §5: candidati (prompt v3, stesse domande della crowd app) in ordine di
 # preferenza fra pari: locale a pesi aperti, poi dal più economico sui 42k

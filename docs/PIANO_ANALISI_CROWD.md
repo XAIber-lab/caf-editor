@@ -38,12 +38,10 @@ Strumenti, con le regole scritte come costanti in testa ai file (se cambiano lì
 
 ## 2. Chiusura della raccolta
 
-- **Chiusura: 25 novembre 2026, 23:59:59 ora di Roma (22:59:59 UTC)**, con **una sola
-  proroga possibile al 27 novembre 2026, 23:59:59 ora di Roma**, decisa la mattina del 26 e
-  solo se i rater che hanno finito il blocco base sono **meno di 20** (metà del target di
-  disegno, la soglia sotto cui il primo scaglione da 48 coppie non si chiude). La proroga
-  guarda un conteggio di partecipanti, non i risultati: nessun accordo si calcola prima della
-  chiusura effettiva. **Oltre il 27 non si va**, qualunque sia il numero di rater.
+- **Chiusura fissa: 27 novembre 2026, 23:59:59 ora di Roma (22:59:59 UTC)**, qualunque sia
+  il numero di rater (decisione dell'autore, 18 nov, §14). Nessuna proroga, nessuna chiusura
+  anticipata in base ai risultati: l'unica chiusura anticipata possibile è il raggiungimento
+  del target di disegno, 40 rater che hanno finito il blocco base.
   Il server salva `created` in UTC: verificato il 18 nov confrontando i timestamp del 17 con
   lo stato annotato alle 17:46 ora italiana.
 - **Se alla chiusura effettiva i rater che hanno finito sono meno di 20** (e quindi nessuno
@@ -56,10 +54,11 @@ Strumenti, con le regole scritte come costanti in testa ai file (se cambiano lì
   `created` oltre la chiusura sono esclusi (`--cutoff`). Il sito può restare aperto: i giudizi
   arrivati dopo non entrano nell'analisi della submission e, se usati più avanti, si
   riportano come analisi separata.
-- Perché il 25, con muro al 27: dopo la chiusura servono l'export, l'analisi, il labeling dei
-  42.550 (circa 19 ore sul box, da rifare se cade come il 5 nov), i risultati, il testo e il
-  controllo finale, tutto entro il 2 dicembre. Chiudere il 27 lascia 5 giorni; chiudere il 29
-  ne lascia 3 e mette il labeling sulla stessa notte della scrittura dei risultati.
+- Perché il 27: è l'ultima data che lascia cinque giorni interi. Dopo la chiusura servono
+  l'export, l'analisi, il labeling dei 42.550 (circa 19 ore sul box, da rifare da zero se
+  cade come il 5 nov), i risultati, il testo e il controllo finale, tutto entro il 2 dicembre.
+  Chiudere il 29 lascerebbe 3 giorni e metterebbe le 19 ore di labeling sulla stessa notte in
+  cui si scrivono i risultati.
 
 ## 3. Rater e giudizi inclusi
 
@@ -199,10 +198,7 @@ sui tre criteri e dice se parte il labeling dei 42k. `python chiudi.py --dry-run
 prova la catena su dati sintetici senza toccare `paper/`. I passi sotto restano
 scritti perche' vanno capiti, non perche' vadano lanciati a mano.
 
-0. 26 nov, 9:00: si conta chi ha finito il blocco base (`/admin/status`, sola lettura). Se
-   sono meno di 20 la raccolta resta aperta fino al 27 alle 23:59 (una sola volta, §2) e i
-   passi sotto slittano al 28; altrimenti si procede subito.
-1. Mattina dopo la chiusura: `python -m crowd_app.scarica_risultati` (vuole `PA_API_TOKEN`; il
+1. 28 novembre, mattina: `python -m crowd_app.scarica_risultati` (vuole `PA_API_TOKEN`; il
    token sta in `.env` come `PYTHONANYWHERE_API_KEY`).
 2. `python analisi_chiusura.py --crowd risultati_crowd/<cartella>/export.csv --paper`. Il
    collaudo con 300 ricampionamenti ha richiesto qualche minuto; con 2.000 conviene lanciarlo
@@ -229,7 +225,7 @@ deve, perché nessuna coppia ha 3 giudizi.
 
 | # | decisione | esito | chi |
 |---|---|---|---|
-| 1 | data di chiusura | 25 nov 23:59 Roma, una sola proroga al 27 se i rater che hanno finito sono meno di 20, muro al 27 (§2) | autore |
+| 1 | data di chiusura | **27 nov 2026, 23:59 ora di Roma**, fissa, nessuna proroga (§2, rivista lo stesso giorno: §14) | autore |
 | 2 | criterio del controllo nella primaria | largo; stretto come sensibilità, deviazione dichiarata (§3) | delegata a Claude |
 | 3 | soglie di adeguatezza | tre criteri: QWK ≥ 0,70, degradazione ≤ 0,10, \|SMD\| ≤ 0,15; se cade solo l'SMD i numeri del corpus sono confronti fra celle (§6) | delegata a Claude |
 | 4 | 42k se nessuna configurazione è adeguata | labeling lo stesso col judge locale (costo zero), numeri come stime col loro accordo accanto; "il judge non raggiunge il tetto umano" è un risultato | delegata a Claude |
@@ -244,4 +240,4 @@ calcolo di accordo (§0) e tutte verificabili negli script, dove vivono come cos
 
 | data | cosa cambia | perché | i dati erano già stati visti? |
 |---|---|---|---|
-| | | | |
+| 2026-11-18 | la chiusura passa da "25 nov con una proroga condizionata al 27" a **27 nov fissa** | scelta dell'autore poche ore dopo il congelamento: una data sola è più semplice da comunicare ai rater e da difendere di una regola condizionata, e il 27 è comunque il muro oltre il quale il labeling dei 42k non starebbe in piedi | no: nessun accordo judge-umani era stato calcolato (§0), e il cambiamento riguarda solo il calendario della raccolta |

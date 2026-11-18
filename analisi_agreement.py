@@ -587,7 +587,7 @@ def main():
                     help="largo = NOACT unica famiglia; stretto = verdetto dell'app (+ NOACT_NMA)")
     ap.add_argument("--require-check", action="store_true",
                     help="escludi i rater che non sono arrivati al controllo")
-    ap.add_argument("--cutoff", help="ultimo istante incluso, UTC, es. '2026-11-25 22:59:59'")
+    ap.add_argument("--cutoff", help="ultimo istante incluso, UTC, es. '2026-11-27 22:59:59'")
     ap.add_argument("--min-median-seconds", type=float, default=0.0,
                     help="escludi i rater col tempo mediano per coppia sotto questa soglia")
     ap.add_argument("--prefer", default="",

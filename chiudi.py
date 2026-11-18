@@ -22,7 +22,7 @@ import subprocess
 import sys
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
-CUTOFF_DEFAULT = "2026-11-25 22:59:59"      # piano 2, ora di Roma 23:59:59
+CUTOFF_DEFAULT = "2026-11-27 22:59:59"      # piano 2, ora di Roma 23:59:59
 
 
 def load_token() -> None:

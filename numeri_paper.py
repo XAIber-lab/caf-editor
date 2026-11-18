@@ -34,6 +34,8 @@ SKIP_LINE = re.compile(r"^\s*\\(begin|end|includegraphics|label|input|usepackage
                        r"documentclass|caption\*?\{?\s*$|vspace|hspace|setlength|"
                        r"bibliography|newcommand|def|section|subsection|paragraph|"
                        r"ccsdesc|keywords|teaser|CCScatlist|maketitle)")
+# le note \todo e \todo[inline] non sono prosa: fuori prima di cercare i numeri
+TODO_SPAN = re.compile(r"\\todo(?:\[[^\]]*\])?\{(?:[^{}]|\{[^{}]*\})*\}", re.DOTALL)
 SKIP_SPAN = re.compile(r"\\(ccite|cite|ref|autoref|Cref|cref|label|includegraphics|"
                        r"todo|rev|linewidth|textwidth|columnwidth)\s*\{[^}]*\}"
                        r"|\d+(?:\.\d+)?\\(linewidth|textwidth|columnwidth|cm|pt|in)"
@@ -71,7 +73,10 @@ def claims(path):
     Convenzione del paper: il commento `% source:` sta subito DOPO la frase che
     documenta, dentro lo stesso paragrafo."""
     with open(path, encoding="utf-8") as fh:
-        lines = fh.read().splitlines()
+        text = fh.read()
+    # le note \todo possono occupare piu' righe: si svuotano tenendo i numeri di riga
+    text = TODO_SPAN.sub(lambda m: re.sub(r"[^\n]", " ", m.group(0)), text)
+    lines = text.splitlines()
     out = []
     for _, block in paragraphs(lines):
         # il paper usa "% source:" nella prosa e "% script:" nei blocchi di figura
