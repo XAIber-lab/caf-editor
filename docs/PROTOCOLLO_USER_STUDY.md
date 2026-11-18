@@ -39,7 +39,11 @@ Tre conseguenze vincolanti per gli item, prese dal protocollo di UnrealVis:
   codice dispari `caf` poi `baseline`. L'ordine si registra nel form e nel progetto.
 - **Due mockup equivalenti** (bar e pie dalla stessa famiglia del corpus), uno per condizione,
   cosi' nessuno rifa' lo stesso compito due volte. L'assegnazione mockup-condizione si
-  incrocia con l'ordine: quattro combinazioni, assegnate per codice (1-4, 5-8, ...).
+  incrocia con l'ordine: **quattro combinazioni, una per partecipante** (vedi §9). Con quattro
+  persone ogni combinazione e' coperta esattamente una volta; con cinque una si ripete; con tre
+  una resta vuota e si dichiara quale. L'incrocio serve a non confondere la condizione col
+  mockup: se il bar fosse sempre il baseline, "CAF ha fatto meglio" potrebbe voler dire "il pie
+  era piu' facile".
 - **Remoto, asincrono**: la persona apre l'app, esegue i task leggendo il form e risponde man
   mano. Durata annunciata **40-50 minuti**, da ricalibrare sul dry run (§8). La durata
   annunciata va misurata, non stimata: sulla crowd l'avevamo sottostimata del doppio.
@@ -158,11 +162,20 @@ Un comando, `python studio_gui_summary.py --form <csv> --logs <cartella>`:
 4. SUS per partecipante e mediana;
 5. una tabella `.tex` per il paper e un CSV per ogni numero citato.
 
-Statistica: **nessun test d'ipotesi**. Con 8-12 partecipanti within-subject si riportano
-mediane, intervalli e i singoli punti; i confronti fra condizioni sono descrittivi, e il paper
-lo dice. Quello che regge a questo N e' il confronto appaiato partecipante per partecipante
-(ogni persona e' il proprio controllo), riportato come conteggio: *"in K su N partecipanti le
-iterazioni sono scese passando a CAF"*.
+Statistica: **nessun test d'ipotesi, e nessuna media**. Con quattro partecipanti una media o
+una deviazione standard danno una precisione che non esiste. Si riporta:
+
+1. **una tabella con una riga per partecipante**, condizione per condizione: iterazioni fino
+   all'accettazione, tempo, avvisi alzati e seguiti, fix applicati, esito dei task misurati.
+   A questo N la tabella per partecipante **e' il risultato**, non un allegato;
+2. il **confronto appaiato** come conteggio, *"in K su N le iterazioni sono scese passando a
+   CAF"*, con i K singoli visibili nella tabella: ogni persona e' il proprio controllo;
+3. **SUS per partecipante**, coi punteggi singoli e il loro intervallo, mai una media: sotto
+   dieci persone il SUS e' indicativo e lo si dice;
+4. la **previsione del Task 2** come conteggio, *"X su N prevedevano male"*.
+
+Il paper chiama questo studio per quello che e': una **sonda qualitativa** su esperti, che
+mostra se e in che direzione CAF cambia il lavoro, non una stima di un effetto di popolazione.
 
 ## 8. Prima dei partecipanti: dry run tecnico
 
@@ -185,14 +198,16 @@ dati. Ogni riga e' un `[x]` o un bug aperto.
 Decise dall'autore su proposta di Claude, **da confermare col prof** prima di invitare i
 partecipanti. Se una cambia, cambia qui e nel `.gs`, non a voce.
 
-1. **N = 10 esperti.** Ognuno fa **entrambe** le condizioni, quindi 20 sessioni da circa 45
-   minuti. Dieci regge il confronto appaiato (si riporta "in K su 10 le iterazioni sono
-   scese": con K di 8 o 9 il segnale si vede, con K di 6 e' rumore), da' una mediana SUS
-   riportabile, e raddoppia il precedente dello stesso autore (TraVIS ne aveva 5).
-   **Costo del disegno**: le quattro combinazioni ordine-mockup non si dividono in parti
-   uguali, restano 3, 3, 2, 2. Con 12 partecipanti sarebbero 3 per combinazione: se il
-   reclutamento va meglio del previsto si arriva a 12 e il bilanciamento e' perfetto, ma il
-   protocollo non dipende da quei due.
+1. **N = 4, accettabile da 3 a 5.** Dieci era irrealistico: lo ha deciso l'autore il 18 nov,
+   e vale piu' il reclutamento vero di una taglia campione desiderabile. Precedenti dello
+   stesso autore nella stessa comunita' sono passati con numeri cosi' (TraVIS: 5). Ognuno fa
+   **entrambe** le condizioni, quindi da 6 a 10 sessioni da circa 45 minuti.
+   **Quattro e' il numero buono**, perche' copre esattamente una volta ciascuna le quattro
+   combinazioni di ordine e mockup (§2): con tre una combinazione resta vuota e si dichiara,
+   con cinque una si ripete. Che cosa si perde, scritto anche al §10: niente mediane, niente
+   medie, nessun test; il risultato e' la **tabella per partecipante** piu' il conteggio
+   appaiato (§7). Che cosa si tiene: gli esperti sono veri, ognuno e' il proprio controllo, e
+   le misure vengono dal log, non dalle impressioni.
 2. **Vista User: fuori** dallo studio principale. Richiede due persone per sessione, e
    raddoppiare il reclutamento per un task non e' il compromesso giusto a due settimane dalla
    submission. Resta nel paper come parte della piattaforma, descritta e non misurata, e lo si
@@ -215,3 +230,7 @@ partecipanti. Se una cambia, cambia qui e nel `.gs`, non a voce.
   non sono confronti fra condizioni ma misure sulle tre parti del framework.
 - **I task sono costruiti su celle note** del corpus: lo studio verifica se la persona ci
   arriva, non scopre quali celle sono difficili.
+- **Da 3 a 5 partecipanti**: e' una sonda qualitativa su esperti. Nessun numero di questo
+  studio si generalizza, e nessuno si riporta come media: si riportano i partecipanti, uno per
+  uno, e il conteggio di quanti sono andati in una direzione. Con tre persone una delle quattro
+  combinazioni di ordine e mockup resta vuota, e il paper dice quale.
