@@ -1,0 +1,70 @@
+{
+  "families": {
+    "NOACT": true,
+    "OVERGEN": true,
+    "UNREQ": true,
+    "COLOR": false,
+    "LAYOUT": true,
+    "LGND": false,
+    "TEXT": true,
+    "QUALITY": false
+  },
+  "occurrences": [
+    {
+      "family": "NOACT",
+      "subtype": "NOACT_IGN",
+      "grain": "ELM"
+    },
+    {
+      "family": "OVERGEN",
+      "subtype": "OVERGEN_TME",
+      "grain": "ELM"
+    },
+    {
+      "family": "UNREQ",
+      "subtype": "UNREQ_NCE",
+      "grain": "PAR"
+    },
+    {
+      "family": "LAYOUT",
+      "subtype": "LAYOUT_SIZ",
+      "grain": "IMG"
+    },
+    {
+      "family": "LAYOUT",
+      "subtype": "LAYOUT_VAL",
+      "grain": "PAR"
+    },
+    {
+      "family": "LAYOUT",
+      "subtype": "LAYOUT_MRM",
+      "grain": "ELM"
+    },
+    {
+      "family": "TEXT",
+      "subtype": "TEXT_VAL",
+      "grain": "PAR"
+    }
+  ],
+  "accuracy": 1,
+  "executed": false,
+  "confidence_tier": "FAIL_CONFIRMED",
+  "rationale": "The requested line deletion is not reliably performed; the chart is substantially redrawn with additional plotted categories, changed values, geometry, and labels.",
+  "confirmed_regions": [],
+  "problems": [
+    "NOACT",
+    "OVERGEN",
+    "UNREQ",
+    "LAYOUT",
+    "TEXT"
+  ],
+  "data_integrity": 1,
+  "change_fraction": 0.08368082682291667,
+  "route": "auto_reject",
+  "pair_id": "gold_line_DELETE_three_14",
+  "source": "51362.png",
+  "category": "DELETE",
+  "chart": "line",
+  "method": "three",
+  "output_path": "bulk_runs\\bulk_seq_000200\\outputs\\three\\DELETE\\line\\r01109_c02_51362_three.png"
+}

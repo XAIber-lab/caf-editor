@@ -1,0 +1,28 @@
+{
+  "executed": false,
+  "accuracy": 2,
+  "families": {
+    "URE": false,
+    "INC": true,
+    "LSE": false,
+    "LEG": false,
+    "TEX": false,
+    "NOA": false,
+    "OVE": false,
+    "QIS": false
+  },
+  "confidence_tier": "FAIL_LIKELY",
+  "confirmed_regions": [],
+  "rationale": "The pie chart was altered by changing the size and colour of multiple slices, not just removing one; the percentages and labels are also incorrect, indicating a structural change rather than a simple deletion.",
+  "problems": [
+    "INC"
+  ],
+  "change_fraction": 0.4416373697916667,
+  "route": "human_review",
+  "pair_id": "gold_pie_DELETE_three_13",
+  "source": "43201.png",
+  "category": "DELETE",
+  "chart": "pie",
+  "method": "three",
+  "output_path": "bulk_runs\\bulk_seq_000200\\outputs\\three\\DELETE\\pie\\r01109_c00_43201_three.png"
+}

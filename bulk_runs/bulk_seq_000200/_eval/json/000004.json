@@ -1,0 +1,60 @@
+{
+  "executed": null,
+  "confidence_tier": "UNCERTAIN",
+  "confirmed_regions": [
+    {
+      "bbox": [
+        0,
+        0,
+        1260,
+        960
+      ],
+      "label": "changed"
+    },
+    {
+      "bbox": [
+        120,
+        660,
+        420,
+        840
+      ],
+      "label": "changed"
+    },
+    {
+      "bbox": [
+        420,
+        510,
+        450,
+        570
+      ],
+      "label": "changed"
+    },
+    {
+      "bbox": [
+        360,
+        570,
+        420,
+        600
+      ],
+      "label": "changed"
+    },
+    {
+      "bbox": [
+        180,
+        600,
+        210,
+        660
+      ],
+      "label": "changed"
+    }
+  ],
+  "problems": [],
+  "rationale": "localized change fraction 0.038",
+  "change_fraction": 0.03849527994791667,
+  "route": "human_review",
+  "source": "46852.png",
+  "category": "EDIT",
+  "chart": "scatter",
+  "method": "three",
+  "output_path": "bulk_runs\\bulk_seq_000200\\outputs\\three\\EDIT\\scatter\\r00585_c05_46852_three.png"
+}

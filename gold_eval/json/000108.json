@@ -1,0 +1,32 @@
+{
+  "executed": false,
+  "accuracy": 1,
+  "families": {
+    "URE": true,
+    "INC": false,
+    "LSE": true,
+    "LEG": true,
+    "TEX": true,
+    "NOA": false,
+    "OVE": false,
+    "QIS": true
+  },
+  "confidence_tier": "FAIL_CONFIRMED",
+  "confirmed_regions": [],
+  "rationale": "The chart was completely replaced with a different dataset and layout: title, axes, labels, legend, and data are all wrong - massive structural corruption.",
+  "problems": [
+    "URE",
+    "LSE",
+    "LEG",
+    "TEX",
+    "QIS"
+  ],
+  "change_fraction": 0.0739453125,
+  "route": "auto_reject",
+  "pair_id": "gold_line_DELETE_three_00",
+  "source": "45269.png",
+  "category": "DELETE",
+  "chart": "line",
+  "method": "three",
+  "output_path": "bulk_runs\\bulk_seq_000200\\outputs\\three\\DELETE\\line\\r00525_c02_45269_three.png"
+}

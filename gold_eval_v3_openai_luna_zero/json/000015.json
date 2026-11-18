@@ -1,0 +1,64 @@
+{
+  "families": {
+    "NOACT": false,
+    "OVERGEN": false,
+    "UNREQ": false,
+    "COLOR": true,
+    "LAYOUT": true,
+    "LGND": true,
+    "TEXT": true,
+    "QUALITY": false
+  },
+  "occurrences": [
+    {
+      "family": "COLOR",
+      "subtype": "COLOR_WHP",
+      "grain": "PAR"
+    },
+    {
+      "family": "LAYOUT",
+      "subtype": "LAYOUT_VAL",
+      "grain": "PAR"
+    },
+    {
+      "family": "LAYOUT",
+      "subtype": "LAYOUT_MRM",
+      "grain": "PAR"
+    },
+    {
+      "family": "LGND",
+      "subtype": "LGND_ALT",
+      "grain": "ELM"
+    },
+    {
+      "family": "TEXT",
+      "subtype": "TEXT_VAL",
+      "grain": "PAR"
+    },
+    {
+      "family": "TEXT",
+      "subtype": "TEXT_FCH",
+      "grain": "ELM"
+    }
+  ],
+  "accuracy": 1,
+  "executed": true,
+  "confidence_tier": "FAIL_CONFIRMED",
+  "rationale": "The output removes or alters many bars instead of exactly one and substantially changes the palette, legend, plotted values, and text.",
+  "confirmed_regions": [],
+  "problems": [
+    "COLOR",
+    "LAYOUT",
+    "LGND",
+    "TEXT"
+  ],
+  "data_integrity": 1,
+  "change_fraction": 0.42976725260416665,
+  "route": "auto_reject",
+  "pair_id": "gold_bar_DELETE_three_15",
+  "source": "372.png",
+  "category": "DELETE",
+  "chart": "bar",
+  "method": "three",
+  "output_path": "bulk_runs\\bulk_seq_000200\\outputs\\three\\DELETE\\bar\\r00372_c03_372_three.png"
+}

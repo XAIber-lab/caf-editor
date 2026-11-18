@@ -1,0 +1,62 @@
+{
+  "families": {
+    "NOACT": false,
+    "OVERGEN": false,
+    "UNREQ": false,
+    "COLOR": false,
+    "LAYOUT": true,
+    "LGND": false,
+    "TEXT": true,
+    "QUALITY": false
+  },
+  "occurrences": [
+    {
+      "family": "LAYOUT",
+      "subtype": "LAYOUT_MRM",
+      "grain": "PAR"
+    },
+    {
+      "family": "LAYOUT",
+      "subtype": "LAYOUT_VAL",
+      "grain": "PAR"
+    },
+    {
+      "family": "LAYOUT",
+      "subtype": "LAYOUT_TRN",
+      "grain": "PAR"
+    },
+    {
+      "family": "TEXT",
+      "subtype": "TEXT_MIS",
+      "grain": "ELM"
+    },
+    {
+      "family": "TEXT",
+      "subtype": "TEXT_COR",
+      "grain": "ELM"
+    },
+    {
+      "family": "TEXT",
+      "subtype": "TEXT_FCH",
+      "grain": "PAR"
+    }
+  ],
+  "accuracy": 1,
+  "executed": false,
+  "confidence_tier": "FAIL_CONFIRMED",
+  "rationale": "Rather than deleting exactly one bar while preserving the chart, the result removes multiple bars, changes the surviving bar values and layout, deletes the Bihar label, and corrupts/restyles text.",
+  "confirmed_regions": [],
+  "problems": [
+    "LAYOUT",
+    "TEXT"
+  ],
+  "data_integrity": 1,
+  "change_fraction": 0.17485107421875,
+  "route": "auto_reject",
+  "pair_id": "gold_bar_DELETE_three_09",
+  "source": "927.png",
+  "category": "DELETE",
+  "chart": "bar",
+  "method": "three",
+  "output_path": "bulk_runs\\bulk_seq_000200\\outputs\\three\\DELETE\\bar\\r00927_c03_927_three.png"
+}

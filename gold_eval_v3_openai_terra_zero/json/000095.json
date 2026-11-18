@@ -1,0 +1,65 @@
+{
+  "families": {
+    "NOACT": false,
+    "OVERGEN": true,
+    "UNREQ": true,
+    "COLOR": false,
+    "LAYOUT": true,
+    "LGND": false,
+    "TEXT": true,
+    "QUALITY": true
+  },
+  "occurrences": [
+    {
+      "family": "OVERGEN",
+      "subtype": "OVERGEN_TME",
+      "grain": "PAR"
+    },
+    {
+      "family": "UNREQ",
+      "subtype": "UNREQ_NDE",
+      "grain": "IMG"
+    },
+    {
+      "family": "LAYOUT",
+      "subtype": "LAYOUT_VAL",
+      "grain": "PAR"
+    },
+    {
+      "family": "TEXT",
+      "subtype": "TEXT_COR",
+      "grain": "PAR"
+    },
+    {
+      "family": "TEXT",
+      "subtype": "TEXT_FCH",
+      "grain": "PAR"
+    },
+    {
+      "family": "QUALITY",
+      "subtype": "QUALITY_LOL",
+      "grain": "IMG"
+    }
+  ],
+  "accuracy": 2,
+  "executed": true,
+  "confidence_tier": "FAIL_LIKELY",
+  "rationale": "New bars were added, but six were added rather than the requested maximum of five, while existing values, typography, grid styling, and image clarity were also altered.",
+  "confirmed_regions": [],
+  "problems": [
+    "OVERGEN",
+    "UNREQ",
+    "LAYOUT",
+    "TEXT",
+    "QUALITY"
+  ],
+  "data_integrity": 1,
+  "change_fraction": 0.10900553385416667,
+  "route": "human_review",
+  "pair_id": "gold_bar_GENERATE_zero_05",
+  "source": "1470.png",
+  "category": "GENERATE",
+  "chart": "bar",
+  "method": "zero",
+  "output_path": "bulk_runs\\bulk_seq_001200\\outputs\\zero\\GENERATE\\bar\\r01470_c11_1470_zero.png"
+}

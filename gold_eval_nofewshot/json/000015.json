@@ -1,0 +1,40 @@
+{
+  "executed": false,
+  "accuracy": 1,
+  "families": {
+    "URE": false,
+    "INC": false,
+    "LSE": true,
+    "LEG": true,
+    "TEX": true,
+    "NOA": false,
+    "OVE": false,
+    "QIS": false
+  },
+  "confidence_tier": "FAIL_CONFIRMED",
+  "confirmed_regions": [
+    {
+      "bbox": [
+        70,
+        74,
+        980,
+        925
+      ],
+      "label": "the chart has been altered, with bars and labels removed"
+    }
+  ],
+  "rationale": "The operation was not executed correctly because the AFTER image shows a completely different chart with missing bars, altered labels, and a changed legend, indicating a major structural change rather than the removal of a single bar with id=3.",
+  "problems": [
+    "LSE",
+    "LEG",
+    "TEX"
+  ],
+  "change_fraction": 0.42976725260416665,
+  "route": "auto_reject",
+  "pair_id": "gold_bar_DELETE_three_15",
+  "source": "372.png",
+  "category": "DELETE",
+  "chart": "bar",
+  "method": "three",
+  "output_path": "bulk_runs\\bulk_seq_000200\\outputs\\three\\DELETE\\bar\\r00372_c03_372_three.png"
+}

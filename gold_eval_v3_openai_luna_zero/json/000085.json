@@ -1,0 +1,70 @@
+{
+  "families": {
+    "NOACT": false,
+    "OVERGEN": true,
+    "UNREQ": true,
+    "COLOR": false,
+    "LAYOUT": true,
+    "LGND": false,
+    "TEXT": true,
+    "QUALITY": true
+  },
+  "occurrences": [
+    {
+      "family": "OVERGEN",
+      "subtype": "OVERGEN_TME",
+      "grain": "ELM"
+    },
+    {
+      "family": "UNREQ",
+      "subtype": "UNREQ_NTA",
+      "grain": "PAR"
+    },
+    {
+      "family": "LAYOUT",
+      "subtype": "LAYOUT_SIZ",
+      "grain": "IMG"
+    },
+    {
+      "family": "LAYOUT",
+      "subtype": "LAYOUT_CRP",
+      "grain": "IMG"
+    },
+    {
+      "family": "TEXT",
+      "subtype": "TEXT_COR",
+      "grain": "PAR"
+    },
+    {
+      "family": "TEXT",
+      "subtype": "TEXT_FCH",
+      "grain": "PAR"
+    },
+    {
+      "family": "QUALITY",
+      "subtype": "QUALITY_ART",
+      "grain": "PAR"
+    }
+  ],
+  "accuracy": 2,
+  "executed": true,
+  "confidence_tier": "FAIL_CONFIRMED",
+  "rationale": "Bars were added, but far more than requested, the chart was substantially enlarged and cropped, and several labels and local image details became corrupted.",
+  "confirmed_regions": [],
+  "problems": [
+    "OVERGEN",
+    "UNREQ",
+    "LAYOUT",
+    "TEXT",
+    "QUALITY"
+  ],
+  "data_integrity": 0,
+  "change_fraction": 0.2583927408854167,
+  "route": "auto_reject",
+  "pair_id": "gold_bar_GENERATE_three_13",
+  "source": "1241.png",
+  "category": "GENERATE",
+  "chart": "bar",
+  "method": "three",
+  "output_path": "bulk_runs\\bulk_seq_001200\\outputs\\three\\GENERATE\\bar\\r01241_c11_1241_three.png"
+}

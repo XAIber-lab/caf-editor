@@ -1,0 +1,74 @@
+{
+  "families": {
+    "NOACT": false,
+    "OVERGEN": false,
+    "UNREQ": false,
+    "COLOR": true,
+    "LAYOUT": true,
+    "LGND": true,
+    "TEXT": true,
+    "QUALITY": false
+  },
+  "occurrences": [
+    {
+      "family": "COLOR",
+      "subtype": "COLOR_WHP",
+      "grain": "PAR"
+    },
+    {
+      "family": "LAYOUT",
+      "subtype": "LAYOUT_TRN",
+      "grain": "PAR"
+    },
+    {
+      "family": "LAYOUT",
+      "subtype": "LAYOUT_VAL",
+      "grain": "PAR"
+    },
+    {
+      "family": "LAYOUT",
+      "subtype": "LAYOUT_MRM",
+      "grain": "PAR"
+    },
+    {
+      "family": "LGND",
+      "subtype": "LGND_ALT",
+      "grain": "ELM"
+    },
+    {
+      "family": "TEXT",
+      "subtype": "TEXT_COR",
+      "grain": "PAR"
+    },
+    {
+      "family": "TEXT",
+      "subtype": "TEXT_VAL",
+      "grain": "PAR"
+    },
+    {
+      "family": "TEXT",
+      "subtype": "TEXT_MOV",
+      "grain": "PAR"
+    }
+  ],
+  "accuracy": 2,
+  "executed": true,
+  "confidence_tier": "FAIL_CONFIRMED",
+  "rationale": "Bars were removed, but more than one bar is missing and the remaining chart has substantially altered values, positions, colours, legend content, and corrupted text.",
+  "confirmed_regions": [],
+  "problems": [
+    "COLOR",
+    "LAYOUT",
+    "LGND",
+    "TEXT"
+  ],
+  "data_integrity": 1,
+  "change_fraction": 0.3290681966145833,
+  "route": "auto_reject",
+  "pair_id": "gold_bar_DELETE_zero_08",
+  "source": "634.png",
+  "category": "DELETE",
+  "chart": "bar",
+  "method": "zero",
+  "output_path": "bulk_runs\\bulk_seq_000200\\outputs\\zero\\DELETE\\bar\\r00634_c03_634_zero.png"
+}

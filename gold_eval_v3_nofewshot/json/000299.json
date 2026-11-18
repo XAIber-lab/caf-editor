@@ -1,0 +1,32 @@
+{
+  "families": {
+    "NOACT": false,
+    "OVERGEN": true,
+    "UNREQ": false,
+    "COLOR": true,
+    "LAYOUT": true,
+    "LGND": false,
+    "TEXT": false,
+    "QUALITY": false
+  },
+  "occurrences": [],
+  "accuracy": 2,
+  "executed": true,
+  "confidence_tier": "PASS_LIKELY",
+  "rationale": "The operation added more than 5 slices, violating the request, and the new slices have incorrect colors and distorted values, making the result flawed.",
+  "confirmed_regions": [],
+  "problems": [
+    "OVERGEN",
+    "COLOR",
+    "LAYOUT"
+  ],
+  "data_integrity": 0,
+  "change_fraction": 0.4028011067708333,
+  "route": "human_review",
+  "pair_id": "gold_pie_GENERATE_three_11",
+  "source": "41209.png",
+  "category": "GENERATE",
+  "chart": "pie",
+  "method": "three",
+  "output_path": "bulk_runs\\bulk_seq_000200\\outputs\\three\\GENERATE\\pie\\r00430_c08_41209_three.png"
+}

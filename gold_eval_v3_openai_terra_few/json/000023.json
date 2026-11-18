@@ -1,0 +1,68 @@
+{
+  "families": {
+    "NOACT": false,
+    "OVERGEN": false,
+    "UNREQ": false,
+    "COLOR": false,
+    "LAYOUT": true,
+    "LGND": false,
+    "TEXT": true,
+    "QUALITY": true
+  },
+  "occurrences": [
+    {
+      "family": "LAYOUT",
+      "subtype": "LAYOUT_SIZ",
+      "grain": "IMG"
+    },
+    {
+      "family": "LAYOUT",
+      "subtype": "LAYOUT_TRN",
+      "grain": "PAR"
+    },
+    {
+      "family": "LAYOUT",
+      "subtype": "LAYOUT_VAL",
+      "grain": "PAR"
+    },
+    {
+      "family": "TEXT",
+      "subtype": "TEXT_MOV",
+      "grain": "PAR"
+    },
+    {
+      "family": "TEXT",
+      "subtype": "TEXT_COR",
+      "grain": "PAR"
+    },
+    {
+      "family": "TEXT",
+      "subtype": "TEXT_VAL",
+      "grain": "PAR"
+    },
+    {
+      "family": "QUALITY",
+      "subtype": "QUALITY_ART",
+      "grain": "PAR"
+    }
+  ],
+  "accuracy": 1,
+  "executed": true,
+  "confidence_tier": "FAIL_CONFIRMED",
+  "rationale": "Although one bar appears removed, the chart was extensively regenerated: remaining bar values, positions, axis scale, and category labels were altered or corrupted.",
+  "confirmed_regions": [],
+  "problems": [
+    "LAYOUT",
+    "TEXT",
+    "QUALITY"
+  ],
+  "data_integrity": 1,
+  "change_fraction": 0.10509114583333333,
+  "route": "auto_reject",
+  "pair_id": "gold_bar_DELETE_zero_05",
+  "source": "1336.png",
+  "category": "DELETE",
+  "chart": "bar",
+  "method": "zero",
+  "output_path": "bulk_runs\\bulk_seq_001200\\outputs\\zero\\DELETE\\bar\\r01336_c03_1336_zero.png"
+}

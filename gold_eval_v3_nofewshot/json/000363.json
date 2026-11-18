@@ -1,0 +1,30 @@
+{
+  "families": {
+    "NOACT": false,
+    "OVERGEN": false,
+    "UNREQ": false,
+    "COLOR": false,
+    "LAYOUT": true,
+    "LGND": false,
+    "TEXT": false,
+    "QUALITY": false
+  },
+  "occurrences": [],
+  "accuracy": 1,
+  "executed": false,
+  "confidence_tier": "FAIL_CONFIRMED",
+  "rationale": "The requested change was not carried out; the points were not simply recolored but were completely replaced with different shapes and positions, and the axes were altered, violating the instruction to only change colours and keep positions.",
+  "confirmed_regions": [],
+  "problems": [
+    "LAYOUT"
+  ],
+  "data_integrity": 0,
+  "change_fraction": 0.050966796875,
+  "route": "auto_reject",
+  "pair_id": "gold_scatter_EDIT_three_03",
+  "source": "50829.png",
+  "category": "EDIT",
+  "chart": "scatter",
+  "method": "three",
+  "output_path": "bulk_runs\\bulk_seq_000200\\outputs\\three\\EDIT\\scatter\\r00946_c05_50829_three.png"
+}

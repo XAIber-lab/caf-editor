@@ -1,0 +1,36 @@
+{
+  "families": {
+    "NOACT": false,
+    "OVERGEN": false,
+    "UNREQ": false,
+    "COLOR": false,
+    "LAYOUT": true,
+    "LGND": false,
+    "TEXT": false,
+    "QUALITY": false
+  },
+  "occurrences": [
+    {
+      "family": "LAYOUT",
+      "subtype": "LAYOUT_MRM",
+      "grain": "ELM"
+    }
+  ],
+  "accuracy": 1,
+  "executed": false,
+  "confidence_tier": "FAIL_CONFIRMED",
+  "rationale": "The requested operation was to remove one bar, but the chart in AFTER has lost two bars (the blue bar for 1967.0 and the green bar for 2015.0), which constitutes a major layout error and incorrect execution of the request.",
+  "confirmed_regions": [],
+  "problems": [
+    "LAYOUT"
+  ],
+  "data_integrity": 1,
+  "change_fraction": 0.3663834635416667,
+  "route": "auto_reject",
+  "pair_id": "gold_bar_DELETE_three_16",
+  "source": "952.png",
+  "category": "DELETE",
+  "chart": "bar",
+  "method": "three",
+  "output_path": "bulk_runs\\bulk_seq_000200\\outputs\\three\\DELETE\\bar\\r00952_c03_952_three.png"
+}

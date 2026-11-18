@@ -1,0 +1,45 @@
+{
+  "executed": true,
+  "accuracy": 4,
+  "families": {
+    "URE": false,
+    "INC": false,
+    "LSE": false,
+    "LEG": false,
+    "TEX": false,
+    "NOA": false,
+    "OVE": false,
+    "QIS": false
+  },
+  "confidence_tier": "PASS_CONFIRMED",
+  "confirmed_regions": [
+    {
+      "bbox": [
+        207,
+        74,
+        828,
+        934
+      ],
+      "label": "pie chart with four slices"
+    },
+    {
+      "bbox": [
+        24,
+        468,
+        124,
+        540
+      ],
+      "label": "legend with four categories"
+    }
+  ],
+  "rationale": "The operation added two new slices (Hispanic and Asian) to the pie chart, increasing the total from two to four, which is within the requested range of 2-5; the chart maintains visual coherence, correct coloring, layout, and no text was added or removed.",
+  "problems": [],
+  "change_fraction": 0.20649576822916665,
+  "route": "auto_accept",
+  "pair_id": "gold_pie_GENERATE_zero_00",
+  "source": "41323.png",
+  "category": "GENERATE",
+  "chart": "pie",
+  "method": "zero",
+  "output_path": "bulk_runs\\bulk_seq_000200\\outputs\\zero\\GENERATE\\pie\\r00471_c08_41323_zero.png"
+}

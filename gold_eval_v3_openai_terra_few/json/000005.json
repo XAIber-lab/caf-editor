@@ -1,0 +1,63 @@
+{
+  "families": {
+    "NOACT": false,
+    "OVERGEN": false,
+    "UNREQ": false,
+    "COLOR": true,
+    "LAYOUT": true,
+    "LGND": false,
+    "TEXT": true,
+    "QUALITY": false
+  },
+  "occurrences": [
+    {
+      "family": "COLOR",
+      "subtype": "COLOR_ECE",
+      "grain": "PAR"
+    },
+    {
+      "family": "LAYOUT",
+      "subtype": "LAYOUT_TRN",
+      "grain": "PAR"
+    },
+    {
+      "family": "LAYOUT",
+      "subtype": "LAYOUT_VAL",
+      "grain": "PAR"
+    },
+    {
+      "family": "LAYOUT",
+      "subtype": "LAYOUT_MRM",
+      "grain": "PAR"
+    },
+    {
+      "family": "TEXT",
+      "subtype": "TEXT_VAL",
+      "grain": "PAR"
+    },
+    {
+      "family": "TEXT",
+      "subtype": "TEXT_FCH",
+      "grain": "PAR"
+    }
+  ],
+  "accuracy": 1,
+  "executed": true,
+  "confidence_tier": "FAIL_CONFIRMED",
+  "rationale": "Although the second category appears removed, an additional category and its two bars were also removed, while the remaining bars, scale, labels, typography, positions, and colours were altered.",
+  "confirmed_regions": [],
+  "problems": [
+    "COLOR",
+    "LAYOUT",
+    "TEXT"
+  ],
+  "data_integrity": 1,
+  "change_fraction": 0.17332356770833332,
+  "route": "auto_reject",
+  "pair_id": "gold_bar_DELETE_three_05",
+  "source": "14.png",
+  "category": "DELETE",
+  "chart": "bar",
+  "method": "three",
+  "output_path": "bulk_runs\\bulk_seq_000200\\outputs\\three\\DELETE\\bar\\r00014_c03_14_three.png"
+}

@@ -1,0 +1,81 @@
+{
+  "families": {
+    "NOACT": false,
+    "OVERGEN": true,
+    "UNREQ": true,
+    "COLOR": true,
+    "LAYOUT": true,
+    "LGND": true,
+    "TEXT": true,
+    "QUALITY": false
+  },
+  "occurrences": [
+    {
+      "family": "OVERGEN",
+      "subtype": "OVERGEN_TME",
+      "grain": "PAR"
+    },
+    {
+      "family": "UNREQ",
+      "subtype": "UNREQ_NDE",
+      "grain": "PAR"
+    },
+    {
+      "family": "COLOR",
+      "subtype": "COLOR_WHP",
+      "grain": "PAR"
+    },
+    {
+      "family": "COLOR",
+      "subtype": "COLOR_ECE",
+      "grain": "PAR"
+    },
+    {
+      "family": "LAYOUT",
+      "subtype": "LAYOUT_SIZ",
+      "grain": "ELM"
+    },
+    {
+      "family": "LAYOUT",
+      "subtype": "LAYOUT_TRN",
+      "grain": "ELM"
+    },
+    {
+      "family": "LAYOUT",
+      "subtype": "LAYOUT_VAL",
+      "grain": "PAR"
+    },
+    {
+      "family": "LGND",
+      "subtype": "LGND_MIS",
+      "grain": "ELM"
+    },
+    {
+      "family": "TEXT",
+      "subtype": "TEXT_MIS",
+      "grain": "PAR"
+    }
+  ],
+  "accuracy": 1,
+  "executed": true,
+  "confidence_tier": "FAIL_CONFIRMED",
+  "rationale": "The chart adds far more than five slices while radically regenerating the original pie, removing its legend and text, changing colors and slice values, and adding unrequested gradient styling.",
+  "confirmed_regions": [],
+  "problems": [
+    "OVERGEN",
+    "UNREQ",
+    "COLOR",
+    "LAYOUT",
+    "LGND",
+    "TEXT"
+  ],
+  "data_integrity": 1,
+  "change_fraction": 0.37751708984375,
+  "route": "auto_reject",
+  "pair_id": "gold_pie_GENERATE_three_04",
+  "source": "41066.png",
+  "category": "GENERATE",
+  "chart": "pie",
+  "method": "three",
+  "output_path": "bulk_runs\\bulk_seq_000200\\outputs\\three\\GENERATE\\pie\\r00369_c08_41066_three.png"
+}

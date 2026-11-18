@@ -1,0 +1,63 @@
+{
+  "families": {
+    "NOACT": false,
+    "OVERGEN": false,
+    "UNREQ": false,
+    "COLOR": false,
+    "LAYOUT": true,
+    "LGND": true,
+    "TEXT": true,
+    "QUALITY": false
+  },
+  "occurrences": [
+    {
+      "family": "LAYOUT",
+      "subtype": "LAYOUT_SIZ",
+      "grain": "IMG"
+    },
+    {
+      "family": "LAYOUT",
+      "subtype": "LAYOUT_TRN",
+      "grain": "IMG"
+    },
+    {
+      "family": "LAYOUT",
+      "subtype": "LAYOUT_VAL",
+      "grain": "PAR"
+    },
+    {
+      "family": "LGND",
+      "subtype": "LGND_ALT",
+      "grain": "ELM"
+    },
+    {
+      "family": "TEXT",
+      "subtype": "TEXT_VAL",
+      "grain": "PAR"
+    },
+    {
+      "family": "TEXT",
+      "subtype": "TEXT_FCH",
+      "grain": "PAR"
+    }
+  ],
+  "accuracy": 2,
+  "executed": true,
+  "confidence_tier": "FAIL_LIKELY",
+  "rationale": "The palette was changed, but the pie was resized and repositioned, slice values were altered to equal portions, and the legend entries and chart text were changed.",
+  "confirmed_regions": [],
+  "problems": [
+    "LAYOUT",
+    "LGND",
+    "TEXT"
+  ],
+  "data_integrity": 1,
+  "change_fraction": 0.4180322265625,
+  "route": "human_review",
+  "pair_id": "gold_pie_EDIT_zero_14",
+  "source": "43917.png",
+  "category": "EDIT",
+  "chart": "pie",
+  "method": "zero",
+  "output_path": "bulk_runs\\bulk_seq_001200\\outputs\\zero\\EDIT\\pie\\r01359_c04_43917_zero.png"
+}

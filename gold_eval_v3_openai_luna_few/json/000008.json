@@ -1,0 +1,47 @@
+{
+  "families": {
+    "NOACT": false,
+    "OVERGEN": false,
+    "UNREQ": false,
+    "COLOR": false,
+    "LAYOUT": true,
+    "LGND": true,
+    "TEXT": false,
+    "QUALITY": false
+  },
+  "occurrences": [
+    {
+      "family": "LAYOUT",
+      "subtype": "LAYOUT_MRM",
+      "grain": "PAR"
+    },
+    {
+      "family": "LAYOUT",
+      "subtype": "LAYOUT_SIZ",
+      "grain": "IMG"
+    },
+    {
+      "family": "LGND",
+      "subtype": "LGND_OUT",
+      "grain": "ELM"
+    }
+  ],
+  "accuracy": 1,
+  "executed": false,
+  "confidence_tier": "FAIL_CONFIRMED",
+  "rationale": "The output removes both current-fallows bars instead of exactly one bar, leaving only two bars and an inconsistent legend, while also changing the chart geometry.",
+  "confirmed_regions": [],
+  "problems": [
+    "LAYOUT",
+    "LGND"
+  ],
+  "data_integrity": 1,
+  "change_fraction": 0.32225423177083334,
+  "route": "auto_reject",
+  "pair_id": "gold_bar_DELETE_three_08",
+  "source": "758.png",
+  "category": "DELETE",
+  "chart": "bar",
+  "method": "three",
+  "output_path": "bulk_runs\\bulk_seq_000200\\outputs\\three\\DELETE\\bar\\r00758_c03_758_three.png"
+}

@@ -1,0 +1,62 @@
+{
+  "families": {
+    "NOACT": false,
+    "OVERGEN": false,
+    "UNREQ": false,
+    "COLOR": false,
+    "LAYOUT": true,
+    "LGND": false,
+    "TEXT": true,
+    "QUALITY": false
+  },
+  "occurrences": [
+    {
+      "family": "LAYOUT",
+      "subtype": "LAYOUT_SIZ",
+      "grain": "ELM"
+    },
+    {
+      "family": "LAYOUT",
+      "subtype": "LAYOUT_TRN",
+      "grain": "ELM"
+    },
+    {
+      "family": "LAYOUT",
+      "subtype": "LAYOUT_SCH",
+      "grain": "PAR"
+    },
+    {
+      "family": "LAYOUT",
+      "subtype": "LAYOUT_VAL",
+      "grain": "PAR"
+    },
+    {
+      "family": "TEXT",
+      "subtype": "TEXT_VAL",
+      "grain": "PAR"
+    },
+    {
+      "family": "TEXT",
+      "subtype": "TEXT_COR",
+      "grain": "ELM"
+    }
+  ],
+  "accuracy": 2,
+  "executed": true,
+  "confidence_tier": "FAIL_CONFIRMED",
+  "rationale": "The full line and its points were recoloured green, but the marker shape, plotted values, chart geometry, country labels, and y-axis text were also changed.",
+  "confirmed_regions": [],
+  "problems": [
+    "LAYOUT",
+    "TEXT"
+  ],
+  "data_integrity": 1,
+  "change_fraction": 0.051905924479166664,
+  "route": "auto_reject",
+  "pair_id": "gold_line_EDIT_zero_05",
+  "source": "40971.png",
+  "category": "EDIT",
+  "chart": "line",
+  "method": "zero",
+  "output_path": "bulk_runs\\bulk_seq_000200\\outputs\\zero\\EDIT\\line\\r00087_c06_40971_zero.png"
+}

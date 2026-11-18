@@ -1,0 +1,29 @@
+{
+  "executed": false,
+  "accuracy": 2,
+  "families": {
+    "URE": false,
+    "INC": true,
+    "LSE": false,
+    "LEG": false,
+    "TEX": true,
+    "NOA": false,
+    "OVE": false,
+    "QIS": false
+  },
+  "confidence_tier": "FAIL_LIKELY",
+  "confirmed_regions": [],
+  "rationale": "The slice with id=2 was not removed; instead, the entire chart was redrawn with different labels and percentages - a structural change, not a deletion.",
+  "problems": [
+    "INC",
+    "TEX"
+  ],
+  "change_fraction": 0.17249104817708333,
+  "route": "human_review",
+  "pair_id": "gold_pie_DELETE_zero_00",
+  "source": "41805.png",
+  "category": "DELETE",
+  "chart": "pie",
+  "method": "zero",
+  "output_path": "bulk_runs\\bulk_seq_000200\\outputs\\zero\\DELETE\\pie\\r00642_c00_41805_zero.png"
+}

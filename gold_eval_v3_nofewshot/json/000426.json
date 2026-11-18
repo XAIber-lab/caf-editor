@@ -1,0 +1,30 @@
+{
+  "families": {
+    "NOACT": false,
+    "OVERGEN": true,
+    "UNREQ": false,
+    "COLOR": false,
+    "LAYOUT": false,
+    "LGND": false,
+    "TEXT": false,
+    "QUALITY": false
+  },
+  "occurrences": [],
+  "accuracy": 2,
+  "executed": true,
+  "confidence_tier": "FAIL_LIKELY",
+  "rationale": "The requested change was not made; no new points were added, and the image is practically identical to the before version, indicating a failure to generate new elements.",
+  "confirmed_regions": [],
+  "problems": [
+    "OVERGEN"
+  ],
+  "data_integrity": 0,
+  "change_fraction": 0.07417643229166666,
+  "route": "human_review",
+  "pair_id": "gold_scatter_GENERATE_zero_12",
+  "source": "50058.png",
+  "category": "GENERATE",
+  "chart": "scatter",
+  "method": "zero",
+  "output_path": "bulk_runs\\bulk_seq_000200\\outputs\\zero\\GENERATE\\scatter\\r00870_c09_50058_zero.png"
+}

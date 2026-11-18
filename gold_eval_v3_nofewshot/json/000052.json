@@ -1,0 +1,32 @@
+{
+  "families": {
+    "NOACT": false,
+    "OVERGEN": false,
+    "UNREQ": true,
+    "COLOR": true,
+    "LAYOUT": false,
+    "LGND": true,
+    "TEXT": false,
+    "QUALITY": false
+  },
+  "occurrences": [],
+  "accuracy": 1,
+  "executed": true,
+  "confidence_tier": "FAIL_CONFIRMED",
+  "rationale": "The requested change to recolour the bars was not made; instead, the entire chart was regenerated with different data, categories, and colours, violating the instruction to only change the bar colours without modifying geometry, labels, or adding/removing bars.",
+  "confirmed_regions": [],
+  "problems": [
+    "UNREQ",
+    "COLOR",
+    "LGND"
+  ],
+  "data_integrity": 0,
+  "change_fraction": 0.45761800130208335,
+  "route": "auto_reject",
+  "pair_id": "gold_bar_EDIT_three_16",
+  "source": "833.png",
+  "category": "EDIT",
+  "chart": "bar",
+  "method": "three",
+  "output_path": "bulk_runs\\bulk_seq_000200\\outputs\\three\\EDIT\\bar\\r00833_c07_833_three.png"
+}

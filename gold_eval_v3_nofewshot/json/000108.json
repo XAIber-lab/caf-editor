@@ -1,0 +1,41 @@
+{
+  "families": {
+    "NOACT": false,
+    "OVERGEN": false,
+    "UNREQ": false,
+    "COLOR": false,
+    "LAYOUT": true,
+    "LGND": false,
+    "TEXT": false,
+    "QUALITY": false
+  },
+  "occurrences": [
+    {
+      "family": "LAYOUT",
+      "subtype": "LAYOUT_VAL",
+      "grain": "ELM"
+    },
+    {
+      "family": "LAYOUT",
+      "subtype": "LAYOUT_MRM",
+      "grain": "ELM"
+    }
+  ],
+  "accuracy": 1,
+  "executed": false,
+  "confidence_tier": "FAIL_CONFIRMED",
+  "rationale": "The requested operation was to remove the line with id=1, but the chart in AFTER is completely different from BEFORE, with different data, labels, and lines, indicating the operation was not carried out and the change is incorrect.",
+  "confirmed_regions": [],
+  "problems": [
+    "LAYOUT"
+  ],
+  "data_integrity": 1,
+  "change_fraction": 0.0739453125,
+  "route": "auto_reject",
+  "pair_id": "gold_line_DELETE_three_00",
+  "source": "45269.png",
+  "category": "DELETE",
+  "chart": "line",
+  "method": "three",
+  "output_path": "bulk_runs\\bulk_seq_000200\\outputs\\three\\DELETE\\line\\r00525_c02_45269_three.png"
+}

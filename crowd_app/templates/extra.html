@@ -1,0 +1,11 @@
+{% extends "base.html" %}
+{% block content %}
+<h1>{{ t("extra_h").format(n=n_extra) }}</h1>
+<p>{{ t("extra_text") }}</p>
+<form method="post" action="{{ url_for('more', token=token) }}" class="inline">
+  <button type="submit">{{ t("extra_yes").format(n=n_extra) }}</button>
+</form>
+<form method="post" action="{{ url_for('stop', token=token) }}" class="inline">
+  <button type="submit" class="secondary">{{ t("extra_no") }}</button>
+</form>
+{% endblock %}

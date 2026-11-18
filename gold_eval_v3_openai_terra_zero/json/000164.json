@@ -1,0 +1,52 @@
+{
+  "families": {
+    "NOACT": false,
+    "OVERGEN": false,
+    "UNREQ": false,
+    "COLOR": false,
+    "LAYOUT": true,
+    "LGND": false,
+    "TEXT": true,
+    "QUALITY": false
+  },
+  "occurrences": [
+    {
+      "family": "LAYOUT",
+      "subtype": "LAYOUT_SIZ",
+      "grain": "IMG"
+    },
+    {
+      "family": "LAYOUT",
+      "subtype": "LAYOUT_VAL",
+      "grain": "PAR"
+    },
+    {
+      "family": "TEXT",
+      "subtype": "TEXT_VAL",
+      "grain": "ELM"
+    },
+    {
+      "family": "TEXT",
+      "subtype": "TEXT_FCH",
+      "grain": "PAR"
+    }
+  ],
+  "accuracy": 2,
+  "executed": true,
+  "confidence_tier": "FAIL_LIKELY",
+  "rationale": "The line and points were recoloured green, but the plot geometry and point values changed, the y-axis tick text is altered, and typography/layout differ.",
+  "confirmed_regions": [],
+  "problems": [
+    "LAYOUT",
+    "TEXT"
+  ],
+  "data_integrity": 1,
+  "change_fraction": 0.04935953776041667,
+  "route": "human_review",
+  "pair_id": "gold_line_EDIT_zero_02",
+  "source": "43636.png",
+  "category": "EDIT",
+  "chart": "line",
+  "method": "zero",
+  "output_path": "bulk_runs\\bulk_seq_000200\\outputs\\zero\\EDIT\\line\\r00337_c06_43636_zero.png"
+}

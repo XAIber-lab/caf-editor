@@ -1,0 +1,31 @@
+{
+  "executed": false,
+  "accuracy": 1,
+  "families": {
+    "URE": true,
+    "INC": true,
+    "LSE": false,
+    "LEG": false,
+    "TEX": true,
+    "NOA": false,
+    "OVE": true,
+    "QIS": false
+  },
+  "confidence_tier": "FAIL_CONFIRMED",
+  "confirmed_regions": [],
+  "rationale": "The operation requested a simple colour change, but the output shows a massive overgeneration of new points with multiple colours, and the title text is corrupted - severe overgeneration and textual corruption.",
+  "problems": [
+    "URE",
+    "INC",
+    "TEX",
+    "OVE"
+  ],
+  "change_fraction": 0.07570556640625,
+  "route": "auto_reject",
+  "pair_id": "gold_scatter_EDIT_three_17",
+  "source": "53756.png",
+  "category": "EDIT",
+  "chart": "scatter",
+  "method": "three",
+  "output_path": "bulk_runs\\bulk_seq_000200\\outputs\\three\\EDIT\\scatter\\r01192_c05_53756_three.png"
+}

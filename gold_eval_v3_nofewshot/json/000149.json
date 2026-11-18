@@ -1,0 +1,48 @@
+{
+  "families": {
+    "NOACT": false,
+    "OVERGEN": false,
+    "UNREQ": false,
+    "COLOR": false,
+    "LAYOUT": true,
+    "LGND": true,
+    "TEXT": true,
+    "QUALITY": false
+  },
+  "occurrences": [
+    {
+      "family": "LGND",
+      "subtype": "LGND_OUT",
+      "grain": "ELM"
+    },
+    {
+      "family": "TEXT",
+      "subtype": "TEXT_COR",
+      "grain": "ELM"
+    },
+    {
+      "family": "TEXT",
+      "subtype": "TEXT_VAL",
+      "grain": "ELM"
+    }
+  ],
+  "accuracy": 1,
+  "executed": false,
+  "confidence_tier": "FAIL_CONFIRMED",
+  "rationale": "The chart was completely altered, with new data, labels, and a different structure, violating the instruction to only recolour lines and points without changing geometry or content.",
+  "confirmed_regions": [],
+  "problems": [
+    "LAYOUT",
+    "LGND",
+    "TEXT"
+  ],
+  "data_integrity": 1,
+  "change_fraction": 0.08005533854166667,
+  "route": "auto_reject",
+  "pair_id": "gold_line_EDIT_three_05",
+  "source": "40790.png",
+  "category": "EDIT",
+  "chart": "line",
+  "method": "three",
+  "output_path": "bulk_runs\\bulk_seq_000200\\outputs\\three\\EDIT\\line\\r00072_c06_40790_three.png"
+}

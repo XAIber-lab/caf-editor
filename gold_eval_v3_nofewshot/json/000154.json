@@ -1,0 +1,33 @@
+{
+  "families": {
+    "NOACT": false,
+    "OVERGEN": true,
+    "UNREQ": true,
+    "COLOR": false,
+    "LAYOUT": false,
+    "LGND": true,
+    "TEXT": true,
+    "QUALITY": false
+  },
+  "occurrences": [],
+  "accuracy": 1,
+  "executed": true,
+  "confidence_tier": "FAIL_CONFIRMED",
+  "rationale": "The requested change was not carried out; the chart was completely regenerated with different data, labels, and structure, violating the constraints to only recolour lines and keep all other elements unchanged.",
+  "confirmed_regions": [],
+  "problems": [
+    "OVERGEN",
+    "UNREQ",
+    "LGND",
+    "TEXT"
+  ],
+  "data_integrity": 0,
+  "change_fraction": 0.10841878255208333,
+  "route": "auto_reject",
+  "pair_id": "gold_line_EDIT_three_10",
+  "source": "45830.png",
+  "category": "EDIT",
+  "chart": "line",
+  "method": "three",
+  "output_path": "bulk_runs\\bulk_seq_000200\\outputs\\three\\EDIT\\line\\r00578_c06_45830_three.png"
+}

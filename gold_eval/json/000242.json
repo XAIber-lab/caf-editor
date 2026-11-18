@@ -1,0 +1,28 @@
+{
+  "executed": false,
+  "accuracy": 2,
+  "families": {
+    "URE": false,
+    "INC": true,
+    "LSE": false,
+    "LEG": false,
+    "TEX": false,
+    "NOA": false,
+    "OVE": false,
+    "QIS": false
+  },
+  "confidence_tier": "FAIL_LIKELY",
+  "confirmed_regions": [],
+  "rationale": "The slice with id=3 (2005.0, pink) was removed, but the remaining slices were resized and their colours changed (e.g., the 1999.0 slice changed from purple to brown) - incorrect colouring and layout change.",
+  "problems": [
+    "INC"
+  ],
+  "change_fraction": 0.14053466796875,
+  "route": "human_review",
+  "pair_id": "gold_pie_DELETE_zero_08",
+  "source": "44190.png",
+  "category": "DELETE",
+  "chart": "pie",
+  "method": "zero",
+  "output_path": "bulk_runs\\bulk_seq_001200\\outputs\\zero\\DELETE\\pie\\r01443_c00_44190_zero.png"
+}

@@ -1,0 +1,52 @@
+{
+  "families": {
+    "NOACT": false,
+    "OVERGEN": false,
+    "UNREQ": false,
+    "COLOR": false,
+    "LAYOUT": true,
+    "LGND": false,
+    "TEXT": true,
+    "QUALITY": false
+  },
+  "occurrences": [
+    {
+      "family": "LAYOUT",
+      "subtype": "LAYOUT_VAL",
+      "grain": "PAR"
+    },
+    {
+      "family": "LAYOUT",
+      "subtype": "LAYOUT_SIZ",
+      "grain": "IMG"
+    },
+    {
+      "family": "TEXT",
+      "subtype": "TEXT_VAL",
+      "grain": "PAR"
+    },
+    {
+      "family": "TEXT",
+      "subtype": "TEXT_FCH",
+      "grain": "ELM"
+    }
+  ],
+  "accuracy": 2,
+  "executed": true,
+  "confidence_tier": "FAIL_CONFIRMED",
+  "rationale": "Points were added, but many plotted positions and axis tick contents changed, with noticeable chart scaling and typography alterations despite the instruction to preserve axes and labels.",
+  "confirmed_regions": [],
+  "problems": [
+    "LAYOUT",
+    "TEXT"
+  ],
+  "data_integrity": 1,
+  "change_fraction": 0.03727132161458333,
+  "route": "auto_reject",
+  "pair_id": "gold_scatter_GENERATE_zero_02",
+  "source": "48153.png",
+  "category": "GENERATE",
+  "chart": "scatter",
+  "method": "zero",
+  "output_path": "bulk_runs\\bulk_seq_000200\\outputs\\zero\\GENERATE\\scatter\\r00705_c09_48153_zero.png"
+}

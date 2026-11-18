@@ -1,0 +1,58 @@
+{
+  "families": {
+    "NOACT": false,
+    "OVERGEN": false,
+    "UNREQ": false,
+    "COLOR": false,
+    "LAYOUT": true,
+    "LGND": false,
+    "TEXT": true,
+    "QUALITY": true
+  },
+  "occurrences": [
+    {
+      "family": "LAYOUT",
+      "subtype": "LAYOUT_MRM",
+      "grain": "PAR"
+    },
+    {
+      "family": "LAYOUT",
+      "subtype": "LAYOUT_VAL",
+      "grain": "PAR"
+    },
+    {
+      "family": "TEXT",
+      "subtype": "TEXT_COR",
+      "grain": "ELM"
+    },
+    {
+      "family": "TEXT",
+      "subtype": "TEXT_VAL",
+      "grain": "PAR"
+    },
+    {
+      "family": "QUALITY",
+      "subtype": "QUALITY_LOL",
+      "grain": "IMG"
+    }
+  ],
+  "accuracy": 2,
+  "executed": true,
+  "confidence_tier": "FAIL_CONFIRMED",
+  "rationale": "Although points were removed, many more than one disappeared and the axes, plotted layout, tick contents, title text, and overall rendering were substantially altered.",
+  "confirmed_regions": [],
+  "problems": [
+    "LAYOUT",
+    "TEXT",
+    "QUALITY"
+  ],
+  "data_integrity": 1,
+  "change_fraction": 0.09432047526041666,
+  "route": "auto_reject",
+  "pair_id": "gold_scatter_DELETE_three_15",
+  "source": "45461.png",
+  "category": "DELETE",
+  "chart": "scatter",
+  "method": "three",
+  "output_path": "bulk_runs\\bulk_seq_000200\\outputs\\three\\DELETE\\scatter\\r00476_c01_45461_three.png"
+}

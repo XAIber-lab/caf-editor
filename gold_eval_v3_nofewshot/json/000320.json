@@ -1,0 +1,31 @@
+{
+  "families": {
+    "NOACT": false,
+    "OVERGEN": true,
+    "UNREQ": false,
+    "COLOR": true,
+    "LAYOUT": false,
+    "LGND": false,
+    "TEXT": false,
+    "QUALITY": false
+  },
+  "occurrences": [],
+  "accuracy": 2,
+  "executed": true,
+  "confidence_tier": "PASS_LIKELY",
+  "rationale": "The operation added more than 5 slices, exceeding the requested 2-5 range, and introduced new colors outside the original palette, making it almost bad.",
+  "confirmed_regions": [],
+  "problems": [
+    "OVERGEN",
+    "COLOR"
+  ],
+  "data_integrity": 0,
+  "change_fraction": 0.4184879557291667,
+  "route": "human_review",
+  "pair_id": "gold_pie_GENERATE_zero_14",
+  "source": "44120.png",
+  "category": "GENERATE",
+  "chart": "pie",
+  "method": "zero",
+  "output_path": "bulk_runs\\bulk_seq_001200\\outputs\\zero\\GENERATE\\pie\\r01421_c08_44120_zero.png"
+}

@@ -1,0 +1,64 @@
+{
+  "families": {
+    "NOACT": false,
+    "OVERGEN": false,
+    "UNREQ": true,
+    "COLOR": false,
+    "LAYOUT": true,
+    "LGND": true,
+    "TEXT": true,
+    "QUALITY": false
+  },
+  "occurrences": [
+    {
+      "family": "UNREQ",
+      "subtype": "UNREQ_NDE",
+      "grain": "PAR"
+    },
+    {
+      "family": "LAYOUT",
+      "subtype": "LAYOUT_SIZ",
+      "grain": "IMG"
+    },
+    {
+      "family": "LAYOUT",
+      "subtype": "LAYOUT_VAL",
+      "grain": "PAR"
+    },
+    {
+      "family": "LGND",
+      "subtype": "LGND_MIS",
+      "grain": "ELM"
+    },
+    {
+      "family": "TEXT",
+      "subtype": "TEXT_VAL",
+      "grain": "PAR"
+    },
+    {
+      "family": "TEXT",
+      "subtype": "TEXT_FCH",
+      "grain": "PAR"
+    }
+  ],
+  "accuracy": 1,
+  "executed": false,
+  "confidence_tier": "FAIL_CONFIRMED",
+  "rationale": "Although the palette changed, the legend was removed and the pie geometry, displayed values, label typography, and slice separators were also altered.",
+  "confirmed_regions": [],
+  "problems": [
+    "UNREQ",
+    "LAYOUT",
+    "LGND",
+    "TEXT"
+  ],
+  "data_integrity": 1,
+  "change_fraction": 0.4563427734375,
+  "route": "auto_reject",
+  "pair_id": "gold_pie_EDIT_three_13",
+  "source": "42489.png",
+  "category": "EDIT",
+  "chart": "pie",
+  "method": "three",
+  "output_path": "bulk_runs\\bulk_seq_000200\\outputs\\three\\EDIT\\pie\\r00885_c04_42489_three.png"
+}

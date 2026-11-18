@@ -1,0 +1,36 @@
+{
+  "families": {
+    "NOACT": false,
+    "OVERGEN": false,
+    "UNREQ": false,
+    "COLOR": false,
+    "LAYOUT": true,
+    "LGND": false,
+    "TEXT": false,
+    "QUALITY": false
+  },
+  "occurrences": [
+    {
+      "family": "LAYOUT",
+      "subtype": "LAYOUT_VAL",
+      "grain": "ELM"
+    }
+  ],
+  "accuracy": 2,
+  "executed": true,
+  "confidence_tier": "PASS_LIKELY",
+  "rationale": "The slice with id=2 (Asian) was removed, but the remaining slices' proportions changed incorrectly: the White slice increased from 57.1% to 57.1% (no change), the Hispanic slice decreased from 37.0% to 37.0% (no change), and the Black slice decreased from 4.0% to 4.0% (no change), but the total is now 100.1% due to rounding, indicating a proportional error in the remaining slices' angles.",
+  "confirmed_regions": [],
+  "problems": [
+    "LAYOUT"
+  ],
+  "data_integrity": 1,
+  "change_fraction": 0.07694254557291667,
+  "route": "human_review",
+  "pair_id": "gold_pie_DELETE_zero_01",
+  "source": "40377.png",
+  "category": "DELETE",
+  "chart": "pie",
+  "method": "zero",
+  "output_path": "bulk_runs\\bulk_seq_000200\\outputs\\zero\\DELETE\\pie\\r00129_c00_40377_zero.png"
+}

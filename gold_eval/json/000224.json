@@ -1,0 +1,29 @@
+{
+  "executed": false,
+  "accuracy": 2,
+  "families": {
+    "URE": false,
+    "INC": true,
+    "LSE": false,
+    "LEG": false,
+    "TEX": true,
+    "NOA": false,
+    "OVE": false,
+    "QIS": false
+  },
+  "confidence_tier": "FAIL_LIKELY",
+  "confirmed_regions": [],
+  "rationale": "The chart shows a different number of slices and altered percentages; the title text is corrupted and the layout changed - the operation was not executed correctly.",
+  "problems": [
+    "INC",
+    "TEX"
+  ],
+  "change_fraction": 0.33410888671875,
+  "route": "human_review",
+  "pair_id": "gold_pie_DELETE_three_08",
+  "source": "44042.png",
+  "category": "DELETE",
+  "chart": "pie",
+  "method": "three",
+  "output_path": "bulk_runs\\bulk_seq_001200\\outputs\\three\\DELETE\\pie\\r01392_c00_44042_three.png"
+}

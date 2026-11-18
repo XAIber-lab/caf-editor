@@ -1,0 +1,64 @@
+{
+  "families": {
+    "NOACT": true,
+    "OVERGEN": false,
+    "UNREQ": false,
+    "COLOR": true,
+    "LAYOUT": true,
+    "LGND": false,
+    "TEXT": true,
+    "QUALITY": false
+  },
+  "occurrences": [
+    {
+      "family": "NOACT",
+      "subtype": "NOACT_IGN",
+      "grain": "PAR"
+    },
+    {
+      "family": "COLOR",
+      "subtype": "COLOR_ECE",
+      "grain": "PAR"
+    },
+    {
+      "family": "LAYOUT",
+      "subtype": "LAYOUT_SIZ",
+      "grain": "PAR"
+    },
+    {
+      "family": "LAYOUT",
+      "subtype": "LAYOUT_VAL",
+      "grain": "PAR"
+    },
+    {
+      "family": "TEXT",
+      "subtype": "TEXT_MOV",
+      "grain": "PAR"
+    },
+    {
+      "family": "TEXT",
+      "subtype": "TEXT_FCH",
+      "grain": "PAR"
+    }
+  ],
+  "accuracy": 1,
+  "executed": false,
+  "confidence_tier": "FAIL_LIKELY",
+  "rationale": "The scatter was broadly regenerated with altered point locations, styling, chart geometry, and text placement rather than clearly adding only 3\u201310 matching points.",
+  "confirmed_regions": [],
+  "problems": [
+    "NOACT",
+    "COLOR",
+    "LAYOUT",
+    "TEXT"
+  ],
+  "data_integrity": 1,
+  "change_fraction": 0.09018636067708333,
+  "route": "human_review",
+  "pair_id": "gold_scatter_GENERATE_zero_15",
+  "source": "43421.png",
+  "category": "GENERATE",
+  "chart": "scatter",
+  "method": "zero",
+  "output_path": "bulk_runs\\bulk_seq_000200\\outputs\\zero\\GENERATE\\scatter\\r00299_c09_43421_zero.png"
+}

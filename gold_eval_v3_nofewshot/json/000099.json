@@ -1,0 +1,31 @@
+{
+  "families": {
+    "NOACT": false,
+    "OVERGEN": true,
+    "UNREQ": true,
+    "COLOR": false,
+    "LAYOUT": false,
+    "LGND": false,
+    "TEXT": false,
+    "QUALITY": false
+  },
+  "occurrences": [],
+  "accuracy": 1,
+  "executed": true,
+  "confidence_tier": "FAIL_CONFIRMED",
+  "rationale": "The request was to add 2-5 new bars, but the model generated multiple new bar charts instead of adding bars, and the chart style was altered with new patterns and colors, violating the request.",
+  "confirmed_regions": [],
+  "problems": [
+    "OVERGEN",
+    "UNREQ"
+  ],
+  "data_integrity": 0,
+  "change_fraction": 0.22573567708333334,
+  "route": "auto_reject",
+  "pair_id": "gold_bar_GENERATE_zero_09",
+  "source": "1157.png",
+  "category": "GENERATE",
+  "chart": "bar",
+  "method": "zero",
+  "output_path": "bulk_runs\\bulk_seq_000200\\outputs\\zero\\GENERATE\\bar\\r01157_c11_1157_zero.png"
+}

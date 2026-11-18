@@ -1,0 +1,63 @@
+{
+  "families": {
+    "NOACT": true,
+    "OVERGEN": false,
+    "UNREQ": false,
+    "COLOR": false,
+    "LAYOUT": true,
+    "LGND": false,
+    "TEXT": true,
+    "QUALITY": false
+  },
+  "occurrences": [
+    {
+      "family": "NOACT",
+      "subtype": "NOACT_IGN",
+      "grain": "PAR"
+    },
+    {
+      "family": "LAYOUT",
+      "subtype": "LAYOUT_SIZ",
+      "grain": "IMG"
+    },
+    {
+      "family": "LAYOUT",
+      "subtype": "LAYOUT_VAL",
+      "grain": "PAR"
+    },
+    {
+      "family": "LAYOUT",
+      "subtype": "LAYOUT_MRM",
+      "grain": "PAR"
+    },
+    {
+      "family": "TEXT",
+      "subtype": "TEXT_MIS",
+      "grain": "ELM"
+    },
+    {
+      "family": "TEXT",
+      "subtype": "TEXT_FCH",
+      "grain": "PAR"
+    }
+  ],
+  "accuracy": 1,
+  "executed": false,
+  "confidence_tier": "FAIL_CONFIRMED",
+  "rationale": "Rather than preserving the existing scatter plot and adding a few points, the result re-rendered the chart with many existing points removed or relocated, changed its geometry, and lost the x-axis label.",
+  "confirmed_regions": [],
+  "problems": [
+    "NOACT",
+    "LAYOUT",
+    "TEXT"
+  ],
+  "data_integrity": 1,
+  "change_fraction": 0.0453076171875,
+  "route": "auto_reject",
+  "pair_id": "gold_scatter_GENERATE_three_08",
+  "source": "47107.png",
+  "category": "GENERATE",
+  "chart": "scatter",
+  "method": "three",
+  "output_path": "bulk_runs\\bulk_seq_000200\\outputs\\three\\GENERATE\\scatter\\r00616_c09_47107_three.png"
+}

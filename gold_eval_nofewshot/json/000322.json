@@ -1,0 +1,38 @@
+{
+  "executed": false,
+  "accuracy": 1,
+  "families": {
+    "URE": true,
+    "INC": false,
+    "LSE": false,
+    "LEG": false,
+    "TEX": false,
+    "NOA": false,
+    "OVE": false,
+    "QIS": false
+  },
+  "confidence_tier": "FAIL_CONFIRMED",
+  "confirmed_regions": [
+    {
+      "bbox": [
+        175,
+        50,
+        833,
+        924
+      ],
+      "label": "pie chart with added slice and modified labels"
+    }
+  ],
+  "rationale": "The operation was not executed correctly because a new slice was added but the existing 'Poland' slice was duplicated and relabeled, violating the instruction to only add 2-5 new slices without modifying existing ones.",
+  "problems": [
+    "URE"
+  ],
+  "change_fraction": 0.21624186197916667,
+  "route": "auto_reject",
+  "pair_id": "gold_pie_GENERATE_zero_16",
+  "source": "44126.png",
+  "category": "GENERATE",
+  "chart": "pie",
+  "method": "zero",
+  "output_path": "bulk_runs\\bulk_seq_001200\\outputs\\zero\\GENERATE\\pie\\r01425_c08_44126_zero.png"
+}

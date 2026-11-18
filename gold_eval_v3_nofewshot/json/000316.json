@@ -1,0 +1,80 @@
+{
+  "families": {
+    "NOACT": true,
+    "OVERGEN": true,
+    "UNREQ": true,
+    "COLOR": true,
+    "LAYOUT": true,
+    "LGND": false,
+    "TEXT": false,
+    "QUALITY": false
+  },
+  "occurrences": [
+    {
+      "family": "NOACT",
+      "subtype": "NOACT_NMA",
+      "grain": "IMG"
+    },
+    {
+      "family": "OVERGEN",
+      "subtype": "OVERGEN_TME",
+      "grain": "ELM"
+    },
+    {
+      "family": "UNREQ",
+      "subtype": "UNREQ_NCE",
+      "grain": "ELM"
+    },
+    {
+      "family": "UNREQ",
+      "subtype": "UNREQ_NTA",
+      "grain": "ELM"
+    },
+    {
+      "family": "UNREQ",
+      "subtype": "UNREQ_NDE",
+      "grain": "IMG"
+    },
+    {
+      "family": "COLOR",
+      "subtype": "COLOR_WHP",
+      "grain": "ELM"
+    },
+    {
+      "family": "LAYOUT",
+      "subtype": "LAYOUT_SCH",
+      "grain": "ELM"
+    },
+    {
+      "family": "LAYOUT",
+      "subtype": "LAYOUT_VAL",
+      "grain": "ELM"
+    },
+    {
+      "family": "LAYOUT",
+      "subtype": "LAYOUT_MRM",
+      "grain": "ELM"
+    }
+  ],
+  "accuracy": 1,
+  "executed": true,
+  "confidence_tier": "FAIL_CONFIRMED",
+  "rationale": "The requested change was not carried out; the chart was altered by adding new slices, changing existing labels and values, and introducing new text and colors, which violates the request to only add 2-5 new slices without adding text or removing existing slices.",
+  "confirmed_regions": [],
+  "problems": [
+    "NOACT",
+    "OVERGEN",
+    "UNREQ",
+    "COLOR",
+    "LAYOUT"
+  ],
+  "data_integrity": 1,
+  "change_fraction": 0.242880859375,
+  "route": "auto_reject",
+  "pair_id": "gold_pie_GENERATE_zero_10",
+  "source": "40069.png",
+  "category": "GENERATE",
+  "chart": "pie",
+  "method": "zero",
+  "output_path": "bulk_runs\\bulk_seq_000200\\outputs\\zero\\GENERATE\\pie\\r00023_c08_40069_zero.png"
+}

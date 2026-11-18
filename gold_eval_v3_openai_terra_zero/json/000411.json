@@ -1,0 +1,84 @@
+{
+  "families": {
+    "NOACT": true,
+    "OVERGEN": false,
+    "UNREQ": false,
+    "COLOR": false,
+    "LAYOUT": true,
+    "LGND": false,
+    "TEXT": true,
+    "QUALITY": true
+  },
+  "occurrences": [
+    {
+      "family": "NOACT",
+      "subtype": "NOACT_IGN",
+      "grain": "PAR"
+    },
+    {
+      "family": "LAYOUT",
+      "subtype": "LAYOUT_SIZ",
+      "grain": "IMG"
+    },
+    {
+      "family": "LAYOUT",
+      "subtype": "LAYOUT_TRN",
+      "grain": "IMG"
+    },
+    {
+      "family": "LAYOUT",
+      "subtype": "LAYOUT_CRP",
+      "grain": "ELM"
+    },
+    {
+      "family": "LAYOUT",
+      "subtype": "LAYOUT_VAL",
+      "grain": "PAR"
+    },
+    {
+      "family": "LAYOUT",
+      "subtype": "LAYOUT_MRM",
+      "grain": "PAR"
+    },
+    {
+      "family": "TEXT",
+      "subtype": "TEXT_MIS",
+      "grain": "ELM"
+    },
+    {
+      "family": "TEXT",
+      "subtype": "TEXT_MOV",
+      "grain": "ELM"
+    },
+    {
+      "family": "TEXT",
+      "subtype": "TEXT_FCH",
+      "grain": "PAR"
+    },
+    {
+      "family": "QUALITY",
+      "subtype": "QUALITY_ART",
+      "grain": "PAR"
+    }
+  ],
+  "accuracy": 1,
+  "executed": false,
+  "confidence_tier": "FAIL_CONFIRMED",
+  "rationale": "Instead of preserving the scatter plot and adding a few points, the result regenerates and repositions/removes many marks, changes chart layout and typography, loses the x-axis label, and clips the title.",
+  "confirmed_regions": [],
+  "problems": [
+    "NOACT",
+    "LAYOUT",
+    "TEXT",
+    "QUALITY"
+  ],
+  "data_integrity": 1,
+  "change_fraction": 0.09286295572916667,
+  "route": "auto_reject",
+  "pair_id": "gold_scatter_GENERATE_three_15",
+  "source": "50447.png",
+  "category": "GENERATE",
+  "chart": "scatter",
+  "method": "three",
+  "output_path": "bulk_runs\\bulk_seq_000200\\outputs\\three\\GENERATE\\scatter\\r00909_c09_50447_three.png"
+}

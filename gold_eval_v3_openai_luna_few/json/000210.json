@@ -1,0 +1,59 @@
+{
+  "families": {
+    "NOACT": false,
+    "OVERGEN": false,
+    "UNREQ": false,
+    "COLOR": true,
+    "LAYOUT": true,
+    "LGND": true,
+    "TEXT": true,
+    "QUALITY": false
+  },
+  "occurrences": [
+    {
+      "family": "COLOR",
+      "subtype": "COLOR_WHP",
+      "grain": "ELM"
+    },
+    {
+      "family": "LAYOUT",
+      "subtype": "LAYOUT_VAL",
+      "grain": "PAR"
+    },
+    {
+      "family": "LAYOUT",
+      "subtype": "LAYOUT_SCH",
+      "grain": "ELM"
+    },
+    {
+      "family": "LGND",
+      "subtype": "LGND_ALT",
+      "grain": "ELM"
+    },
+    {
+      "family": "TEXT",
+      "subtype": "TEXT_VAL",
+      "grain": "PAR"
+    }
+  ],
+  "accuracy": 2,
+  "executed": true,
+  "confidence_tier": "FAIL_LIKELY",
+  "rationale": "Two lines were added within the requested count, but existing plotted data and category labels changed, new colours do not match the original palette, and the legend was altered inconsistently.",
+  "confirmed_regions": [],
+  "problems": [
+    "COLOR",
+    "LAYOUT",
+    "LGND",
+    "TEXT"
+  ],
+  "data_integrity": 1,
+  "change_fraction": 0.07990559895833334,
+  "route": "human_review",
+  "pair_id": "gold_line_GENERATE_zero_12",
+  "source": "57762.png",
+  "category": "GENERATE",
+  "chart": "line",
+  "method": "zero",
+  "output_path": "bulk_runs\\bulk_seq_001200\\outputs\\zero\\GENERATE\\line\\r01726_c10_57762_zero.png"
+}

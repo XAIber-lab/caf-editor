@@ -1,0 +1,38 @@
+{
+  "executed": false,
+  "accuracy": 1,
+  "families": {
+    "URE": true,
+    "INC": false,
+    "LSE": false,
+    "LEG": false,
+    "TEX": false,
+    "NOA": false,
+    "OVE": false,
+    "QIS": false
+  },
+  "confidence_tier": "FAIL_CONFIRMED",
+  "confirmed_regions": [
+    {
+      "bbox": [
+        50,
+        40,
+        980,
+        920
+      ],
+      "label": "all points recoloured to multiple colors"
+    }
+  ],
+  "rationale": "The operation requested was to change only the color of all points, but the AFTER image shows every point recolored to a different color, which is not a single color change and introduces new elements (multiple hues), violating the instruction.",
+  "problems": [
+    "URE"
+  ],
+  "change_fraction": 0.09821207682291666,
+  "route": "auto_reject",
+  "pair_id": "gold_scatter_EDIT_three_10",
+  "source": "42821.png",
+  "category": "EDIT",
+  "chart": "scatter",
+  "method": "three",
+  "output_path": "bulk_runs\\bulk_seq_000200\\outputs\\three\\EDIT\\scatter\\r00244_c05_42821_three.png"
+}

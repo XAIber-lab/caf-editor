@@ -1,0 +1,30 @@
+{
+  "executed": false,
+  "accuracy": 2,
+  "families": {
+    "URE": true,
+    "INC": false,
+    "LSE": false,
+    "LEG": true,
+    "TEX": true,
+    "NOA": false,
+    "OVE": false,
+    "QIS": false
+  },
+  "confidence_tier": "FAIL_LIKELY",
+  "confirmed_regions": [],
+  "rationale": "The chart was completely redrawn with new lines, points, and a different legend - not just recoloured. The title and axis labels are corrupted, and the data values are wrong.",
+  "problems": [
+    "URE",
+    "LEG",
+    "TEX"
+  ],
+  "change_fraction": 0.0613818359375,
+  "route": "human_review",
+  "pair_id": "gold_line_EDIT_three_01",
+  "source": "49676.png",
+  "category": "EDIT",
+  "chart": "line",
+  "method": "three",
+  "output_path": "bulk_runs\\bulk_seq_000200\\outputs\\three\\EDIT\\line\\r00950_c06_49676_three.png"
+}

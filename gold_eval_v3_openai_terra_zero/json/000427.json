@@ -1,0 +1,64 @@
+{
+  "families": {
+    "NOACT": true,
+    "OVERGEN": false,
+    "UNREQ": true,
+    "COLOR": false,
+    "LAYOUT": true,
+    "LGND": false,
+    "TEXT": true,
+    "QUALITY": false
+  },
+  "occurrences": [
+    {
+      "family": "NOACT",
+      "subtype": "NOACT_IGN",
+      "grain": "PAR"
+    },
+    {
+      "family": "UNREQ",
+      "subtype": "UNREQ_NDE",
+      "grain": "IMG"
+    },
+    {
+      "family": "LAYOUT",
+      "subtype": "LAYOUT_VAL",
+      "grain": "PAR"
+    },
+    {
+      "family": "LAYOUT",
+      "subtype": "LAYOUT_MRM",
+      "grain": "PAR"
+    },
+    {
+      "family": "LAYOUT",
+      "subtype": "LAYOUT_SIZ",
+      "grain": "IMG"
+    },
+    {
+      "family": "TEXT",
+      "subtype": "TEXT_FCH",
+      "grain": "PAR"
+    }
+  ],
+  "accuracy": 1,
+  "executed": false,
+  "confidence_tier": "FAIL_CONFIRMED",
+  "rationale": "Rather than adding a small number of points, the chart has been substantially regenerated with many existing points removed or moved and its grid, sizing, and typography altered.",
+  "confirmed_regions": [],
+  "problems": [
+    "NOACT",
+    "UNREQ",
+    "LAYOUT",
+    "TEXT"
+  ],
+  "data_integrity": 1,
+  "change_fraction": 0.07902180989583334,
+  "route": "auto_reject",
+  "pair_id": "gold_scatter_GENERATE_zero_13",
+  "source": "57673.png",
+  "category": "GENERATE",
+  "chart": "scatter",
+  "method": "zero",
+  "output_path": "bulk_runs\\bulk_seq_001200\\outputs\\zero\\GENERATE\\scatter\\r01497_c09_57673_zero.png"
+}

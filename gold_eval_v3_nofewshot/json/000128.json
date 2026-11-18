@@ -1,0 +1,41 @@
+{
+  "families": {
+    "NOACT": true,
+    "OVERGEN": false,
+    "UNREQ": false,
+    "COLOR": false,
+    "LAYOUT": false,
+    "LGND": false,
+    "TEXT": false,
+    "QUALITY": false
+  },
+  "occurrences": [
+    {
+      "family": "NOACT",
+      "subtype": "NOACT_NMA",
+      "grain": "IMG"
+    },
+    {
+      "family": "NOACT",
+      "subtype": "NOACT_IGN",
+      "grain": "ELM"
+    }
+  ],
+  "accuracy": 1,
+  "executed": false,
+  "confidence_tier": "FAIL_CONFIRMED",
+  "rationale": "The requested operation was to remove the line with id=2, but the line for 2014 was removed instead, leaving the 2011 and 2017 lines, which were incorrectly assigned ids 1 and 2, respectively, making the change incorrect.",
+  "confirmed_regions": [],
+  "problems": [
+    "NOACT"
+  ],
+  "data_integrity": 0,
+  "change_fraction": 0.07530029296875,
+  "route": "auto_reject",
+  "pair_id": "gold_line_DELETE_zero_02",
+  "source": "49180.png",
+  "category": "DELETE",
+  "chart": "line",
+  "method": "zero",
+  "output_path": "bulk_runs\\bulk_seq_000200\\outputs\\zero\\DELETE\\line\\r00905_c02_49180_zero.png"
+}

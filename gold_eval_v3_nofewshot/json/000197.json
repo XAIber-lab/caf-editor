@@ -1,0 +1,47 @@
+{
+  "families": {
+    "NOACT": false,
+    "OVERGEN": true,
+    "UNREQ": true,
+    "COLOR": false,
+    "LAYOUT": false,
+    "LGND": false,
+    "TEXT": false,
+    "QUALITY": false
+  },
+  "occurrences": [
+    {
+      "family": "OVERGEN",
+      "subtype": "OVERGEN_TME",
+      "grain": "ELM"
+    },
+    {
+      "family": "UNREQ",
+      "subtype": "UNREQ_NCE",
+      "grain": "ELM"
+    },
+    {
+      "family": "UNREQ",
+      "subtype": "UNREQ_NTA",
+      "grain": "ELM"
+    }
+  ],
+  "accuracy": 1,
+  "executed": true,
+  "confidence_tier": "FAIL_CONFIRMED",
+  "rationale": "The requested operation was not carried out correctly; the chart in AFTER contains significantly more than 3 new lines, and new elements (lines, markers, and labels) were added that were not requested, violating the constraints.",
+  "confirmed_regions": [],
+  "problems": [
+    "OVERGEN",
+    "UNREQ"
+  ],
+  "data_integrity": 1,
+  "change_fraction": 0.10503987630208333,
+  "route": "auto_reject",
+  "pair_id": "gold_line_GENERATE_three_17",
+  "source": "57576.png",
+  "category": "GENERATE",
+  "chart": "line",
+  "method": "three",
+  "output_path": "bulk_runs\\bulk_seq_001200\\outputs\\three\\GENERATE\\line\\r01712_c10_57576_three.png"
+}

@@ -1,0 +1,31 @@
+{
+  "executed": false,
+  "accuracy": 1,
+  "families": {
+    "URE": true,
+    "INC": true,
+    "LSE": false,
+    "LEG": false,
+    "TEX": true,
+    "NOA": false,
+    "OVE": true,
+    "QIS": false
+  },
+  "confidence_tier": "FAIL_CONFIRMED",
+  "confirmed_regions": [],
+  "rationale": "The points were recoloured but not to a single new colour; instead, a chaotic rainbow of hues was applied, violating the instruction to use clearly different colours; the chart title text is corrupted and the grid is distorted.",
+  "problems": [
+    "URE",
+    "INC",
+    "TEX",
+    "OVE"
+  ],
+  "change_fraction": 0.14912841796875,
+  "route": "auto_reject",
+  "pair_id": "gold_scatter_EDIT_three_13",
+  "source": "57168.png",
+  "category": "EDIT",
+  "chart": "scatter",
+  "method": "three",
+  "output_path": "bulk_runs\\bulk_seq_001200\\outputs\\three\\EDIT\\scatter\\r01446_c05_57168_three.png"
+}

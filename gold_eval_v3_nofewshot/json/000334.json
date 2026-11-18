@@ -1,0 +1,36 @@
+{
+  "families": {
+    "NOACT": false,
+    "OVERGEN": false,
+    "UNREQ": false,
+    "COLOR": false,
+    "LAYOUT": true,
+    "LGND": false,
+    "TEXT": false,
+    "QUALITY": false
+  },
+  "occurrences": [
+    {
+      "family": "LAYOUT",
+      "subtype": "LAYOUT_VAL",
+      "grain": "ELM"
+    }
+  ],
+  "accuracy": 1,
+  "executed": false,
+  "confidence_tier": "FAIL_CONFIRMED",
+  "rationale": "The requested change to remove points with id=42 was not made; instead, the entire data distribution changed, with plotted values and point positions altered, indicating a failed operation.",
+  "confirmed_regions": [],
+  "problems": [
+    "LAYOUT"
+  ],
+  "data_integrity": 1,
+  "change_fraction": 0.0672607421875,
+  "route": "auto_reject",
+  "pair_id": "gold_scatter_DELETE_three_10",
+  "source": "40675.png",
+  "category": "DELETE",
+  "chart": "scatter",
+  "method": "three",
+  "output_path": "bulk_runs\\bulk_seq_000200\\outputs\\three\\DELETE\\scatter\\r00058_c01_40675_three.png"
+}

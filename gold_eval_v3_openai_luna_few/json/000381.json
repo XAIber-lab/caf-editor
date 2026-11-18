@@ -1,0 +1,47 @@
+{
+  "families": {
+    "NOACT": false,
+    "OVERGEN": false,
+    "UNREQ": false,
+    "COLOR": false,
+    "LAYOUT": true,
+    "LGND": false,
+    "TEXT": true,
+    "QUALITY": false
+  },
+  "occurrences": [
+    {
+      "family": "LAYOUT",
+      "subtype": "LAYOUT_SIZ",
+      "grain": "IMG"
+    },
+    {
+      "family": "LAYOUT",
+      "subtype": "LAYOUT_VAL",
+      "grain": "PAR"
+    },
+    {
+      "family": "TEXT",
+      "subtype": "TEXT_COR",
+      "grain": "PAR"
+    }
+  ],
+  "accuracy": 3,
+  "executed": true,
+  "confidence_tier": "PASS_LIKELY",
+  "rationale": "All points were recoloured distinctly without additions, but the plot geometry and some y-axis tick text appear altered.",
+  "confirmed_regions": [],
+  "problems": [
+    "LAYOUT",
+    "TEXT"
+  ],
+  "data_integrity": 1,
+  "change_fraction": 0.0352197265625,
+  "route": "human_review",
+  "pair_id": "gold_scatter_EDIT_zero_03",
+  "source": "49820.png",
+  "category": "EDIT",
+  "chart": "scatter",
+  "method": "zero",
+  "output_path": "bulk_runs\\bulk_seq_000200\\outputs\\zero\\EDIT\\scatter\\r00848_c05_49820_zero.png"
+}

@@ -1,0 +1,38 @@
+{
+  "executed": false,
+  "accuracy": 1,
+  "families": {
+    "URE": false,
+    "INC": false,
+    "LSE": true,
+    "LEG": false,
+    "TEX": false,
+    "NOA": false,
+    "OVE": false,
+    "QIS": false
+  },
+  "confidence_tier": "FAIL_CONFIRMED",
+  "confirmed_regions": [
+    {
+      "bbox": [
+        50,
+        38,
+        980,
+        924
+      ],
+      "label": "the scatter plot has changed, with different point positions and a different x-axis scale"
+    }
+  ],
+  "rationale": "The operation was to remove one point (id=24) from a scatter plot with 36 points, but the AFTER image shows a completely different chart with altered axes, different point positions, and a different number of points, indicating the operation was not executed correctly and the layout changed.",
+  "problems": [
+    "LSE"
+  ],
+  "change_fraction": 0.03520182291666667,
+  "route": "auto_reject",
+  "pair_id": "gold_scatter_DELETE_zero_04",
+  "source": "42637.png",
+  "category": "DELETE",
+  "chart": "scatter",
+  "method": "zero",
+  "output_path": "bulk_runs\\bulk_seq_000200\\outputs\\zero\\DELETE\\scatter\\r00228_c01_42637_zero.png"
+}

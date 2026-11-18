@@ -1,0 +1,30 @@
+{
+  "executed": false,
+  "accuracy": 2,
+  "families": {
+    "URE": false,
+    "INC": true,
+    "LSE": false,
+    "LEG": true,
+    "TEX": true,
+    "NOA": false,
+    "OVE": false,
+    "QIS": false
+  },
+  "confidence_tier": "FAIL_LIKELY",
+  "confirmed_regions": [],
+  "rationale": "The bars were recoloured but the wrong colours were used (blue and red instead of the original green and yellow) and the legend text is corrupted - INC and LEG are true.",
+  "problems": [
+    "INC",
+    "LEG",
+    "TEX"
+  ],
+  "change_fraction": 0.2965779622395833,
+  "route": "human_review",
+  "pair_id": "gold_bar_EDIT_zero_15",
+  "source": "440.png",
+  "category": "EDIT",
+  "chart": "bar",
+  "method": "zero",
+  "output_path": "bulk_runs\\bulk_seq_000200\\outputs\\zero\\EDIT\\bar\\r00440_c07_440_zero.png"
+}

@@ -1,0 +1,36 @@
+{
+  "families": {
+    "NOACT": false,
+    "OVERGEN": false,
+    "UNREQ": false,
+    "COLOR": false,
+    "LAYOUT": true,
+    "LGND": false,
+    "TEXT": false,
+    "QUALITY": false
+  },
+  "occurrences": [
+    {
+      "family": "LAYOUT",
+      "subtype": "LAYOUT_MRM",
+      "grain": "ELM"
+    }
+  ],
+  "accuracy": 1,
+  "executed": false,
+  "confidence_tier": "FAIL_CONFIRMED",
+  "rationale": "The requested bar with id=2 was not removed; instead, the bar for Serbia in 1991.0 was removed, which is incorrect as the operation should have targeted the bar for Belize in 1991.0, and the chart now shows an incorrect data configuration.",
+  "confirmed_regions": [],
+  "problems": [
+    "LAYOUT"
+  ],
+  "data_integrity": 1,
+  "change_fraction": 0.10321695963541666,
+  "route": "auto_reject",
+  "pair_id": "gold_bar_DELETE_zero_04",
+  "source": "1069.png",
+  "category": "DELETE",
+  "chart": "bar",
+  "method": "zero",
+  "output_path": "bulk_runs\\bulk_seq_000200\\outputs\\zero\\DELETE\\bar\\r01069_c03_1069_zero.png"
+}

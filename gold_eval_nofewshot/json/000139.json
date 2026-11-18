@@ -1,0 +1,28 @@
+{
+  "executed": false,
+  "accuracy": 1,
+  "families": {
+    "URE": false,
+    "INC": false,
+    "LSE": false,
+    "LEG": false,
+    "TEX": false,
+    "NOA": true,
+    "OVE": false,
+    "QIS": false
+  },
+  "confidence_tier": "FAIL_CONFIRMED",
+  "confirmed_regions": [],
+  "rationale": "The operation was to remove the line with id=5, but the AFTER image shows a different chart with different data and missing countries (e.g., Uganda, Trinidad and Tobago, Gabon, Benin, Niger, Belize), indicating a complete replacement rather than a single deletion.",
+  "problems": [
+    "NOA"
+  ],
+  "change_fraction": 0.043621419270833336,
+  "route": "auto_reject",
+  "pair_id": "gold_line_DELETE_zero_13",
+  "source": "41642.png",
+  "category": "DELETE",
+  "chart": "line",
+  "method": "zero",
+  "output_path": "bulk_runs\\bulk_seq_000200\\outputs\\zero\\DELETE\\line\\r00131_c02_41642_zero.png"
+}

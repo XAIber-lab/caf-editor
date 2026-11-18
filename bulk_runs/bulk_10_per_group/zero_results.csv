@@ -1,0 +1,1131 @@
+timestamp,run_name,round_index,cell_index,category,chart_type,method,source_image_name,source_image_path,original_image_path,output_path,prompt_path,prompt_length_chars,prompt_text,intermediate_output_paths,total_elements,target_id,detection_tokens,image_calls,estimated_cost_usd,status,error
+2026-03-14T15:56:44.642214,bulk_10_per_group,0,4,EDIT,pie,zero,54790.png,filtered_dataset\pie\54790.png,bulk_runs\bulk_10_per_group\outputs\zero\EDIT\pie\r00000_c04_54790_original.png,bulk_runs\bulk_10_per_group\outputs\zero\EDIT\pie\r00000_c04_54790_zero.png,bulk_runs\bulk_10_per_group\outputs\zero\EDIT\pie\r00000_c04_54790_prompt.txt,160,"Change only the colour palette of the pie chart.
+The chart contains 8 slices.
+
+Do not add or remove slices.
+
+Do not modify layout or size.
+
+Only change colours.",,8,5,25584,1,0.04167,ok,
+2026-03-14T15:56:45.908734,bulk_10_per_group,0,6,EDIT,line,zero,42813.png,filtered_dataset\line\42813.png,bulk_runs\bulk_10_per_group\outputs\zero\EDIT\line\r00000_c06_42813_original.png,bulk_runs\bulk_10_per_group\outputs\zero\EDIT\line\r00000_c06_42813_zero.png,bulk_runs\bulk_10_per_group\outputs\zero\EDIT\line\r00000_c06_42813_prompt.txt,161,"Change only the colour of all lines and their points.
+
+Do not modify axes, grid, labels, or legend structure.
+
+Do not change layout.
+
+Do not add or remove lines.",,6,4,25584,1,0.04167,ok,
+2026-03-14T15:56:46.295030,bulk_10_per_group,0,3,DELETE,bar,zero,33962.png,filtered_dataset\bar\33962.png,bulk_runs\bulk_10_per_group\outputs\zero\DELETE\bar\r00000_c03_33962_original.png,bulk_runs\bulk_10_per_group\outputs\zero\DELETE\bar\r00000_c03_33962_zero.png,bulk_runs\bulk_10_per_group\outputs\zero\DELETE\bar\r00000_c03_33962_prompt.txt,169,"Remove the bar with id=2.
+The chart contains 3 bars.
+
+Do not shift spacing or layout.
+
+Do not modify remaining bars.
+
+Do not change axes or labels.
+
+Preserve resolution.",,3,2,25584,1,0.04167,ok,
+2026-03-14T15:56:46.358631,bulk_10_per_group,0,2,DELETE,line,zero,42813.png,filtered_dataset\line\42813.png,bulk_runs\bulk_10_per_group\outputs\zero\DELETE\line\r00000_c02_42813_original.png,bulk_runs\bulk_10_per_group\outputs\zero\DELETE\line\r00000_c02_42813_zero.png,bulk_runs\bulk_10_per_group\outputs\zero\DELETE\line\r00000_c02_42813_prompt.txt,198,"Remove the line with id=3.
+The chart contains 6 lines.
+
+If no lines remain, leave the chart empty.
+
+Do not modify remaining lines.
+
+Do not modify axes, grid, legend, or labels.
+
+Preserve resolution.",,6,3,25584,1,0.04167,ok,
+2026-03-14T15:56:46.852706,bulk_10_per_group,0,0,DELETE,pie,zero,54790.png,filtered_dataset\pie\54790.png,bulk_runs\bulk_10_per_group\outputs\zero\DELETE\pie\r00000_c00_54790_original.png,bulk_runs\bulk_10_per_group\outputs\zero\DELETE\pie\r00000_c00_54790_zero.png,bulk_runs\bulk_10_per_group\outputs\zero\DELETE\pie\r00000_c00_54790_prompt.txt,288,"Remove the pie slice with id=5.
+The chart contains 8 slices.
+
+After removal:
+
+The remaining slices must visually represent 100%.
+
+Do not modify colour, border, or position of the remaining slices.
+
+Do not create new slices.
+
+Preserve resolution and layout.
+
+Only edit the specified slice.",,8,5,25584,1,0.04167,ok,
+2026-03-14T15:56:47.918699,bulk_10_per_group,0,7,EDIT,bar,zero,33962.png,filtered_dataset\bar\33962.png,bulk_runs\bulk_10_per_group\outputs\zero\EDIT\bar\r00000_c07_33962_original.png,bulk_runs\bulk_10_per_group\outputs\zero\EDIT\bar\r00000_c07_33962_zero.png,bulk_runs\bulk_10_per_group\outputs\zero\EDIT\bar\r00000_c07_33962_prompt.txt,138,"Change only the colour of all bars.
+
+Do not modify spacing, size, or alignment.
+
+Do not change axes or labels.
+
+Do not add or remove bars.",,3,2,25584,1,0.04167,ok,
+2026-03-14T15:57:12.672540,bulk_10_per_group,0,1,DELETE,scatter,zero,101956.png,filtered_dataset\scatter\101956.png,bulk_runs\bulk_10_per_group\outputs\zero\DELETE\scatter\r00000_c01_101956_original.png,bulk_runs\bulk_10_per_group\outputs\zero\DELETE\scatter\r00000_c01_101956_zero.png,bulk_runs\bulk_10_per_group\outputs\zero\DELETE\scatter\r00000_c01_101956_prompt.txt,195,"Remove the points with id=42.
+The chart contains 100 points.
+
+Do not change remaining points.
+
+Do not modify axes, gridlines, labels, or layout.
+
+Do not create new elements.
+
+Preserve resolution.",,100,42,25584,1,0.04167,ok,
+2026-03-14T15:57:14.403976,bulk_10_per_group,0,5,EDIT,scatter,zero,101956.png,filtered_dataset\scatter\101956.png,bulk_runs\bulk_10_per_group\outputs\zero\EDIT\scatter\r00000_c05_101956_original.png,bulk_runs\bulk_10_per_group\outputs\zero\EDIT\scatter\r00000_c05_101956_zero.png,bulk_runs\bulk_10_per_group\outputs\zero\EDIT\scatter\r00000_c05_101956_prompt.txt,116,"Change only the colour of all points.
+
+Do not modify positions.
+
+Do not change axes or grid.
+
+Do not add new points.",,100,42,25584,1,0.04167,ok,
+2026-03-14T15:58:56.886122,bulk_10_per_group,0,8,GENERATE,pie,zero,54790.png,filtered_dataset\pie\54790.png,bulk_runs\bulk_10_per_group\outputs\zero\GENERATE\pie\r00000_c08_54790_original.png,bulk_runs\bulk_10_per_group\outputs\zero\GENERATE\pie\r00000_c08_54790_zero.png,bulk_runs\bulk_10_per_group\outputs\zero\GENERATE\pie\r00000_c08_54790_prompt.txt,171,"The chart currently contains 8 slices.
+
+Add between 2 and 5 new slices.
+
+Maintain visual coherence.
+
+Do not remove existing slices.
+
+Do not add text.
+
+Preserve resolution.",,8,5,25584,1,0.04167,ok,
+2026-03-14T16:01:09.621722,bulk_10_per_group,0,10,GENERATE,line,zero,42813.png,filtered_dataset\line\42813.png,bulk_runs\bulk_10_per_group\outputs\zero\GENERATE\line\r00000_c10_42813_original.png,bulk_runs\bulk_10_per_group\outputs\zero\GENERATE\line\r00000_c10_42813_zero.png,bulk_runs\bulk_10_per_group\outputs\zero\GENERATE\line\r00000_c10_42813_prompt.txt,143,"The chart contains 6 lines.
+
+Add between 1 and 3 new lines.
+
+Keep visual style consistent.
+
+Add legend entry if necessary.
+
+Do not modify axes.",,6,4,25584,1,0.04167,ok,
+2026-03-14T16:02:00.675564,bulk_10_per_group,0,9,GENERATE,scatter,zero,101956.png,filtered_dataset\scatter\101956.png,bulk_runs\bulk_10_per_group\outputs\zero\GENERATE\scatter\r00000_c09_101956_original.png,bulk_runs\bulk_10_per_group\outputs\zero\GENERATE\scatter\r00000_c09_101956_zero.png,bulk_runs\bulk_10_per_group\outputs\zero\GENERATE\scatter\r00000_c09_101956_prompt.txt,149,"The chart contains 100 points.
+
+Add between 3 and 10 new points.
+
+Keep style coherent.
+
+Do not modify axes or labels.
+
+Do not remove existing points.",,100,45,25584,1,0.04167,ok,
+2026-03-14T16:02:22.588703,bulk_10_per_group,0,11,GENERATE,bar,zero,33962.png,filtered_dataset\bar\33962.png,bulk_runs\bulk_10_per_group\outputs\zero\GENERATE\bar\r00000_c11_33962_original.png,bulk_runs\bulk_10_per_group\outputs\zero\GENERATE\bar\r00000_c11_33962_zero.png,bulk_runs\bulk_10_per_group\outputs\zero\GENERATE\bar\r00000_c11_33962_prompt.txt,171,"The chart contains 3 bars.
+
+Add between 2 and 5 new bars.
+
+Maintain spacing and alignment.
+
+Do not remove existing bars.
+
+Do not modify axes or text.
+
+Preserve resolution.",,3,2,25584,1,0.04167,ok,
+2026-03-14T16:04:10.222582,bulk_10_per_group,1,1,DELETE,scatter,zero,87839.png,filtered_dataset\scatter\87839.png,bulk_runs\bulk_10_per_group\outputs\zero\DELETE\scatter\r00001_c01_87839_original.png,bulk_runs\bulk_10_per_group\outputs\zero\DELETE\scatter\r00001_c01_87839_zero.png,bulk_runs\bulk_10_per_group\outputs\zero\DELETE\scatter\r00001_c01_87839_prompt.txt,194,"Remove the points with id=23.
+The chart contains 45 points.
+
+Do not change remaining points.
+
+Do not modify axes, gridlines, labels, or layout.
+
+Do not create new elements.
+
+Preserve resolution.",,45,23,25584,1,0.04167,ok,
+2026-03-14T16:04:32.377206,bulk_10_per_group,1,4,EDIT,pie,zero,55890.png,filtered_dataset\pie\55890.png,bulk_runs\bulk_10_per_group\outputs\zero\EDIT\pie\r00001_c04_55890_original.png,bulk_runs\bulk_10_per_group\outputs\zero\EDIT\pie\r00001_c04_55890_zero.png,bulk_runs\bulk_10_per_group\outputs\zero\EDIT\pie\r00001_c04_55890_prompt.txt,160,"Change only the colour palette of the pie chart.
+The chart contains 4 slices.
+
+Do not add or remove slices.
+
+Do not modify layout or size.
+
+Only change colours.",,4,2,25584,1,0.04167,ok,
+2026-03-14T16:05:10.055483,bulk_10_per_group,1,2,DELETE,line,zero,176260.png,filtered_dataset\line\176260.png,bulk_runs\bulk_10_per_group\outputs\zero\DELETE\line\r00001_c02_176260_original.png,bulk_runs\bulk_10_per_group\outputs\zero\DELETE\line\r00001_c02_176260_zero.png,bulk_runs\bulk_10_per_group\outputs\zero\DELETE\line\r00001_c02_176260_prompt.txt,198,"Remove the line with id=1.
+The chart contains 2 lines.
+
+If no lines remain, leave the chart empty.
+
+Do not modify remaining lines.
+
+Do not modify axes, grid, legend, or labels.
+
+Preserve resolution.",,2,1,25584,1,0.04167,ok,
+2026-03-14T16:05:56.600732,bulk_10_per_group,1,0,DELETE,pie,zero,55890.png,filtered_dataset\pie\55890.png,bulk_runs\bulk_10_per_group\outputs\zero\DELETE\pie\r00001_c00_55890_original.png,bulk_runs\bulk_10_per_group\outputs\zero\DELETE\pie\r00001_c00_55890_zero.png,bulk_runs\bulk_10_per_group\outputs\zero\DELETE\pie\r00001_c00_55890_prompt.txt,288,"Remove the pie slice with id=2.
+The chart contains 4 slices.
+
+After removal:
+
+The remaining slices must visually represent 100%.
+
+Do not modify colour, border, or position of the remaining slices.
+
+Do not create new slices.
+
+Preserve resolution and layout.
+
+Only edit the specified slice.",,4,2,25584,1,0.04167,ok,
+2026-03-14T16:05:58.763696,bulk_10_per_group,1,3,DELETE,bar,zero,46505.png,filtered_dataset\bar\46505.png,bulk_runs\bulk_10_per_group\outputs\zero\DELETE\bar\r00001_c03_46505_original.png,bulk_runs\bulk_10_per_group\outputs\zero\DELETE\bar\r00001_c03_46505_zero.png,bulk_runs\bulk_10_per_group\outputs\zero\DELETE\bar\r00001_c03_46505_prompt.txt,169,"Remove the bar with id=3.
+The chart contains 5 bars.
+
+Do not shift spacing or layout.
+
+Do not modify remaining bars.
+
+Do not change axes or labels.
+
+Preserve resolution.",,5,3,25584,1,0.04167,ok,
+2026-03-14T16:06:57.642929,bulk_10_per_group,1,6,EDIT,line,zero,176260.png,filtered_dataset\line\176260.png,bulk_runs\bulk_10_per_group\outputs\zero\EDIT\line\r00001_c06_176260_original.png,bulk_runs\bulk_10_per_group\outputs\zero\EDIT\line\r00001_c06_176260_zero.png,bulk_runs\bulk_10_per_group\outputs\zero\EDIT\line\r00001_c06_176260_prompt.txt,161,"Change only the colour of all lines and their points.
+
+Do not modify axes, grid, labels, or legend structure.
+
+Do not change layout.
+
+Do not add or remove lines.",,2,1,25584,1,0.04167,ok,
+2026-03-14T16:07:19.279700,bulk_10_per_group,1,5,EDIT,scatter,zero,87839.png,filtered_dataset\scatter\87839.png,bulk_runs\bulk_10_per_group\outputs\zero\EDIT\scatter\r00001_c05_87839_original.png,bulk_runs\bulk_10_per_group\outputs\zero\EDIT\scatter\r00001_c05_87839_zero.png,bulk_runs\bulk_10_per_group\outputs\zero\EDIT\scatter\r00001_c05_87839_prompt.txt,116,"Change only the colour of all points.
+
+Do not modify positions.
+
+Do not change axes or grid.
+
+Do not add new points.",,45,22,25584,1,0.04167,ok,
+2026-03-14T16:08:47.218384,bulk_10_per_group,1,7,EDIT,bar,zero,46505.png,filtered_dataset\bar\46505.png,bulk_runs\bulk_10_per_group\outputs\zero\EDIT\bar\r00001_c07_46505_original.png,bulk_runs\bulk_10_per_group\outputs\zero\EDIT\bar\r00001_c07_46505_zero.png,bulk_runs\bulk_10_per_group\outputs\zero\EDIT\bar\r00001_c07_46505_prompt.txt,138,"Change only the colour of all bars.
+
+Do not modify spacing, size, or alignment.
+
+Do not change axes or labels.
+
+Do not add or remove bars.",,5,2,25584,1,0.04167,ok,
+2026-03-14T16:09:19.453112,bulk_10_per_group,1,8,GENERATE,pie,zero,55890.png,filtered_dataset\pie\55890.png,bulk_runs\bulk_10_per_group\outputs\zero\GENERATE\pie\r00001_c08_55890_original.png,bulk_runs\bulk_10_per_group\outputs\zero\GENERATE\pie\r00001_c08_55890_zero.png,bulk_runs\bulk_10_per_group\outputs\zero\GENERATE\pie\r00001_c08_55890_prompt.txt,171,"The chart currently contains 4 slices.
+
+Add between 2 and 5 new slices.
+
+Maintain visual coherence.
+
+Do not remove existing slices.
+
+Do not add text.
+
+Preserve resolution.",,4,2,25584,1,0.04167,ok,
+2026-03-14T16:11:38.278024,bulk_10_per_group,1,10,GENERATE,line,zero,176260.png,filtered_dataset\line\176260.png,bulk_runs\bulk_10_per_group\outputs\zero\GENERATE\line\r00001_c10_176260_original.png,bulk_runs\bulk_10_per_group\outputs\zero\GENERATE\line\r00001_c10_176260_zero.png,bulk_runs\bulk_10_per_group\outputs\zero\GENERATE\line\r00001_c10_176260_prompt.txt,143,"The chart contains 2 lines.
+
+Add between 1 and 3 new lines.
+
+Keep visual style consistent.
+
+Add legend entry if necessary.
+
+Do not modify axes.",,2,1,25584,1,0.04167,ok,
+2026-03-14T16:12:12.101266,bulk_10_per_group,1,9,GENERATE,scatter,zero,87839.png,filtered_dataset\scatter\87839.png,bulk_runs\bulk_10_per_group\outputs\zero\GENERATE\scatter\r00001_c09_87839_original.png,bulk_runs\bulk_10_per_group\outputs\zero\GENERATE\scatter\r00001_c09_87839_zero.png,bulk_runs\bulk_10_per_group\outputs\zero\GENERATE\scatter\r00001_c09_87839_prompt.txt,148,"The chart contains 50 points.
+
+Add between 3 and 10 new points.
+
+Keep style coherent.
+
+Do not modify axes or labels.
+
+Do not remove existing points.",,50,25,25584,1,0.04167,ok,
+2026-03-14T16:12:23.586293,bulk_10_per_group,1,11,GENERATE,bar,zero,46505.png,filtered_dataset\bar\46505.png,bulk_runs\bulk_10_per_group\outputs\zero\GENERATE\bar\r00001_c11_46505_original.png,bulk_runs\bulk_10_per_group\outputs\zero\GENERATE\bar\r00001_c11_46505_zero.png,bulk_runs\bulk_10_per_group\outputs\zero\GENERATE\bar\r00001_c11_46505_prompt.txt,171,"The chart contains 5 bars.
+
+Add between 2 and 5 new bars.
+
+Maintain spacing and alignment.
+
+Do not remove existing bars.
+
+Do not modify axes or text.
+
+Preserve resolution.",,5,3,25584,1,0.04167,ok,
+2026-03-14T16:12:47.112950,bulk_10_per_group,2,1,DELETE,scatter,zero,118814.png,filtered_dataset\scatter\118814.png,bulk_runs\bulk_10_per_group\outputs\zero\DELETE\scatter\r00002_c01_118814_original.png,bulk_runs\bulk_10_per_group\outputs\zero\DELETE\scatter\r00002_c01_118814_zero.png,bulk_runs\bulk_10_per_group\outputs\zero\DELETE\scatter\r00002_c01_118814_prompt.txt,194,"Remove the points with id=42.
+The chart contains 80 points.
+
+Do not change remaining points.
+
+Do not modify axes, gridlines, labels, or layout.
+
+Do not create new elements.
+
+Preserve resolution.",,80,42,25584,1,0.04167,ok,
+2026-03-14T16:13:07.745783,bulk_10_per_group,2,0,DELETE,pie,zero,49849.png,filtered_dataset\pie\49849.png,bulk_runs\bulk_10_per_group\outputs\zero\DELETE\pie\r00002_c00_49849_original.png,bulk_runs\bulk_10_per_group\outputs\zero\DELETE\pie\r00002_c00_49849_zero.png,bulk_runs\bulk_10_per_group\outputs\zero\DELETE\pie\r00002_c00_49849_prompt.txt,288,"Remove the pie slice with id=3.
+The chart contains 6 slices.
+
+After removal:
+
+The remaining slices must visually represent 100%.
+
+Do not modify colour, border, or position of the remaining slices.
+
+Do not create new slices.
+
+Preserve resolution and layout.
+
+Only edit the specified slice.",,6,3,25584,1,0.04167,ok,
+2026-03-14T16:13:14.347843,bulk_10_per_group,2,2,DELETE,line,zero,197235.png,filtered_dataset\line\197235.png,bulk_runs\bulk_10_per_group\outputs\zero\DELETE\line\r00002_c02_197235_original.png,bulk_runs\bulk_10_per_group\outputs\zero\DELETE\line\r00002_c02_197235_zero.png,bulk_runs\bulk_10_per_group\outputs\zero\DELETE\line\r00002_c02_197235_prompt.txt,198,"Remove the line with id=1.
+The chart contains 2 lines.
+
+If no lines remain, leave the chart empty.
+
+Do not modify remaining lines.
+
+Do not modify axes, grid, legend, or labels.
+
+Preserve resolution.",,2,1,25584,1,0.04167,ok,
+2026-03-14T16:14:28.760749,bulk_10_per_group,2,4,EDIT,pie,zero,49849.png,filtered_dataset\pie\49849.png,bulk_runs\bulk_10_per_group\outputs\zero\EDIT\pie\r00002_c04_49849_original.png,bulk_runs\bulk_10_per_group\outputs\zero\EDIT\pie\r00002_c04_49849_zero.png,bulk_runs\bulk_10_per_group\outputs\zero\EDIT\pie\r00002_c04_49849_prompt.txt,160,"Change only the colour palette of the pie chart.
+The chart contains 6 slices.
+
+Do not add or remove slices.
+
+Do not modify layout or size.
+
+Only change colours.",,6,3,25584,1,0.04167,ok,
+2026-03-14T16:14:59.650582,bulk_10_per_group,2,3,DELETE,bar,zero,30814.png,filtered_dataset\bar\30814.png,bulk_runs\bulk_10_per_group\outputs\zero\DELETE\bar\r00002_c03_30814_original.png,bulk_runs\bulk_10_per_group\outputs\zero\DELETE\bar\r00002_c03_30814_zero.png,bulk_runs\bulk_10_per_group\outputs\zero\DELETE\bar\r00002_c03_30814_prompt.txt,169,"Remove the bar with id=2.
+The chart contains 3 bars.
+
+Do not shift spacing or layout.
+
+Do not modify remaining bars.
+
+Do not change axes or labels.
+
+Preserve resolution.",,3,2,25584,1,0.04167,ok,
+2026-03-14T16:16:56.145618,bulk_10_per_group,2,5,EDIT,scatter,zero,118814.png,filtered_dataset\scatter\118814.png,bulk_runs\bulk_10_per_group\outputs\zero\EDIT\scatter\r00002_c05_118814_original.png,bulk_runs\bulk_10_per_group\outputs\zero\EDIT\scatter\r00002_c05_118814_zero.png,bulk_runs\bulk_10_per_group\outputs\zero\EDIT\scatter\r00002_c05_118814_prompt.txt,116,"Change only the colour of all points.
+
+Do not modify positions.
+
+Do not change axes or grid.
+
+Do not add new points.",,70,42,25584,1,0.04167,ok,
+2026-03-14T16:17:32.576249,bulk_10_per_group,2,6,EDIT,line,zero,197235.png,filtered_dataset\line\197235.png,bulk_runs\bulk_10_per_group\outputs\zero\EDIT\line\r00002_c06_197235_original.png,bulk_runs\bulk_10_per_group\outputs\zero\EDIT\line\r00002_c06_197235_zero.png,bulk_runs\bulk_10_per_group\outputs\zero\EDIT\line\r00002_c06_197235_prompt.txt,161,"Change only the colour of all lines and their points.
+
+Do not modify axes, grid, labels, or legend structure.
+
+Do not change layout.
+
+Do not add or remove lines.",,2,1,25584,1,0.04167,ok,
+2026-03-14T16:20:07.202786,bulk_10_per_group,3,0,DELETE,pie,zero,45863.png,filtered_dataset\pie\45863.png,bulk_runs\bulk_10_per_group\outputs\zero\DELETE\pie\r00003_c00_45863_original.png,bulk_runs\bulk_10_per_group\outputs\zero\DELETE\pie\r00003_c00_45863_zero.png,bulk_runs\bulk_10_per_group\outputs\zero\DELETE\pie\r00003_c00_45863_prompt.txt,288,"Remove the pie slice with id=2.
+The chart contains 4 slices.
+
+After removal:
+
+The remaining slices must visually represent 100%.
+
+Do not modify colour, border, or position of the remaining slices.
+
+Do not create new slices.
+
+Preserve resolution and layout.
+
+Only edit the specified slice.",,4,2,25584,1,0.04167,ok,
+2026-03-14T16:20:18.482815,bulk_10_per_group,3,1,DELETE,scatter,zero,83679.png,filtered_dataset\scatter\83679.png,bulk_runs\bulk_10_per_group\outputs\zero\DELETE\scatter\r00003_c01_83679_original.png,bulk_runs\bulk_10_per_group\outputs\zero\DELETE\scatter\r00003_c01_83679_zero.png,bulk_runs\bulk_10_per_group\outputs\zero\DELETE\scatter\r00003_c01_83679_prompt.txt,193,"Remove the points with id=7.
+The chart contains 15 points.
+
+Do not change remaining points.
+
+Do not modify axes, gridlines, labels, or layout.
+
+Do not create new elements.
+
+Preserve resolution.",,15,7,25584,1,0.04167,ok,
+2026-03-14T16:20:25.325336,bulk_10_per_group,2,11,GENERATE,bar,zero,30814.png,filtered_dataset\bar\30814.png,bulk_runs\bulk_10_per_group\outputs\zero\GENERATE\bar\r00002_c11_30814_original.png,bulk_runs\bulk_10_per_group\outputs\zero\GENERATE\bar\r00002_c11_30814_zero.png,bulk_runs\bulk_10_per_group\outputs\zero\GENERATE\bar\r00002_c11_30814_prompt.txt,171,"The chart contains 3 bars.
+
+Add between 2 and 5 new bars.
+
+Maintain spacing and alignment.
+
+Do not remove existing bars.
+
+Do not modify axes or text.
+
+Preserve resolution.",,3,2,25584,1,0.04167,ok,
+2026-03-14T16:20:45.860696,bulk_10_per_group,2,7,EDIT,bar,zero,30814.png,filtered_dataset\bar\30814.png,bulk_runs\bulk_10_per_group\outputs\zero\EDIT\bar\r00002_c07_30814_original.png,bulk_runs\bulk_10_per_group\outputs\zero\EDIT\bar\r00002_c07_30814_zero.png,bulk_runs\bulk_10_per_group\outputs\zero\EDIT\bar\r00002_c07_30814_prompt.txt,138,"Change only the colour of all bars.
+
+Do not modify spacing, size, or alignment.
+
+Do not change axes or labels.
+
+Do not add or remove bars.",,3,1,25584,1,0.04167,ok,
+2026-03-14T16:21:09.719823,bulk_10_per_group,2,10,GENERATE,line,zero,197235.png,filtered_dataset\line\197235.png,bulk_runs\bulk_10_per_group\outputs\zero\GENERATE\line\r00002_c10_197235_original.png,bulk_runs\bulk_10_per_group\outputs\zero\GENERATE\line\r00002_c10_197235_zero.png,bulk_runs\bulk_10_per_group\outputs\zero\GENERATE\line\r00002_c10_197235_prompt.txt,143,"The chart contains 2 lines.
+
+Add between 1 and 3 new lines.
+
+Keep visual style consistent.
+
+Add legend entry if necessary.
+
+Do not modify axes.",,2,1,25584,1,0.04167,ok,
+2026-03-14T16:21:35.313202,bulk_10_per_group,2,8,GENERATE,pie,zero,49849.png,filtered_dataset\pie\49849.png,bulk_runs\bulk_10_per_group\outputs\zero\GENERATE\pie\r00002_c08_49849_original.png,bulk_runs\bulk_10_per_group\outputs\zero\GENERATE\pie\r00002_c08_49849_zero.png,bulk_runs\bulk_10_per_group\outputs\zero\GENERATE\pie\r00002_c08_49849_prompt.txt,171,"The chart currently contains 6 slices.
+
+Add between 2 and 5 new slices.
+
+Maintain visual coherence.
+
+Do not remove existing slices.
+
+Do not add text.
+
+Preserve resolution.",,6,3,25584,1,0.04167,ok,
+2026-03-14T16:23:22.864937,bulk_10_per_group,3,2,DELETE,line,zero,168480.png,filtered_dataset\line\168480.png,bulk_runs\bulk_10_per_group\outputs\zero\DELETE\line\r00003_c02_168480_original.png,bulk_runs\bulk_10_per_group\outputs\zero\DELETE\line\r00003_c02_168480_zero.png,bulk_runs\bulk_10_per_group\outputs\zero\DELETE\line\r00003_c02_168480_prompt.txt,198,"Remove the line with id=2.
+The chart contains 3 lines.
+
+If no lines remain, leave the chart empty.
+
+Do not modify remaining lines.
+
+Do not modify axes, grid, legend, or labels.
+
+Preserve resolution.",,3,2,25584,1,0.04167,ok,
+2026-03-14T16:23:23.612361,bulk_10_per_group,2,9,GENERATE,scatter,zero,118814.png,filtered_dataset\scatter\118814.png,bulk_runs\bulk_10_per_group\outputs\zero\GENERATE\scatter\r00002_c09_118814_original.png,bulk_runs\bulk_10_per_group\outputs\zero\GENERATE\scatter\r00002_c09_118814_zero.png,bulk_runs\bulk_10_per_group\outputs\zero\GENERATE\scatter\r00002_c09_118814_prompt.txt,148,"The chart contains 80 points.
+
+Add between 3 and 10 new points.
+
+Keep style coherent.
+
+Do not modify axes or labels.
+
+Do not remove existing points.",,80,42,25584,1,0.04167,ok,
+2026-03-14T16:24:56.705960,bulk_10_per_group,3,3,DELETE,bar,zero,54232.png,filtered_dataset\bar\54232.png,bulk_runs\bulk_10_per_group\outputs\zero\DELETE\bar\r00003_c03_54232_original.png,bulk_runs\bulk_10_per_group\outputs\zero\DELETE\bar\r00003_c03_54232_zero.png,bulk_runs\bulk_10_per_group\outputs\zero\DELETE\bar\r00003_c03_54232_prompt.txt,169,"Remove the bar with id=1.
+The chart contains 2 bars.
+
+Do not shift spacing or layout.
+
+Do not modify remaining bars.
+
+Do not change axes or labels.
+
+Preserve resolution.",,2,1,25584,1,0.04167,ok,
+2026-03-14T16:24:57.366961,bulk_10_per_group,3,4,EDIT,pie,zero,45863.png,filtered_dataset\pie\45863.png,bulk_runs\bulk_10_per_group\outputs\zero\EDIT\pie\r00003_c04_45863_original.png,bulk_runs\bulk_10_per_group\outputs\zero\EDIT\pie\r00003_c04_45863_zero.png,bulk_runs\bulk_10_per_group\outputs\zero\EDIT\pie\r00003_c04_45863_prompt.txt,160,"Change only the colour palette of the pie chart.
+The chart contains 4 slices.
+
+Do not add or remove slices.
+
+Do not modify layout or size.
+
+Only change colours.",,4,3,25584,1,0.04167,ok,
+2026-03-14T16:26:07.338950,bulk_10_per_group,3,5,EDIT,scatter,zero,83679.png,filtered_dataset\scatter\83679.png,bulk_runs\bulk_10_per_group\outputs\zero\EDIT\scatter\r00003_c05_83679_original.png,bulk_runs\bulk_10_per_group\outputs\zero\EDIT\scatter\r00003_c05_83679_zero.png,bulk_runs\bulk_10_per_group\outputs\zero\EDIT\scatter\r00003_c05_83679_prompt.txt,116,"Change only the colour of all points.
+
+Do not modify positions.
+
+Do not change axes or grid.
+
+Do not add new points.",,20,15,25584,1,0.04167,ok,
+2026-03-14T16:27:21.875222,bulk_10_per_group,3,6,EDIT,line,zero,168480.png,filtered_dataset\line\168480.png,bulk_runs\bulk_10_per_group\outputs\zero\EDIT\line\r00003_c06_168480_original.png,bulk_runs\bulk_10_per_group\outputs\zero\EDIT\line\r00003_c06_168480_zero.png,bulk_runs\bulk_10_per_group\outputs\zero\EDIT\line\r00003_c06_168480_prompt.txt,161,"Change only the colour of all lines and their points.
+
+Do not modify axes, grid, labels, or legend structure.
+
+Do not change layout.
+
+Do not add or remove lines.",,3,2,25584,1,0.04167,ok,
+2026-03-14T16:28:20.546170,bulk_10_per_group,3,7,EDIT,bar,zero,54232.png,filtered_dataset\bar\54232.png,bulk_runs\bulk_10_per_group\outputs\zero\EDIT\bar\r00003_c07_54232_original.png,bulk_runs\bulk_10_per_group\outputs\zero\EDIT\bar\r00003_c07_54232_zero.png,bulk_runs\bulk_10_per_group\outputs\zero\EDIT\bar\r00003_c07_54232_prompt.txt,138,"Change only the colour of all bars.
+
+Do not modify spacing, size, or alignment.
+
+Do not change axes or labels.
+
+Do not add or remove bars.",,2,2,25584,1,0.04167,ok,
+2026-03-14T16:29:09.936437,bulk_10_per_group,3,9,GENERATE,scatter,zero,83679.png,filtered_dataset\scatter\83679.png,bulk_runs\bulk_10_per_group\outputs\zero\GENERATE\scatter\r00003_c09_83679_original.png,bulk_runs\bulk_10_per_group\outputs\zero\GENERATE\scatter\r00003_c09_83679_zero.png,bulk_runs\bulk_10_per_group\outputs\zero\GENERATE\scatter\r00003_c09_83679_prompt.txt,148,"The chart contains 13 points.
+
+Add between 3 and 10 new points.
+
+Keep style coherent.
+
+Do not modify axes or labels.
+
+Do not remove existing points.",,13,7,25584,1,0.04167,ok,
+2026-03-14T16:29:11.661802,bulk_10_per_group,3,8,GENERATE,pie,zero,45863.png,filtered_dataset\pie\45863.png,bulk_runs\bulk_10_per_group\outputs\zero\GENERATE\pie\r00003_c08_45863_original.png,bulk_runs\bulk_10_per_group\outputs\zero\GENERATE\pie\r00003_c08_45863_zero.png,bulk_runs\bulk_10_per_group\outputs\zero\GENERATE\pie\r00003_c08_45863_prompt.txt,171,"The chart currently contains 4 slices.
+
+Add between 2 and 5 new slices.
+
+Maintain visual coherence.
+
+Do not remove existing slices.
+
+Do not add text.
+
+Preserve resolution.",,4,2,25584,1,0.04167,ok,
+2026-03-14T16:29:47.900823,bulk_10_per_group,3,10,GENERATE,line,zero,168480.png,filtered_dataset\line\168480.png,bulk_runs\bulk_10_per_group\outputs\zero\GENERATE\line\r00003_c10_168480_original.png,bulk_runs\bulk_10_per_group\outputs\zero\GENERATE\line\r00003_c10_168480_zero.png,bulk_runs\bulk_10_per_group\outputs\zero\GENERATE\line\r00003_c10_168480_prompt.txt,143,"The chart contains 3 lines.
+
+Add between 1 and 3 new lines.
+
+Keep visual style consistent.
+
+Add legend entry if necessary.
+
+Do not modify axes.",,3,2,25584,1,0.04167,ok,
+2026-03-14T16:30:10.995813,bulk_10_per_group,3,11,GENERATE,bar,zero,54232.png,filtered_dataset\bar\54232.png,bulk_runs\bulk_10_per_group\outputs\zero\GENERATE\bar\r00003_c11_54232_original.png,bulk_runs\bulk_10_per_group\outputs\zero\GENERATE\bar\r00003_c11_54232_zero.png,bulk_runs\bulk_10_per_group\outputs\zero\GENERATE\bar\r00003_c11_54232_prompt.txt,171,"The chart contains 2 bars.
+
+Add between 2 and 5 new bars.
+
+Maintain spacing and alignment.
+
+Do not remove existing bars.
+
+Do not modify axes or text.
+
+Preserve resolution.",,2,1,25584,1,0.04167,ok,
+2026-03-14T16:32:20.982469,bulk_10_per_group,4,0,DELETE,pie,zero,54503.png,filtered_dataset\pie\54503.png,bulk_runs\bulk_10_per_group\outputs\zero\DELETE\pie\r00004_c00_54503_original.png,bulk_runs\bulk_10_per_group\outputs\zero\DELETE\pie\r00004_c00_54503_zero.png,bulk_runs\bulk_10_per_group\outputs\zero\DELETE\pie\r00004_c00_54503_prompt.txt,288,"Remove the pie slice with id=5.
+The chart contains 8 slices.
+
+After removal:
+
+The remaining slices must visually represent 100%.
+
+Do not modify colour, border, or position of the remaining slices.
+
+Do not create new slices.
+
+Preserve resolution and layout.
+
+Only edit the specified slice.",,8,5,25584,1,0.04167,ok,
+2026-03-14T16:33:33.538113,bulk_10_per_group,4,1,DELETE,scatter,zero,111167.png,filtered_dataset\scatter\111167.png,bulk_runs\bulk_10_per_group\outputs\zero\DELETE\scatter\r00004_c01_111167_original.png,bulk_runs\bulk_10_per_group\outputs\zero\DELETE\scatter\r00004_c01_111167_zero.png,bulk_runs\bulk_10_per_group\outputs\zero\DELETE\scatter\r00004_c01_111167_prompt.txt,195,"Remove the points with id=42.
+The chart contains 100 points.
+
+Do not change remaining points.
+
+Do not modify axes, gridlines, labels, or layout.
+
+Do not create new elements.
+
+Preserve resolution.",,100,42,25584,1,0.04167,ok,
+2026-03-14T16:34:09.236811,bulk_10_per_group,4,3,DELETE,bar,zero,46712.png,filtered_dataset\bar\46712.png,bulk_runs\bulk_10_per_group\outputs\zero\DELETE\bar\r00004_c03_46712_original.png,bulk_runs\bulk_10_per_group\outputs\zero\DELETE\bar\r00004_c03_46712_zero.png,bulk_runs\bulk_10_per_group\outputs\zero\DELETE\bar\r00004_c03_46712_prompt.txt,169,"Remove the bar with id=2.
+The chart contains 4 bars.
+
+Do not shift spacing or layout.
+
+Do not modify remaining bars.
+
+Do not change axes or labels.
+
+Preserve resolution.",,4,2,25584,1,0.04167,ok,
+2026-03-14T16:35:11.721082,bulk_10_per_group,4,2,DELETE,line,zero,188338.png,filtered_dataset\line\188338.png,bulk_runs\bulk_10_per_group\outputs\zero\DELETE\line\r00004_c02_188338_original.png,bulk_runs\bulk_10_per_group\outputs\zero\DELETE\line\r00004_c02_188338_zero.png,bulk_runs\bulk_10_per_group\outputs\zero\DELETE\line\r00004_c02_188338_prompt.txt,198,"Remove the line with id=1.
+The chart contains 1 lines.
+
+If no lines remain, leave the chart empty.
+
+Do not modify remaining lines.
+
+Do not modify axes, grid, legend, or labels.
+
+Preserve resolution.",,1,1,25584,1,0.04167,ok,
+2026-03-14T16:35:19.396546,bulk_10_per_group,4,4,EDIT,pie,zero,54503.png,filtered_dataset\pie\54503.png,bulk_runs\bulk_10_per_group\outputs\zero\EDIT\pie\r00004_c04_54503_original.png,bulk_runs\bulk_10_per_group\outputs\zero\EDIT\pie\r00004_c04_54503_zero.png,bulk_runs\bulk_10_per_group\outputs\zero\EDIT\pie\r00004_c04_54503_prompt.txt,160,"Change only the colour palette of the pie chart.
+The chart contains 8 slices.
+
+Do not add or remove slices.
+
+Do not modify layout or size.
+
+Only change colours.",,8,3,25584,1,0.04167,ok,
+2026-03-14T16:36:08.803248,bulk_10_per_group,4,5,EDIT,scatter,zero,111167.png,filtered_dataset\scatter\111167.png,bulk_runs\bulk_10_per_group\outputs\zero\EDIT\scatter\r00004_c05_111167_original.png,bulk_runs\bulk_10_per_group\outputs\zero\EDIT\scatter\r00004_c05_111167_zero.png,bulk_runs\bulk_10_per_group\outputs\zero\EDIT\scatter\r00004_c05_111167_prompt.txt,116,"Change only the colour of all points.
+
+Do not modify positions.
+
+Do not change axes or grid.
+
+Do not add new points.",,90,45,25584,1,0.04167,ok,
+2026-03-14T16:36:56.150755,bulk_10_per_group,4,7,EDIT,bar,zero,46712.png,filtered_dataset\bar\46712.png,bulk_runs\bulk_10_per_group\outputs\zero\EDIT\bar\r00004_c07_46712_original.png,bulk_runs\bulk_10_per_group\outputs\zero\EDIT\bar\r00004_c07_46712_zero.png,bulk_runs\bulk_10_per_group\outputs\zero\EDIT\bar\r00004_c07_46712_prompt.txt,138,"Change only the colour of all bars.
+
+Do not modify spacing, size, or alignment.
+
+Do not change axes or labels.
+
+Do not add or remove bars.",,4,2,25584,1,0.04167,ok,
+2026-03-14T16:37:33.636095,bulk_10_per_group,4,6,EDIT,line,zero,188338.png,filtered_dataset\line\188338.png,bulk_runs\bulk_10_per_group\outputs\zero\EDIT\line\r00004_c06_188338_original.png,bulk_runs\bulk_10_per_group\outputs\zero\EDIT\line\r00004_c06_188338_zero.png,bulk_runs\bulk_10_per_group\outputs\zero\EDIT\line\r00004_c06_188338_prompt.txt,161,"Change only the colour of all lines and their points.
+
+Do not modify axes, grid, labels, or legend structure.
+
+Do not change layout.
+
+Do not add or remove lines.",,1,1,25584,1,0.04167,ok,
+2026-03-14T16:37:33.869732,bulk_10_per_group,4,8,GENERATE,pie,zero,54503.png,filtered_dataset\pie\54503.png,bulk_runs\bulk_10_per_group\outputs\zero\GENERATE\pie\r00004_c08_54503_original.png,bulk_runs\bulk_10_per_group\outputs\zero\GENERATE\pie\r00004_c08_54503_zero.png,bulk_runs\bulk_10_per_group\outputs\zero\GENERATE\pie\r00004_c08_54503_prompt.txt,171,"The chart currently contains 8 slices.
+
+Add between 2 and 5 new slices.
+
+Maintain visual coherence.
+
+Do not remove existing slices.
+
+Do not add text.
+
+Preserve resolution.",,8,4,25584,1,0.04167,ok,
+2026-03-14T16:38:45.412579,bulk_10_per_group,4,9,GENERATE,scatter,zero,111167.png,filtered_dataset\scatter\111167.png,bulk_runs\bulk_10_per_group\outputs\zero\GENERATE\scatter\r00004_c09_111167_original.png,bulk_runs\bulk_10_per_group\outputs\zero\GENERATE\scatter\r00004_c09_111167_zero.png,bulk_runs\bulk_10_per_group\outputs\zero\GENERATE\scatter\r00004_c09_111167_prompt.txt,149,"The chart contains 100 points.
+
+Add between 3 and 10 new points.
+
+Keep style coherent.
+
+Do not modify axes or labels.
+
+Do not remove existing points.",,100,15,25584,1,0.04167,ok,
+2026-03-14T16:41:20.270361,bulk_10_per_group,5,1,DELETE,scatter,zero,81391.png,filtered_dataset\scatter\81391.png,bulk_runs\bulk_10_per_group\outputs\zero\DELETE\scatter\r00005_c01_81391_original.png,bulk_runs\bulk_10_per_group\outputs\zero\DELETE\scatter\r00005_c01_81391_zero.png,bulk_runs\bulk_10_per_group\outputs\zero\DELETE\scatter\r00005_c01_81391_prompt.txt,194,"Remove the points with id=15.
+The chart contains 30 points.
+
+Do not change remaining points.
+
+Do not modify axes, gridlines, labels, or layout.
+
+Do not create new elements.
+
+Preserve resolution.",,30,15,25584,1,0.04167,ok,
+2026-03-14T16:42:47.580309,bulk_10_per_group,4,10,GENERATE,line,zero,188338.png,filtered_dataset\line\188338.png,bulk_runs\bulk_10_per_group\outputs\zero\GENERATE\line\r00004_c10_188338_original.png,bulk_runs\bulk_10_per_group\outputs\zero\GENERATE\line\r00004_c10_188338_zero.png,bulk_runs\bulk_10_per_group\outputs\zero\GENERATE\line\r00004_c10_188338_prompt.txt,143,"The chart contains 1 lines.
+
+Add between 1 and 3 new lines.
+
+Keep visual style consistent.
+
+Add legend entry if necessary.
+
+Do not modify axes.",,1,1,25584,1,0.04167,ok,
+2026-03-14T16:42:48.796657,bulk_10_per_group,4,11,GENERATE,bar,zero,46712.png,filtered_dataset\bar\46712.png,bulk_runs\bulk_10_per_group\outputs\zero\GENERATE\bar\r00004_c11_46712_original.png,bulk_runs\bulk_10_per_group\outputs\zero\GENERATE\bar\r00004_c11_46712_zero.png,bulk_runs\bulk_10_per_group\outputs\zero\GENERATE\bar\r00004_c11_46712_prompt.txt,171,"The chart contains 4 bars.
+
+Add between 2 and 5 new bars.
+
+Maintain spacing and alignment.
+
+Do not remove existing bars.
+
+Do not modify axes or text.
+
+Preserve resolution.",,4,2,25584,1,0.04167,ok,
+2026-03-14T16:43:20.481580,bulk_10_per_group,5,5,EDIT,scatter,zero,81391.png,filtered_dataset\scatter\81391.png,bulk_runs\bulk_10_per_group\outputs\zero\EDIT\scatter\r00005_c05_81391_original.png,bulk_runs\bulk_10_per_group\outputs\zero\EDIT\scatter\r00005_c05_81391_zero.png,bulk_runs\bulk_10_per_group\outputs\zero\EDIT\scatter\r00005_c05_81391_prompt.txt,116,"Change only the colour of all points.
+
+Do not modify positions.
+
+Do not change axes or grid.
+
+Do not add new points.",,30,15,25584,1,0.04167,ok,
+2026-03-14T16:43:33.504097,bulk_10_per_group,5,3,DELETE,bar,zero,46724.png,filtered_dataset\bar\46724.png,bulk_runs\bulk_10_per_group\outputs\zero\DELETE\bar\r00005_c03_46724_original.png,bulk_runs\bulk_10_per_group\outputs\zero\DELETE\bar\r00005_c03_46724_zero.png,bulk_runs\bulk_10_per_group\outputs\zero\DELETE\bar\r00005_c03_46724_prompt.txt,169,"Remove the bar with id=3.
+The chart contains 5 bars.
+
+Do not shift spacing or layout.
+
+Do not modify remaining bars.
+
+Do not change axes or labels.
+
+Preserve resolution.",,5,3,25584,1,0.04167,ok,
+2026-03-14T16:44:24.303730,bulk_10_per_group,5,4,EDIT,pie,zero,53822.png,filtered_dataset\pie\53822.png,bulk_runs\bulk_10_per_group\outputs\zero\EDIT\pie\r00005_c04_53822_original.png,bulk_runs\bulk_10_per_group\outputs\zero\EDIT\pie\r00005_c04_53822_zero.png,bulk_runs\bulk_10_per_group\outputs\zero\EDIT\pie\r00005_c04_53822_prompt.txt,160,"Change only the colour palette of the pie chart.
+The chart contains 8 slices.
+
+Do not add or remove slices.
+
+Do not modify layout or size.
+
+Only change colours.",,8,4,25584,1,0.04167,ok,
+2026-03-14T16:45:11.681623,bulk_10_per_group,5,2,DELETE,line,zero,177794.png,filtered_dataset\line\177794.png,bulk_runs\bulk_10_per_group\outputs\zero\DELETE\line\r00005_c02_177794_original.png,bulk_runs\bulk_10_per_group\outputs\zero\DELETE\line\r00005_c02_177794_zero.png,bulk_runs\bulk_10_per_group\outputs\zero\DELETE\line\r00005_c02_177794_prompt.txt,199,"Remove the line with id=5.
+The chart contains 10 lines.
+
+If no lines remain, leave the chart empty.
+
+Do not modify remaining lines.
+
+Do not modify axes, grid, legend, or labels.
+
+Preserve resolution.",,10,5,25584,1,0.04167,ok,
+2026-03-14T16:45:13.122734,bulk_10_per_group,5,0,DELETE,pie,zero,53822.png,filtered_dataset\pie\53822.png,bulk_runs\bulk_10_per_group\outputs\zero\DELETE\pie\r00005_c00_53822_original.png,bulk_runs\bulk_10_per_group\outputs\zero\DELETE\pie\r00005_c00_53822_zero.png,bulk_runs\bulk_10_per_group\outputs\zero\DELETE\pie\r00005_c00_53822_prompt.txt,288,"Remove the pie slice with id=5.
+The chart contains 8 slices.
+
+After removal:
+
+The remaining slices must visually represent 100%.
+
+Do not modify colour, border, or position of the remaining slices.
+
+Do not create new slices.
+
+Preserve resolution and layout.
+
+Only edit the specified slice.",,8,5,25584,1,0.04167,ok,
+2026-03-14T16:45:36.433350,bulk_10_per_group,5,6,EDIT,line,zero,177794.png,filtered_dataset\line\177794.png,bulk_runs\bulk_10_per_group\outputs\zero\EDIT\line\r00005_c06_177794_original.png,bulk_runs\bulk_10_per_group\outputs\zero\EDIT\line\r00005_c06_177794_zero.png,bulk_runs\bulk_10_per_group\outputs\zero\EDIT\line\r00005_c06_177794_prompt.txt,161,"Change only the colour of all lines and their points.
+
+Do not modify axes, grid, labels, or legend structure.
+
+Do not change layout.
+
+Do not add or remove lines.",,9,5,25584,1,0.04167,ok,
+2026-03-14T16:47:34.101754,bulk_10_per_group,5,7,EDIT,bar,zero,46724.png,filtered_dataset\bar\46724.png,bulk_runs\bulk_10_per_group\outputs\zero\EDIT\bar\r00005_c07_46724_original.png,bulk_runs\bulk_10_per_group\outputs\zero\EDIT\bar\r00005_c07_46724_zero.png,bulk_runs\bulk_10_per_group\outputs\zero\EDIT\bar\r00005_c07_46724_prompt.txt,138,"Change only the colour of all bars.
+
+Do not modify spacing, size, or alignment.
+
+Do not change axes or labels.
+
+Do not add or remove bars.",,5,3,25584,1,0.04167,ok,
+2026-03-14T16:49:10.371987,bulk_10_per_group,5,9,GENERATE,scatter,zero,81391.png,filtered_dataset\scatter\81391.png,bulk_runs\bulk_10_per_group\outputs\zero\GENERATE\scatter\r00005_c09_81391_original.png,bulk_runs\bulk_10_per_group\outputs\zero\GENERATE\scatter\r00005_c09_81391_zero.png,bulk_runs\bulk_10_per_group\outputs\zero\GENERATE\scatter\r00005_c09_81391_prompt.txt,148,"The chart contains 36 points.
+
+Add between 3 and 10 new points.
+
+Keep style coherent.
+
+Do not modify axes or labels.
+
+Do not remove existing points.",,36,15,25584,1,0.04167,ok,
+2026-03-14T16:49:38.839395,bulk_10_per_group,5,10,GENERATE,line,zero,177794.png,filtered_dataset\line\177794.png,bulk_runs\bulk_10_per_group\outputs\zero\GENERATE\line\r00005_c10_177794_original.png,bulk_runs\bulk_10_per_group\outputs\zero\GENERATE\line\r00005_c10_177794_zero.png,bulk_runs\bulk_10_per_group\outputs\zero\GENERATE\line\r00005_c10_177794_prompt.txt,144,"The chart contains 10 lines.
+
+Add between 1 and 3 new lines.
+
+Keep visual style consistent.
+
+Add legend entry if necessary.
+
+Do not modify axes.",,10,5,25584,1,0.04167,ok,
+2026-03-14T16:50:34.509533,bulk_10_per_group,5,11,GENERATE,bar,zero,46724.png,filtered_dataset\bar\46724.png,bulk_runs\bulk_10_per_group\outputs\zero\GENERATE\bar\r00005_c11_46724_original.png,bulk_runs\bulk_10_per_group\outputs\zero\GENERATE\bar\r00005_c11_46724_zero.png,bulk_runs\bulk_10_per_group\outputs\zero\GENERATE\bar\r00005_c11_46724_prompt.txt,171,"The chart contains 5 bars.
+
+Add between 2 and 5 new bars.
+
+Maintain spacing and alignment.
+
+Do not remove existing bars.
+
+Do not modify axes or text.
+
+Preserve resolution.",,5,3,25584,1,0.04167,ok,
+2026-03-14T16:50:56.157410,bulk_10_per_group,6,0,DELETE,pie,zero,58623.png,filtered_dataset\pie\58623.png,bulk_runs\bulk_10_per_group\outputs\zero\DELETE\pie\r00006_c00_58623_original.png,bulk_runs\bulk_10_per_group\outputs\zero\DELETE\pie\r00006_c00_58623_zero.png,bulk_runs\bulk_10_per_group\outputs\zero\DELETE\pie\r00006_c00_58623_prompt.txt,288,"Remove the pie slice with id=1.
+The chart contains 4 slices.
+
+After removal:
+
+The remaining slices must visually represent 100%.
+
+Do not modify colour, border, or position of the remaining slices.
+
+Do not create new slices.
+
+Preserve resolution and layout.
+
+Only edit the specified slice.",,4,1,25584,1,0.04167,ok,
+2026-03-14T16:51:33.688754,bulk_10_per_group,6,1,DELETE,scatter,zero,103741.png,filtered_dataset\scatter\103741.png,bulk_runs\bulk_10_per_group\outputs\zero\DELETE\scatter\r00006_c01_103741_original.png,bulk_runs\bulk_10_per_group\outputs\zero\DELETE\scatter\r00006_c01_103741_zero.png,bulk_runs\bulk_10_per_group\outputs\zero\DELETE\scatter\r00006_c01_103741_prompt.txt,194,"Remove the points with id=25.
+The chart contains 49 points.
+
+Do not change remaining points.
+
+Do not modify axes, gridlines, labels, or layout.
+
+Do not create new elements.
+
+Preserve resolution.",,49,25,25584,1,0.04167,ok,
+2026-03-14T16:52:09.751754,bulk_10_per_group,5,8,GENERATE,pie,zero,53822.png,filtered_dataset\pie\53822.png,bulk_runs\bulk_10_per_group\outputs\zero\GENERATE\pie\r00005_c08_53822_original.png,bulk_runs\bulk_10_per_group\outputs\zero\GENERATE\pie\r00005_c08_53822_zero.png,bulk_runs\bulk_10_per_group\outputs\zero\GENERATE\pie\r00005_c08_53822_prompt.txt,171,"The chart currently contains 8 slices.
+
+Add between 2 and 5 new slices.
+
+Maintain visual coherence.
+
+Do not remove existing slices.
+
+Do not add text.
+
+Preserve resolution.",,8,3,25584,1,0.04167,ok,
+2026-03-14T16:52:58.695100,bulk_10_per_group,6,3,DELETE,bar,zero,7700.png,filtered_dataset\bar\7700.png,bulk_runs\bulk_10_per_group\outputs\zero\DELETE\bar\r00006_c03_7700_original.png,bulk_runs\bulk_10_per_group\outputs\zero\DELETE\bar\r00006_c03_7700_zero.png,bulk_runs\bulk_10_per_group\outputs\zero\DELETE\bar\r00006_c03_7700_prompt.txt,169,"Remove the bar with id=3.
+The chart contains 8 bars.
+
+Do not shift spacing or layout.
+
+Do not modify remaining bars.
+
+Do not change axes or labels.
+
+Preserve resolution.",,8,3,25584,1,0.04167,ok,
+2026-03-14T16:54:07.481606,bulk_10_per_group,6,2,DELETE,line,zero,196620.png,filtered_dataset\line\196620.png,bulk_runs\bulk_10_per_group\outputs\zero\DELETE\line\r00006_c02_196620_original.png,bulk_runs\bulk_10_per_group\outputs\zero\DELETE\line\r00006_c02_196620_zero.png,bulk_runs\bulk_10_per_group\outputs\zero\DELETE\line\r00006_c02_196620_prompt.txt,198,"Remove the line with id=1.
+The chart contains 2 lines.
+
+If no lines remain, leave the chart empty.
+
+Do not modify remaining lines.
+
+Do not modify axes, grid, legend, or labels.
+
+Preserve resolution.",,2,1,25584,1,0.04167,ok,
+2026-03-14T16:55:59.426832,bulk_10_per_group,6,7,EDIT,bar,zero,7700.png,filtered_dataset\bar\7700.png,bulk_runs\bulk_10_per_group\outputs\zero\EDIT\bar\r00006_c07_7700_original.png,bulk_runs\bulk_10_per_group\outputs\zero\EDIT\bar\r00006_c07_7700_zero.png,bulk_runs\bulk_10_per_group\outputs\zero\EDIT\bar\r00006_c07_7700_prompt.txt,138,"Change only the colour of all bars.
+
+Do not modify spacing, size, or alignment.
+
+Do not change axes or labels.
+
+Do not add or remove bars.",,6,3,25584,1,0.04167,ok,
+2026-03-14T16:56:19.520484,bulk_10_per_group,6,8,GENERATE,pie,zero,58623.png,filtered_dataset\pie\58623.png,bulk_runs\bulk_10_per_group\outputs\zero\GENERATE\pie\r00006_c08_58623_original.png,bulk_runs\bulk_10_per_group\outputs\zero\GENERATE\pie\r00006_c08_58623_zero.png,bulk_runs\bulk_10_per_group\outputs\zero\GENERATE\pie\r00006_c08_58623_prompt.txt,171,"The chart currently contains 4 slices.
+
+Add between 2 and 5 new slices.
+
+Maintain visual coherence.
+
+Do not remove existing slices.
+
+Do not add text.
+
+Preserve resolution.",,4,1,25584,1,0.04167,ok,
+2026-03-14T16:56:29.000642,bulk_10_per_group,6,4,EDIT,pie,zero,58623.png,filtered_dataset\pie\58623.png,bulk_runs\bulk_10_per_group\outputs\zero\EDIT\pie\r00006_c04_58623_original.png,bulk_runs\bulk_10_per_group\outputs\zero\EDIT\pie\r00006_c04_58623_zero.png,bulk_runs\bulk_10_per_group\outputs\zero\EDIT\pie\r00006_c04_58623_prompt.txt,160,"Change only the colour palette of the pie chart.
+The chart contains 4 slices.
+
+Do not add or remove slices.
+
+Do not modify layout or size.
+
+Only change colours.",,4,1,25584,1,0.04167,ok,
+2026-03-14T16:56:34.384395,bulk_10_per_group,6,5,EDIT,scatter,zero,103741.png,filtered_dataset\scatter\103741.png,bulk_runs\bulk_10_per_group\outputs\zero\EDIT\scatter\r00006_c05_103741_original.png,bulk_runs\bulk_10_per_group\outputs\zero\EDIT\scatter\r00006_c05_103741_zero.png,bulk_runs\bulk_10_per_group\outputs\zero\EDIT\scatter\r00006_c05_103741_prompt.txt,116,"Change only the colour of all points.
+
+Do not modify positions.
+
+Do not change axes or grid.
+
+Do not add new points.",,48,24,25584,1,0.04167,ok,
+2026-03-14T16:57:48.874900,bulk_10_per_group,6,9,GENERATE,scatter,zero,103741.png,filtered_dataset\scatter\103741.png,bulk_runs\bulk_10_per_group\outputs\zero\GENERATE\scatter\r00006_c09_103741_original.png,bulk_runs\bulk_10_per_group\outputs\zero\GENERATE\scatter\r00006_c09_103741_zero.png,bulk_runs\bulk_10_per_group\outputs\zero\GENERATE\scatter\r00006_c09_103741_prompt.txt,148,"The chart contains 45 points.
+
+Add between 3 and 10 new points.
+
+Keep style coherent.
+
+Do not modify axes or labels.
+
+Do not remove existing points.",,45,23,25584,1,0.04167,ok,
+2026-03-14T16:58:12.015218,bulk_10_per_group,6,6,EDIT,line,zero,196620.png,filtered_dataset\line\196620.png,bulk_runs\bulk_10_per_group\outputs\zero\EDIT\line\r00006_c06_196620_original.png,bulk_runs\bulk_10_per_group\outputs\zero\EDIT\line\r00006_c06_196620_zero.png,bulk_runs\bulk_10_per_group\outputs\zero\EDIT\line\r00006_c06_196620_prompt.txt,161,"Change only the colour of all lines and their points.
+
+Do not modify axes, grid, labels, or legend structure.
+
+Do not change layout.
+
+Do not add or remove lines.",,2,1,25584,1,0.04167,ok,
+2026-03-14T16:58:45.613999,bulk_10_per_group,6,11,GENERATE,bar,zero,7700.png,filtered_dataset\bar\7700.png,bulk_runs\bulk_10_per_group\outputs\zero\GENERATE\bar\r00006_c11_7700_original.png,bulk_runs\bulk_10_per_group\outputs\zero\GENERATE\bar\r00006_c11_7700_zero.png,bulk_runs\bulk_10_per_group\outputs\zero\GENERATE\bar\r00006_c11_7700_prompt.txt,171,"The chart contains 6 bars.
+
+Add between 2 and 5 new bars.
+
+Maintain spacing and alignment.
+
+Do not remove existing bars.
+
+Do not modify axes or text.
+
+Preserve resolution.",,6,3,25584,1,0.04167,ok,
+2026-03-14T16:59:22.466662,bulk_10_per_group,6,10,GENERATE,line,zero,196620.png,filtered_dataset\line\196620.png,bulk_runs\bulk_10_per_group\outputs\zero\GENERATE\line\r00006_c10_196620_original.png,bulk_runs\bulk_10_per_group\outputs\zero\GENERATE\line\r00006_c10_196620_zero.png,bulk_runs\bulk_10_per_group\outputs\zero\GENERATE\line\r00006_c10_196620_prompt.txt,143,"The chart contains 2 lines.
+
+Add between 1 and 3 new lines.
+
+Keep visual style consistent.
+
+Add legend entry if necessary.
+
+Do not modify axes.",,2,1,25584,1,0.04167,ok,
+2026-03-14T17:00:55.372536,bulk_10_per_group,7,1,DELETE,scatter,zero,98809.png,filtered_dataset\scatter\98809.png,bulk_runs\bulk_10_per_group\outputs\zero\DELETE\scatter\r00007_c01_98809_original.png,bulk_runs\bulk_10_per_group\outputs\zero\DELETE\scatter\r00007_c01_98809_zero.png,bulk_runs\bulk_10_per_group\outputs\zero\DELETE\scatter\r00007_c01_98809_prompt.txt,194,"Remove the points with id=23.
+The chart contains 45 points.
+
+Do not change remaining points.
+
+Do not modify axes, gridlines, labels, or layout.
+
+Do not create new elements.
+
+Preserve resolution.",,45,23,25584,1,0.04167,ok,
+2026-03-14T17:01:57.499832,bulk_10_per_group,7,3,DELETE,bar,zero,1522.png,filtered_dataset\bar\1522.png,bulk_runs\bulk_10_per_group\outputs\zero\DELETE\bar\r00007_c03_1522_original.png,bulk_runs\bulk_10_per_group\outputs\zero\DELETE\bar\r00007_c03_1522_zero.png,bulk_runs\bulk_10_per_group\outputs\zero\DELETE\bar\r00007_c03_1522_prompt.txt,169,"Remove the bar with id=2.
+The chart contains 3 bars.
+
+Do not shift spacing or layout.
+
+Do not modify remaining bars.
+
+Do not change axes or labels.
+
+Preserve resolution.",,3,2,25584,1,0.04167,ok,
+2026-03-14T17:02:31.692136,bulk_10_per_group,7,4,EDIT,pie,zero,47671.png,filtered_dataset\pie\47671.png,bulk_runs\bulk_10_per_group\outputs\zero\EDIT\pie\r00007_c04_47671_original.png,bulk_runs\bulk_10_per_group\outputs\zero\EDIT\pie\r00007_c04_47671_zero.png,bulk_runs\bulk_10_per_group\outputs\zero\EDIT\pie\r00007_c04_47671_prompt.txt,160,"Change only the colour palette of the pie chart.
+The chart contains 7 slices.
+
+Do not add or remove slices.
+
+Do not modify layout or size.
+
+Only change colours.",,7,3,25584,1,0.04167,ok,
+2026-03-14T17:02:57.305610,bulk_10_per_group,7,0,DELETE,pie,zero,47671.png,filtered_dataset\pie\47671.png,bulk_runs\bulk_10_per_group\outputs\zero\DELETE\pie\r00007_c00_47671_original.png,bulk_runs\bulk_10_per_group\outputs\zero\DELETE\pie\r00007_c00_47671_zero.png,bulk_runs\bulk_10_per_group\outputs\zero\DELETE\pie\r00007_c00_47671_prompt.txt,288,"Remove the pie slice with id=3.
+The chart contains 7 slices.
+
+After removal:
+
+The remaining slices must visually represent 100%.
+
+Do not modify colour, border, or position of the remaining slices.
+
+Do not create new slices.
+
+Preserve resolution and layout.
+
+Only edit the specified slice.",,7,3,25584,1,0.04167,ok,
+2026-03-14T17:03:22.283447,bulk_10_per_group,7,2,DELETE,line,zero,170743.png,filtered_dataset\line\170743.png,bulk_runs\bulk_10_per_group\outputs\zero\DELETE\line\r00007_c02_170743_original.png,bulk_runs\bulk_10_per_group\outputs\zero\DELETE\line\r00007_c02_170743_zero.png,bulk_runs\bulk_10_per_group\outputs\zero\DELETE\line\r00007_c02_170743_prompt.txt,198,"Remove the line with id=5.
+The chart contains 9 lines.
+
+If no lines remain, leave the chart empty.
+
+Do not modify remaining lines.
+
+Do not modify axes, grid, legend, or labels.
+
+Preserve resolution.",,9,5,25584,1,0.04167,ok,
+2026-03-14T17:05:08.388284,bulk_10_per_group,7,6,EDIT,line,zero,170743.png,filtered_dataset\line\170743.png,bulk_runs\bulk_10_per_group\outputs\zero\EDIT\line\r00007_c06_170743_original.png,bulk_runs\bulk_10_per_group\outputs\zero\EDIT\line\r00007_c06_170743_zero.png,bulk_runs\bulk_10_per_group\outputs\zero\EDIT\line\r00007_c06_170743_prompt.txt,161,"Change only the colour of all lines and their points.
+
+Do not modify axes, grid, labels, or legend structure.
+
+Do not change layout.
+
+Do not add or remove lines.",,9,5,25584,1,0.04167,ok,
+2026-03-14T17:05:48.947026,bulk_10_per_group,7,5,EDIT,scatter,zero,98809.png,filtered_dataset\scatter\98809.png,bulk_runs\bulk_10_per_group\outputs\zero\EDIT\scatter\r00007_c05_98809_original.png,bulk_runs\bulk_10_per_group\outputs\zero\EDIT\scatter\r00007_c05_98809_zero.png,bulk_runs\bulk_10_per_group\outputs\zero\EDIT\scatter\r00007_c05_98809_prompt.txt,116,"Change only the colour of all points.
+
+Do not modify positions.
+
+Do not change axes or grid.
+
+Do not add new points.",,48,24,25584,1,0.04167,ok,
+2026-03-14T17:06:06.837965,bulk_10_per_group,7,8,GENERATE,pie,zero,47671.png,filtered_dataset\pie\47671.png,bulk_runs\bulk_10_per_group\outputs\zero\GENERATE\pie\r00007_c08_47671_original.png,bulk_runs\bulk_10_per_group\outputs\zero\GENERATE\pie\r00007_c08_47671_zero.png,bulk_runs\bulk_10_per_group\outputs\zero\GENERATE\pie\r00007_c08_47671_prompt.txt,171,"The chart currently contains 7 slices.
+
+Add between 2 and 5 new slices.
+
+Maintain visual coherence.
+
+Do not remove existing slices.
+
+Do not add text.
+
+Preserve resolution.",,7,4,25584,1,0.04167,ok,
+2026-03-14T17:08:40.362443,bulk_10_per_group,7,9,GENERATE,scatter,zero,98809.png,filtered_dataset\scatter\98809.png,bulk_runs\bulk_10_per_group\outputs\zero\GENERATE\scatter\r00007_c09_98809_original.png,bulk_runs\bulk_10_per_group\outputs\zero\GENERATE\scatter\r00007_c09_98809_zero.png,bulk_runs\bulk_10_per_group\outputs\zero\GENERATE\scatter\r00007_c09_98809_prompt.txt,148,"The chart contains 64 points.
+
+Add between 3 and 10 new points.
+
+Keep style coherent.
+
+Do not modify axes or labels.
+
+Do not remove existing points.",,64,32,25584,1,0.04167,ok,
+2026-03-14T17:09:00.541264,bulk_10_per_group,7,7,EDIT,bar,zero,1522.png,filtered_dataset\bar\1522.png,bulk_runs\bulk_10_per_group\outputs\zero\EDIT\bar\r00007_c07_1522_original.png,bulk_runs\bulk_10_per_group\outputs\zero\EDIT\bar\r00007_c07_1522_zero.png,bulk_runs\bulk_10_per_group\outputs\zero\EDIT\bar\r00007_c07_1522_prompt.txt,138,"Change only the colour of all bars.
+
+Do not modify spacing, size, or alignment.
+
+Do not change axes or labels.
+
+Do not add or remove bars.",,3,2,25584,1,0.04167,ok,
+2026-03-14T17:09:08.795346,bulk_10_per_group,7,11,GENERATE,bar,zero,1522.png,filtered_dataset\bar\1522.png,bulk_runs\bulk_10_per_group\outputs\zero\GENERATE\bar\r00007_c11_1522_original.png,bulk_runs\bulk_10_per_group\outputs\zero\GENERATE\bar\r00007_c11_1522_zero.png,bulk_runs\bulk_10_per_group\outputs\zero\GENERATE\bar\r00007_c11_1522_prompt.txt,171,"The chart contains 3 bars.
+
+Add between 2 and 5 new bars.
+
+Maintain spacing and alignment.
+
+Do not remove existing bars.
+
+Do not modify axes or text.
+
+Preserve resolution.",,3,2,25584,1,0.04167,ok,
+2026-03-14T17:09:11.027431,bulk_10_per_group,7,10,GENERATE,line,zero,170743.png,filtered_dataset\line\170743.png,bulk_runs\bulk_10_per_group\outputs\zero\GENERATE\line\r00007_c10_170743_original.png,bulk_runs\bulk_10_per_group\outputs\zero\GENERATE\line\r00007_c10_170743_zero.png,bulk_runs\bulk_10_per_group\outputs\zero\GENERATE\line\r00007_c10_170743_prompt.txt,143,"The chart contains 8 lines.
+
+Add between 1 and 3 new lines.
+
+Keep visual style consistent.
+
+Add legend entry if necessary.
+
+Do not modify axes.",,8,4,25584,1,0.04167,ok,
+2026-03-14T17:11:11.921284,bulk_10_per_group,8,2,DELETE,line,zero,199476.png,filtered_dataset\line\199476.png,bulk_runs\bulk_10_per_group\outputs\zero\DELETE\line\r00008_c02_199476_original.png,bulk_runs\bulk_10_per_group\outputs\zero\DELETE\line\r00008_c02_199476_zero.png,bulk_runs\bulk_10_per_group\outputs\zero\DELETE\line\r00008_c02_199476_prompt.txt,199,"Remove the line with id=6.
+The chart contains 10 lines.
+
+If no lines remain, leave the chart empty.
+
+Do not modify remaining lines.
+
+Do not modify axes, grid, legend, or labels.
+
+Preserve resolution.",,10,6,25584,1,0.04167,ok,
+2026-03-14T17:11:46.880249,bulk_10_per_group,8,1,DELETE,scatter,zero,103454.png,filtered_dataset\scatter\103454.png,bulk_runs\bulk_10_per_group\outputs\zero\DELETE\scatter\r00008_c01_103454_original.png,bulk_runs\bulk_10_per_group\outputs\zero\DELETE\scatter\r00008_c01_103454_zero.png,bulk_runs\bulk_10_per_group\outputs\zero\DELETE\scatter\r00008_c01_103454_prompt.txt,196,"Remove the points with id=150.
+The chart contains 300 points.
+
+Do not change remaining points.
+
+Do not modify axes, gridlines, labels, or layout.
+
+Do not create new elements.
+
+Preserve resolution.",,300,150,25584,1,0.04167,ok,
+2026-03-14T17:12:33.092231,bulk_10_per_group,8,5,EDIT,scatter,zero,103454.png,filtered_dataset\scatter\103454.png,bulk_runs\bulk_10_per_group\outputs\zero\EDIT\scatter\r00008_c05_103454_original.png,bulk_runs\bulk_10_per_group\outputs\zero\EDIT\scatter\r00008_c05_103454_zero.png,bulk_runs\bulk_10_per_group\outputs\zero\EDIT\scatter\r00008_c05_103454_prompt.txt,116,"Change only the colour of all points.
+
+Do not modify positions.
+
+Do not change axes or grid.
+
+Do not add new points.",,300,150,25584,1,0.04167,ok,
+2026-03-14T17:13:08.551308,bulk_10_per_group,8,3,DELETE,bar,zero,26432.png,filtered_dataset\bar\26432.png,bulk_runs\bulk_10_per_group\outputs\zero\DELETE\bar\r00008_c03_26432_original.png,bulk_runs\bulk_10_per_group\outputs\zero\DELETE\bar\r00008_c03_26432_zero.png,bulk_runs\bulk_10_per_group\outputs\zero\DELETE\bar\r00008_c03_26432_prompt.txt,169,"Remove the bar with id=3.
+The chart contains 5 bars.
+
+Do not shift spacing or layout.
+
+Do not modify remaining bars.
+
+Do not change axes or labels.
+
+Preserve resolution.",,5,3,25584,1,0.04167,ok,
+2026-03-14T17:14:08.325088,bulk_10_per_group,8,0,DELETE,pie,zero,41339.png,filtered_dataset\pie\41339.png,bulk_runs\bulk_10_per_group\outputs\zero\DELETE\pie\r00008_c00_41339_original.png,bulk_runs\bulk_10_per_group\outputs\zero\DELETE\pie\r00008_c00_41339_zero.png,bulk_runs\bulk_10_per_group\outputs\zero\DELETE\pie\r00008_c00_41339_prompt.txt,288,"Remove the pie slice with id=2.
+The chart contains 4 slices.
+
+After removal:
+
+The remaining slices must visually represent 100%.
+
+Do not modify colour, border, or position of the remaining slices.
+
+Do not create new slices.
+
+Preserve resolution and layout.
+
+Only edit the specified slice.",,4,2,25584,1,0.04167,ok,
+2026-03-14T17:15:03.210847,bulk_10_per_group,8,6,EDIT,line,zero,199476.png,filtered_dataset\line\199476.png,bulk_runs\bulk_10_per_group\outputs\zero\EDIT\line\r00008_c06_199476_original.png,bulk_runs\bulk_10_per_group\outputs\zero\EDIT\line\r00008_c06_199476_zero.png,bulk_runs\bulk_10_per_group\outputs\zero\EDIT\line\r00008_c06_199476_prompt.txt,161,"Change only the colour of all lines and their points.
+
+Do not modify axes, grid, labels, or legend structure.
+
+Do not change layout.
+
+Do not add or remove lines.",,8,3,25584,1,0.04167,ok,
+2026-03-14T17:16:31.471152,bulk_10_per_group,8,4,EDIT,pie,zero,41339.png,filtered_dataset\pie\41339.png,bulk_runs\bulk_10_per_group\outputs\zero\EDIT\pie\r00008_c04_41339_original.png,bulk_runs\bulk_10_per_group\outputs\zero\EDIT\pie\r00008_c04_41339_zero.png,bulk_runs\bulk_10_per_group\outputs\zero\EDIT\pie\r00008_c04_41339_prompt.txt,160,"Change only the colour palette of the pie chart.
+The chart contains 4 slices.
+
+Do not add or remove slices.
+
+Do not modify layout or size.
+
+Only change colours.",,4,2,25584,1,0.04167,ok,
+2026-03-14T17:16:54.153917,bulk_10_per_group,8,8,GENERATE,pie,zero,41339.png,filtered_dataset\pie\41339.png,bulk_runs\bulk_10_per_group\outputs\zero\GENERATE\pie\r00008_c08_41339_original.png,bulk_runs\bulk_10_per_group\outputs\zero\GENERATE\pie\r00008_c08_41339_zero.png,bulk_runs\bulk_10_per_group\outputs\zero\GENERATE\pie\r00008_c08_41339_prompt.txt,171,"The chart currently contains 4 slices.
+
+Add between 2 and 5 new slices.
+
+Maintain visual coherence.
+
+Do not remove existing slices.
+
+Do not add text.
+
+Preserve resolution.",,4,2,25584,1,0.04167,ok,
+2026-03-14T17:16:57.418683,bulk_10_per_group,8,9,GENERATE,scatter,zero,103454.png,filtered_dataset\scatter\103454.png,bulk_runs\bulk_10_per_group\outputs\zero\GENERATE\scatter\r00008_c09_103454_original.png,bulk_runs\bulk_10_per_group\outputs\zero\GENERATE\scatter\r00008_c09_103454_zero.png,bulk_runs\bulk_10_per_group\outputs\zero\GENERATE\scatter\r00008_c09_103454_prompt.txt,149,"The chart contains 400 points.
+
+Add between 3 and 10 new points.
+
+Keep style coherent.
+
+Do not modify axes or labels.
+
+Do not remove existing points.",,400,250,25584,1,0.04167,ok,
+2026-03-14T17:18:03.806256,bulk_10_per_group,8,10,GENERATE,line,zero,199476.png,filtered_dataset\line\199476.png,bulk_runs\bulk_10_per_group\outputs\zero\GENERATE\line\r00008_c10_199476_original.png,bulk_runs\bulk_10_per_group\outputs\zero\GENERATE\line\r00008_c10_199476_zero.png,bulk_runs\bulk_10_per_group\outputs\zero\GENERATE\line\r00008_c10_199476_prompt.txt,143,"The chart contains 8 lines.
+
+Add between 1 and 3 new lines.
+
+Keep visual style consistent.
+
+Add legend entry if necessary.
+
+Do not modify axes.",,8,4,25584,1,0.04167,ok,
+2026-03-14T17:18:56.152099,bulk_10_per_group,8,11,GENERATE,bar,zero,26432.png,filtered_dataset\bar\26432.png,bulk_runs\bulk_10_per_group\outputs\zero\GENERATE\bar\r00008_c11_26432_original.png,bulk_runs\bulk_10_per_group\outputs\zero\GENERATE\bar\r00008_c11_26432_zero.png,bulk_runs\bulk_10_per_group\outputs\zero\GENERATE\bar\r00008_c11_26432_prompt.txt,171,"The chart contains 5 bars.
+
+Add between 2 and 5 new bars.
+
+Maintain spacing and alignment.
+
+Do not remove existing bars.
+
+Do not modify axes or text.
+
+Preserve resolution.",,5,3,25584,1,0.04167,ok,
+2026-03-14T17:19:32.149531,bulk_10_per_group,9,0,DELETE,pie,zero,56063.png,filtered_dataset\pie\56063.png,bulk_runs\bulk_10_per_group\outputs\zero\DELETE\pie\r00009_c00_56063_original.png,bulk_runs\bulk_10_per_group\outputs\zero\DELETE\pie\r00009_c00_56063_zero.png,bulk_runs\bulk_10_per_group\outputs\zero\DELETE\pie\r00009_c00_56063_prompt.txt,288,"Remove the pie slice with id=5.
+The chart contains 8 slices.
+
+After removal:
+
+The remaining slices must visually represent 100%.
+
+Do not modify colour, border, or position of the remaining slices.
+
+Do not create new slices.
+
+Preserve resolution and layout.
+
+Only edit the specified slice.",,8,5,25584,1,0.04167,ok,
+2026-03-14T17:19:58.435106,bulk_10_per_group,8,7,EDIT,bar,zero,26432.png,filtered_dataset\bar\26432.png,bulk_runs\bulk_10_per_group\outputs\zero\EDIT\bar\r00008_c07_26432_original.png,bulk_runs\bulk_10_per_group\outputs\zero\EDIT\bar\r00008_c07_26432_zero.png,bulk_runs\bulk_10_per_group\outputs\zero\EDIT\bar\r00008_c07_26432_prompt.txt,138,"Change only the colour of all bars.
+
+Do not modify spacing, size, or alignment.
+
+Do not change axes or labels.
+
+Do not add or remove bars.",,5,3,25584,1,0.04167,ok,
+2026-03-14T17:21:43.734471,bulk_10_per_group,9,2,DELETE,line,zero,188609.png,filtered_dataset\line\188609.png,bulk_runs\bulk_10_per_group\outputs\zero\DELETE\line\r00009_c02_188609_original.png,bulk_runs\bulk_10_per_group\outputs\zero\DELETE\line\r00009_c02_188609_zero.png,bulk_runs\bulk_10_per_group\outputs\zero\DELETE\line\r00009_c02_188609_prompt.txt,198,"Remove the line with id=2.
+The chart contains 3 lines.
+
+If no lines remain, leave the chart empty.
+
+Do not modify remaining lines.
+
+Do not modify axes, grid, legend, or labels.
+
+Preserve resolution.",,3,2,25584,1,0.04167,ok,
+2026-03-14T17:22:10.038513,bulk_10_per_group,9,3,DELETE,bar,zero,13967.png,filtered_dataset\bar\13967.png,bulk_runs\bulk_10_per_group\outputs\zero\DELETE\bar\r00009_c03_13967_original.png,bulk_runs\bulk_10_per_group\outputs\zero\DELETE\bar\r00009_c03_13967_zero.png,bulk_runs\bulk_10_per_group\outputs\zero\DELETE\bar\r00009_c03_13967_prompt.txt,169,"Remove the bar with id=2.
+The chart contains 4 bars.
+
+Do not shift spacing or layout.
+
+Do not modify remaining bars.
+
+Do not change axes or labels.
+
+Preserve resolution.",,4,2,25584,1,0.04167,ok,
+2026-03-14T17:22:34.070730,bulk_10_per_group,9,4,EDIT,pie,zero,56063.png,filtered_dataset\pie\56063.png,bulk_runs\bulk_10_per_group\outputs\zero\EDIT\pie\r00009_c04_56063_original.png,bulk_runs\bulk_10_per_group\outputs\zero\EDIT\pie\r00009_c04_56063_zero.png,bulk_runs\bulk_10_per_group\outputs\zero\EDIT\pie\r00009_c04_56063_prompt.txt,160,"Change only the colour palette of the pie chart.
+The chart contains 8 slices.
+
+Do not add or remove slices.
+
+Do not modify layout or size.
+
+Only change colours.",,8,5,25584,1,0.04167,ok,
+2026-03-14T17:23:53.627618,bulk_10_per_group,9,5,EDIT,scatter,zero,81871.png,filtered_dataset\scatter\81871.png,bulk_runs\bulk_10_per_group\outputs\zero\EDIT\scatter\r00009_c05_81871_original.png,bulk_runs\bulk_10_per_group\outputs\zero\EDIT\scatter\r00009_c05_81871_zero.png,bulk_runs\bulk_10_per_group\outputs\zero\EDIT\scatter\r00009_c05_81871_prompt.txt,116,"Change only the colour of all points.
+
+Do not modify positions.
+
+Do not change axes or grid.
+
+Do not add new points.",,10,5,25584,1,0.04167,ok,
+2026-03-14T17:24:33.679175,bulk_10_per_group,9,6,EDIT,line,zero,188609.png,filtered_dataset\line\188609.png,bulk_runs\bulk_10_per_group\outputs\zero\EDIT\line\r00009_c06_188609_original.png,bulk_runs\bulk_10_per_group\outputs\zero\EDIT\line\r00009_c06_188609_zero.png,bulk_runs\bulk_10_per_group\outputs\zero\EDIT\line\r00009_c06_188609_prompt.txt,161,"Change only the colour of all lines and their points.
+
+Do not modify axes, grid, labels, or legend structure.
+
+Do not change layout.
+
+Do not add or remove lines.",,3,2,25584,1,0.04167,ok,
+2026-03-14T17:24:42.631381,bulk_10_per_group,9,1,DELETE,scatter,zero,81871.png,filtered_dataset\scatter\81871.png,bulk_runs\bulk_10_per_group\outputs\zero\DELETE\scatter\r00009_c01_81871_original.png,bulk_runs\bulk_10_per_group\outputs\zero\DELETE\scatter\r00009_c01_81871_zero.png,bulk_runs\bulk_10_per_group\outputs\zero\DELETE\scatter\r00009_c01_81871_prompt.txt,193,"Remove the points with id=5.
+The chart contains 10 points.
+
+Do not change remaining points.
+
+Do not modify axes, gridlines, labels, or layout.
+
+Do not create new elements.
+
+Preserve resolution.",,10,5,25584,1,0.04167,ok,
+2026-03-14T17:24:47.207714,bulk_10_per_group,9,7,EDIT,bar,zero,13967.png,filtered_dataset\bar\13967.png,bulk_runs\bulk_10_per_group\outputs\zero\EDIT\bar\r00009_c07_13967_original.png,bulk_runs\bulk_10_per_group\outputs\zero\EDIT\bar\r00009_c07_13967_zero.png,bulk_runs\bulk_10_per_group\outputs\zero\EDIT\bar\r00009_c07_13967_prompt.txt,138,"Change only the colour of all bars.
+
+Do not modify spacing, size, or alignment.
+
+Do not change axes or labels.
+
+Do not add or remove bars.",,4,2,25584,1,0.04167,ok,
+2026-03-14T17:27:53.860074,bulk_10_per_group,9,8,GENERATE,pie,zero,56063.png,filtered_dataset\pie\56063.png,bulk_runs\bulk_10_per_group\outputs\zero\GENERATE\pie\r00009_c08_56063_original.png,bulk_runs\bulk_10_per_group\outputs\zero\GENERATE\pie\r00009_c08_56063_zero.png,bulk_runs\bulk_10_per_group\outputs\zero\GENERATE\pie\r00009_c08_56063_prompt.txt,171,"The chart currently contains 8 slices.
+
+Add between 2 and 5 new slices.
+
+Maintain visual coherence.
+
+Do not remove existing slices.
+
+Do not add text.
+
+Preserve resolution.",,8,5,25584,1,0.04167,ok,
+2026-03-14T17:28:25.676744,bulk_10_per_group,9,11,GENERATE,bar,zero,13967.png,filtered_dataset\bar\13967.png,bulk_runs\bulk_10_per_group\outputs\zero\GENERATE\bar\r00009_c11_13967_original.png,bulk_runs\bulk_10_per_group\outputs\zero\GENERATE\bar\r00009_c11_13967_zero.png,bulk_runs\bulk_10_per_group\outputs\zero\GENERATE\bar\r00009_c11_13967_prompt.txt,171,"The chart contains 4 bars.
+
+Add between 2 and 5 new bars.
+
+Maintain spacing and alignment.
+
+Do not remove existing bars.
+
+Do not modify axes or text.
+
+Preserve resolution.",,4,2,25584,1,0.04167,ok,
+2026-03-14T17:28:58.483401,bulk_10_per_group,9,10,GENERATE,line,zero,188609.png,filtered_dataset\line\188609.png,bulk_runs\bulk_10_per_group\outputs\zero\GENERATE\line\r00009_c10_188609_original.png,bulk_runs\bulk_10_per_group\outputs\zero\GENERATE\line\r00009_c10_188609_zero.png,bulk_runs\bulk_10_per_group\outputs\zero\GENERATE\line\r00009_c10_188609_prompt.txt,143,"The chart contains 3 lines.
+
+Add between 1 and 3 new lines.
+
+Keep visual style consistent.
+
+Add legend entry if necessary.
+
+Do not modify axes.",,3,2,25584,1,0.04167,ok,
+2026-03-14T17:29:19.527992,bulk_10_per_group,9,9,GENERATE,scatter,zero,81871.png,filtered_dataset\scatter\81871.png,bulk_runs\bulk_10_per_group\outputs\zero\GENERATE\scatter\r00009_c09_81871_original.png,bulk_runs\bulk_10_per_group\outputs\zero\GENERATE\scatter\r00009_c09_81871_zero.png,bulk_runs\bulk_10_per_group\outputs\zero\GENERATE\scatter\r00009_c09_81871_prompt.txt,148,"The chart contains 10 points.
+
+Add between 3 and 10 new points.
+
+Keep style coherent.
+
+Do not modify axes or labels.
+
+Do not remove existing points.",,10,5,25584,1,0.04167,ok,

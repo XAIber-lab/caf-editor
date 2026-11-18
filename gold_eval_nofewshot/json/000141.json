@@ -1,0 +1,36 @@
+{
+  "executed": true,
+  "accuracy": 3,
+  "families": {
+    "URE": false,
+    "INC": false,
+    "LSE": false,
+    "LEG": false,
+    "TEX": false,
+    "NOA": false,
+    "OVE": false,
+    "QIS": false
+  },
+  "confidence_tier": "PASS_LIKELY",
+  "confirmed_regions": [
+    {
+      "bbox": [
+        78,
+        80,
+        967,
+        927
+      ],
+      "label": "line with id=6 removed"
+    }
+  ],
+  "rationale": "The line corresponding to Benin (id=6) is missing in the AFTER image, confirming the deletion; all other lines, axes, and labels remain unchanged, with no new elements or distortions introduced.",
+  "problems": [],
+  "change_fraction": 0.05993408203125,
+  "route": "human_review",
+  "pair_id": "gold_line_DELETE_zero_15",
+  "source": "40514.png",
+  "category": "DELETE",
+  "chart": "line",
+  "method": "zero",
+  "output_path": "bulk_runs\\bulk_seq_000200\\outputs\\zero\\DELETE\\line\\r00047_c02_40514_zero.png"
+}

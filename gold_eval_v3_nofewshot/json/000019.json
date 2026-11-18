@@ -1,0 +1,47 @@
+{
+  "families": {
+    "NOACT": false,
+    "OVERGEN": false,
+    "UNREQ": false,
+    "COLOR": true,
+    "LAYOUT": true,
+    "LGND": false,
+    "TEXT": false,
+    "QUALITY": false
+  },
+  "occurrences": [
+    {
+      "family": "COLOR",
+      "subtype": "COLOR_WHP",
+      "grain": "ELM"
+    },
+    {
+      "family": "LAYOUT",
+      "subtype": "LAYOUT_MRM",
+      "grain": "ELM"
+    },
+    {
+      "family": "LAYOUT",
+      "subtype": "LAYOUT_VAL",
+      "grain": "ELM"
+    }
+  ],
+  "accuracy": 2,
+  "executed": true,
+  "confidence_tier": "PASS_LIKELY",
+  "rationale": "The bar with id=2 was removed, but the remaining bars were altered in height and the colors were changed, indicating major problems with the execution.",
+  "confirmed_regions": [],
+  "problems": [
+    "COLOR",
+    "LAYOUT"
+  ],
+  "data_integrity": 1,
+  "change_fraction": 0.17917561848958333,
+  "route": "human_review",
+  "pair_id": "gold_bar_DELETE_zero_01",
+  "source": "107.png",
+  "category": "DELETE",
+  "chart": "bar",
+  "method": "zero",
+  "output_path": "bulk_runs\\bulk_seq_000200\\outputs\\zero\\DELETE\\bar\\r00107_c03_107_zero.png"
+}

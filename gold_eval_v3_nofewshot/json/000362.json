@@ -1,0 +1,30 @@
+{
+  "families": {
+    "NOACT": false,
+    "OVERGEN": false,
+    "UNREQ": false,
+    "COLOR": false,
+    "LAYOUT": true,
+    "LGND": false,
+    "TEXT": false,
+    "QUALITY": false
+  },
+  "occurrences": [],
+  "accuracy": 2,
+  "executed": true,
+  "confidence_tier": "FAIL_LIKELY",
+  "rationale": "The points were recolored as requested, but the plotted values changed, with the x-axis labels and data point positions altered, indicating a layout error.",
+  "confirmed_regions": [],
+  "problems": [
+    "LAYOUT"
+  ],
+  "data_integrity": 0,
+  "change_fraction": 0.056341145833333335,
+  "route": "human_review",
+  "pair_id": "gold_scatter_EDIT_three_02",
+  "source": "40492.png",
+  "category": "EDIT",
+  "chart": "scatter",
+  "method": "three",
+  "output_path": "bulk_runs\\bulk_seq_000200\\outputs\\three\\EDIT\\scatter\\r00040_c05_40492_three.png"
+}

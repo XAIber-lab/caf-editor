@@ -1,0 +1,33 @@
+{
+  "executed": null,
+  "confidence_tier": "UNCERTAIN",
+  "confirmed_regions": [
+    {
+      "bbox": [
+        30,
+        0,
+        1280,
+        960
+      ],
+      "label": "changed"
+    },
+    {
+      "bbox": [
+        0,
+        420,
+        30,
+        480
+      ],
+      "label": "changed"
+    }
+  ],
+  "problems": [],
+  "rationale": "localized change fraction 0.062",
+  "change_fraction": 0.061551106770833336,
+  "route": "human_review",
+  "source": "41204.png",
+  "category": "EDIT",
+  "chart": "scatter",
+  "method": "zero",
+  "output_path": "bulk_runs\\bulk_seq_000200\\outputs\\zero\\EDIT\\scatter\\r00086_c05_41204_zero.png"
+}

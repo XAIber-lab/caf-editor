@@ -1,0 +1,30 @@
+{
+  "families": {
+    "NOACT": false,
+    "OVERGEN": false,
+    "UNREQ": false,
+    "COLOR": false,
+    "LAYOUT": true,
+    "LGND": false,
+    "TEXT": false,
+    "QUALITY": false
+  },
+  "occurrences": [],
+  "accuracy": 1,
+  "executed": false,
+  "confidence_tier": "FAIL_CONFIRMED",
+  "rationale": "The requested bar removal was not carried out; instead, the chart's values, layout, and bar lengths were distorted, and the data appears to have been regenerated incorrectly.",
+  "confirmed_regions": [],
+  "problems": [
+    "LAYOUT"
+  ],
+  "data_integrity": 0,
+  "change_fraction": 0.3290681966145833,
+  "route": "auto_reject",
+  "pair_id": "gold_bar_DELETE_zero_08",
+  "source": "634.png",
+  "category": "DELETE",
+  "chart": "bar",
+  "method": "zero",
+  "output_path": "bulk_runs\\bulk_seq_000200\\outputs\\zero\\DELETE\\bar\\r00634_c03_634_zero.png"
+}

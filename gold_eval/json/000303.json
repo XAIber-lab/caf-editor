@@ -1,0 +1,26 @@
+{
+  "executed": true,
+  "accuracy": 4,
+  "families": {
+    "URE": false,
+    "INC": false,
+    "LSE": false,
+    "LEG": false,
+    "TEX": false,
+    "NOA": false,
+    "OVE": false,
+    "QIS": false
+  },
+  "confidence_tier": "PASS_CONFIRMED",
+  "confirmed_regions": [],
+  "rationale": "The pie chart now contains 12 slices, which is within the requested 2-5 new slices range; all new slices match the existing style and colour scheme, and no text or layout was altered.",
+  "problems": [],
+  "change_fraction": 0.45463704427083335,
+  "route": "auto_accept",
+  "pair_id": "gold_pie_GENERATE_three_15",
+  "source": "44910.png",
+  "category": "GENERATE",
+  "chart": "pie",
+  "method": "three",
+  "output_path": "bulk_runs\\bulk_seq_001200\\outputs\\three\\GENERATE\\pie\\r01679_c08_44910_three.png"
+}

@@ -1,0 +1,38 @@
+{
+  "executed": true,
+  "accuracy": 3,
+  "families": {
+    "URE": false,
+    "INC": false,
+    "LSE": true,
+    "LEG": false,
+    "TEX": false,
+    "NOA": false,
+    "OVE": false,
+    "QIS": false
+  },
+  "confidence_tier": "PASS_LIKELY",
+  "confirmed_regions": [
+    {
+      "bbox": [
+        50,
+        40,
+        970,
+        940
+      ],
+      "label": "added points and changed x-axis labels"
+    }
+  ],
+  "rationale": "The operation added new points (3-10) as requested, but the x-axis labels were altered from '1960' to years like '1940', '1970', etc., which constitutes a layout change (LSE). No other requested elements were added or modified, and the style is coherent.",
+  "problems": [
+    "LSE"
+  ],
+  "change_fraction": 0.06702473958333334,
+  "route": "human_review",
+  "pair_id": "gold_scatter_GENERATE_three_06",
+  "source": "47890.png",
+  "category": "GENERATE",
+  "chart": "scatter",
+  "method": "three",
+  "output_path": "bulk_runs\\bulk_seq_000200\\outputs\\three\\GENERATE\\scatter\\r00683_c09_47890_three.png"
+}

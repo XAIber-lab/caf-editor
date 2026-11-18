@@ -1,0 +1,378 @@
+pair_id,encoding,image_id,stimulus,operation,shot,take,before_path,after_path,accuracy_item,accuracy_label,stim_source,naming_verdict
+gemini_barchart_colour_0-shot_1_1,barchart,bar_chart_1,1,Color Change,Zero-Shot,1,dataset\barchart\1.png,output\barchart\colour\0-shot\1-1.png,4,COMPLETE,name,AMBIGUOUS
+gemini_barchart_colour_0-shot_1_2,barchart,bar_chart_1,1,Color Change,Zero-Shot,2,dataset\barchart\1.png,output\barchart\colour\0-shot\1-2.png,4,COMPLETE,name,AMBIGUOUS
+gemini_barchart_colour_0-shot_1_3,barchart,bar_chart_1,1,Color Change,Zero-Shot,3,dataset\barchart\1.png,output\barchart\colour\0-shot\1-3.png,4,COMPLETE,name,AMBIGUOUS
+gemini_barchart_colour_0-shot_4_1,barchart,bar_chart_4,4,Color Change,Zero-Shot,1,dataset\barchart\4.png,output\barchart\colour\0-shot\2-1.png,,,content,MISMATCH
+gemini_barchart_colour_0-shot_2_2,barchart,bar_chart_2,2,Color Change,Zero-Shot,2,dataset\barchart\2.png,output\barchart\colour\0-shot\2-2.png,3,ALMOST GOOD,name,AMBIGUOUS
+gemini_barchart_colour_0-shot_4_3,barchart,bar_chart_4,4,Color Change,Zero-Shot,3,dataset\barchart\4.png,output\barchart\colour\0-shot\2-3.png,,,content,MISMATCH
+gemini_barchart_colour_0-shot_5_1,barchart,bar_chart_5,5,Color Change,Zero-Shot,1,dataset\barchart\5.png,output\barchart\colour\0-shot\3-1.png,,,content,MISMATCH
+gemini_barchart_colour_0-shot_5_2,barchart,bar_chart_5,5,Color Change,Zero-Shot,2,dataset\barchart\5.png,output\barchart\colour\0-shot\3-2.png,,,content,MISMATCH
+gemini_barchart_colour_0-shot_5_3,barchart,bar_chart_5,5,Color Change,Zero-Shot,3,dataset\barchart\5.png,output\barchart\colour\0-shot\3-3.png,,,content,MISMATCH
+gemini_barchart_colour_0-shot_4_1,barchart,bar_chart_4,4,Color Change,Zero-Shot,1,dataset\barchart\4.png,output\barchart\colour\0-shot\4-1.png,,,name,UNMATCHED
+gemini_barchart_colour_0-shot_2_2,barchart,bar_chart_2,2,Color Change,Zero-Shot,2,dataset\barchart\2.png,output\barchart\colour\0-shot\4-2.png,3,ALMOST GOOD,content,MISMATCH
+gemini_barchart_colour_0-shot_4_3,barchart,bar_chart_4,4,Color Change,Zero-Shot,3,dataset\barchart\4.png,output\barchart\colour\0-shot\4-3.png,,,name,AMBIGUOUS
+gemini_barchart_colour_0-shot_5_1,barchart,bar_chart_5,5,Color Change,Zero-Shot,1,dataset\barchart\5.png,output\barchart\colour\0-shot\5-1.png,,,name,AMBIGUOUS
+gemini_barchart_colour_0-shot_5_2,barchart,bar_chart_5,5,Color Change,Zero-Shot,2,dataset\barchart\5.png,output\barchart\colour\0-shot\5-2.png,,,name,AMBIGUOUS
+gemini_barchart_colour_0-shot_5_3,barchart,bar_chart_5,5,Color Change,Zero-Shot,3,dataset\barchart\5.png,output\barchart\colour\0-shot\5-3.png,,,name,UNMATCHED
+gemini_barchart_colour_0-shot_6_1,barchart,bar_chart_6,6,Color Change,Zero-Shot,1,dataset\barchart\6.png,output\barchart\colour\0-shot\6-1.png,,,name,OK
+gemini_barchart_colour_0-shot_6_2,barchart,bar_chart_6,6,Color Change,Zero-Shot,2,dataset\barchart\6.png,output\barchart\colour\0-shot\6-2.png,,,name,AMBIGUOUS
+gemini_barchart_colour_0-shot_6_3,barchart,bar_chart_6,6,Color Change,Zero-Shot,3,dataset\barchart\6.png,output\barchart\colour\0-shot\6-3.png,,,name,OK
+gemini_barchart_colour_0-shot_7_1,barchart,bar_chart_7,7,Color Change,Zero-Shot,1,dataset\barchart\7.png,output\barchart\colour\0-shot\7-1.png,,,name,OK
+gemini_barchart_colour_0-shot_7_2,barchart,bar_chart_7,7,Color Change,Zero-Shot,2,dataset\barchart\7.png,output\barchart\colour\0-shot\7-2.png,,,name,OK
+gemini_barchart_colour_0-shot_7_3,barchart,bar_chart_7,7,Color Change,Zero-Shot,3,dataset\barchart\7.png,output\barchart\colour\0-shot\7-3.png,,,name,OK
+gemini_barchart_colour_0-shot_8_1,barchart,bar_chart_8,8,Color Change,Zero-Shot,1,dataset\barchart\8.png,output\barchart\colour\0-shot\8-1.png,,,name,AMBIGUOUS
+gemini_barchart_colour_0-shot_8_2,barchart,bar_chart_8,8,Color Change,Zero-Shot,2,dataset\barchart\8.png,output\barchart\colour\0-shot\8-2.png,,,name,OK
+gemini_barchart_colour_0-shot_8_3,barchart,bar_chart_8,8,Color Change,Zero-Shot,3,dataset\barchart\8.png,output\barchart\colour\0-shot\8-3.png,,,name,OK
+gemini_barchart_colour_0-shot_9_1,barchart,bar_chart_9,9,Color Change,Zero-Shot,1,dataset\barchart\9.png,output\barchart\colour\0-shot\9-1.png,,,name,UNMATCHED
+gemini_barchart_colour_0-shot_9_2,barchart,bar_chart_9,9,Color Change,Zero-Shot,2,dataset\barchart\9.png,output\barchart\colour\0-shot\9-2.png,,,name,UNMATCHED
+gemini_barchart_colour_0-shot_9_3,barchart,bar_chart_9,9,Color Change,Zero-Shot,3,dataset\barchart\9.png,output\barchart\colour\0-shot\9-3.png,,,name,UNMATCHED
+gemini_barchart_colour_3-shot_1_0,barchart,bar_chart_1,1,Color Change,Three-Shot,0,dataset\barchart\1.png,output\barchart\colour\3-shot\1-0.png,4,COMPLETE,name,AMBIGUOUS
+gemini_barchart_colour_3-shot_1_1,barchart,bar_chart_1,1,Color Change,Three-Shot,1,dataset\barchart\1.png,output\barchart\colour\3-shot\1-1.png,4,COMPLETE,name,AMBIGUOUS
+gemini_barchart_colour_3-shot_1_2,barchart,bar_chart_1,1,Color Change,Three-Shot,2,dataset\barchart\1.png,output\barchart\colour\3-shot\1-2.png,4,COMPLETE,name,AMBIGUOUS
+gemini_barchart_colour_3-shot_1_base,barchart,bar_chart_1,1,Color Change,Three-Shot,base,dataset\barchart\1.png,output\barchart\colour\3-shot\1.png,4,COMPLETE,name,AMBIGUOUS
+gemini_barchart_colour_3-shot_2_0,barchart,bar_chart_2,2,Color Change,Three-Shot,0,dataset\barchart\2.png,output\barchart\colour\3-shot\2-0.png,3,ALMOST GOOD,name,AMBIGUOUS
+gemini_barchart_colour_3-shot_2_1,barchart,bar_chart_2,2,Color Change,Three-Shot,1,dataset\barchart\2.png,output\barchart\colour\3-shot\2-1.png,3,ALMOST GOOD,name,AMBIGUOUS
+gemini_barchart_colour_3-shot_2_2,barchart,bar_chart_2,2,Color Change,Three-Shot,2,dataset\barchart\2.png,output\barchart\colour\3-shot\2-2.png,3,ALMOST GOOD,name,AMBIGUOUS
+gemini_barchart_colour_3-shot_2_base,barchart,bar_chart_2,2,Color Change,Three-Shot,base,dataset\barchart\2.png,output\barchart\colour\3-shot\2.png,3,ALMOST GOOD,name,AMBIGUOUS
+gemini_barchart_colour_3-shot_3_0,barchart,bar_chart_3,3,Color Change,Three-Shot,0,dataset\barchart\3.png,output\barchart\colour\3-shot\3-0.png,3,ALMOST GOOD,name,UNMATCHED
+gemini_barchart_colour_3-shot_3_1,barchart,bar_chart_3,3,Color Change,Three-Shot,1,dataset\barchart\3.png,output\barchart\colour\3-shot\3-1.png,3,ALMOST GOOD,name,UNMATCHED
+gemini_barchart_colour_3-shot_3_2,barchart,bar_chart_3,3,Color Change,Three-Shot,2,dataset\barchart\3.png,output\barchart\colour\3-shot\3-2.png,3,ALMOST GOOD,name,UNMATCHED
+gemini_barchart_colour_3-shot_5_base,barchart,bar_chart_5,5,Color Change,Three-Shot,base,dataset\barchart\5.png,output\barchart\colour\3-shot\3.png,,,content,MISMATCH
+gemini_barchart_colour_3-shot_4_0,barchart,bar_chart_4,4,Color Change,Three-Shot,0,dataset\barchart\4.png,output\barchart\colour\3-shot\4-0.png,,,name,UNMATCHED
+gemini_barchart_colour_3-shot_4_1,barchart,bar_chart_4,4,Color Change,Three-Shot,1,dataset\barchart\4.png,output\barchart\colour\3-shot\4-1.png,,,name,UNMATCHED
+gemini_barchart_colour_3-shot_4_base,barchart,bar_chart_4,4,Color Change,Three-Shot,base,dataset\barchart\4.png,output\barchart\colour\3-shot\4.png,,,name,AMBIGUOUS
+gemini_barchart_colour_3-shot_5_0,barchart,bar_chart_5,5,Color Change,Three-Shot,0,dataset\barchart\5.png,output\barchart\colour\3-shot\5-0.png,,,name,AMBIGUOUS
+gemini_barchart_colour_3-shot_5_1,barchart,bar_chart_5,5,Color Change,Three-Shot,1,dataset\barchart\5.png,output\barchart\colour\3-shot\5-1.png,,,name,AMBIGUOUS
+gemini_barchart_colour_3-shot_3_base,barchart,bar_chart_3,3,Color Change,Three-Shot,base,dataset\barchart\3.png,output\barchart\colour\3-shot\5.png,3,ALMOST GOOD,content,MISMATCH
+gemini_barchart_colour_3-shot_6_0,barchart,bar_chart_6,6,Color Change,Three-Shot,0,dataset\barchart\6.png,output\barchart\colour\3-shot\6-0.png,,,name,UNMATCHED
+gemini_barchart_colour_3-shot_6_1,barchart,bar_chart_6,6,Color Change,Three-Shot,1,dataset\barchart\6.png,output\barchart\colour\3-shot\6-1.png,,,name,UNMATCHED
+gemini_barchart_colour_3-shot_6_base,barchart,bar_chart_6,6,Color Change,Three-Shot,base,dataset\barchart\6.png,output\barchart\colour\3-shot\6.png,,,name,UNMATCHED
+gemini_barchart_colour_3-shot_7_1,barchart,bar_chart_7,7,Color Change,Three-Shot,1,dataset\barchart\7.png,output\barchart\colour\3-shot\7-1.png,,,name,OK
+gemini_barchart_colour_3-shot_7_base,barchart,bar_chart_7,7,Color Change,Three-Shot,base,dataset\barchart\7.png,output\barchart\colour\3-shot\7.png,,,name,UNMATCHED
+gemini_barchart_colour_3-shot_8_base,barchart,bar_chart_8,8,Color Change,Three-Shot,base,dataset\barchart\8.png,output\barchart\colour\3-shot\8.png,,,name,UNMATCHED
+gemini_barchart_colour_3-shot_9_base,barchart,bar_chart_9,9,Color Change,Three-Shot,base,dataset\barchart\9.png,output\barchart\colour\3-shot\9.png,,,name,UNMATCHED
+gemini_barchart_generate_0-shot_1_1,barchart,bar_chart_1,1,Generate,Zero-Shot,1,dataset\barchart\1.png,output\barchart\generate\0-shot\1-1.png,4,COMPLETE,name,OK
+gemini_barchart_generate_0-shot_1_2,barchart,bar_chart_1,1,Generate,Zero-Shot,2,dataset\barchart\1.png,output\barchart\generate\0-shot\1-2.png,4,COMPLETE,name,AMBIGUOUS
+gemini_barchart_generate_0-shot_1_3,barchart,bar_chart_1,1,Generate,Zero-Shot,3,dataset\barchart\1.png,output\barchart\generate\0-shot\1-3.png,4,COMPLETE,name,AMBIGUOUS
+gemini_barchart_generate_0-shot_5_4,barchart,bar_chart_5,5,Generate,Zero-Shot,4,dataset\barchart\5.png,output\barchart\generate\0-shot\1-4.png,,,content,MISMATCH
+gemini_barchart_generate_0-shot_1_5,barchart,bar_chart_1,1,Generate,Zero-Shot,5,dataset\barchart\1.png,output\barchart\generate\0-shot\1-5.png,4,COMPLETE,name,OK
+gemini_barchart_generate_0-shot_1_6,barchart,bar_chart_1,1,Generate,Zero-Shot,6,dataset\barchart\1.png,output\barchart\generate\0-shot\1-6.png,4,COMPLETE,name,AMBIGUOUS
+gemini_barchart_generate_0-shot_10_1,barchart,bar_chart_10,10,Generate,Zero-Shot,1,dataset\barchart\10.png,output\barchart\generate\0-shot\10-1.png,,,name,UNMATCHED
+gemini_barchart_generate_0-shot_10_2,barchart,bar_chart_10,10,Generate,Zero-Shot,2,dataset\barchart\10.png,output\barchart\generate\0-shot\10-2.png,,,name,AMBIGUOUS
+gemini_barchart_generate_0-shot_10_3,barchart,bar_chart_10,10,Generate,Zero-Shot,3,dataset\barchart\10.png,output\barchart\generate\0-shot\10-3.png,,,name,AMBIGUOUS
+gemini_barchart_generate_0-shot_2_1,barchart,bar_chart_2,2,Generate,Zero-Shot,1,dataset\barchart\2.png,output\barchart\generate\0-shot\2-1.png,3,ALMOST GOOD,name,AMBIGUOUS
+gemini_barchart_generate_0-shot_4_2,barchart,bar_chart_4,4,Generate,Zero-Shot,2,dataset\barchart\4.png,output\barchart\generate\0-shot\2-2.png,,,content,MISMATCH
+gemini_barchart_generate_0-shot_2_3,barchart,bar_chart_2,2,Generate,Zero-Shot,3,dataset\barchart\2.png,output\barchart\generate\0-shot\2-3.png,3,ALMOST GOOD,name,AMBIGUOUS
+gemini_barchart_generate_0-shot_3_1,barchart,bar_chart_3,3,Generate,Zero-Shot,1,dataset\barchart\3.png,output\barchart\generate\0-shot\3-1.png,3,ALMOST GOOD,name,AMBIGUOUS
+gemini_barchart_generate_0-shot_3_2,barchart,bar_chart_3,3,Generate,Zero-Shot,2,dataset\barchart\3.png,output\barchart\generate\0-shot\3-2.png,3,ALMOST GOOD,name,AMBIGUOUS
+gemini_barchart_generate_0-shot_5_3,barchart,bar_chart_5,5,Generate,Zero-Shot,3,dataset\barchart\5.png,output\barchart\generate\0-shot\3-3.png,,,content,MISMATCH
+gemini_barchart_generate_0-shot_4_1,barchart,bar_chart_4,4,Generate,Zero-Shot,1,dataset\barchart\4.png,output\barchart\generate\0-shot\4-1.png,,,name,AMBIGUOUS
+gemini_barchart_generate_0-shot_4_2,barchart,bar_chart_4,4,Generate,Zero-Shot,2,dataset\barchart\4.png,output\barchart\generate\0-shot\4-2.png,,,name,AMBIGUOUS
+gemini_barchart_generate_0-shot_4_3,barchart,bar_chart_4,4,Generate,Zero-Shot,3,dataset\barchart\4.png,output\barchart\generate\0-shot\4-3.png,,,name,AMBIGUOUS
+gemini_barchart_generate_0-shot_5_1,barchart,bar_chart_5,5,Generate,Zero-Shot,1,dataset\barchart\5.png,output\barchart\generate\0-shot\5-1.png,,,name,AMBIGUOUS
+gemini_barchart_generate_0-shot_5_2,barchart,bar_chart_5,5,Generate,Zero-Shot,2,dataset\barchart\5.png,output\barchart\generate\0-shot\5-2.png,,,name,AMBIGUOUS
+gemini_barchart_generate_0-shot_5_3,barchart,bar_chart_5,5,Generate,Zero-Shot,3,dataset\barchart\5.png,output\barchart\generate\0-shot\5-3.png,,,name,AMBIGUOUS
+gemini_barchart_generate_0-shot_6_1,barchart,bar_chart_6,6,Generate,Zero-Shot,1,dataset\barchart\6.png,output\barchart\generate\0-shot\6-1.png,,,name,OK
+gemini_barchart_generate_0-shot_6_2,barchart,bar_chart_6,6,Generate,Zero-Shot,2,dataset\barchart\6.png,output\barchart\generate\0-shot\6-2.png,,,name,AMBIGUOUS
+gemini_barchart_generate_0-shot_6_3,barchart,bar_chart_6,6,Generate,Zero-Shot,3,dataset\barchart\6.png,output\barchart\generate\0-shot\6-3.png,,,name,OK
+gemini_barchart_generate_0-shot_7_1,barchart,bar_chart_7,7,Generate,Zero-Shot,1,dataset\barchart\7.png,output\barchart\generate\0-shot\7-1.png,,,name,AMBIGUOUS
+gemini_barchart_generate_0-shot_7_2,barchart,bar_chart_7,7,Generate,Zero-Shot,2,dataset\barchart\7.png,output\barchart\generate\0-shot\7-2.png,,,name,AMBIGUOUS
+gemini_barchart_generate_0-shot_7_3,barchart,bar_chart_7,7,Generate,Zero-Shot,3,dataset\barchart\7.png,output\barchart\generate\0-shot\7-3.png,,,name,OK
+gemini_barchart_generate_0-shot_8_1,barchart,bar_chart_8,8,Generate,Zero-Shot,1,dataset\barchart\8.png,output\barchart\generate\0-shot\8-1.png,,,name,UNMATCHED
+gemini_barchart_generate_0-shot_8_2,barchart,bar_chart_8,8,Generate,Zero-Shot,2,dataset\barchart\8.png,output\barchart\generate\0-shot\8-2.png,,,name,AMBIGUOUS
+gemini_barchart_generate_0-shot_8_3,barchart,bar_chart_8,8,Generate,Zero-Shot,3,dataset\barchart\8.png,output\barchart\generate\0-shot\8-3.png,,,name,AMBIGUOUS
+gemini_barchart_generate_0-shot_9_1,barchart,bar_chart_9,9,Generate,Zero-Shot,1,dataset\barchart\9.png,output\barchart\generate\0-shot\9-1.png,,,name,UNMATCHED
+gemini_barchart_generate_0-shot_9_2,barchart,bar_chart_9,9,Generate,Zero-Shot,2,dataset\barchart\9.png,output\barchart\generate\0-shot\9-2.png,,,name,UNMATCHED
+gemini_barchart_generate_0-shot_9_3,barchart,bar_chart_9,9,Generate,Zero-Shot,3,dataset\barchart\9.png,output\barchart\generate\0-shot\9-3.png,,,name,UNMATCHED
+gemini_barchart_generate_3-shot_1_0,barchart,bar_chart_1,1,Generate,Three-Shot,0,dataset\barchart\1.png,output\barchart\generate\3-shot\1-0.png,3,ALMOST GOOD,name,AMBIGUOUS
+gemini_barchart_generate_3-shot_1_1,barchart,bar_chart_1,1,Generate,Three-Shot,1,dataset\barchart\1.png,output\barchart\generate\3-shot\1-1.png,3,ALMOST GOOD,name,AMBIGUOUS
+gemini_barchart_generate_3-shot_1_2,barchart,bar_chart_1,1,Generate,Three-Shot,2,dataset\barchart\1.png,output\barchart\generate\3-shot\1-2.png,3,ALMOST GOOD,name,AMBIGUOUS
+gemini_barchart_generate_3-shot_1_base,barchart,bar_chart_1,1,Generate,Three-Shot,base,dataset\barchart\1.png,output\barchart\generate\3-shot\1.png,3,ALMOST GOOD,name,AMBIGUOUS
+gemini_barchart_generate_3-shot_10_0,barchart,bar_chart_10,10,Generate,Three-Shot,0,dataset\barchart\10.png,output\barchart\generate\3-shot\10-0.png,,,name,UNMATCHED
+gemini_barchart_generate_3-shot_10_1,barchart,bar_chart_10,10,Generate,Three-Shot,1,dataset\barchart\10.png,output\barchart\generate\3-shot\10-1.png,,,name,UNMATCHED
+gemini_barchart_generate_3-shot_10_2,barchart,bar_chart_10,10,Generate,Three-Shot,2,dataset\barchart\10.png,output\barchart\generate\3-shot\10-2.png,,,name,UNMATCHED
+gemini_barchart_generate_3-shot_10_base,barchart,bar_chart_10,10,Generate,Three-Shot,base,dataset\barchart\10.png,output\barchart\generate\3-shot\10.png,,,name,UNMATCHED
+gemini_barchart_generate_3-shot_2_0,barchart,bar_chart_2,2,Generate,Three-Shot,0,dataset\barchart\2.png,output\barchart\generate\3-shot\2-0.png,4,COMPLETE,name,AMBIGUOUS
+gemini_barchart_generate_3-shot_2_1,barchart,bar_chart_2,2,Generate,Three-Shot,1,dataset\barchart\2.png,output\barchart\generate\3-shot\2-1.png,4,COMPLETE,name,AMBIGUOUS
+gemini_barchart_generate_3-shot_2_2,barchart,bar_chart_2,2,Generate,Three-Shot,2,dataset\barchart\2.png,output\barchart\generate\3-shot\2-2.png,4,COMPLETE,name,AMBIGUOUS
+gemini_barchart_generate_3-shot_2_base,barchart,bar_chart_2,2,Generate,Three-Shot,base,dataset\barchart\2.png,output\barchart\generate\3-shot\2.png,4,COMPLETE,name,AMBIGUOUS
+gemini_barchart_generate_3-shot_5_0,barchart,bar_chart_5,5,Generate,Three-Shot,0,dataset\barchart\5.png,output\barchart\generate\3-shot\3-0.png,,,content,MISMATCH
+gemini_barchart_generate_3-shot_5_1,barchart,bar_chart_5,5,Generate,Three-Shot,1,dataset\barchart\5.png,output\barchart\generate\3-shot\3-1.png,,,content,MISMATCH
+gemini_barchart_generate_3-shot_5_2,barchart,bar_chart_5,5,Generate,Three-Shot,2,dataset\barchart\5.png,output\barchart\generate\3-shot\3-2.png,,,content,MISMATCH
+gemini_barchart_generate_3-shot_5_base,barchart,bar_chart_5,5,Generate,Three-Shot,base,dataset\barchart\5.png,output\barchart\generate\3-shot\3.png,,,content,MISMATCH
+gemini_barchart_generate_3-shot_4_0,barchart,bar_chart_4,4,Generate,Three-Shot,0,dataset\barchart\4.png,output\barchart\generate\3-shot\4-0.png,,,name,AMBIGUOUS
+gemini_barchart_generate_3-shot_4_1,barchart,bar_chart_4,4,Generate,Three-Shot,1,dataset\barchart\4.png,output\barchart\generate\3-shot\4-1.png,,,name,AMBIGUOUS
+gemini_barchart_generate_3-shot_4_2,barchart,bar_chart_4,4,Generate,Three-Shot,2,dataset\barchart\4.png,output\barchart\generate\3-shot\4-2.png,,,name,AMBIGUOUS
+gemini_barchart_generate_3-shot_4_base,barchart,bar_chart_4,4,Generate,Three-Shot,base,dataset\barchart\4.png,output\barchart\generate\3-shot\4.png,,,name,AMBIGUOUS
+gemini_barchart_generate_3-shot_5_0,barchart,bar_chart_5,5,Generate,Three-Shot,0,dataset\barchart\5.png,output\barchart\generate\3-shot\5-0.png,,,name,AMBIGUOUS
+gemini_barchart_generate_3-shot_5_1,barchart,bar_chart_5,5,Generate,Three-Shot,1,dataset\barchart\5.png,output\barchart\generate\3-shot\5-1.png,,,name,UNMATCHED
+gemini_barchart_generate_3-shot_5_2,barchart,bar_chart_5,5,Generate,Three-Shot,2,dataset\barchart\5.png,output\barchart\generate\3-shot\5-2.png,,,name,UNMATCHED
+gemini_barchart_generate_3-shot_5_base,barchart,bar_chart_5,5,Generate,Three-Shot,base,dataset\barchart\5.png,output\barchart\generate\3-shot\5.png,,,name,AMBIGUOUS
+gemini_barchart_generate_3-shot_6_0,barchart,bar_chart_6,6,Generate,Three-Shot,0,dataset\barchart\6.png,output\barchart\generate\3-shot\6-0.png,,,name,UNMATCHED
+gemini_barchart_generate_3-shot_6_1,barchart,bar_chart_6,6,Generate,Three-Shot,1,dataset\barchart\6.png,output\barchart\generate\3-shot\6-1.png,,,name,UNMATCHED
+gemini_barchart_generate_3-shot_6_2,barchart,bar_chart_6,6,Generate,Three-Shot,2,dataset\barchart\6.png,output\barchart\generate\3-shot\6-2.png,,,name,UNMATCHED
+gemini_barchart_generate_3-shot_6_base,barchart,bar_chart_6,6,Generate,Three-Shot,base,dataset\barchart\6.png,output\barchart\generate\3-shot\6.png,,,name,UNMATCHED
+gemini_barchart_generate_3-shot_7_0,barchart,bar_chart_7,7,Generate,Three-Shot,0,dataset\barchart\7.png,output\barchart\generate\3-shot\7-0.png,,,name,OK
+gemini_barchart_generate_3-shot_7_1,barchart,bar_chart_7,7,Generate,Three-Shot,1,dataset\barchart\7.png,output\barchart\generate\3-shot\7-1.png,,,name,AMBIGUOUS
+gemini_barchart_generate_3-shot_7_2,barchart,bar_chart_7,7,Generate,Three-Shot,2,dataset\barchart\7.png,output\barchart\generate\3-shot\7-2.png,,,name,OK
+gemini_barchart_generate_3-shot_7_base,barchart,bar_chart_7,7,Generate,Three-Shot,base,dataset\barchart\7.png,output\barchart\generate\3-shot\7.png,,,name,OK
+gemini_barchart_generate_3-shot_8_0,barchart,bar_chart_8,8,Generate,Three-Shot,0,dataset\barchart\8.png,output\barchart\generate\3-shot\8-0.png,,,name,AMBIGUOUS
+gemini_barchart_generate_3-shot_8_1,barchart,bar_chart_8,8,Generate,Three-Shot,1,dataset\barchart\8.png,output\barchart\generate\3-shot\8-1.png,,,name,AMBIGUOUS
+gemini_barchart_generate_3-shot_8_2,barchart,bar_chart_8,8,Generate,Three-Shot,2,dataset\barchart\8.png,output\barchart\generate\3-shot\8-2.png,,,name,AMBIGUOUS
+gemini_barchart_generate_3-shot_8_base,barchart,bar_chart_8,8,Generate,Three-Shot,base,dataset\barchart\8.png,output\barchart\generate\3-shot\8.png,,,name,AMBIGUOUS
+gemini_barchart_generate_3-shot_9_0,barchart,bar_chart_9,9,Generate,Three-Shot,0,dataset\barchart\9.png,output\barchart\generate\3-shot\9-0.png,,,name,UNMATCHED
+gemini_barchart_generate_3-shot_9_1,barchart,bar_chart_9,9,Generate,Three-Shot,1,dataset\barchart\9.png,output\barchart\generate\3-shot\9-1.png,,,name,UNMATCHED
+gemini_barchart_generate_3-shot_9_2,barchart,bar_chart_9,9,Generate,Three-Shot,2,dataset\barchart\9.png,output\barchart\generate\3-shot\9-2.png,,,name,UNMATCHED
+gemini_barchart_generate_3-shot_9_base,barchart,bar_chart_9,9,Generate,Three-Shot,base,dataset\barchart\9.png,output\barchart\generate\3-shot\9.png,,,name,UNMATCHED
+gemini_barchart_delete_0-shot_1_1,barchart,bar_chart_1,1,Delete,Zero-Shot,1,dataset\barchart\1.png,output\barchart\delete\0-shot\1-1.png,1,BAD,name,AMBIGUOUS
+gemini_barchart_delete_0-shot_1_2,barchart,bar_chart_1,1,Delete,Zero-Shot,2,dataset\barchart\1.png,output\barchart\delete\0-shot\1-2.png,1,BAD,name,OK
+gemini_barchart_delete_0-shot_1_3,barchart,bar_chart_1,1,Delete,Zero-Shot,3,dataset\barchart\1.png,output\barchart\delete\0-shot\1-3.png,1,BAD,name,OK
+gemini_barchart_delete_0-shot_2_1,barchart,bar_chart_2,2,Delete,Zero-Shot,1,dataset\barchart\2.png,output\barchart\delete\0-shot\2-1.png,2,ALMOST BAD,name,UNMATCHED
+gemini_barchart_delete_0-shot_2_2,barchart,bar_chart_2,2,Delete,Zero-Shot,2,dataset\barchart\2.png,output\barchart\delete\0-shot\2-2.png,2,ALMOST BAD,name,AMBIGUOUS
+gemini_barchart_delete_0-shot_2_3,barchart,bar_chart_2,2,Delete,Zero-Shot,3,dataset\barchart\2.png,output\barchart\delete\0-shot\2-3.png,2,ALMOST BAD,name,UNMATCHED
+gemini_barchart_delete_0-shot_3_1,barchart,bar_chart_3,3,Delete,Zero-Shot,1,dataset\barchart\3.png,output\barchart\delete\0-shot\3-1.png,1,BAD,name,OK
+gemini_barchart_delete_0-shot_3_2,barchart,bar_chart_3,3,Delete,Zero-Shot,2,dataset\barchart\3.png,output\barchart\delete\0-shot\3-2.png,1,BAD,name,AMBIGUOUS
+gemini_barchart_delete_0-shot_3_3,barchart,bar_chart_3,3,Delete,Zero-Shot,3,dataset\barchart\3.png,output\barchart\delete\0-shot\3-3.png,1,BAD,name,AMBIGUOUS
+gemini_barchart_delete_3-shot_1_0,barchart,bar_chart_1,1,Delete,Three-Shot,0,dataset\barchart\1.png,output\barchart\delete\3-shot\1-0.png,2,ALMOST BAD,name,AMBIGUOUS
+gemini_barchart_delete_3-shot_1_1,barchart,bar_chart_1,1,Delete,Three-Shot,1,dataset\barchart\1.png,output\barchart\delete\3-shot\1-1.png,2,ALMOST BAD,name,AMBIGUOUS
+gemini_barchart_delete_3-shot_1_2,barchart,bar_chart_1,1,Delete,Three-Shot,2,dataset\barchart\1.png,output\barchart\delete\3-shot\1-2.png,2,ALMOST BAD,name,AMBIGUOUS
+gemini_barchart_delete_3-shot_1_base,barchart,bar_chart_1,1,Delete,Three-Shot,base,dataset\barchart\1.png,output\barchart\delete\3-shot\1.png,2,ALMOST BAD,name,OK
+gemini_barchart_delete_3-shot_2_0,barchart,bar_chart_2,2,Delete,Three-Shot,0,dataset\barchart\2.png,output\barchart\delete\3-shot\2-0.png,1,BAD,name,UNMATCHED
+gemini_barchart_delete_3-shot_2_1,barchart,bar_chart_2,2,Delete,Three-Shot,1,dataset\barchart\2.png,output\barchart\delete\3-shot\2-1.png,1,BAD,name,UNMATCHED
+gemini_barchart_delete_3-shot_2_2,barchart,bar_chart_2,2,Delete,Three-Shot,2,dataset\barchart\2.png,output\barchart\delete\3-shot\2-2.png,1,BAD,name,UNMATCHED
+gemini_barchart_delete_3-shot_2_base,barchart,bar_chart_2,2,Delete,Three-Shot,base,dataset\barchart\2.png,output\barchart\delete\3-shot\2.png,1,BAD,name,AMBIGUOUS
+gemini_barchart_delete_3-shot_3_0,barchart,bar_chart_3,3,Delete,Three-Shot,0,dataset\barchart\3.png,output\barchart\delete\3-shot\3-0.png,1,BAD,name,OK
+gemini_barchart_delete_3-shot_3_1,barchart,bar_chart_3,3,Delete,Three-Shot,1,dataset\barchart\3.png,output\barchart\delete\3-shot\3-1.png,1,BAD,name,AMBIGUOUS
+gemini_barchart_delete_3-shot_3_2,barchart,bar_chart_3,3,Delete,Three-Shot,2,dataset\barchart\3.png,output\barchart\delete\3-shot\3-2.png,1,BAD,name,AMBIGUOUS
+gemini_barchart_delete_3-shot_3_base,barchart,bar_chart_3,3,Delete,Three-Shot,base,dataset\barchart\3.png,output\barchart\delete\3-shot\3.png,1,BAD,name,OK
+gemini_linechart_colour_0-shot_1_1,linechart,line_chart_1,1,Color Change,Zero-Shot,1,dataset\linechart\1.png,output\linechart\colour\0-shot\1-1.png,3,ALMOST GOOD,name,UNMATCHED
+gemini_linechart_colour_0-shot_2_2,linechart,line_chart_2,2,Color Change,Zero-Shot,2,dataset\linechart\2.png,output\linechart\colour\0-shot\1-2.png,3,ALMOST GOOD,content,MISMATCH
+gemini_linechart_colour_0-shot_1_3,linechart,line_chart_1,1,Color Change,Zero-Shot,3,dataset\linechart\1.png,output\linechart\colour\0-shot\1-3.png,3,ALMOST GOOD,name,AMBIGUOUS
+gemini_linechart_colour_0-shot_2_1,linechart,line_chart_2,2,Color Change,Zero-Shot,1,dataset\linechart\2.png,output\linechart\colour\0-shot\2-1.png,3,ALMOST GOOD,name,AMBIGUOUS
+gemini_linechart_colour_0-shot_3_2,linechart,line_chart_3,3,Color Change,Zero-Shot,2,dataset\linechart\3.png,output\linechart\colour\0-shot\2-2.png,3,ALMOST GOOD,content,MISMATCH
+gemini_linechart_colour_0-shot_3_3,linechart,line_chart_3,3,Color Change,Zero-Shot,3,dataset\linechart\3.png,output\linechart\colour\0-shot\2-3.png,3,ALMOST GOOD,content,MISMATCH
+gemini_linechart_colour_3-shot_1_0,linechart,line_chart_1,1,Color Change,Three-Shot,0,dataset\linechart\1.png,output\linechart\colour\3-shot\1-0.png,4,COMPLETE,name,AMBIGUOUS
+gemini_linechart_colour_3-shot_1_1,linechart,line_chart_1,1,Color Change,Three-Shot,1,dataset\linechart\1.png,output\linechart\colour\3-shot\1-1.png,4,COMPLETE,name,AMBIGUOUS
+gemini_linechart_colour_3-shot_1_2,linechart,line_chart_1,1,Color Change,Three-Shot,2,dataset\linechart\1.png,output\linechart\colour\3-shot\1-2.png,4,COMPLETE,name,AMBIGUOUS
+gemini_linechart_colour_3-shot_1_base,linechart,line_chart_1,1,Color Change,Three-Shot,base,dataset\linechart\1.png,output\linechart\colour\3-shot\1.png,4,COMPLETE,name,AMBIGUOUS
+gemini_linechart_colour_3-shot_3_0,linechart,line_chart_3,3,Color Change,Three-Shot,0,dataset\linechart\3.png,output\linechart\colour\3-shot\2-0.png,4,COMPLETE,content,MISMATCH
+gemini_linechart_colour_3-shot_3_1,linechart,line_chart_3,3,Color Change,Three-Shot,1,dataset\linechart\3.png,output\linechart\colour\3-shot\2-1.png,4,COMPLETE,content,MISMATCH
+gemini_linechart_colour_3-shot_3_2,linechart,line_chart_3,3,Color Change,Three-Shot,2,dataset\linechart\3.png,output\linechart\colour\3-shot\2-2.png,4,COMPLETE,content,MISMATCH
+gemini_linechart_colour_3-shot_3_base,linechart,line_chart_3,3,Color Change,Three-Shot,base,dataset\linechart\3.png,output\linechart\colour\3-shot\2.png,4,COMPLETE,content,MISMATCH
+gemini_linechart_generate_0-shot_1_1,linechart,line_chart_1,1,Generate,Zero-Shot,1,dataset\linechart\1.png,output\linechart\generate\0-shot\1-1.png,4,COMPLETE,name,AMBIGUOUS
+gemini_linechart_generate_0-shot_3_2,linechart,line_chart_3,3,Generate,Zero-Shot,2,dataset\linechart\3.png,output\linechart\generate\0-shot\1-2.png,4,COMPLETE,content,MISMATCH
+gemini_linechart_generate_0-shot_1_3,linechart,line_chart_1,1,Generate,Zero-Shot,3,dataset\linechart\1.png,output\linechart\generate\0-shot\1-3.png,4,COMPLETE,name,AMBIGUOUS
+gemini_linechart_generate_0-shot_2_1,linechart,line_chart_2,2,Generate,Zero-Shot,1,dataset\linechart\2.png,output\linechart\generate\0-shot\2-1.png,3,ALMOST GOOD,name,AMBIGUOUS
+gemini_linechart_generate_0-shot_2_2,linechart,line_chart_2,2,Generate,Zero-Shot,2,dataset\linechart\2.png,output\linechart\generate\0-shot\2-2.png,3,ALMOST GOOD,name,UNMATCHED
+gemini_linechart_generate_0-shot_2_3,linechart,line_chart_2,2,Generate,Zero-Shot,3,dataset\linechart\2.png,output\linechart\generate\0-shot\2-3.png,3,ALMOST GOOD,name,AMBIGUOUS
+gemini_linechart_generate_0-shot_3_1,linechart,line_chart_3,3,Generate,Zero-Shot,1,dataset\linechart\3.png,output\linechart\generate\0-shot\3-1.png,4,COMPLETE,name,OK
+gemini_linechart_generate_0-shot_3_2,linechart,line_chart_3,3,Generate,Zero-Shot,2,dataset\linechart\3.png,output\linechart\generate\0-shot\3-2.png,4,COMPLETE,name,OK
+gemini_linechart_generate_0-shot_3_3,linechart,line_chart_3,3,Generate,Zero-Shot,3,dataset\linechart\3.png,output\linechart\generate\0-shot\3-3.png,4,COMPLETE,name,OK
+gemini_linechart_generate_3-shot_3_0,linechart,line_chart_3,3,Generate,Three-Shot,0,dataset\linechart\3.png,output\linechart\generate\3-shot\1-0.png,4,COMPLETE,content,MISMATCH
+gemini_linechart_generate_3-shot_1_1,linechart,line_chart_1,1,Generate,Three-Shot,1,dataset\linechart\1.png,output\linechart\generate\3-shot\1-1.png,3,ALMOST GOOD,name,AMBIGUOUS
+gemini_linechart_generate_3-shot_1_2,linechart,line_chart_1,1,Generate,Three-Shot,2,dataset\linechart\1.png,output\linechart\generate\3-shot\1-2.png,3,ALMOST GOOD,name,AMBIGUOUS
+gemini_linechart_generate_3-shot_3_base,linechart,line_chart_3,3,Generate,Three-Shot,base,dataset\linechart\3.png,output\linechart\generate\3-shot\1.png,4,COMPLETE,content,MISMATCH
+gemini_linechart_generate_3-shot_2_0,linechart,line_chart_2,2,Generate,Three-Shot,0,dataset\linechart\2.png,output\linechart\generate\3-shot\2-0.png,3,ALMOST GOOD,name,UNMATCHED
+gemini_linechart_generate_3-shot_2_1,linechart,line_chart_2,2,Generate,Three-Shot,1,dataset\linechart\2.png,output\linechart\generate\3-shot\2-1.png,3,ALMOST GOOD,name,AMBIGUOUS
+gemini_linechart_generate_3-shot_2_2,linechart,line_chart_2,2,Generate,Three-Shot,2,dataset\linechart\2.png,output\linechart\generate\3-shot\2-2.png,3,ALMOST GOOD,name,AMBIGUOUS
+gemini_linechart_generate_3-shot_2_base,linechart,line_chart_2,2,Generate,Three-Shot,base,dataset\linechart\2.png,output\linechart\generate\3-shot\2.png,3,ALMOST GOOD,name,UNMATCHED
+gemini_linechart_generate_3-shot_3_0,linechart,line_chart_3,3,Generate,Three-Shot,0,dataset\linechart\3.png,output\linechart\generate\3-shot\3-0.png,4,COMPLETE,name,AMBIGUOUS
+gemini_linechart_generate_3-shot_3_1,linechart,line_chart_3,3,Generate,Three-Shot,1,dataset\linechart\3.png,output\linechart\generate\3-shot\3-1.png,4,COMPLETE,name,AMBIGUOUS
+gemini_linechart_generate_3-shot_3_2,linechart,line_chart_3,3,Generate,Three-Shot,2,dataset\linechart\3.png,output\linechart\generate\3-shot\3-2.png,4,COMPLETE,name,AMBIGUOUS
+gemini_linechart_generate_3-shot_3_base,linechart,line_chart_3,3,Generate,Three-Shot,base,dataset\linechart\3.png,output\linechart\generate\3-shot\3.png,4,COMPLETE,name,AMBIGUOUS
+gemini_linechart_delete_0-shot_1_1,linechart,line_chart_1,1,Delete,Zero-Shot,1,dataset\linechart\1.png,output\linechart\delete\0-shot\1-1.png,4,COMPLETE,name,OK
+gemini_linechart_delete_0-shot_1_2,linechart,line_chart_1,1,Delete,Zero-Shot,2,dataset\linechart\1.png,output\linechart\delete\0-shot\1-2.png,4,COMPLETE,name,AMBIGUOUS
+gemini_linechart_delete_0-shot_1_3,linechart,line_chart_1,1,Delete,Zero-Shot,3,dataset\linechart\1.png,output\linechart\delete\0-shot\1-3.png,4,COMPLETE,name,AMBIGUOUS
+gemini_linechart_delete_0-shot_2_1,linechart,line_chart_2,2,Delete,Zero-Shot,1,dataset\linechart\2.png,output\linechart\delete\0-shot\2-1.png,1,BAD,name,AMBIGUOUS
+gemini_linechart_delete_0-shot_2_2,linechart,line_chart_2,2,Delete,Zero-Shot,2,dataset\linechart\2.png,output\linechart\delete\0-shot\2-2.png,1,BAD,name,AMBIGUOUS
+gemini_linechart_delete_0-shot_2_3,linechart,line_chart_2,2,Delete,Zero-Shot,3,dataset\linechart\2.png,output\linechart\delete\0-shot\2-3.png,1,BAD,name,AMBIGUOUS
+gemini_linechart_delete_0-shot_3_1,linechart,line_chart_3,3,Delete,Zero-Shot,1,dataset\linechart\3.png,output\linechart\delete\0-shot\3-1.png,3,ALMOST GOOD,name,AMBIGUOUS
+gemini_linechart_delete_0-shot_3_2,linechart,line_chart_3,3,Delete,Zero-Shot,2,dataset\linechart\3.png,output\linechart\delete\0-shot\3-2.png,3,ALMOST GOOD,name,AMBIGUOUS
+gemini_linechart_delete_0-shot_3_3,linechart,line_chart_3,3,Delete,Zero-Shot,3,dataset\linechart\3.png,output\linechart\delete\0-shot\3-3.png,3,ALMOST GOOD,name,AMBIGUOUS
+gemini_linechart_delete_3-shot_1_0,linechart,line_chart_1,1,Delete,Three-Shot,0,dataset\linechart\1.png,output\linechart\delete\3-shot\1-0.png,4,COMPLETE,name,AMBIGUOUS
+gemini_linechart_delete_3-shot_1_1,linechart,line_chart_1,1,Delete,Three-Shot,1,dataset\linechart\1.png,output\linechart\delete\3-shot\1-1.png,4,COMPLETE,name,AMBIGUOUS
+gemini_linechart_delete_3-shot_1_base,linechart,line_chart_1,1,Delete,Three-Shot,base,dataset\linechart\1.png,output\linechart\delete\3-shot\1.png,4,COMPLETE,name,AMBIGUOUS
+gemini_linechart_delete_3-shot_2_0,linechart,line_chart_2,2,Delete,Three-Shot,0,dataset\linechart\2.png,output\linechart\delete\3-shot\2-0.png,1,BAD,name,AMBIGUOUS
+gemini_linechart_delete_3-shot_2_1,linechart,line_chart_2,2,Delete,Three-Shot,1,dataset\linechart\2.png,output\linechart\delete\3-shot\2-1.png,1,BAD,name,AMBIGUOUS
+gemini_linechart_delete_3-shot_2_2,linechart,line_chart_2,2,Delete,Three-Shot,2,dataset\linechart\2.png,output\linechart\delete\3-shot\2-2.png,1,BAD,name,AMBIGUOUS
+gemini_linechart_delete_3-shot_2_base,linechart,line_chart_2,2,Delete,Three-Shot,base,dataset\linechart\2.png,output\linechart\delete\3-shot\2.png,1,BAD,name,AMBIGUOUS
+gemini_linechart_delete_3-shot_3_0,linechart,line_chart_3,3,Delete,Three-Shot,0,dataset\linechart\3.png,output\linechart\delete\3-shot\3-0.png,3,ALMOST GOOD,name,AMBIGUOUS
+gemini_linechart_delete_3-shot_3_1,linechart,line_chart_3,3,Delete,Three-Shot,1,dataset\linechart\3.png,output\linechart\delete\3-shot\3-1.png,3,ALMOST GOOD,name,AMBIGUOUS
+gemini_linechart_delete_3-shot_3_2,linechart,line_chart_3,3,Delete,Three-Shot,2,dataset\linechart\3.png,output\linechart\delete\3-shot\3-2.png,3,ALMOST GOOD,name,AMBIGUOUS
+gemini_linechart_delete_3-shot_3_base,linechart,line_chart_3,3,Delete,Three-Shot,base,dataset\linechart\3.png,output\linechart\delete\3-shot\3.png,3,ALMOST GOOD,name,AMBIGUOUS
+gemini_piechart_colour_0-shot_3_1,piechart,pie_chart_3,3,Color Change,Zero-Shot,1,dataset\piechart\3.png,output\piechart\colour\0-shot\1-1.png,2,ALMOST BAD,content,MISMATCH
+gemini_piechart_colour_0-shot_1_2,piechart,pie_chart_1,1,Color Change,Zero-Shot,2,dataset\piechart\1.png,output\piechart\colour\0-shot\1-2.png,4,COMPLETE,name,AMBIGUOUS
+gemini_piechart_colour_0-shot_3_3,piechart,pie_chart_3,3,Color Change,Zero-Shot,3,dataset\piechart\3.png,output\piechart\colour\0-shot\1-3.png,2,ALMOST BAD,content,MISMATCH
+gemini_piechart_colour_0-shot_10_1,piechart,pie_chart_10,10,Color Change,Zero-Shot,1,dataset\piechart\10.png,output\piechart\colour\0-shot\10-1.png,,,name,OK
+gemini_piechart_colour_0-shot_10_2,piechart,pie_chart_10,10,Color Change,Zero-Shot,2,dataset\piechart\10.png,output\piechart\colour\0-shot\10-2.png,,,name,AMBIGUOUS
+gemini_piechart_colour_0-shot_10_3,piechart,pie_chart_10,10,Color Change,Zero-Shot,3,dataset\piechart\10.png,output\piechart\colour\0-shot\10-3.png,,,name,AMBIGUOUS
+gemini_piechart_colour_0-shot_2_1,piechart,pie_chart_2,2,Color Change,Zero-Shot,1,dataset\piechart\2.png,output\piechart\colour\0-shot\2-1.png,2,ALMOST BAD,name,AMBIGUOUS
+gemini_piechart_colour_0-shot_2_2,piechart,pie_chart_2,2,Color Change,Zero-Shot,2,dataset\piechart\2.png,output\piechart\colour\0-shot\2-2.png,2,ALMOST BAD,name,AMBIGUOUS
+gemini_piechart_colour_0-shot_2_3,piechart,pie_chart_2,2,Color Change,Zero-Shot,3,dataset\piechart\2.png,output\piechart\colour\0-shot\2-3.png,2,ALMOST BAD,name,AMBIGUOUS
+gemini_piechart_colour_0-shot_3_1,piechart,pie_chart_3,3,Color Change,Zero-Shot,1,dataset\piechart\3.png,output\piechart\colour\0-shot\3-1.png,2,ALMOST BAD,name,AMBIGUOUS
+gemini_piechart_colour_0-shot_3_2,piechart,pie_chart_3,3,Color Change,Zero-Shot,2,dataset\piechart\3.png,output\piechart\colour\0-shot\3-2.png,2,ALMOST BAD,name,AMBIGUOUS
+gemini_piechart_colour_0-shot_3_3,piechart,pie_chart_3,3,Color Change,Zero-Shot,3,dataset\piechart\3.png,output\piechart\colour\0-shot\3-3.png,2,ALMOST BAD,name,AMBIGUOUS
+gemini_piechart_colour_0-shot_3_1,piechart,pie_chart_3,3,Color Change,Zero-Shot,1,dataset\piechart\3.png,output\piechart\colour\0-shot\4-1.png,2,ALMOST BAD,content,MISMATCH
+gemini_piechart_colour_0-shot_4_2,piechart,pie_chart_4,4,Color Change,Zero-Shot,2,dataset\piechart\4.png,output\piechart\colour\0-shot\4-2.png,,,name,AMBIGUOUS
+gemini_piechart_colour_0-shot_3_3,piechart,pie_chart_3,3,Color Change,Zero-Shot,3,dataset\piechart\3.png,output\piechart\colour\0-shot\4-3.png,2,ALMOST BAD,content,MISMATCH
+gemini_piechart_colour_0-shot_5_1,piechart,pie_chart_5,5,Color Change,Zero-Shot,1,dataset\piechart\5.png,output\piechart\colour\0-shot\5-1.png,,,name,UNMATCHED
+gemini_piechart_colour_0-shot_5_2,piechart,pie_chart_5,5,Color Change,Zero-Shot,2,dataset\piechart\5.png,output\piechart\colour\0-shot\5-2.png,,,name,UNMATCHED
+gemini_piechart_colour_0-shot_5_3,piechart,pie_chart_5,5,Color Change,Zero-Shot,3,dataset\piechart\5.png,output\piechart\colour\0-shot\5-3.png,,,name,AMBIGUOUS
+gemini_piechart_colour_0-shot_6_1,piechart,pie_chart_6,6,Color Change,Zero-Shot,1,dataset\piechart\6.png,output\piechart\colour\0-shot\6-1.png,,,name,OK
+gemini_piechart_colour_0-shot_6_2,piechart,pie_chart_6,6,Color Change,Zero-Shot,2,dataset\piechart\6.png,output\piechart\colour\0-shot\6-2.png,,,name,OK
+gemini_piechart_colour_0-shot_6_3,piechart,pie_chart_6,6,Color Change,Zero-Shot,3,dataset\piechart\6.png,output\piechart\colour\0-shot\6-3.png,,,name,OK
+gemini_piechart_colour_0-shot_7_1,piechart,pie_chart_7,7,Color Change,Zero-Shot,1,dataset\piechart\7.png,output\piechart\colour\0-shot\7-1.png,,,name,OK
+gemini_piechart_colour_0-shot_7_3,piechart,pie_chart_7,7,Color Change,Zero-Shot,3,dataset\piechart\7.png,output\piechart\colour\0-shot\7-3.png,,,name,UNMATCHED
+gemini_piechart_colour_0-shot_8_1,piechart,pie_chart_8,8,Color Change,Zero-Shot,1,dataset\piechart\8.png,output\piechart\colour\0-shot\8-1.png,,,name,UNMATCHED
+gemini_piechart_colour_0-shot_8_2,piechart,pie_chart_8,8,Color Change,Zero-Shot,2,dataset\piechart\8.png,output\piechart\colour\0-shot\8-2.png,,,name,UNMATCHED
+gemini_piechart_colour_0-shot_8_3,piechart,pie_chart_8,8,Color Change,Zero-Shot,3,dataset\piechart\8.png,output\piechart\colour\0-shot\8-3.png,,,name,UNMATCHED
+gemini_piechart_colour_0-shot_9_1,piechart,pie_chart_9,9,Color Change,Zero-Shot,1,dataset\piechart\9.png,output\piechart\colour\0-shot\9-1.png,,,name,UNMATCHED
+gemini_piechart_colour_0-shot_9_2,piechart,pie_chart_9,9,Color Change,Zero-Shot,2,dataset\piechart\9.png,output\piechart\colour\0-shot\9-2.png,,,name,AMBIGUOUS
+gemini_piechart_colour_0-shot_9_3,piechart,pie_chart_9,9,Color Change,Zero-Shot,3,dataset\piechart\9.png,output\piechart\colour\0-shot\9-3.png,,,name,UNMATCHED
+gemini_piechart_colour_3-shot_1_0,piechart,pie_chart_1,1,Color Change,Three-Shot,0,dataset\piechart\1.png,output\piechart\colour\3-shot\1-0.png,3,ALMOST GOOD,name,UNMATCHED
+gemini_piechart_colour_3-shot_1_1,piechart,pie_chart_1,1,Color Change,Three-Shot,1,dataset\piechart\1.png,output\piechart\colour\3-shot\1-1.png,3,ALMOST GOOD,name,UNMATCHED
+gemini_piechart_colour_3-shot_1_2,piechart,pie_chart_1,1,Color Change,Three-Shot,2,dataset\piechart\1.png,output\piechart\colour\3-shot\1-2.png,3,ALMOST GOOD,name,UNMATCHED
+gemini_piechart_colour_3-shot_1_base,piechart,pie_chart_1,1,Color Change,Three-Shot,base,dataset\piechart\1.png,output\piechart\colour\3-shot\1.png,3,ALMOST GOOD,name,UNMATCHED
+gemini_piechart_colour_3-shot_10_0,piechart,pie_chart_10,10,Color Change,Three-Shot,0,dataset\piechart\10.png,output\piechart\colour\3-shot\10-0.png,,,name,AMBIGUOUS
+gemini_piechart_colour_3-shot_10_1,piechart,pie_chart_10,10,Color Change,Three-Shot,1,dataset\piechart\10.png,output\piechart\colour\3-shot\10-1.png,,,name,AMBIGUOUS
+gemini_piechart_colour_3-shot_10_base,piechart,pie_chart_10,10,Color Change,Three-Shot,base,dataset\piechart\10.png,output\piechart\colour\3-shot\10.png,,,name,AMBIGUOUS
+gemini_piechart_colour_3-shot_2_0,piechart,pie_chart_2,2,Color Change,Three-Shot,0,dataset\piechart\2.png,output\piechart\colour\3-shot\2-0.png,2,ALMOST BAD,name,AMBIGUOUS
+gemini_piechart_colour_3-shot_2_1,piechart,pie_chart_2,2,Color Change,Three-Shot,1,dataset\piechart\2.png,output\piechart\colour\3-shot\2-1.png,2,ALMOST BAD,name,AMBIGUOUS
+gemini_piechart_colour_3-shot_2_base,piechart,pie_chart_2,2,Color Change,Three-Shot,base,dataset\piechart\2.png,output\piechart\colour\3-shot\2.png,2,ALMOST BAD,name,AMBIGUOUS
+gemini_piechart_colour_3-shot_3_0,piechart,pie_chart_3,3,Color Change,Three-Shot,0,dataset\piechart\3.png,output\piechart\colour\3-shot\3-0.png,3,ALMOST GOOD,name,UNMATCHED
+gemini_piechart_colour_3-shot_3_1,piechart,pie_chart_3,3,Color Change,Three-Shot,1,dataset\piechart\3.png,output\piechart\colour\3-shot\3-1.png,3,ALMOST GOOD,name,UNMATCHED
+gemini_piechart_colour_3-shot_3_base,piechart,pie_chart_3,3,Color Change,Three-Shot,base,dataset\piechart\3.png,output\piechart\colour\3-shot\3.png,3,ALMOST GOOD,name,UNMATCHED
+gemini_piechart_colour_3-shot_4_0,piechart,pie_chart_4,4,Color Change,Three-Shot,0,dataset\piechart\4.png,output\piechart\colour\3-shot\4-0.png,,,name,UNMATCHED
+gemini_piechart_colour_3-shot_4_1,piechart,pie_chart_4,4,Color Change,Three-Shot,1,dataset\piechart\4.png,output\piechart\colour\3-shot\4-1.png,,,name,AMBIGUOUS
+gemini_piechart_colour_3-shot_4_base,piechart,pie_chart_4,4,Color Change,Three-Shot,base,dataset\piechart\4.png,output\piechart\colour\3-shot\4.png,,,name,UNMATCHED
+gemini_piechart_colour_3-shot_5_0,piechart,pie_chart_5,5,Color Change,Three-Shot,0,dataset\piechart\5.png,output\piechart\colour\3-shot\5-0.png,,,name,AMBIGUOUS
+gemini_piechart_colour_3-shot_5_1,piechart,pie_chart_5,5,Color Change,Three-Shot,1,dataset\piechart\5.png,output\piechart\colour\3-shot\5-1.png,,,name,AMBIGUOUS
+gemini_piechart_colour_3-shot_5_base,piechart,pie_chart_5,5,Color Change,Three-Shot,base,dataset\piechart\5.png,output\piechart\colour\3-shot\5.png,,,name,AMBIGUOUS
+gemini_piechart_colour_3-shot_6_0,piechart,pie_chart_6,6,Color Change,Three-Shot,0,dataset\piechart\6.png,output\piechart\colour\3-shot\6-0.png,,,name,OK
+gemini_piechart_colour_3-shot_6_1,piechart,pie_chart_6,6,Color Change,Three-Shot,1,dataset\piechart\6.png,output\piechart\colour\3-shot\6-1.png,,,name,OK
+gemini_piechart_colour_3-shot_6_base,piechart,pie_chart_6,6,Color Change,Three-Shot,base,dataset\piechart\6.png,output\piechart\colour\3-shot\6.png,,,name,OK
+gemini_piechart_colour_3-shot_7_0,piechart,pie_chart_7,7,Color Change,Three-Shot,0,dataset\piechart\7.png,output\piechart\colour\3-shot\7-0.png,,,name,AMBIGUOUS
+gemini_piechart_colour_3-shot_7_1,piechart,pie_chart_7,7,Color Change,Three-Shot,1,dataset\piechart\7.png,output\piechart\colour\3-shot\7-1.png,,,name,AMBIGUOUS
+gemini_piechart_colour_3-shot_7_base,piechart,pie_chart_7,7,Color Change,Three-Shot,base,dataset\piechart\7.png,output\piechart\colour\3-shot\7.png,,,name,AMBIGUOUS
+gemini_piechart_colour_3-shot_8_0,piechart,pie_chart_8,8,Color Change,Three-Shot,0,dataset\piechart\8.png,output\piechart\colour\3-shot\8-0.png,,,name,UNMATCHED
+gemini_piechart_colour_3-shot_8_1,piechart,pie_chart_8,8,Color Change,Three-Shot,1,dataset\piechart\8.png,output\piechart\colour\3-shot\8-1.png,,,name,UNMATCHED
+gemini_piechart_colour_3-shot_8_base,piechart,pie_chart_8,8,Color Change,Three-Shot,base,dataset\piechart\8.png,output\piechart\colour\3-shot\8.png,,,name,UNMATCHED
+gemini_piechart_colour_3-shot_9_0,piechart,pie_chart_9,9,Color Change,Three-Shot,0,dataset\piechart\9.png,output\piechart\colour\3-shot\9-0.png,,,name,AMBIGUOUS
+gemini_piechart_colour_3-shot_9_1,piechart,pie_chart_9,9,Color Change,Three-Shot,1,dataset\piechart\9.png,output\piechart\colour\3-shot\9-1.png,,,name,AMBIGUOUS
+gemini_piechart_colour_3-shot_9_base,piechart,pie_chart_9,9,Color Change,Three-Shot,base,dataset\piechart\9.png,output\piechart\colour\3-shot\9.png,,,name,AMBIGUOUS
+gemini_piechart_generate_0-shot_1_1,piechart,pie_chart_1,1,Generate,Zero-Shot,1,dataset\piechart\1.png,output\piechart\generate\0-shot\1-1.png,3,ALMOST GOOD,name,AMBIGUOUS
+gemini_piechart_generate_0-shot_1_2,piechart,pie_chart_1,1,Generate,Zero-Shot,2,dataset\piechart\1.png,output\piechart\generate\0-shot\1-2.png,3,ALMOST GOOD,name,AMBIGUOUS
+gemini_piechart_generate_0-shot_1_3,piechart,pie_chart_1,1,Generate,Zero-Shot,3,dataset\piechart\1.png,output\piechart\generate\0-shot\1-3.png,3,ALMOST GOOD,name,AMBIGUOUS
+gemini_piechart_generate_0-shot_10_1,piechart,pie_chart_10,10,Generate,Zero-Shot,1,dataset\piechart\10.png,output\piechart\generate\0-shot\10-1.png,,,name,UNMATCHED
+gemini_piechart_generate_0-shot_10_2,piechart,pie_chart_10,10,Generate,Zero-Shot,2,dataset\piechart\10.png,output\piechart\generate\0-shot\10-2.png,,,name,UNMATCHED
+gemini_piechart_generate_0-shot_10_3,piechart,pie_chart_10,10,Generate,Zero-Shot,3,dataset\piechart\10.png,output\piechart\generate\0-shot\10-3.png,,,name,UNMATCHED
+gemini_piechart_generate_0-shot_11_1,piechart,pie_chart_11,11,Generate,Zero-Shot,1,,output\piechart\generate\0-shot\11-1.png,,,name,UNMATCHED
+gemini_piechart_generate_0-shot_11_2,piechart,pie_chart_11,11,Generate,Zero-Shot,2,,output\piechart\generate\0-shot\11-2.png,,,name,UNMATCHED
+gemini_piechart_generate_0-shot_11_3,piechart,pie_chart_11,11,Generate,Zero-Shot,3,,output\piechart\generate\0-shot\11-3.png,,,name,UNMATCHED
+gemini_piechart_generate_0-shot_12_1,piechart,pie_chart_12,12,Generate,Zero-Shot,1,,output\piechart\generate\0-shot\12-1.png,,,name,AMBIGUOUS
+gemini_piechart_generate_0-shot_12_2,piechart,pie_chart_12,12,Generate,Zero-Shot,2,,output\piechart\generate\0-shot\12-2.png,,,name,AMBIGUOUS
+gemini_piechart_generate_0-shot_12_3,piechart,pie_chart_12,12,Generate,Zero-Shot,3,,output\piechart\generate\0-shot\12-3.png,,,name,AMBIGUOUS
+gemini_piechart_generate_0-shot_2_1,piechart,pie_chart_2,2,Generate,Zero-Shot,1,dataset\piechart\2.png,output\piechart\generate\0-shot\2-1.png,3,ALMOST GOOD,name,AMBIGUOUS
+gemini_piechart_generate_0-shot_2_2,piechart,pie_chart_2,2,Generate,Zero-Shot,2,dataset\piechart\2.png,output\piechart\generate\0-shot\2-2.png,3,ALMOST GOOD,name,AMBIGUOUS
+gemini_piechart_generate_0-shot_2_3,piechart,pie_chart_2,2,Generate,Zero-Shot,3,dataset\piechart\2.png,output\piechart\generate\0-shot\2-3.png,3,ALMOST GOOD,name,OK
+gemini_piechart_generate_0-shot_3_1,piechart,pie_chart_3,3,Generate,Zero-Shot,1,dataset\piechart\3.png,output\piechart\generate\0-shot\3-1.png,3,ALMOST GOOD,name,UNMATCHED
+gemini_piechart_generate_0-shot_4_2,piechart,pie_chart_4,4,Generate,Zero-Shot,2,dataset\piechart\4.png,output\piechart\generate\0-shot\3-2.png,,,content,MISMATCH
+gemini_piechart_generate_0-shot_3_3,piechart,pie_chart_3,3,Generate,Zero-Shot,3,dataset\piechart\3.png,output\piechart\generate\0-shot\3-3.png,3,ALMOST GOOD,name,UNMATCHED
+gemini_piechart_generate_0-shot_4_1,piechart,pie_chart_4,4,Generate,Zero-Shot,1,dataset\piechart\4.png,output\piechart\generate\0-shot\4-1.png,,,name,UNMATCHED
+gemini_piechart_generate_0-shot_4_2,piechart,pie_chart_4,4,Generate,Zero-Shot,2,dataset\piechart\4.png,output\piechart\generate\0-shot\4-2.png,,,name,UNMATCHED
+gemini_piechart_generate_0-shot_4_3,piechart,pie_chart_4,4,Generate,Zero-Shot,3,dataset\piechart\4.png,output\piechart\generate\0-shot\4-3.png,,,name,UNMATCHED
+gemini_piechart_generate_0-shot_5_1,piechart,pie_chart_5,5,Generate,Zero-Shot,1,dataset\piechart\5.png,output\piechart\generate\0-shot\5-1.png,,,name,AMBIGUOUS
+gemini_piechart_generate_0-shot_5_2,piechart,pie_chart_5,5,Generate,Zero-Shot,2,dataset\piechart\5.png,output\piechart\generate\0-shot\5-2.png,,,name,AMBIGUOUS
+gemini_piechart_generate_0-shot_5_3,piechart,pie_chart_5,5,Generate,Zero-Shot,3,dataset\piechart\5.png,output\piechart\generate\0-shot\5-3.png,,,name,AMBIGUOUS
+gemini_piechart_generate_0-shot_6_1,piechart,pie_chart_6,6,Generate,Zero-Shot,1,dataset\piechart\6.png,output\piechart\generate\0-shot\6-1.png,,,name,AMBIGUOUS
+gemini_piechart_generate_0-shot_6_2,piechart,pie_chart_6,6,Generate,Zero-Shot,2,dataset\piechart\6.png,output\piechart\generate\0-shot\6-2.png,,,name,AMBIGUOUS
+gemini_piechart_generate_0-shot_6_3,piechart,pie_chart_6,6,Generate,Zero-Shot,3,dataset\piechart\6.png,output\piechart\generate\0-shot\6-3.png,,,name,UNMATCHED
+gemini_piechart_generate_0-shot_7_1,piechart,pie_chart_7,7,Generate,Zero-Shot,1,dataset\piechart\7.png,output\piechart\generate\0-shot\7-1.png,,,name,AMBIGUOUS
+gemini_piechart_generate_0-shot_7_2,piechart,pie_chart_7,7,Generate,Zero-Shot,2,dataset\piechart\7.png,output\piechart\generate\0-shot\7-2.png,,,name,AMBIGUOUS
+gemini_piechart_generate_0-shot_7_3,piechart,pie_chart_7,7,Generate,Zero-Shot,3,dataset\piechart\7.png,output\piechart\generate\0-shot\7-3.png,,,name,AMBIGUOUS
+gemini_piechart_generate_0-shot_8_1,piechart,pie_chart_8,8,Generate,Zero-Shot,1,dataset\piechart\8.png,output\piechart\generate\0-shot\8-1.png,,,name,AMBIGUOUS
+gemini_piechart_generate_0-shot_8_2,piechart,pie_chart_8,8,Generate,Zero-Shot,2,dataset\piechart\8.png,output\piechart\generate\0-shot\8-2.png,,,name,AMBIGUOUS
+gemini_piechart_generate_0-shot_8_3,piechart,pie_chart_8,8,Generate,Zero-Shot,3,dataset\piechart\8.png,output\piechart\generate\0-shot\8-3.png,,,name,AMBIGUOUS
+gemini_piechart_generate_0-shot_9_1,piechart,pie_chart_9,9,Generate,Zero-Shot,1,dataset\piechart\9.png,output\piechart\generate\0-shot\9-1.png,,,name,AMBIGUOUS
+gemini_piechart_generate_0-shot_9_2,piechart,pie_chart_9,9,Generate,Zero-Shot,2,dataset\piechart\9.png,output\piechart\generate\0-shot\9-2.png,,,name,AMBIGUOUS
+gemini_piechart_generate_0-shot_9_3,piechart,pie_chart_9,9,Generate,Zero-Shot,3,dataset\piechart\9.png,output\piechart\generate\0-shot\9-3.png,,,name,AMBIGUOUS
+gemini_piechart_generate_3-shot_1_0,piechart,pie_chart_1,1,Generate,Three-Shot,0,dataset\piechart\1.png,output\piechart\generate\3-shot\1-0.png,3,ALMOST GOOD,name,AMBIGUOUS
+gemini_piechart_generate_3-shot_1_1,piechart,pie_chart_1,1,Generate,Three-Shot,1,dataset\piechart\1.png,output\piechart\generate\3-shot\1-1.png,3,ALMOST GOOD,name,AMBIGUOUS
+gemini_piechart_generate_3-shot_1_2,piechart,pie_chart_1,1,Generate,Three-Shot,2,dataset\piechart\1.png,output\piechart\generate\3-shot\1-2.png,3,ALMOST GOOD,name,AMBIGUOUS
+gemini_piechart_generate_3-shot_1_base,piechart,pie_chart_1,1,Generate,Three-Shot,base,dataset\piechart\1.png,output\piechart\generate\3-shot\1.png,3,ALMOST GOOD,name,AMBIGUOUS
+gemini_piechart_generate_3-shot_10_base,piechart,pie_chart_10,10,Generate,Three-Shot,base,dataset\piechart\10.png,output\piechart\generate\3-shot\10.png,,,name,UNMATCHED
+gemini_piechart_generate_3-shot_11_base,piechart,pie_chart_11,11,Generate,Three-Shot,base,,output\piechart\generate\3-shot\11.png,,,name,UNMATCHED
+gemini_piechart_generate_3-shot_12_base,piechart,pie_chart_12,12,Generate,Three-Shot,base,,output\piechart\generate\3-shot\12.png,,,name,UNMATCHED
+gemini_piechart_generate_3-shot_2_0,piechart,pie_chart_2,2,Generate,Three-Shot,0,dataset\piechart\2.png,output\piechart\generate\3-shot\2-0.png,4,COMPLETE,name,AMBIGUOUS
+gemini_piechart_generate_3-shot_2_1,piechart,pie_chart_2,2,Generate,Three-Shot,1,dataset\piechart\2.png,output\piechart\generate\3-shot\2-1.png,4,COMPLETE,name,UNMATCHED
+gemini_piechart_generate_3-shot_2_base,piechart,pie_chart_2,2,Generate,Three-Shot,base,dataset\piechart\2.png,output\piechart\generate\3-shot\2.png,4,COMPLETE,name,AMBIGUOUS
+gemini_piechart_generate_3-shot_3_0,piechart,pie_chart_3,3,Generate,Three-Shot,0,dataset\piechart\3.png,output\piechart\generate\3-shot\3-0.png,4,COMPLETE,name,UNMATCHED
+gemini_piechart_generate_3-shot_3_1,piechart,pie_chart_3,3,Generate,Three-Shot,1,dataset\piechart\3.png,output\piechart\generate\3-shot\3-1.png,4,COMPLETE,name,UNMATCHED
+gemini_piechart_generate_3-shot_3_base,piechart,pie_chart_3,3,Generate,Three-Shot,base,dataset\piechart\3.png,output\piechart\generate\3-shot\3.png,4,COMPLETE,name,UNMATCHED
+gemini_piechart_generate_3-shot_4_0,piechart,pie_chart_4,4,Generate,Three-Shot,0,dataset\piechart\4.png,output\piechart\generate\3-shot\4-0.png,,,name,UNMATCHED
+gemini_piechart_generate_3-shot_4_1,piechart,pie_chart_4,4,Generate,Three-Shot,1,dataset\piechart\4.png,output\piechart\generate\3-shot\4-1.png,,,name,UNMATCHED
+gemini_piechart_generate_3-shot_4_base,piechart,pie_chart_4,4,Generate,Three-Shot,base,dataset\piechart\4.png,output\piechart\generate\3-shot\4.png,,,name,UNMATCHED
+gemini_piechart_generate_3-shot_5_0,piechart,pie_chart_5,5,Generate,Three-Shot,0,dataset\piechart\5.png,output\piechart\generate\3-shot\5-0.png,,,name,UNMATCHED
+gemini_piechart_generate_3-shot_5_1,piechart,pie_chart_5,5,Generate,Three-Shot,1,dataset\piechart\5.png,output\piechart\generate\3-shot\5-1.png,,,name,UNMATCHED
+gemini_piechart_generate_3-shot_5_base,piechart,pie_chart_5,5,Generate,Three-Shot,base,dataset\piechart\5.png,output\piechart\generate\3-shot\5.png,,,name,UNMATCHED
+gemini_piechart_generate_3-shot_6_0,piechart,pie_chart_6,6,Generate,Three-Shot,0,dataset\piechart\6.png,output\piechart\generate\3-shot\6-0.png,,,name,AMBIGUOUS
+gemini_piechart_generate_3-shot_6_1,piechart,pie_chart_6,6,Generate,Three-Shot,1,dataset\piechart\6.png,output\piechart\generate\3-shot\6-1.png,,,name,AMBIGUOUS
+gemini_piechart_generate_3-shot_6_base,piechart,pie_chart_6,6,Generate,Three-Shot,base,dataset\piechart\6.png,output\piechart\generate\3-shot\6.png,,,name,OK
+gemini_piechart_generate_3-shot_7_base,piechart,pie_chart_7,7,Generate,Three-Shot,base,dataset\piechart\7.png,output\piechart\generate\3-shot\7.png,,,name,AMBIGUOUS
+gemini_piechart_generate_3-shot_8_base,piechart,pie_chart_8,8,Generate,Three-Shot,base,dataset\piechart\8.png,output\piechart\generate\3-shot\8.png,,,name,AMBIGUOUS
+gemini_piechart_generate_3-shot_9_base,piechart,pie_chart_9,9,Generate,Three-Shot,base,dataset\piechart\9.png,output\piechart\generate\3-shot\9.png,,,name,AMBIGUOUS
+gemini_piechart_delete_0-shot_1_1,piechart,pie_chart_1,1,Delete,Zero-Shot,1,dataset\piechart\1.png,output\piechart\delete\0-shot\1-1.png,2,ALMOST BAD,name,AMBIGUOUS
+gemini_piechart_delete_0-shot_1_2,piechart,pie_chart_1,1,Delete,Zero-Shot,2,dataset\piechart\1.png,output\piechart\delete\0-shot\1-2.png,2,ALMOST BAD,name,AMBIGUOUS
+gemini_piechart_delete_0-shot_1_3,piechart,pie_chart_1,1,Delete,Zero-Shot,3,dataset\piechart\1.png,output\piechart\delete\0-shot\1-3.png,2,ALMOST BAD,name,AMBIGUOUS
+gemini_piechart_delete_0-shot_2_1,piechart,pie_chart_2,2,Delete,Zero-Shot,1,dataset\piechart\2.png,output\piechart\delete\0-shot\2-1.png,1,BAD,name,UNMATCHED
+gemini_piechart_delete_0-shot_2_2,piechart,pie_chart_2,2,Delete,Zero-Shot,2,dataset\piechart\2.png,output\piechart\delete\0-shot\2-2.png,1,BAD,name,AMBIGUOUS
+gemini_piechart_delete_0-shot_2_3,piechart,pie_chart_2,2,Delete,Zero-Shot,3,dataset\piechart\2.png,output\piechart\delete\0-shot\2-3.png,1,BAD,name,UNMATCHED
+gemini_piechart_delete_0-shot_3_1,piechart,pie_chart_3,3,Delete,Zero-Shot,1,dataset\piechart\3.png,output\piechart\delete\0-shot\3-1.png,1,BAD,name,OK
+gemini_piechart_delete_0-shot_3_2,piechart,pie_chart_3,3,Delete,Zero-Shot,2,dataset\piechart\3.png,output\piechart\delete\0-shot\3-2.png,1,BAD,name,AMBIGUOUS
+gemini_piechart_delete_0-shot_3_3,piechart,pie_chart_3,3,Delete,Zero-Shot,3,dataset\piechart\3.png,output\piechart\delete\0-shot\3-3.png,1,BAD,name,UNMATCHED
+gemini_piechart_delete_3-shot_1_0,piechart,pie_chart_1,1,Delete,Three-Shot,0,dataset\piechart\1.png,output\piechart\delete\3-shot\1-0.png,2,ALMOST BAD,name,AMBIGUOUS
+gemini_piechart_delete_3-shot_1_1,piechart,pie_chart_1,1,Delete,Three-Shot,1,dataset\piechart\1.png,output\piechart\delete\3-shot\1-1.png,2,ALMOST BAD,name,AMBIGUOUS
+gemini_piechart_delete_3-shot_1_2,piechart,pie_chart_1,1,Delete,Three-Shot,2,dataset\piechart\1.png,output\piechart\delete\3-shot\1-2.png,2,ALMOST BAD,name,AMBIGUOUS
+gemini_piechart_delete_3-shot_1_base,piechart,pie_chart_1,1,Delete,Three-Shot,base,dataset\piechart\1.png,output\piechart\delete\3-shot\1.png,2,ALMOST BAD,name,AMBIGUOUS
+gemini_piechart_delete_3-shot_2_0,piechart,pie_chart_2,2,Delete,Three-Shot,0,dataset\piechart\2.png,output\piechart\delete\3-shot\2-0.png,1,BAD,name,AMBIGUOUS
+gemini_piechart_delete_3-shot_2_1,piechart,pie_chart_2,2,Delete,Three-Shot,1,dataset\piechart\2.png,output\piechart\delete\3-shot\2-1.png,1,BAD,name,AMBIGUOUS
+gemini_piechart_delete_3-shot_2_2,piechart,pie_chart_2,2,Delete,Three-Shot,2,dataset\piechart\2.png,output\piechart\delete\3-shot\2-2.png,1,BAD,name,AMBIGUOUS
+gemini_piechart_delete_3-shot_2_base,piechart,pie_chart_2,2,Delete,Three-Shot,base,dataset\piechart\2.png,output\piechart\delete\3-shot\2.png,1,BAD,name,AMBIGUOUS
+gemini_piechart_delete_3-shot_4_0,piechart,pie_chart_4,4,Delete,Three-Shot,0,dataset\piechart\4.png,output\piechart\delete\3-shot\4-0.png,,,name,AMBIGUOUS
+gemini_piechart_delete_3-shot_4_1,piechart,pie_chart_4,4,Delete,Three-Shot,1,dataset\piechart\4.png,output\piechart\delete\3-shot\4-1.png,,,name,AMBIGUOUS
+gemini_piechart_delete_3-shot_4_2,piechart,pie_chart_4,4,Delete,Three-Shot,2,dataset\piechart\4.png,output\piechart\delete\3-shot\4-2.png,,,name,AMBIGUOUS
+gemini_scatterplot_colour_0-shot_1_1,scatterplot,scatter_plot_1,1,Color Change,Zero-Shot,1,dataset\scatterplot\1.png,output\scatterplot\colour\0-shot\1-1.png,4,COMPLETE,name,AMBIGUOUS
+gemini_scatterplot_colour_0-shot_1_2,scatterplot,scatter_plot_1,1,Color Change,Zero-Shot,2,dataset\scatterplot\1.png,output\scatterplot\colour\0-shot\1-2.png,4,COMPLETE,name,AMBIGUOUS
+gemini_scatterplot_colour_0-shot_1_3,scatterplot,scatter_plot_1,1,Color Change,Zero-Shot,3,dataset\scatterplot\1.png,output\scatterplot\colour\0-shot\1-3.png,4,COMPLETE,name,AMBIGUOUS
+gemini_scatterplot_colour_3-shot_1_0,scatterplot,scatter_plot_1,1,Color Change,Three-Shot,0,dataset\scatterplot\1.png,output\scatterplot\colour\3-shot\1-0.png,1,BAD,name,AMBIGUOUS
+gemini_scatterplot_colour_3-shot_1_1,scatterplot,scatter_plot_1,1,Color Change,Three-Shot,1,dataset\scatterplot\1.png,output\scatterplot\colour\3-shot\1-1.png,1,BAD,name,AMBIGUOUS
+gemini_scatterplot_colour_3-shot_1_2,scatterplot,scatter_plot_1,1,Color Change,Three-Shot,2,dataset\scatterplot\1.png,output\scatterplot\colour\3-shot\1-2.png,1,BAD,name,AMBIGUOUS
+gemini_scatterplot_colour_3-shot_1_base,scatterplot,scatter_plot_1,1,Color Change,Three-Shot,base,dataset\scatterplot\1.png,output\scatterplot\colour\3-shot\1.png,1,BAD,name,AMBIGUOUS
+gemini_scatterplot_generate_0-shot_2_1,scatterplot,scatter_plot_2,2,Generate,Zero-Shot,1,dataset\scatterplot\2.png,output\scatterplot\generate\0-shot\2-1.png,4,COMPLETE,name,OK
+gemini_scatterplot_generate_0-shot_2_2,scatterplot,scatter_plot_2,2,Generate,Zero-Shot,2,dataset\scatterplot\2.png,output\scatterplot\generate\0-shot\2-2.png,4,COMPLETE,name,AMBIGUOUS
+gemini_scatterplot_generate_0-shot_2_3,scatterplot,scatter_plot_2,2,Generate,Zero-Shot,3,dataset\scatterplot\2.png,output\scatterplot\generate\0-shot\2-3.png,4,COMPLETE,name,OK
+gemini_scatterplot_generate_0-shot_1_1,scatterplot,scatter_plot_1,1,Generate,Zero-Shot,1,dataset\scatterplot\1.png,output\scatterplot\generate\0-shot\i-1.png,2,ALMOST BAD,inferred,UNMATCHED
+gemini_scatterplot_generate_0-shot_1_2,scatterplot,scatter_plot_1,1,Generate,Zero-Shot,2,dataset\scatterplot\1.png,output\scatterplot\generate\0-shot\i-2.png,2,ALMOST BAD,inferred,AMBIGUOUS
+gemini_scatterplot_generate_0-shot_1_3,scatterplot,scatter_plot_1,1,Generate,Zero-Shot,3,dataset\scatterplot\1.png,output\scatterplot\generate\0-shot\i-3.png,2,ALMOST BAD,inferred,AMBIGUOUS
+gemini_scatterplot_generate_3-shot_2_0,scatterplot,scatter_plot_2,2,Generate,Three-Shot,0,dataset\scatterplot\2.png,output\scatterplot\generate\3-shot\2-0.png,2,ALMOST BAD,name,AMBIGUOUS
+gemini_scatterplot_generate_3-shot_2_1,scatterplot,scatter_plot_2,2,Generate,Three-Shot,1,dataset\scatterplot\2.png,output\scatterplot\generate\3-shot\2-1.png,2,ALMOST BAD,name,UNMATCHED
+gemini_scatterplot_generate_3-shot_2_2,scatterplot,scatter_plot_2,2,Generate,Three-Shot,2,dataset\scatterplot\2.png,output\scatterplot\generate\3-shot\2-2.png,2,ALMOST BAD,name,UNMATCHED
+gemini_scatterplot_generate_3-shot_2_base,scatterplot,scatter_plot_2,2,Generate,Three-Shot,base,dataset\scatterplot\2.png,output\scatterplot\generate\3-shot\2.png,2,ALMOST BAD,name,AMBIGUOUS
+gemini_scatterplot_generate_3-shot_1_0,scatterplot,scatter_plot_1,1,Generate,Three-Shot,0,dataset\scatterplot\1.png,output\scatterplot\generate\3-shot\i-0.png,4,COMPLETE,inferred,AMBIGUOUS
+gemini_scatterplot_generate_3-shot_1_1,scatterplot,scatter_plot_1,1,Generate,Three-Shot,1,dataset\scatterplot\1.png,output\scatterplot\generate\3-shot\i-1.png,4,COMPLETE,inferred,AMBIGUOUS
+gemini_scatterplot_generate_3-shot_1_2,scatterplot,scatter_plot_1,1,Generate,Three-Shot,2,dataset\scatterplot\1.png,output\scatterplot\generate\3-shot\i-2.png,4,COMPLETE,inferred,AMBIGUOUS
+gemini_scatterplot_generate_3-shot_1_base,scatterplot,scatter_plot_1,1,Generate,Three-Shot,base,dataset\scatterplot\1.png,output\scatterplot\generate\3-shot\i.png,4,COMPLETE,content,MISMATCH
+gemini_scatterplot_delete_0-shot_1_1,scatterplot,scatter_plot_1,1,Delete,Zero-Shot,1,dataset\scatterplot\1.png,output\scatterplot\delete\0-shot\1-1.png,4,COMPLETE,name,AMBIGUOUS
+gemini_scatterplot_delete_0-shot_1_2,scatterplot,scatter_plot_1,1,Delete,Zero-Shot,2,dataset\scatterplot\1.png,output\scatterplot\delete\0-shot\1-2.png,4,COMPLETE,name,AMBIGUOUS
+gemini_scatterplot_delete_0-shot_1_3,scatterplot,scatter_plot_1,1,Delete,Zero-Shot,3,dataset\scatterplot\1.png,output\scatterplot\delete\0-shot\1-3.png,4,COMPLETE,name,AMBIGUOUS
+gemini_scatterplot_delete_0-shot_2_1,scatterplot,scatter_plot_2,2,Delete,Zero-Shot,1,dataset\scatterplot\2.png,output\scatterplot\delete\0-shot\2-1.png,1,BAD,name,AMBIGUOUS
+gemini_scatterplot_delete_0-shot_2_2,scatterplot,scatter_plot_2,2,Delete,Zero-Shot,2,dataset\scatterplot\2.png,output\scatterplot\delete\0-shot\2-2.png,1,BAD,name,UNMATCHED
+gemini_scatterplot_delete_0-shot_2_3,scatterplot,scatter_plot_2,2,Delete,Zero-Shot,3,dataset\scatterplot\2.png,output\scatterplot\delete\0-shot\2-3.png,1,BAD,name,UNMATCHED
+gemini_scatterplot_delete_3-shot_1_0,scatterplot,scatter_plot_1,1,Delete,Three-Shot,0,dataset\scatterplot\1.png,output\scatterplot\delete\3-shot\1-0.png,4,COMPLETE,name,UNMATCHED
+gemini_scatterplot_delete_3-shot_1_1,scatterplot,scatter_plot_1,1,Delete,Three-Shot,1,dataset\scatterplot\1.png,output\scatterplot\delete\3-shot\1-1.png,4,COMPLETE,name,UNMATCHED
+gemini_scatterplot_delete_3-shot_1_2,scatterplot,scatter_plot_1,1,Delete,Three-Shot,2,dataset\scatterplot\1.png,output\scatterplot\delete\3-shot\1-2.png,4,COMPLETE,name,AMBIGUOUS
+gemini_scatterplot_delete_3-shot_1_base,scatterplot,scatter_plot_1,1,Delete,Three-Shot,base,dataset\scatterplot\1.png,output\scatterplot\delete\3-shot\1.png,4,COMPLETE,name,UNMATCHED
+gemini_scatterplot_delete_3-shot_2_0,scatterplot,scatter_plot_2,2,Delete,Three-Shot,0,dataset\scatterplot\2.png,output\scatterplot\delete\3-shot\2-0.png,1,BAD,name,AMBIGUOUS
+gemini_scatterplot_delete_3-shot_2_1,scatterplot,scatter_plot_2,2,Delete,Three-Shot,1,dataset\scatterplot\2.png,output\scatterplot\delete\3-shot\2-1.png,1,BAD,name,AMBIGUOUS
+gemini_scatterplot_delete_3-shot_2_2,scatterplot,scatter_plot_2,2,Delete,Three-Shot,2,dataset\scatterplot\2.png,output\scatterplot\delete\3-shot\2-2.png,1,BAD,name,AMBIGUOUS
+gemini_scatterplot_delete_3-shot_2_base,scatterplot,scatter_plot_2,2,Delete,Three-Shot,base,dataset\scatterplot\2.png,output\scatterplot\delete\3-shot\2.png,1,BAD,name,AMBIGUOUS

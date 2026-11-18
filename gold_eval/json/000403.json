@@ -1,0 +1,28 @@
+{
+  "executed": true,
+  "accuracy": 3,
+  "families": {
+    "URE": false,
+    "INC": true,
+    "LSE": false,
+    "LEG": false,
+    "TEX": false,
+    "NOA": false,
+    "OVE": false,
+    "QIS": false
+  },
+  "confidence_tier": "PASS_LIKELY",
+  "confirmed_regions": [],
+  "rationale": "New points added in the correct range (3-10), style coherent; however, the point colour was changed from green to blue - minor colour drift.",
+  "problems": [
+    "INC"
+  ],
+  "change_fraction": 0.05326578776041667,
+  "route": "human_review",
+  "pair_id": "gold_scatter_GENERATE_three_07",
+  "source": "44492.png",
+  "category": "GENERATE",
+  "chart": "scatter",
+  "method": "three",
+  "output_path": "bulk_runs\\bulk_seq_000200\\outputs\\three\\GENERATE\\scatter\\r00378_c09_44492_three.png"
+}

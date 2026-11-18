@@ -1,0 +1,49 @@
+{
+  "executed": false,
+  "accuracy": 1,
+  "families": {
+    "URE": false,
+    "INC": false,
+    "LSE": true,
+    "LEG": true,
+    "TEX": true,
+    "NOA": false,
+    "OVE": false,
+    "QIS": false
+  },
+  "confidence_tier": "FAIL_CONFIRMED",
+  "confirmed_regions": [
+    {
+      "bbox": [
+        148,
+        140,
+        802,
+        938
+      ],
+      "label": "pie chart with 8 slices"
+    },
+    {
+      "bbox": [
+        804,
+        50,
+        944,
+        240
+      ],
+      "label": "legend with updated labels"
+    }
+  ],
+  "rationale": "The operation was not executed correctly because the pie chart in the AFTER image contains 8 slices, but the legend and labels show 7 entries, indicating a mismatch; the chart also appears to have been regenerated with different values and colors, violating the constraints.",
+  "problems": [
+    "LSE",
+    "LEG",
+    "TEX"
+  ],
+  "change_fraction": 0.4786759440104167,
+  "route": "auto_reject",
+  "pair_id": "gold_pie_DELETE_three_16",
+  "source": "41593.png",
+  "category": "DELETE",
+  "chart": "pie",
+  "method": "three",
+  "output_path": "bulk_runs\\bulk_seq_000200\\outputs\\three\\DELETE\\pie\\r00567_c00_41593_three.png"
+}

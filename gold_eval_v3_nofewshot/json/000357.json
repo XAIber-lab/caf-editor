@@ -1,0 +1,28 @@
+{
+  "families": {
+    "NOACT": false,
+    "OVERGEN": false,
+    "UNREQ": false,
+    "COLOR": false,
+    "LAYOUT": false,
+    "LGND": false,
+    "TEXT": false,
+    "QUALITY": false
+  },
+  "occurrences": [],
+  "accuracy": 3,
+  "executed": true,
+  "confidence_tier": "PASS_LIKELY",
+  "rationale": "The requested point with id=87 was removed, but the remaining points are slightly shifted, indicating a minor layout adjustment.",
+  "confirmed_regions": [],
+  "problems": [],
+  "data_integrity": 0,
+  "change_fraction": 0.05388427734375,
+  "route": "human_review",
+  "pair_id": "gold_scatter_DELETE_zero_15",
+  "source": "52267.png",
+  "category": "DELETE",
+  "chart": "scatter",
+  "method": "zero",
+  "output_path": "bulk_runs\\bulk_seq_000200\\outputs\\zero\\DELETE\\scatter\\r01085_c01_52267_zero.png"
+}

@@ -1,0 +1,47 @@
+{
+  "executed": false,
+  "accuracy": 1,
+  "families": {
+    "URE": false,
+    "INC": false,
+    "LSE": true,
+    "LEG": false,
+    "TEX": false,
+    "NOA": false,
+    "OVE": false,
+    "QIS": false
+  },
+  "confidence_tier": "FAIL_CONFIRMED",
+  "confirmed_regions": [
+    {
+      "bbox": [
+        183,
+        74,
+        816,
+        934
+      ],
+      "label": "pie chart with altered slice proportions"
+    },
+    {
+      "bbox": [
+        875,
+        425,
+        968,
+        593
+      ],
+      "label": "legend with updated labels"
+    }
+  ],
+  "rationale": "The operation was not executed correctly because the pie chart now shows only four slices instead of five, indicating that more than one slice was removed; additionally, the layout changed as the remaining slices were resized and repositioned, violating the constraint to not modify layout.",
+  "problems": [
+    "LSE"
+  ],
+  "change_fraction": 0.14053466796875,
+  "route": "auto_reject",
+  "pair_id": "gold_pie_DELETE_zero_08",
+  "source": "44190.png",
+  "category": "DELETE",
+  "chart": "pie",
+  "method": "zero",
+  "output_path": "bulk_runs\\bulk_seq_001200\\outputs\\zero\\DELETE\\pie\\r01443_c00_44190_zero.png"
+}

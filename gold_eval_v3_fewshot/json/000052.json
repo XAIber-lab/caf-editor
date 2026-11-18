@@ -1,0 +1,28 @@
+{
+  "executed": null,
+  "confidence_tier": "UNCERTAIN",
+  "confirmed_regions": [],
+  "problems": [],
+  "rationale": "judge error: HTTPConnectionPool(host='192.168.33.21', port=8000): Max retries exceeded with url: /v1/chat/completions (Caused by ConnectTimeoutError(<HTTPConnection(host='192.168.33.21', port=8000) at 0x20647995b50>, 'Connection to 192.168.33.21 timed out. (connect timeout=180)'))",
+  "families": {
+    "NOACT": false,
+    "OVERGEN": false,
+    "UNREQ": false,
+    "COLOR": false,
+    "LAYOUT": false,
+    "LGND": false,
+    "TEXT": false,
+    "QUALITY": false
+  },
+  "occurrences": [],
+  "data_integrity": 0,
+  "accuracy": null,
+  "change_fraction": 0.45761800130208335,
+  "route": "human_review",
+  "pair_id": "gold_bar_EDIT_three_16",
+  "source": "833.png",
+  "category": "EDIT",
+  "chart": "bar",
+  "method": "three",
+  "output_path": "bulk_runs\\bulk_seq_000200\\outputs\\three\\EDIT\\bar\\r00833_c07_833_three.png"
+}

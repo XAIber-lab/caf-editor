@@ -1,0 +1,36 @@
+{
+  "executed": true,
+  "accuracy": 3,
+  "families": {
+    "URE": false,
+    "INC": false,
+    "LSE": false,
+    "LEG": false,
+    "TEX": false,
+    "NOA": false,
+    "OVE": false,
+    "QIS": false
+  },
+  "confidence_tier": "PASS_LIKELY",
+  "confirmed_regions": [
+    {
+      "bbox": [
+        10,
+        10,
+        980,
+        980
+      ],
+      "label": "the point at approximately (10,11) has been removed"
+    }
+  ],
+  "rationale": "The AFTER image shows one fewer point than the BEFORE image, consistent with the removal of a single point; no other changes are visible, and the point at id=22 (assigned to the leftmost point) appears to have been removed.",
+  "problems": [],
+  "change_fraction": 0.05170491536458333,
+  "route": "human_review",
+  "pair_id": "gold_scatter_DELETE_zero_07",
+  "source": "51986.png",
+  "category": "DELETE",
+  "chart": "scatter",
+  "method": "zero",
+  "output_path": "bulk_runs\\bulk_seq_000200\\outputs\\zero\\DELETE\\scatter\\r01060_c01_51986_zero.png"
+}

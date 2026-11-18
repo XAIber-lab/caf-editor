@@ -1,0 +1,45 @@
+{
+  "URE_BAD": {
+    "path": "output\\barchart\\delete\\0-shot\\3-1.png",
+    "note": "Cancellate 4 barre, rimasta solo quella sotto \"Five\""
+  },
+  "INC_BAD": {
+    "path": "output\\piechart\\delete\\0-shot\\2-1.png"
+  },
+  "INC_GOOD": {
+    "rejected": false
+  },
+  "LSE_BAD": {
+    "path": "output\\linechart\\delete\\0-shot\\2-3.png"
+  },
+  "LSE_GOOD": {
+    "path": "output\\scatterplot\\delete\\0-shot\\1-1.png"
+  },
+  "LEG_BAD": {
+    "path": "output\\linechart\\generate\\0-shot\\2-1.png"
+  },
+  "LEG_GOOD": {
+    "rejected": true
+  },
+  "TEX_BAD": {
+    "path": "output\\barchart\\generate\\0-shot\\3-1.png"
+  },
+  "TEX_GOOD": {
+    "rejected": true
+  },
+  "NOA_BAD": {
+    "path": "output\\linechart\\delete\\0-shot\\2-2.png"
+  },
+  "NOA_GOOD": {
+    "path": "output\\scatterplot\\delete\\0-shot\\1-1.png"
+  },
+  "OVE_BAD": {
+    "path": "output\\scatterplot\\generate\\3-shot\\2-0.png"
+  },
+  "OVE_GOOD": {
+    "note": "The results are not GOOD, they are BAD, everyone of them here! Cannot choose any \"GOOD\" overgeneration example"
+  },
+  "LEG_GOOD-ALT": {
+    "path": "output\\linechart\\generate\\0-shot\\1-3.png"
+  }
+}

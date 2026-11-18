@@ -1,0 +1,36 @@
+{
+  "executed": true,
+  "accuracy": 3,
+  "families": {
+    "URE": false,
+    "INC": false,
+    "LSE": false,
+    "LEG": false,
+    "TEX": false,
+    "NOA": false,
+    "OVE": false,
+    "QIS": false
+  },
+  "confidence_tier": "PASS_LIKELY",
+  "confirmed_regions": [
+    {
+      "bbox": [
+        204,
+        80,
+        794,
+        930
+      ],
+      "label": "added slices to the pie chart"
+    }
+  ],
+  "rationale": "The operation added 3 new slices (1972.0, 1986.0, 2003.0) to the pie chart, increasing the total from 6 to 9, which is within the 2-5 slice addition range; the chart maintains visual coherence, no text was added or removed, and no errors are present.",
+  "problems": [],
+  "change_fraction": 0.3768212890625,
+  "route": "human_review",
+  "pair_id": "gold_pie_GENERATE_three_08",
+  "source": "42596.png",
+  "category": "GENERATE",
+  "chart": "pie",
+  "method": "three",
+  "output_path": "bulk_runs\\bulk_seq_000200\\outputs\\three\\GENERATE\\pie\\r00918_c08_42596_three.png"
+}

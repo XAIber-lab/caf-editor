@@ -1,0 +1,38 @@
+{
+  "executed": false,
+  "accuracy": 1,
+  "families": {
+    "URE": false,
+    "INC": false,
+    "LSE": true,
+    "LEG": false,
+    "TEX": false,
+    "NOA": false,
+    "OVE": false,
+    "QIS": false
+  },
+  "confidence_tier": "FAIL_CONFIRMED",
+  "confirmed_regions": [
+    {
+      "bbox": [
+        0,
+        0,
+        990,
+        990
+      ],
+      "label": "the entire scatter plot area"
+    }
+  ],
+  "rationale": "The y-axis scale was altered from 0-80 to 0-90, changing the layout and distorting the data representation, which violates the instruction to keep all constraints and not modify axes.",
+  "problems": [
+    "LSE"
+  ],
+  "change_fraction": 0.07913981119791667,
+  "route": "auto_reject",
+  "pair_id": "gold_scatter_GENERATE_three_17",
+  "source": "43014.png",
+  "category": "GENERATE",
+  "chart": "scatter",
+  "method": "three",
+  "output_path": "bulk_runs\\bulk_seq_000200\\outputs\\three\\GENERATE\\scatter\\r00265_c09_43014_three.png"
+}

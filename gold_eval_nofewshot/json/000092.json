@@ -1,0 +1,41 @@
+{
+  "executed": false,
+  "accuracy": 1,
+  "families": {
+    "URE": true,
+    "INC": false,
+    "LSE": true,
+    "LEG": false,
+    "TEX": true,
+    "NOA": false,
+    "OVE": true,
+    "QIS": false
+  },
+  "confidence_tier": "FAIL_CONFIRMED",
+  "confirmed_regions": [
+    {
+      "bbox": [
+        60,
+        90,
+        940,
+        940
+      ],
+      "label": "added bars for new years"
+    }
+  ],
+  "rationale": "The operation was not executed correctly because the chart was fundamentally altered by adding new data points (years) and changing the title, which violates the request to only add bars; the legend and text were also corrupted, and the layout changed significantly.",
+  "problems": [
+    "URE",
+    "LSE",
+    "TEX",
+    "OVE"
+  ],
+  "change_fraction": 0.446240234375,
+  "route": "auto_reject",
+  "pair_id": "gold_bar_GENERATE_zero_02",
+  "source": "174.png",
+  "category": "GENERATE",
+  "chart": "bar",
+  "method": "zero",
+  "output_path": "bulk_runs\\bulk_seq_000200\\outputs\\zero\\GENERATE\\bar\\r00174_c11_174_zero.png"
+}

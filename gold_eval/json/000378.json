@@ -1,0 +1,31 @@
+{
+  "executed": false,
+  "accuracy": 1,
+  "families": {
+    "URE": true,
+    "INC": true,
+    "LSE": false,
+    "LEG": false,
+    "TEX": true,
+    "NOA": false,
+    "OVE": true,
+    "QIS": false
+  },
+  "confidence_tier": "FAIL_CONFIRMED",
+  "confirmed_regions": [],
+  "rationale": "The points were recoloured to multiple hues (red, orange, green, blue) instead of a single new colour, and the title text is corrupted - both URE and INC are true.",
+  "problems": [
+    "URE",
+    "INC",
+    "TEX",
+    "OVE"
+  ],
+  "change_fraction": 0.050107421875,
+  "route": "auto_reject",
+  "pair_id": "gold_scatter_EDIT_zero_00",
+  "source": "55129.png",
+  "category": "EDIT",
+  "chart": "scatter",
+  "method": "zero",
+  "output_path": "bulk_runs\\bulk_seq_001200\\outputs\\zero\\EDIT\\scatter\\r01298_c05_55129_zero.png"
+}

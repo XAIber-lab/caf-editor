@@ -1,0 +1,23 @@
+﻿dimension,family,rule_id,description
+CONTROL,Specificity and Precision of Target (SPC),SPC-001,Element & Component Targeting Explicitly specify all target chart components and elements
+CONTROL,Specificity and Precision of Target (SPC),SPC-002,Dynamic Variable / ID Referencing Utilize dynamic variables and unique IDs to ensure unambiguous identification
+CONTROL,Specificity and Precision of Target (SPC),SPC-003,Boundary Definition Specify which parts of the chart's structure and overall image must remain untouched
+CONTROL,Specificity and Precision of Target (SPC),SPC-004,"Quantitative Specification Impose a numerical range and not an exact quantity for the items to be created, but specify acceptable range and expected default"
+CONTROL,Content and Attribute Precision (CNA),CNA-001,"Attribute Precision Provide exact specifications for all requested attributes such as colors, utilizing clear formats (e.g., HEX codes for colors)"
+CONTROL,Content and Attribute Precision (CNA),CNA-002,"Style & Visual Adherence For new elements or modifications, explicitly require adherence to the existing visual style of the chart"
+CONTROL,Control of Action and Preservation (CAP),CAP-001,"Explicit Action Limitation Explicitly instruct the model to perform only the requested modification, with no additional or implicit changes"
+CONTROL,Control of Action and Preservation (CAP),CAP-002,Structural Element Preservation Explicitly demand the preservation of all existing structural elements
+CONTROL,Control of Action and Preservation (CAP),CAP-003,Textual Component Preservation Require the strict preservation of all existing textual components
+CONTROL,Control of Action and Preservation (CAP),CAP-004,Comprehensive Application Mandate Instruct to apply the change to all relevant elements instead of just a subset of them
+CONTROL,Output Quality (QOT),QOT-001,"Output Quality Mandate Instruct to produce high-resolution images, make it use the maximum resolution supported by the system unless explicitly restricted"
+AVOID,Ambiguity & Vagueness Avoidance (AVA),AVA-001,"Vague Term Avoidance Avoid generic, subjective, or ambiguous terms related to style or general actions"
+AVOID,Ambiguity & Vagueness Avoidance (AVA),AVA-002,"Implicit Command Avoidance Avoid implicitly asking for modifications, every desired action must be stated clearly, ""avoid assuming that previous steps imply a transformation"""
+AVOID,Ambiguity & Vagueness Avoidance (AVA),AVA-003,"Aesthetic Reference Avoidance Avoid general stylistic keywords (e.g. ""minimal"", ""sketch"", ""detailed"")"
+AVOID,Constraint & Boundary Enforcement (CBE),CBE-001,Unbounded Reference Avoidance Avoid referring to other elements or making cross-references without strict bounds
+AVOID,Constraint & Boundary Enforcement (CBE),CBE-002,Text Removal Command Avoidance Avoid commands that implicitly suggest text removal
+AVOID,Constraint & Boundary Enforcement (CBE),CBE-003,Over-Simplification Keyword Avoidance Avoid using simple keywords when referring to certain elements without being specific
+FIX,Visual Validation & Comparison (VVC),VVC-001,"Dimensional & Positional Comparison Compare and normalize canvas dimensions, element sizes, and bounding box positions"
+FIX,Visual Validation & Comparison (VVC),VVC-002,Output Similarity Filtering Filter outputs based on their similarity to the original input image
+FIX,Textual & Content Verification (TCV),TCV-001,OCR & Text Comparison Employ OCR to detect and fix textual elements
+FIX,Textual & Content Verification (TCV),TCV-002,Visual Noise & Detail Check Check for visual noise or unexpected decorative details
+FIX,Remedial Action & Correction (RAC),RAC-001,Post-processing Element Adjustment Adjust or add specific elements (e.g. the legend) if they disappeared or are damaged

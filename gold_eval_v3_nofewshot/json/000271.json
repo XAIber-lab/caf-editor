@@ -1,0 +1,36 @@
+{
+  "families": {
+    "NOACT": false,
+    "OVERGEN": false,
+    "UNREQ": false,
+    "COLOR": true,
+    "LAYOUT": false,
+    "LGND": false,
+    "TEXT": false,
+    "QUALITY": false
+  },
+  "occurrences": [
+    {
+      "family": "COLOR",
+      "subtype": "COLOR_WHP",
+      "grain": "PAR"
+    }
+  ],
+  "accuracy": 4,
+  "executed": true,
+  "confidence_tier": "PASS_CONFIRMED",
+  "rationale": "The colour palette of the pie chart was changed to a clearly different set of hues, and all other elements, including layout, text, and legend, remained identical, fulfilling the request perfectly.",
+  "confirmed_regions": [],
+  "problems": [
+    "COLOR"
+  ],
+  "data_integrity": 0,
+  "change_fraction": 0.44978759765625,
+  "route": "auto_accept",
+  "pair_id": "gold_pie_EDIT_zero_01",
+  "source": "40703.png",
+  "category": "EDIT",
+  "chart": "pie",
+  "method": "zero",
+  "output_path": "bulk_runs\\bulk_seq_000200\\outputs\\zero\\EDIT\\pie\\r00248_c04_40703_zero.png"
+}

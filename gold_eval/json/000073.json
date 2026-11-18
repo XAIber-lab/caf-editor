@@ -1,0 +1,31 @@
+{
+  "executed": false,
+  "accuracy": 1,
+  "families": {
+    "URE": true,
+    "INC": false,
+    "LSE": true,
+    "LEG": false,
+    "TEX": true,
+    "NOA": false,
+    "OVE": true,
+    "QIS": false
+  },
+  "confidence_tier": "FAIL_CONFIRMED",
+  "confirmed_regions": [],
+  "rationale": "The chart was completely replaced with a different dataset and layout, adding multiple new bars and labels - massive overgeneration and structural change.",
+  "problems": [
+    "URE",
+    "LSE",
+    "TEX",
+    "OVE"
+  ],
+  "change_fraction": 0.4512687174479167,
+  "route": "auto_reject",
+  "pair_id": "gold_bar_GENERATE_three_01",
+  "source": "985.png",
+  "category": "GENERATE",
+  "chart": "bar",
+  "method": "three",
+  "output_path": "bulk_runs\\bulk_seq_000200\\outputs\\three\\GENERATE\\bar\\r00985_c11_985_three.png"
+}

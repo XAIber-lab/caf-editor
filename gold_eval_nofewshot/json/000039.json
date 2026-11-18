@@ -1,0 +1,40 @@
+{
+  "executed": false,
+  "accuracy": 1,
+  "families": {
+    "URE": true,
+    "INC": true,
+    "LSE": false,
+    "LEG": true,
+    "TEX": false,
+    "NOA": false,
+    "OVE": false,
+    "QIS": false
+  },
+  "confidence_tier": "FAIL_CONFIRMED",
+  "confirmed_regions": [
+    {
+      "bbox": [
+        116,
+        61,
+        984,
+        843
+      ],
+      "label": "entire bar chart area"
+    }
+  ],
+  "rationale": "The operation was not executed correctly because new elements were added (a new green bar), the legend was updated incorrectly, and the original bar colors were changed in a way that does not match the request; the requested operation was to change only the color of all bars, but the chart now shows different bars and a different legend.",
+  "problems": [
+    "URE",
+    "INC",
+    "LEG"
+  ],
+  "change_fraction": 0.20460286458333332,
+  "route": "auto_reject",
+  "pair_id": "gold_bar_EDIT_three_03",
+  "source": "866.png",
+  "category": "EDIT",
+  "chart": "bar",
+  "method": "three",
+  "output_path": "bulk_runs\\bulk_seq_000200\\outputs\\three\\EDIT\\bar\\r00866_c07_866_three.png"
+}

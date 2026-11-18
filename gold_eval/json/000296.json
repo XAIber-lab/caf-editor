@@ -1,0 +1,26 @@
+{
+  "executed": true,
+  "accuracy": 3,
+  "families": {
+    "URE": false,
+    "INC": false,
+    "LSE": false,
+    "LEG": false,
+    "TEX": false,
+    "NOA": false,
+    "OVE": false,
+    "QIS": false
+  },
+  "confidence_tier": "PASS_LIKELY",
+  "confirmed_regions": [],
+  "rationale": "New slices added within the requested 2-5 range, matching the existing colour scheme and style; no text or layout changes occurred.",
+  "problems": [],
+  "change_fraction": 0.3768212890625,
+  "route": "human_review",
+  "pair_id": "gold_pie_GENERATE_three_08",
+  "source": "42596.png",
+  "category": "GENERATE",
+  "chart": "pie",
+  "method": "three",
+  "output_path": "bulk_runs\\bulk_seq_000200\\outputs\\three\\GENERATE\\pie\\r00918_c08_42596_three.png"
+}

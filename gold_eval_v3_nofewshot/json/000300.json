@@ -1,0 +1,34 @@
+{
+  "families": {
+    "NOACT": false,
+    "OVERGEN": true,
+    "UNREQ": true,
+    "COLOR": true,
+    "LAYOUT": true,
+    "LGND": false,
+    "TEXT": true,
+    "QUALITY": false
+  },
+  "occurrences": [],
+  "accuracy": 1,
+  "executed": true,
+  "confidence_tier": "FAIL_CONFIRMED",
+  "rationale": "The requested operation was not carried out; instead of adding 2-5 new slices, the model completely replaced the chart with a different pie chart containing 12 slices, new colors, new labels, and new percentages, violating all constraints.",
+  "confirmed_regions": [],
+  "problems": [
+    "OVERGEN",
+    "UNREQ",
+    "COLOR",
+    "LAYOUT",
+    "TEXT"
+  ],
+  "data_integrity": 0,
+  "change_fraction": 0.48037027994791665,
+  "route": "auto_reject",
+  "pair_id": "gold_pie_GENERATE_three_12",
+  "source": "42242.png",
+  "category": "GENERATE",
+  "chart": "pie",
+  "method": "three",
+  "output_path": "bulk_runs\\bulk_seq_000200\\outputs\\three\\GENERATE\\pie\\r00804_c08_42242_three.png"
+}

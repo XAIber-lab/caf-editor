@@ -1,0 +1,28 @@
+{
+  "executed": false,
+  "accuracy": 2,
+  "families": {
+    "URE": false,
+    "INC": true,
+    "LSE": false,
+    "LEG": false,
+    "TEX": false,
+    "NOA": false,
+    "OVE": false,
+    "QIS": false
+  },
+  "confidence_tier": "FAIL_LIKELY",
+  "confirmed_regions": [],
+  "rationale": "The line with id=3 (Bosnia and Herzegovina) was not removed; instead, the line style was changed to dashed and its colour was altered - structural change without executing the deletion.",
+  "problems": [
+    "INC"
+  ],
+  "change_fraction": 0.04178059895833333,
+  "route": "human_review",
+  "pair_id": "gold_line_DELETE_zero_06",
+  "source": "54879.png",
+  "category": "DELETE",
+  "chart": "line",
+  "method": "zero",
+  "output_path": "bulk_runs\\bulk_seq_001200\\outputs\\zero\\DELETE\\line\\r01461_c02_54879_zero.png"
+}

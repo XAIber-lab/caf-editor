@@ -1,0 +1,28 @@
+{
+  "families": {
+    "NOACT": false,
+    "OVERGEN": false,
+    "UNREQ": false,
+    "COLOR": false,
+    "LAYOUT": false,
+    "LGND": false,
+    "TEXT": false,
+    "QUALITY": false
+  },
+  "occurrences": [],
+  "accuracy": 4,
+  "executed": true,
+  "confidence_tier": "PASS_CONFIRMED",
+  "rationale": "The request was to add 2-5 new bars to a chart with an estimated 6 bars; the after image shows 6 new bars added (Algeria, Qatar, Saudi Arabia, India, Indonesia), maintaining spacing, alignment, and style, with no other changes.",
+  "confirmed_regions": [],
+  "problems": [],
+  "data_integrity": 0,
+  "change_fraction": 0.2583927408854167,
+  "route": "auto_accept",
+  "pair_id": "gold_bar_GENERATE_three_13",
+  "source": "1241.png",
+  "category": "GENERATE",
+  "chart": "bar",
+  "method": "three",
+  "output_path": "bulk_runs\\bulk_seq_001200\\outputs\\three\\GENERATE\\bar\\r01241_c11_1241_three.png"
+}

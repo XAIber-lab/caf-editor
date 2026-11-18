@@ -1,0 +1,64 @@
+{
+  "families": {
+    "NOACT": true,
+    "OVERGEN": true,
+    "UNREQ": true,
+    "COLOR": false,
+    "LAYOUT": true,
+    "LGND": false,
+    "TEXT": false,
+    "QUALITY": false
+  },
+  "occurrences": [
+    {
+      "family": "NOACT",
+      "subtype": "NOACT_IGN",
+      "grain": "ELM"
+    },
+    {
+      "family": "OVERGEN",
+      "subtype": "OVERGEN_TME",
+      "grain": "ELM"
+    },
+    {
+      "family": "UNREQ",
+      "subtype": "UNREQ_NCE",
+      "grain": "ELM"
+    },
+    {
+      "family": "UNREQ",
+      "subtype": "UNREQ_NTA",
+      "grain": "ELM"
+    },
+    {
+      "family": "LAYOUT",
+      "subtype": "LAYOUT_VAL",
+      "grain": "ELM"
+    },
+    {
+      "family": "LAYOUT",
+      "subtype": "LAYOUT_SCH",
+      "grain": "ELM"
+    }
+  ],
+  "accuracy": 2,
+  "executed": true,
+  "confidence_tier": "FAIL_LIKELY",
+  "rationale": "The requested operation was to add 2-5 new slices, but the model added 3 new slices (Txt yarn, Bituminous coal, and a new category) and altered the values of existing slices, violating the request to maintain plotted values and only add slices.",
+  "confirmed_regions": [],
+  "problems": [
+    "NOACT",
+    "OVERGEN",
+    "UNREQ",
+    "LAYOUT"
+  ],
+  "data_integrity": 1,
+  "change_fraction": 0.16187662760416666,
+  "route": "human_review",
+  "pair_id": "gold_pie_GENERATE_zero_07",
+  "source": "41730.png",
+  "category": "GENERATE",
+  "chart": "pie",
+  "method": "zero",
+  "output_path": "bulk_runs\\bulk_seq_000200\\outputs\\zero\\GENERATE\\pie\\r00615_c08_41730_zero.png"
+}

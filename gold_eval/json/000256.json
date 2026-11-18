@@ -1,0 +1,30 @@
+{
+  "executed": false,
+  "accuracy": 2,
+  "families": {
+    "URE": false,
+    "INC": true,
+    "LSE": false,
+    "LEG": true,
+    "TEX": true,
+    "NOA": false,
+    "OVE": false,
+    "QIS": false
+  },
+  "confidence_tier": "FAIL_LIKELY",
+  "confirmed_regions": [],
+  "rationale": "The colour palette was changed but incorrectly: the legend entries are mismatched with the new colours and the title text is corrupted.",
+  "problems": [
+    "INC",
+    "LEG",
+    "TEX"
+  ],
+  "change_fraction": 0.45496012369791666,
+  "route": "human_review",
+  "pair_id": "gold_pie_EDIT_three_04",
+  "source": "44997.png",
+  "category": "EDIT",
+  "chart": "pie",
+  "method": "three",
+  "output_path": "bulk_runs\\bulk_seq_001200\\outputs\\three\\EDIT\\pie\\r01709_c04_44997_three.png"
+}

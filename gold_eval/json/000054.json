@@ -1,0 +1,34 @@
+{
+  "executed": false,
+  "accuracy": 1,
+  "families": {
+    "URE": true,
+    "INC": true,
+    "LSE": true,
+    "LEG": true,
+    "TEX": true,
+    "NOA": false,
+    "OVE": true,
+    "QIS": true
+  },
+  "confidence_tier": "FAIL_CONFIRMED",
+  "confirmed_regions": [],
+  "rationale": "The bars were recoloured but also changed in length and the legend was updated with new colours; the title and axis labels are corrupted - multiple errors occurred.",
+  "problems": [
+    "URE",
+    "INC",
+    "LSE",
+    "LEG",
+    "TEX",
+    "OVE",
+    "QIS"
+  ],
+  "change_fraction": 0.25233154296875,
+  "route": "auto_reject",
+  "pair_id": "gold_bar_EDIT_zero_00",
+  "source": "1454.png",
+  "category": "EDIT",
+  "chart": "bar",
+  "method": "zero",
+  "output_path": "bulk_runs\\bulk_seq_001200\\outputs\\zero\\EDIT\\bar\\r01454_c07_1454_zero.png"
+}

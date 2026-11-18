@@ -1,0 +1,34 @@
+{
+  "executed": false,
+  "accuracy": 1,
+  "families": {
+    "URE": true,
+    "INC": true,
+    "LSE": true,
+    "LEG": true,
+    "TEX": true,
+    "NOA": false,
+    "OVE": true,
+    "QIS": true
+  },
+  "confidence_tier": "FAIL_CONFIRMED",
+  "confirmed_regions": [],
+  "rationale": "The chart was completely recoloured with wrong hues and a new pattern style, the legend was updated incorrectly, and the title was altered - a massive overgeneration and corruption of the original chart.",
+  "problems": [
+    "URE",
+    "INC",
+    "LSE",
+    "LEG",
+    "TEX",
+    "OVE",
+    "QIS"
+  ],
+  "change_fraction": 0.43933024088541667,
+  "route": "auto_reject",
+  "pair_id": "gold_bar_EDIT_zero_08",
+  "source": "634.png",
+  "category": "EDIT",
+  "chart": "bar",
+  "method": "zero",
+  "output_path": "bulk_runs\\bulk_seq_000200\\outputs\\zero\\EDIT\\bar\\r00634_c07_634_zero.png"
+}

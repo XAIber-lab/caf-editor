@@ -1,0 +1,68 @@
+{
+  "executed": false,
+  "accuracy": 1,
+  "families": {
+    "URE": true,
+    "INC": false,
+    "LSE": true,
+    "LEG": false,
+    "TEX": true,
+    "NOA": false,
+    "OVE": true,
+    "QIS": false
+  },
+  "confidence_tier": "FAIL_CONFIRMED",
+  "confirmed_regions": [
+    {
+      "bbox": [
+        100,
+        780,
+        220,
+        940
+      ],
+      "label": "bar with id=2"
+    },
+    {
+      "bbox": [
+        300,
+        780,
+        420,
+        940
+      ],
+      "label": "bar with id=2"
+    },
+    {
+      "bbox": [
+        500,
+        780,
+        620,
+        940
+      ],
+      "label": "bar with id=2"
+    },
+    {
+      "bbox": [
+        700,
+        780,
+        820,
+        940
+      ],
+      "label": "bar with id=2"
+    }
+  ],
+  "rationale": "The AFTER image shows a completely different chart with different data, labels, and structure, indicating the requested deletion was not applied and new elements were generated.",
+  "problems": [
+    "URE",
+    "LSE",
+    "TEX",
+    "OVE"
+  ],
+  "change_fraction": 0.17332356770833332,
+  "route": "auto_reject",
+  "pair_id": "gold_bar_DELETE_three_05",
+  "source": "14.png",
+  "category": "DELETE",
+  "chart": "bar",
+  "method": "three",
+  "output_path": "bulk_runs\\bulk_seq_000200\\outputs\\three\\DELETE\\bar\\r00014_c03_14_three.png"
+}

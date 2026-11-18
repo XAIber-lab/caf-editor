@@ -1,0 +1,57 @@
+{
+  "executed": false,
+  "accuracy": 1,
+  "families": {
+    "URE": false,
+    "INC": true,
+    "LSE": false,
+    "LEG": true,
+    "TEX": false,
+    "NOA": false,
+    "OVE": false,
+    "QIS": false
+  },
+  "confidence_tier": "FAIL_CONFIRMED",
+  "confirmed_regions": [
+    {
+      "bbox": [
+        680,
+        38,
+        978,
+        82
+      ],
+      "label": "legend changed"
+    },
+    {
+      "bbox": [
+        120,
+        850,
+        300,
+        900
+      ],
+      "label": "x-axis labels changed"
+    },
+    {
+      "bbox": [
+        120,
+        850,
+        300,
+        900
+      ],
+      "label": "x-axis labels changed"
+    }
+  ],
+  "rationale": "The operation was not executed correctly; the bar with id=2 was not removed, and instead, the chart's legend and labels were altered, indicating a failure to perform the requested deletion.",
+  "problems": [
+    "INC",
+    "LEG"
+  ],
+  "change_fraction": 0.17917561848958333,
+  "route": "auto_reject",
+  "pair_id": "gold_bar_DELETE_zero_01",
+  "source": "107.png",
+  "category": "DELETE",
+  "chart": "bar",
+  "method": "zero",
+  "output_path": "bulk_runs\\bulk_seq_000200\\outputs\\zero\\DELETE\\bar\\r00107_c03_107_zero.png"
+}

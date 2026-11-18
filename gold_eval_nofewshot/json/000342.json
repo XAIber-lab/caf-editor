@@ -1,0 +1,38 @@
+{
+  "executed": false,
+  "accuracy": 1,
+  "families": {
+    "URE": false,
+    "INC": false,
+    "LSE": true,
+    "LEG": false,
+    "TEX": false,
+    "NOA": false,
+    "OVE": false,
+    "QIS": false
+  },
+  "confidence_tier": "FAIL_CONFIRMED",
+  "confirmed_regions": [
+    {
+      "bbox": [
+        60,
+        30,
+        970,
+        900
+      ],
+      "label": "the scatter plot has been altered with different x-axis labels and point positions"
+    }
+  ],
+  "rationale": "The x-axis labels and point positions have changed, indicating a structural modification rather than a simple deletion of point id=10; the operation was not executed correctly.",
+  "problems": [
+    "LSE"
+  ],
+  "change_fraction": 0.035003255208333334,
+  "route": "auto_reject",
+  "pair_id": "gold_scatter_DELETE_zero_00",
+  "source": "40834.png",
+  "category": "DELETE",
+  "chart": "scatter",
+  "method": "zero",
+  "output_path": "bulk_runs\\bulk_seq_000200\\outputs\\zero\\DELETE\\scatter\\r00065_c01_40834_zero.png"
+}

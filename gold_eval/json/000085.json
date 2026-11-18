@@ -1,0 +1,32 @@
+{
+  "executed": false,
+  "accuracy": 1,
+  "families": {
+    "URE": true,
+    "INC": false,
+    "LSE": true,
+    "LEG": true,
+    "TEX": true,
+    "NOA": false,
+    "OVE": true,
+    "QIS": false
+  },
+  "confidence_tier": "FAIL_CONFIRMED",
+  "confirmed_regions": [],
+  "rationale": "The chart was completely redrawn with new countries and a different layout - massive overgeneration and structural change, not a simple addition of 2-5 bars.",
+  "problems": [
+    "URE",
+    "LSE",
+    "LEG",
+    "TEX",
+    "OVE"
+  ],
+  "change_fraction": 0.2583927408854167,
+  "route": "auto_reject",
+  "pair_id": "gold_bar_GENERATE_three_13",
+  "source": "1241.png",
+  "category": "GENERATE",
+  "chart": "bar",
+  "method": "three",
+  "output_path": "bulk_runs\\bulk_seq_001200\\outputs\\three\\GENERATE\\bar\\r01241_c11_1241_three.png"
+}

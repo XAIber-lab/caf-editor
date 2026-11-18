@@ -1,0 +1,40 @@
+{
+  "executed": false,
+  "accuracy": 1,
+  "families": {
+    "URE": true,
+    "INC": true,
+    "LSE": false,
+    "LEG": false,
+    "TEX": false,
+    "NOA": false,
+    "OVE": true,
+    "QIS": false
+  },
+  "confidence_tier": "FAIL_CONFIRMED",
+  "confirmed_regions": [
+    {
+      "bbox": [
+        100,
+        100,
+        980,
+        900
+      ],
+      "label": "all points recolored to multiple colors"
+    }
+  ],
+  "rationale": "The operation requested was to change only the color of all points, but the AFTER image shows points recolored to multiple different colors (red, green, blue, purple, orange), which violates the request to change only the color (implying a uniform change), and new elements (colors) were generated, making the edit incorrect.",
+  "problems": [
+    "URE",
+    "INC",
+    "OVE"
+  ],
+  "change_fraction": 0.048658040364583335,
+  "route": "auto_reject",
+  "pair_id": "gold_scatter_EDIT_zero_09",
+  "source": "49955.png",
+  "category": "EDIT",
+  "chart": "scatter",
+  "method": "zero",
+  "output_path": "bulk_runs\\bulk_seq_000200\\outputs\\zero\\EDIT\\scatter\\r00858_c05_49955_zero.png"
+}

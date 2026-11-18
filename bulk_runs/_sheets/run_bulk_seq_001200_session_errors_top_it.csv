@@ -1,0 +1,2 @@
+run_name;scope;count;error
+bulk_seq_001200;session;107;No image_generation_call result returned by Responses API.

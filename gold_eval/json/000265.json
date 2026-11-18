@@ -1,0 +1,26 @@
+{
+  "executed": true,
+  "accuracy": 4,
+  "families": {
+    "URE": false,
+    "INC": false,
+    "LSE": false,
+    "LEG": false,
+    "TEX": false,
+    "NOA": false,
+    "OVE": false,
+    "QIS": false
+  },
+  "confidence_tier": "PASS_CONFIRMED",
+  "confirmed_regions": [],
+  "rationale": "The pie chart's colour palette was changed to a new, distinct set of hues; no new elements were added, layout and text are preserved, and the change is clearly visible.",
+  "problems": [],
+  "change_fraction": 0.4563427734375,
+  "route": "auto_accept",
+  "pair_id": "gold_pie_EDIT_three_13",
+  "source": "42489.png",
+  "category": "EDIT",
+  "chart": "pie",
+  "method": "three",
+  "output_path": "bulk_runs\\bulk_seq_000200\\outputs\\three\\EDIT\\pie\\r00885_c04_42489_three.png"
+}

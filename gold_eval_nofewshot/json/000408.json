@@ -1,0 +1,36 @@
+{
+  "executed": true,
+  "accuracy": 3,
+  "families": {
+    "URE": false,
+    "INC": false,
+    "LSE": false,
+    "LEG": false,
+    "TEX": false,
+    "NOA": false,
+    "OVE": false,
+    "QIS": false
+  },
+  "confidence_tier": "PASS_LIKELY",
+  "confirmed_regions": [
+    {
+      "bbox": [
+        85,
+        58,
+        940,
+        894
+      ],
+      "label": "new points added to the scatter plot"
+    }
+  ],
+  "rationale": "The operation added 7 new points within the requested range of 3-10, maintaining the existing style and layout; no unintended changes were observed.",
+  "problems": [],
+  "change_fraction": 0.06150960286458333,
+  "route": "human_review",
+  "pair_id": "gold_scatter_GENERATE_three_12",
+  "source": "50979.png",
+  "category": "GENERATE",
+  "chart": "scatter",
+  "method": "three",
+  "output_path": "bulk_runs\\bulk_seq_000200\\outputs\\three\\GENERATE\\scatter\\r00958_c09_50979_three.png"
+}

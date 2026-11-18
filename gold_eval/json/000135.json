@@ -1,0 +1,26 @@
+{
+  "executed": false,
+  "accuracy": 2,
+  "families": {
+    "URE": false,
+    "INC": false,
+    "LSE": false,
+    "LEG": false,
+    "TEX": false,
+    "NOA": false,
+    "OVE": false,
+    "QIS": false
+  },
+  "confidence_tier": "FAIL_LIKELY",
+  "confirmed_regions": [],
+  "rationale": "The line with id=2 (the purple dashed line) was not removed; instead, the entire chart was redrawn with different data points and a different layout - a structural change rather than a deletion.",
+  "problems": [],
+  "change_fraction": 0.0869482421875,
+  "route": "human_review",
+  "pair_id": "gold_line_DELETE_zero_09",
+  "source": "40783.png",
+  "category": "DELETE",
+  "chart": "line",
+  "method": "zero",
+  "output_path": "bulk_runs\\bulk_seq_000200\\outputs\\zero\\DELETE\\line\\r00071_c02_40783_zero.png"
+}

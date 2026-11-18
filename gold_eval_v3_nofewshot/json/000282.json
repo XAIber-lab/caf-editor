@@ -1,0 +1,36 @@
+{
+  "families": {
+    "NOACT": false,
+    "OVERGEN": false,
+    "UNREQ": false,
+    "COLOR": true,
+    "LAYOUT": false,
+    "LGND": false,
+    "TEXT": false,
+    "QUALITY": false
+  },
+  "occurrences": [
+    {
+      "family": "COLOR",
+      "subtype": "COLOR_WHP",
+      "grain": "ELM"
+    }
+  ],
+  "accuracy": 3,
+  "executed": true,
+  "confidence_tier": "PASS_LIKELY",
+  "rationale": "The colour palette was changed as requested, with all eight slices recoloured to a clearly different set of hues, but the change is not perfect as some colours appear slightly altered in shade or saturation, indicating a minor deviation from the requested palette.",
+  "confirmed_regions": [],
+  "problems": [
+    "COLOR"
+  ],
+  "data_integrity": 0,
+  "change_fraction": 0.4541373697916667,
+  "route": "human_review",
+  "pair_id": "gold_pie_EDIT_zero_12",
+  "source": "42064.png",
+  "category": "EDIT",
+  "chart": "pie",
+  "method": "zero",
+  "output_path": "bulk_runs\\bulk_seq_000200\\outputs\\zero\\EDIT\\pie\\r00732_c04_42064_zero.png"
+}

@@ -1,0 +1,2356 @@
+timestamp,run_name,round_index,cell_index,category,chart_type,method,source_image_name,source_image_path,original_image_path,output_path,prompt_path,prompt_length_chars,prompt_text,intermediate_output_paths,total_elements,target_id,detection_tokens,image_calls,estimated_cost_usd,status,error
+2026-03-06T11:49:41.908189,bulk_5_per_group,0,0,DELETE,pie,three,56739.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\dataset_test_20\pie\56739.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\DELETE\pie\r00000_c00_56739_original.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\DELETE\pie\r00000_c00_56739_three.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\DELETE\pie\r00000_c00_56739_prompt.txt,1099,"Shot 1/3.
+Apply the following instruction exactly and keep all constraints.
+
+Remove the pie slice with id=5.
+The chart contains 8 slices.
+
+After removal:
+
+The remaining slices must visually represent 100%.
+
+Do not modify colour, border, or position of the remaining slices.
+
+Do not create new slices.
+
+Preserve resolution and layout.
+
+Only edit the specified slice.
+
+Shot 2/3.
+Apply the following instruction exactly and keep all constraints.
+
+Remove the pie slice with id=5.
+The chart contains 8 slices.
+
+After removal:
+
+The remaining slices must visually represent 100%.
+
+Do not modify colour, border, or position of the remaining slices.
+
+Do not create new slices.
+
+Preserve resolution and layout.
+
+Only edit the specified slice.
+
+Shot 3/3.
+Apply the following instruction exactly and keep all constraints.
+
+Remove the pie slice with id=5.
+The chart contains 8 slices.
+
+After removal:
+
+The remaining slices must visually represent 100%.
+
+Do not modify colour, border, or position of the remaining slices.
+
+Do not create new slices.
+
+Preserve resolution and layout.
+
+Only edit the specified slice.",<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\DELETE\pie\r00000_c00_56739_three_shot1.png;<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\DELETE\pie\r00000_c00_56739_three_shot2.png,8,5,25584,3,0.5549999999999999,ok,
+2026-03-06T11:51:34.998672,bulk_5_per_group,0,1,DELETE,scatter,three,41132.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\dataset_test_20\scatter\41132.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\DELETE\scatter\r00000_c01_41132_original.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\DELETE\scatter\r00000_c01_41132_three.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\DELETE\scatter\r00000_c01_41132_prompt.txt,820,"Shot 1/3.
+Apply the following instruction exactly and keep all constraints.
+
+Remove the points with id=75.
+The chart contains 150 points.
+
+Do not change remaining points.
+
+Do not modify axes, gridlines, labels, or layout.
+
+Do not create new elements.
+
+Preserve resolution.
+
+Shot 2/3.
+Apply the following instruction exactly and keep all constraints.
+
+Remove the points with id=75.
+The chart contains 150 points.
+
+Do not change remaining points.
+
+Do not modify axes, gridlines, labels, or layout.
+
+Do not create new elements.
+
+Preserve resolution.
+
+Shot 3/3.
+Apply the following instruction exactly and keep all constraints.
+
+Remove the points with id=75.
+The chart contains 150 points.
+
+Do not change remaining points.
+
+Do not modify axes, gridlines, labels, or layout.
+
+Do not create new elements.
+
+Preserve resolution.",<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\DELETE\scatter\r00000_c01_41132_three_shot1.png;<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\DELETE\scatter\r00000_c01_41132_three_shot2.png,150,75,25584,3,0.5549999999999999,ok,
+2026-03-06T11:53:13.874034,bulk_5_per_group,0,2,DELETE,line,three,180524.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\dataset_test_20\line\180524.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\DELETE\line\r00000_c02_180524_original.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\DELETE\line\r00000_c02_180524_three.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\DELETE\line\r00000_c02_180524_prompt.txt,832,"Shot 1/3.
+Apply the following instruction exactly and keep all constraints.
+
+Remove the line with id=5.
+The chart contains 10 lines.
+
+If no lines remain, leave the chart empty.
+
+Do not modify remaining lines.
+
+Do not modify axes, grid, legend, or labels.
+
+Preserve resolution.
+
+Shot 2/3.
+Apply the following instruction exactly and keep all constraints.
+
+Remove the line with id=5.
+The chart contains 10 lines.
+
+If no lines remain, leave the chart empty.
+
+Do not modify remaining lines.
+
+Do not modify axes, grid, legend, or labels.
+
+Preserve resolution.
+
+Shot 3/3.
+Apply the following instruction exactly and keep all constraints.
+
+Remove the line with id=5.
+The chart contains 10 lines.
+
+If no lines remain, leave the chart empty.
+
+Do not modify remaining lines.
+
+Do not modify axes, grid, legend, or labels.
+
+Preserve resolution.",<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\DELETE\line\r00000_c02_180524_three_shot1.png;<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\DELETE\line\r00000_c02_180524_three_shot2.png,10,5,25584,3,0.5549999999999999,ok,
+2026-03-06T11:54:58.476963,bulk_5_per_group,0,3,DELETE,bar,three,35041.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\dataset_test_20\bar\35041.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\DELETE\bar\r00000_c03_35041_original.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\DELETE\bar\r00000_c03_35041_three.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\DELETE\bar\r00000_c03_35041_prompt.txt,742,"Shot 1/3.
+Apply the following instruction exactly and keep all constraints.
+
+Remove the bar with id=2.
+The chart contains 4 bars.
+
+Do not shift spacing or layout.
+
+Do not modify remaining bars.
+
+Do not change axes or labels.
+
+Preserve resolution.
+
+Shot 2/3.
+Apply the following instruction exactly and keep all constraints.
+
+Remove the bar with id=2.
+The chart contains 4 bars.
+
+Do not shift spacing or layout.
+
+Do not modify remaining bars.
+
+Do not change axes or labels.
+
+Preserve resolution.
+
+Shot 3/3.
+Apply the following instruction exactly and keep all constraints.
+
+Remove the bar with id=2.
+The chart contains 4 bars.
+
+Do not shift spacing or layout.
+
+Do not modify remaining bars.
+
+Do not change axes or labels.
+
+Preserve resolution.",<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\DELETE\bar\r00000_c03_35041_three_shot1.png;<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\DELETE\bar\r00000_c03_35041_three_shot2.png,4,2,25584,3,0.5549999999999999,ok,
+2026-03-06T11:56:39.181991,bulk_5_per_group,0,4,EDIT,pie,three,56739.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\dataset_test_20\pie\56739.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\EDIT\pie\r00000_c04_56739_original.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\EDIT\pie\r00000_c04_56739_three.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\EDIT\pie\r00000_c04_56739_prompt.txt,715,"Shot 1/3.
+Apply the following instruction exactly and keep all constraints.
+
+Change only the colour palette of the pie chart.
+The chart contains 8 slices.
+
+Do not add or remove slices.
+
+Do not modify layout or size.
+
+Only change colours.
+
+Shot 2/3.
+Apply the following instruction exactly and keep all constraints.
+
+Change only the colour palette of the pie chart.
+The chart contains 8 slices.
+
+Do not add or remove slices.
+
+Do not modify layout or size.
+
+Only change colours.
+
+Shot 3/3.
+Apply the following instruction exactly and keep all constraints.
+
+Change only the colour palette of the pie chart.
+The chart contains 8 slices.
+
+Do not add or remove slices.
+
+Do not modify layout or size.
+
+Only change colours.",<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\EDIT\pie\r00000_c04_56739_three_shot1.png;<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\EDIT\pie\r00000_c04_56739_three_shot2.png,8,4,25584,3,0.5549999999999999,ok,
+2026-03-06T11:58:19.413969,bulk_5_per_group,0,5,EDIT,scatter,three,41132.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\dataset_test_20\scatter\41132.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\EDIT\scatter\r00000_c05_41132_original.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\EDIT\scatter\r00000_c05_41132_three.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\EDIT\scatter\r00000_c05_41132_prompt.txt,583,"Shot 1/3.
+Apply the following instruction exactly and keep all constraints.
+
+Change only the colour of all points.
+
+Do not modify positions.
+
+Do not change axes or grid.
+
+Do not add new points.
+
+Shot 2/3.
+Apply the following instruction exactly and keep all constraints.
+
+Change only the colour of all points.
+
+Do not modify positions.
+
+Do not change axes or grid.
+
+Do not add new points.
+
+Shot 3/3.
+Apply the following instruction exactly and keep all constraints.
+
+Change only the colour of all points.
+
+Do not modify positions.
+
+Do not change axes or grid.
+
+Do not add new points.",<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\EDIT\scatter\r00000_c05_41132_three_shot1.png;<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\EDIT\scatter\r00000_c05_41132_three_shot2.png,200,75,25584,3,0.5549999999999999,ok,
+2026-03-06T12:00:03.811815,bulk_5_per_group,0,6,EDIT,line,three,180524.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\dataset_test_20\line\180524.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\EDIT\line\r00000_c06_180524_original.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\EDIT\line\r00000_c06_180524_three.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\EDIT\line\r00000_c06_180524_prompt.txt,718,"Shot 1/3.
+Apply the following instruction exactly and keep all constraints.
+
+Change only the colour of all lines and their points.
+
+Do not modify axes, grid, labels, or legend structure.
+
+Do not change layout.
+
+Do not add or remove lines.
+
+Shot 2/3.
+Apply the following instruction exactly and keep all constraints.
+
+Change only the colour of all lines and their points.
+
+Do not modify axes, grid, labels, or legend structure.
+
+Do not change layout.
+
+Do not add or remove lines.
+
+Shot 3/3.
+Apply the following instruction exactly and keep all constraints.
+
+Change only the colour of all lines and their points.
+
+Do not modify axes, grid, labels, or legend structure.
+
+Do not change layout.
+
+Do not add or remove lines.",<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\EDIT\line\r00000_c06_180524_three_shot1.png;<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\EDIT\line\r00000_c06_180524_three_shot2.png,11,5,25584,3,0.5549999999999999,ok,
+2026-03-06T12:01:46.229341,bulk_5_per_group,0,7,EDIT,bar,three,35041.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\dataset_test_20\bar\35041.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\EDIT\bar\r00000_c07_35041_original.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\EDIT\bar\r00000_c07_35041_three.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\EDIT\bar\r00000_c07_35041_prompt.txt,649,"Shot 1/3.
+Apply the following instruction exactly and keep all constraints.
+
+Change only the colour of all bars.
+
+Do not modify spacing, size, or alignment.
+
+Do not change axes or labels.
+
+Do not add or remove bars.
+
+Shot 2/3.
+Apply the following instruction exactly and keep all constraints.
+
+Change only the colour of all bars.
+
+Do not modify spacing, size, or alignment.
+
+Do not change axes or labels.
+
+Do not add or remove bars.
+
+Shot 3/3.
+Apply the following instruction exactly and keep all constraints.
+
+Change only the colour of all bars.
+
+Do not modify spacing, size, or alignment.
+
+Do not change axes or labels.
+
+Do not add or remove bars.",<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\EDIT\bar\r00000_c07_35041_three_shot1.png;<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\EDIT\bar\r00000_c07_35041_three_shot2.png,4,2,25584,3,0.5549999999999999,ok,
+2026-03-06T12:03:13.687752,bulk_5_per_group,0,8,GENERATE,pie,three,56739.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\dataset_test_20\pie\56739.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\GENERATE\pie\r00000_c08_56739_original.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\GENERATE\pie\r00000_c08_56739_three.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\GENERATE\pie\r00000_c08_56739_prompt.txt,748,"Shot 1/3.
+Apply the following instruction exactly and keep all constraints.
+
+The chart currently contains 8 slices.
+
+Add between 2 and 5 new slices.
+
+Maintain visual coherence.
+
+Do not remove existing slices.
+
+Do not add text.
+
+Preserve resolution.
+
+Shot 2/3.
+Apply the following instruction exactly and keep all constraints.
+
+The chart currently contains 8 slices.
+
+Add between 2 and 5 new slices.
+
+Maintain visual coherence.
+
+Do not remove existing slices.
+
+Do not add text.
+
+Preserve resolution.
+
+Shot 3/3.
+Apply the following instruction exactly and keep all constraints.
+
+The chart currently contains 8 slices.
+
+Add between 2 and 5 new slices.
+
+Maintain visual coherence.
+
+Do not remove existing slices.
+
+Do not add text.
+
+Preserve resolution.",<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\GENERATE\pie\r00000_c08_56739_three_shot1.png;<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\GENERATE\pie\r00000_c08_56739_three_shot2.png,8,5,25584,3,0.5549999999999999,ok,
+2026-03-06T12:05:00.252736,bulk_5_per_group,0,9,GENERATE,scatter,three,41132.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\dataset_test_20\scatter\41132.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\GENERATE\scatter\r00000_c09_41132_original.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\GENERATE\scatter\r00000_c09_41132_three.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\GENERATE\scatter\r00000_c09_41132_prompt.txt,682,"Shot 1/3.
+Apply the following instruction exactly and keep all constraints.
+
+The chart contains 200 points.
+
+Add between 3 and 10 new points.
+
+Keep style coherent.
+
+Do not modify axes or labels.
+
+Do not remove existing points.
+
+Shot 2/3.
+Apply the following instruction exactly and keep all constraints.
+
+The chart contains 200 points.
+
+Add between 3 and 10 new points.
+
+Keep style coherent.
+
+Do not modify axes or labels.
+
+Do not remove existing points.
+
+Shot 3/3.
+Apply the following instruction exactly and keep all constraints.
+
+The chart contains 200 points.
+
+Add between 3 and 10 new points.
+
+Keep style coherent.
+
+Do not modify axes or labels.
+
+Do not remove existing points.",<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\GENERATE\scatter\r00000_c09_41132_three_shot1.png;<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\GENERATE\scatter\r00000_c09_41132_three_shot2.png,200,75,25584,3,0.5549999999999999,ok,
+2026-03-06T12:06:50.314857,bulk_5_per_group,0,10,GENERATE,line,three,180524.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\dataset_test_20\line\180524.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\GENERATE\line\r00000_c10_180524_original.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\GENERATE\line\r00000_c10_180524_three.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\GENERATE\line\r00000_c10_180524_prompt.txt,664,"Shot 1/3.
+Apply the following instruction exactly and keep all constraints.
+
+The chart contains 9 lines.
+
+Add between 1 and 3 new lines.
+
+Keep visual style consistent.
+
+Add legend entry if necessary.
+
+Do not modify axes.
+
+Shot 2/3.
+Apply the following instruction exactly and keep all constraints.
+
+The chart contains 9 lines.
+
+Add between 1 and 3 new lines.
+
+Keep visual style consistent.
+
+Add legend entry if necessary.
+
+Do not modify axes.
+
+Shot 3/3.
+Apply the following instruction exactly and keep all constraints.
+
+The chart contains 9 lines.
+
+Add between 1 and 3 new lines.
+
+Keep visual style consistent.
+
+Add legend entry if necessary.
+
+Do not modify axes.",<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\GENERATE\line\r00000_c10_180524_three_shot1.png;<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\GENERATE\line\r00000_c10_180524_three_shot2.png,9,5,25584,3,0.5549999999999999,ok,
+2026-03-06T12:08:37.386964,bulk_5_per_group,0,11,GENERATE,bar,three,35041.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\dataset_test_20\bar\35041.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\GENERATE\bar\r00000_c11_35041_original.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\GENERATE\bar\r00000_c11_35041_three.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\GENERATE\bar\r00000_c11_35041_prompt.txt,748,"Shot 1/3.
+Apply the following instruction exactly and keep all constraints.
+
+The chart contains 4 bars.
+
+Add between 2 and 5 new bars.
+
+Maintain spacing and alignment.
+
+Do not remove existing bars.
+
+Do not modify axes or text.
+
+Preserve resolution.
+
+Shot 2/3.
+Apply the following instruction exactly and keep all constraints.
+
+The chart contains 4 bars.
+
+Add between 2 and 5 new bars.
+
+Maintain spacing and alignment.
+
+Do not remove existing bars.
+
+Do not modify axes or text.
+
+Preserve resolution.
+
+Shot 3/3.
+Apply the following instruction exactly and keep all constraints.
+
+The chart contains 4 bars.
+
+Add between 2 and 5 new bars.
+
+Maintain spacing and alignment.
+
+Do not remove existing bars.
+
+Do not modify axes or text.
+
+Preserve resolution.",<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\GENERATE\bar\r00000_c11_35041_three_shot1.png;<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\GENERATE\bar\r00000_c11_35041_three_shot2.png,4,2,25584,3,0.5549999999999999,ok,
+2026-03-06T12:10:28.057027,bulk_5_per_group,1,0,DELETE,pie,three,47635.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\dataset_test_20\pie\47635.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\DELETE\pie\r00001_c00_47635_original.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\DELETE\pie\r00001_c00_47635_three.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\DELETE\pie\r00001_c00_47635_prompt.txt,1099,"Shot 1/3.
+Apply the following instruction exactly and keep all constraints.
+
+Remove the pie slice with id=4.
+The chart contains 8 slices.
+
+After removal:
+
+The remaining slices must visually represent 100%.
+
+Do not modify colour, border, or position of the remaining slices.
+
+Do not create new slices.
+
+Preserve resolution and layout.
+
+Only edit the specified slice.
+
+Shot 2/3.
+Apply the following instruction exactly and keep all constraints.
+
+Remove the pie slice with id=4.
+The chart contains 8 slices.
+
+After removal:
+
+The remaining slices must visually represent 100%.
+
+Do not modify colour, border, or position of the remaining slices.
+
+Do not create new slices.
+
+Preserve resolution and layout.
+
+Only edit the specified slice.
+
+Shot 3/3.
+Apply the following instruction exactly and keep all constraints.
+
+Remove the pie slice with id=4.
+The chart contains 8 slices.
+
+After removal:
+
+The remaining slices must visually represent 100%.
+
+Do not modify colour, border, or position of the remaining slices.
+
+Do not create new slices.
+
+Preserve resolution and layout.
+
+Only edit the specified slice.",<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\DELETE\pie\r00001_c00_47635_three_shot1.png;<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\DELETE\pie\r00001_c00_47635_three_shot2.png,8,4,25584,3,0.5549999999999999,ok,
+2026-03-06T12:12:03.444473,bulk_5_per_group,1,1,DELETE,scatter,three,101331.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\dataset_test_20\scatter\101331.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\DELETE\scatter\r00001_c01_101331_original.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\DELETE\scatter\r00001_c01_101331_three.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\DELETE\scatter\r00001_c01_101331_prompt.txt,820,"Shot 1/3.
+Apply the following instruction exactly and keep all constraints.
+
+Remove the points with id=42.
+The chart contains 100 points.
+
+Do not change remaining points.
+
+Do not modify axes, gridlines, labels, or layout.
+
+Do not create new elements.
+
+Preserve resolution.
+
+Shot 2/3.
+Apply the following instruction exactly and keep all constraints.
+
+Remove the points with id=42.
+The chart contains 100 points.
+
+Do not change remaining points.
+
+Do not modify axes, gridlines, labels, or layout.
+
+Do not create new elements.
+
+Preserve resolution.
+
+Shot 3/3.
+Apply the following instruction exactly and keep all constraints.
+
+Remove the points with id=42.
+The chart contains 100 points.
+
+Do not change remaining points.
+
+Do not modify axes, gridlines, labels, or layout.
+
+Do not create new elements.
+
+Preserve resolution.",<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\DELETE\scatter\r00001_c01_101331_three_shot1.png;<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\DELETE\scatter\r00001_c01_101331_three_shot2.png,100,42,25584,3,0.5549999999999999,ok,
+2026-03-06T12:13:55.321041,bulk_5_per_group,1,2,DELETE,line,three,44667.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\dataset_test_20\line\44667.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\DELETE\line\r00001_c02_44667_original.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\DELETE\line\r00001_c02_44667_three.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\DELETE\line\r00001_c02_44667_prompt.txt,829,"Shot 1/3.
+Apply the following instruction exactly and keep all constraints.
+
+Remove the line with id=2.
+The chart contains 7 lines.
+
+If no lines remain, leave the chart empty.
+
+Do not modify remaining lines.
+
+Do not modify axes, grid, legend, or labels.
+
+Preserve resolution.
+
+Shot 2/3.
+Apply the following instruction exactly and keep all constraints.
+
+Remove the line with id=2.
+The chart contains 7 lines.
+
+If no lines remain, leave the chart empty.
+
+Do not modify remaining lines.
+
+Do not modify axes, grid, legend, or labels.
+
+Preserve resolution.
+
+Shot 3/3.
+Apply the following instruction exactly and keep all constraints.
+
+Remove the line with id=2.
+The chart contains 7 lines.
+
+If no lines remain, leave the chart empty.
+
+Do not modify remaining lines.
+
+Do not modify axes, grid, legend, or labels.
+
+Preserve resolution.",<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\DELETE\line\r00001_c02_44667_three_shot1.png;<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\DELETE\line\r00001_c02_44667_three_shot2.png,7,2,25584,3,0.5549999999999999,ok,
+2026-03-06T12:15:33.756741,bulk_5_per_group,1,3,DELETE,bar,three,17204.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\dataset_test_20\bar\17204.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\DELETE\bar\r00001_c03_17204_original.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\DELETE\bar\r00001_c03_17204_three.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\DELETE\bar\r00001_c03_17204_prompt.txt,742,"Shot 1/3.
+Apply the following instruction exactly and keep all constraints.
+
+Remove the bar with id=1.
+The chart contains 2 bars.
+
+Do not shift spacing or layout.
+
+Do not modify remaining bars.
+
+Do not change axes or labels.
+
+Preserve resolution.
+
+Shot 2/3.
+Apply the following instruction exactly and keep all constraints.
+
+Remove the bar with id=1.
+The chart contains 2 bars.
+
+Do not shift spacing or layout.
+
+Do not modify remaining bars.
+
+Do not change axes or labels.
+
+Preserve resolution.
+
+Shot 3/3.
+Apply the following instruction exactly and keep all constraints.
+
+Remove the bar with id=1.
+The chart contains 2 bars.
+
+Do not shift spacing or layout.
+
+Do not modify remaining bars.
+
+Do not change axes or labels.
+
+Preserve resolution.",<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\DELETE\bar\r00001_c03_17204_three_shot1.png;<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\DELETE\bar\r00001_c03_17204_three_shot2.png,2,1,25584,3,0.5549999999999999,ok,
+2026-03-06T12:17:08.971183,bulk_5_per_group,1,4,EDIT,pie,three,47635.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\dataset_test_20\pie\47635.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\EDIT\pie\r00001_c04_47635_original.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\EDIT\pie\r00001_c04_47635_three.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\EDIT\pie\r00001_c04_47635_prompt.txt,718,"Shot 1/3.
+Apply the following instruction exactly and keep all constraints.
+
+Change only the colour palette of the pie chart.
+The chart contains 10 slices.
+
+Do not add or remove slices.
+
+Do not modify layout or size.
+
+Only change colours.
+
+Shot 2/3.
+Apply the following instruction exactly and keep all constraints.
+
+Change only the colour palette of the pie chart.
+The chart contains 10 slices.
+
+Do not add or remove slices.
+
+Do not modify layout or size.
+
+Only change colours.
+
+Shot 3/3.
+Apply the following instruction exactly and keep all constraints.
+
+Change only the colour palette of the pie chart.
+The chart contains 10 slices.
+
+Do not add or remove slices.
+
+Do not modify layout or size.
+
+Only change colours.",<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\EDIT\pie\r00001_c04_47635_three_shot1.png;<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\EDIT\pie\r00001_c04_47635_three_shot2.png,10,5,25584,3,0.5549999999999999,ok,
+2026-03-06T12:18:42.687310,bulk_5_per_group,1,5,EDIT,scatter,three,101331.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\dataset_test_20\scatter\101331.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\EDIT\scatter\r00001_c05_101331_original.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\EDIT\scatter\r00001_c05_101331_three.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\EDIT\scatter\r00001_c05_101331_prompt.txt,583,"Shot 1/3.
+Apply the following instruction exactly and keep all constraints.
+
+Change only the colour of all points.
+
+Do not modify positions.
+
+Do not change axes or grid.
+
+Do not add new points.
+
+Shot 2/3.
+Apply the following instruction exactly and keep all constraints.
+
+Change only the colour of all points.
+
+Do not modify positions.
+
+Do not change axes or grid.
+
+Do not add new points.
+
+Shot 3/3.
+Apply the following instruction exactly and keep all constraints.
+
+Change only the colour of all points.
+
+Do not modify positions.
+
+Do not change axes or grid.
+
+Do not add new points.",<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\EDIT\scatter\r00001_c05_101331_three_shot1.png;<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\EDIT\scatter\r00001_c05_101331_three_shot2.png,100,45,25584,3,0.5549999999999999,ok,
+2026-03-06T12:20:33.019510,bulk_5_per_group,1,6,EDIT,line,three,44667.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\dataset_test_20\line\44667.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\EDIT\line\r00001_c06_44667_original.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\EDIT\line\r00001_c06_44667_three.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\EDIT\line\r00001_c06_44667_prompt.txt,718,"Shot 1/3.
+Apply the following instruction exactly and keep all constraints.
+
+Change only the colour of all lines and their points.
+
+Do not modify axes, grid, labels, or legend structure.
+
+Do not change layout.
+
+Do not add or remove lines.
+
+Shot 2/3.
+Apply the following instruction exactly and keep all constraints.
+
+Change only the colour of all lines and their points.
+
+Do not modify axes, grid, labels, or legend structure.
+
+Do not change layout.
+
+Do not add or remove lines.
+
+Shot 3/3.
+Apply the following instruction exactly and keep all constraints.
+
+Change only the colour of all lines and their points.
+
+Do not modify axes, grid, labels, or legend structure.
+
+Do not change layout.
+
+Do not add or remove lines.",<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\EDIT\line\r00001_c06_44667_three_shot1.png;<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\EDIT\line\r00001_c06_44667_three_shot2.png,2,1,25584,3,0.5549999999999999,ok,
+2026-03-06T12:22:05.308727,bulk_5_per_group,1,7,EDIT,bar,three,17204.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\dataset_test_20\bar\17204.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\EDIT\bar\r00001_c07_17204_original.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\EDIT\bar\r00001_c07_17204_three.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\EDIT\bar\r00001_c07_17204_prompt.txt,649,"Shot 1/3.
+Apply the following instruction exactly and keep all constraints.
+
+Change only the colour of all bars.
+
+Do not modify spacing, size, or alignment.
+
+Do not change axes or labels.
+
+Do not add or remove bars.
+
+Shot 2/3.
+Apply the following instruction exactly and keep all constraints.
+
+Change only the colour of all bars.
+
+Do not modify spacing, size, or alignment.
+
+Do not change axes or labels.
+
+Do not add or remove bars.
+
+Shot 3/3.
+Apply the following instruction exactly and keep all constraints.
+
+Change only the colour of all bars.
+
+Do not modify spacing, size, or alignment.
+
+Do not change axes or labels.
+
+Do not add or remove bars.",<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\EDIT\bar\r00001_c07_17204_three_shot1.png;<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\EDIT\bar\r00001_c07_17204_three_shot2.png,2,1,25584,3,0.5549999999999999,ok,
+2026-03-06T12:23:37.779079,bulk_5_per_group,1,8,GENERATE,pie,three,47635.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\dataset_test_20\pie\47635.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\GENERATE\pie\r00001_c08_47635_original.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\GENERATE\pie\r00001_c08_47635_three.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\GENERATE\pie\r00001_c08_47635_prompt.txt,748,"Shot 1/3.
+Apply the following instruction exactly and keep all constraints.
+
+The chart currently contains 9 slices.
+
+Add between 2 and 5 new slices.
+
+Maintain visual coherence.
+
+Do not remove existing slices.
+
+Do not add text.
+
+Preserve resolution.
+
+Shot 2/3.
+Apply the following instruction exactly and keep all constraints.
+
+The chart currently contains 9 slices.
+
+Add between 2 and 5 new slices.
+
+Maintain visual coherence.
+
+Do not remove existing slices.
+
+Do not add text.
+
+Preserve resolution.
+
+Shot 3/3.
+Apply the following instruction exactly and keep all constraints.
+
+The chart currently contains 9 slices.
+
+Add between 2 and 5 new slices.
+
+Maintain visual coherence.
+
+Do not remove existing slices.
+
+Do not add text.
+
+Preserve resolution.",<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\GENERATE\pie\r00001_c08_47635_three_shot1.png;<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\GENERATE\pie\r00001_c08_47635_three_shot2.png,9,5,25584,3,0.5549999999999999,ok,
+2026-03-06T12:25:13.521302,bulk_5_per_group,1,9,GENERATE,scatter,three,101331.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\dataset_test_20\scatter\101331.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\GENERATE\scatter\r00001_c09_101331_original.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\GENERATE\scatter\r00001_c09_101331_three.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\GENERATE\scatter\r00001_c09_101331_prompt.txt,682,"Shot 1/3.
+Apply the following instruction exactly and keep all constraints.
+
+The chart contains 138 points.
+
+Add between 3 and 10 new points.
+
+Keep style coherent.
+
+Do not modify axes or labels.
+
+Do not remove existing points.
+
+Shot 2/3.
+Apply the following instruction exactly and keep all constraints.
+
+The chart contains 138 points.
+
+Add between 3 and 10 new points.
+
+Keep style coherent.
+
+Do not modify axes or labels.
+
+Do not remove existing points.
+
+Shot 3/3.
+Apply the following instruction exactly and keep all constraints.
+
+The chart contains 138 points.
+
+Add between 3 and 10 new points.
+
+Keep style coherent.
+
+Do not modify axes or labels.
+
+Do not remove existing points.",<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\GENERATE\scatter\r00001_c09_101331_three_shot1.png;<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\GENERATE\scatter\r00001_c09_101331_three_shot2.png,138,42,25584,3,0.5549999999999999,ok,
+2026-03-06T12:27:05.634815,bulk_5_per_group,1,10,GENERATE,line,three,44667.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\dataset_test_20\line\44667.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\GENERATE\line\r00001_c10_44667_original.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\GENERATE\line\r00001_c10_44667_three.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\GENERATE\line\r00001_c10_44667_prompt.txt,664,"Shot 1/3.
+Apply the following instruction exactly and keep all constraints.
+
+The chart contains 3 lines.
+
+Add between 1 and 3 new lines.
+
+Keep visual style consistent.
+
+Add legend entry if necessary.
+
+Do not modify axes.
+
+Shot 2/3.
+Apply the following instruction exactly and keep all constraints.
+
+The chart contains 3 lines.
+
+Add between 1 and 3 new lines.
+
+Keep visual style consistent.
+
+Add legend entry if necessary.
+
+Do not modify axes.
+
+Shot 3/3.
+Apply the following instruction exactly and keep all constraints.
+
+The chart contains 3 lines.
+
+Add between 1 and 3 new lines.
+
+Keep visual style consistent.
+
+Add legend entry if necessary.
+
+Do not modify axes.",<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\GENERATE\line\r00001_c10_44667_three_shot1.png;<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\GENERATE\line\r00001_c10_44667_three_shot2.png,3,2,25584,3,0.5549999999999999,ok,
+2026-03-06T12:28:44.596585,bulk_5_per_group,1,11,GENERATE,bar,three,17204.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\dataset_test_20\bar\17204.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\GENERATE\bar\r00001_c11_17204_original.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\GENERATE\bar\r00001_c11_17204_three.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\GENERATE\bar\r00001_c11_17204_prompt.txt,748,"Shot 1/3.
+Apply the following instruction exactly and keep all constraints.
+
+The chart contains 2 bars.
+
+Add between 2 and 5 new bars.
+
+Maintain spacing and alignment.
+
+Do not remove existing bars.
+
+Do not modify axes or text.
+
+Preserve resolution.
+
+Shot 2/3.
+Apply the following instruction exactly and keep all constraints.
+
+The chart contains 2 bars.
+
+Add between 2 and 5 new bars.
+
+Maintain spacing and alignment.
+
+Do not remove existing bars.
+
+Do not modify axes or text.
+
+Preserve resolution.
+
+Shot 3/3.
+Apply the following instruction exactly and keep all constraints.
+
+The chart contains 2 bars.
+
+Add between 2 and 5 new bars.
+
+Maintain spacing and alignment.
+
+Do not remove existing bars.
+
+Do not modify axes or text.
+
+Preserve resolution.",<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\GENERATE\bar\r00001_c11_17204_three_shot1.png;<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\GENERATE\bar\r00001_c11_17204_three_shot2.png,2,1,25584,3,0.5549999999999999,ok,
+2026-03-06T12:30:12.581458,bulk_5_per_group,2,0,DELETE,pie,three,53178.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\dataset_test_20\pie\53178.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\DELETE\pie\r00002_c00_53178_original.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\DELETE\pie\r00002_c00_53178_three.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\DELETE\pie\r00002_c00_53178_prompt.txt,1099,"Shot 1/3.
+Apply the following instruction exactly and keep all constraints.
+
+Remove the pie slice with id=4.
+The chart contains 8 slices.
+
+After removal:
+
+The remaining slices must visually represent 100%.
+
+Do not modify colour, border, or position of the remaining slices.
+
+Do not create new slices.
+
+Preserve resolution and layout.
+
+Only edit the specified slice.
+
+Shot 2/3.
+Apply the following instruction exactly and keep all constraints.
+
+Remove the pie slice with id=4.
+The chart contains 8 slices.
+
+After removal:
+
+The remaining slices must visually represent 100%.
+
+Do not modify colour, border, or position of the remaining slices.
+
+Do not create new slices.
+
+Preserve resolution and layout.
+
+Only edit the specified slice.
+
+Shot 3/3.
+Apply the following instruction exactly and keep all constraints.
+
+Remove the pie slice with id=4.
+The chart contains 8 slices.
+
+After removal:
+
+The remaining slices must visually represent 100%.
+
+Do not modify colour, border, or position of the remaining slices.
+
+Do not create new slices.
+
+Preserve resolution and layout.
+
+Only edit the specified slice.",<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\DELETE\pie\r00002_c00_53178_three_shot1.png;<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\DELETE\pie\r00002_c00_53178_three_shot2.png,8,4,25584,3,0.5549999999999999,ok,
+2026-03-06T12:31:58.876123,bulk_5_per_group,2,1,DELETE,scatter,three,93323.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\dataset_test_20\scatter\93323.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\DELETE\scatter\r00002_c01_93323_original.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\DELETE\scatter\r00002_c01_93323_three.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\DELETE\scatter\r00002_c01_93323_prompt.txt,817,"Shot 1/3.
+Apply the following instruction exactly and keep all constraints.
+
+Remove the points with id=24.
+The chart contains 50 points.
+
+Do not change remaining points.
+
+Do not modify axes, gridlines, labels, or layout.
+
+Do not create new elements.
+
+Preserve resolution.
+
+Shot 2/3.
+Apply the following instruction exactly and keep all constraints.
+
+Remove the points with id=24.
+The chart contains 50 points.
+
+Do not change remaining points.
+
+Do not modify axes, gridlines, labels, or layout.
+
+Do not create new elements.
+
+Preserve resolution.
+
+Shot 3/3.
+Apply the following instruction exactly and keep all constraints.
+
+Remove the points with id=24.
+The chart contains 50 points.
+
+Do not change remaining points.
+
+Do not modify axes, gridlines, labels, or layout.
+
+Do not create new elements.
+
+Preserve resolution.",<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\DELETE\scatter\r00002_c01_93323_three_shot1.png;<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\DELETE\scatter\r00002_c01_93323_three_shot2.png,50,24,25584,3,0.5549999999999999,ok,
+2026-03-06T12:33:38.384222,bulk_5_per_group,2,2,DELETE,line,three,168761.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\dataset_test_20\line\168761.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\DELETE\line\r00002_c02_168761_original.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\DELETE\line\r00002_c02_168761_three.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\DELETE\line\r00002_c02_168761_prompt.txt,829,"Shot 1/3.
+Apply the following instruction exactly and keep all constraints.
+
+Remove the line with id=4.
+The chart contains 8 lines.
+
+If no lines remain, leave the chart empty.
+
+Do not modify remaining lines.
+
+Do not modify axes, grid, legend, or labels.
+
+Preserve resolution.
+
+Shot 2/3.
+Apply the following instruction exactly and keep all constraints.
+
+Remove the line with id=4.
+The chart contains 8 lines.
+
+If no lines remain, leave the chart empty.
+
+Do not modify remaining lines.
+
+Do not modify axes, grid, legend, or labels.
+
+Preserve resolution.
+
+Shot 3/3.
+Apply the following instruction exactly and keep all constraints.
+
+Remove the line with id=4.
+The chart contains 8 lines.
+
+If no lines remain, leave the chart empty.
+
+Do not modify remaining lines.
+
+Do not modify axes, grid, legend, or labels.
+
+Preserve resolution.",<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\DELETE\line\r00002_c02_168761_three_shot1.png;<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\DELETE\line\r00002_c02_168761_three_shot2.png,8,4,25584,3,0.5549999999999999,ok,
+2026-03-06T12:35:22.939265,bulk_5_per_group,2,3,DELETE,bar,three,9899.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\dataset_test_20\bar\9899.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\DELETE\bar\r00002_c03_9899_original.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\DELETE\bar\r00002_c03_9899_three.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\DELETE\bar\r00002_c03_9899_prompt.txt,742,"Shot 1/3.
+Apply the following instruction exactly and keep all constraints.
+
+Remove the bar with id=3.
+The chart contains 5 bars.
+
+Do not shift spacing or layout.
+
+Do not modify remaining bars.
+
+Do not change axes or labels.
+
+Preserve resolution.
+
+Shot 2/3.
+Apply the following instruction exactly and keep all constraints.
+
+Remove the bar with id=3.
+The chart contains 5 bars.
+
+Do not shift spacing or layout.
+
+Do not modify remaining bars.
+
+Do not change axes or labels.
+
+Preserve resolution.
+
+Shot 3/3.
+Apply the following instruction exactly and keep all constraints.
+
+Remove the bar with id=3.
+The chart contains 5 bars.
+
+Do not shift spacing or layout.
+
+Do not modify remaining bars.
+
+Do not change axes or labels.
+
+Preserve resolution.",<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\DELETE\bar\r00002_c03_9899_three_shot1.png;<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\DELETE\bar\r00002_c03_9899_three_shot2.png,5,3,25584,3,0.5549999999999999,ok,
+2026-03-06T12:36:57.692273,bulk_5_per_group,2,4,EDIT,pie,three,53178.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\dataset_test_20\pie\53178.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\EDIT\pie\r00002_c04_53178_original.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\EDIT\pie\r00002_c04_53178_three.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\EDIT\pie\r00002_c04_53178_prompt.txt,715,"Shot 1/3.
+Apply the following instruction exactly and keep all constraints.
+
+Change only the colour palette of the pie chart.
+The chart contains 8 slices.
+
+Do not add or remove slices.
+
+Do not modify layout or size.
+
+Only change colours.
+
+Shot 2/3.
+Apply the following instruction exactly and keep all constraints.
+
+Change only the colour palette of the pie chart.
+The chart contains 8 slices.
+
+Do not add or remove slices.
+
+Do not modify layout or size.
+
+Only change colours.
+
+Shot 3/3.
+Apply the following instruction exactly and keep all constraints.
+
+Change only the colour palette of the pie chart.
+The chart contains 8 slices.
+
+Do not add or remove slices.
+
+Do not modify layout or size.
+
+Only change colours.",<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\EDIT\pie\r00002_c04_53178_three_shot1.png;<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\EDIT\pie\r00002_c04_53178_three_shot2.png,8,5,25584,3,0.5549999999999999,ok,
+2026-03-06T12:38:30.481972,bulk_5_per_group,2,5,EDIT,scatter,three,93323.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\dataset_test_20\scatter\93323.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\EDIT\scatter\r00002_c05_93323_original.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\EDIT\scatter\r00002_c05_93323_three.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\EDIT\scatter\r00002_c05_93323_prompt.txt,583,"Shot 1/3.
+Apply the following instruction exactly and keep all constraints.
+
+Change only the colour of all points.
+
+Do not modify positions.
+
+Do not change axes or grid.
+
+Do not add new points.
+
+Shot 2/3.
+Apply the following instruction exactly and keep all constraints.
+
+Change only the colour of all points.
+
+Do not modify positions.
+
+Do not change axes or grid.
+
+Do not add new points.
+
+Shot 3/3.
+Apply the following instruction exactly and keep all constraints.
+
+Change only the colour of all points.
+
+Do not modify positions.
+
+Do not change axes or grid.
+
+Do not add new points.",<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\EDIT\scatter\r00002_c05_93323_three_shot1.png;<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\EDIT\scatter\r00002_c05_93323_three_shot2.png,48,23,25584,3,0.5549999999999999,ok,
+2026-03-06T12:40:00.012421,bulk_5_per_group,2,6,EDIT,line,three,168761.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\dataset_test_20\line\168761.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\EDIT\line\r00002_c06_168761_original.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\EDIT\line\r00002_c06_168761_three.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\EDIT\line\r00002_c06_168761_prompt.txt,718,"Shot 1/3.
+Apply the following instruction exactly and keep all constraints.
+
+Change only the colour of all lines and their points.
+
+Do not modify axes, grid, labels, or legend structure.
+
+Do not change layout.
+
+Do not add or remove lines.
+
+Shot 2/3.
+Apply the following instruction exactly and keep all constraints.
+
+Change only the colour of all lines and their points.
+
+Do not modify axes, grid, labels, or legend structure.
+
+Do not change layout.
+
+Do not add or remove lines.
+
+Shot 3/3.
+Apply the following instruction exactly and keep all constraints.
+
+Change only the colour of all lines and their points.
+
+Do not modify axes, grid, labels, or legend structure.
+
+Do not change layout.
+
+Do not add or remove lines.",<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\EDIT\line\r00002_c06_168761_three_shot1.png;<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\EDIT\line\r00002_c06_168761_three_shot2.png,9,5,25584,3,0.5549999999999999,ok,
+2026-03-06T12:41:40.017695,bulk_5_per_group,2,7,EDIT,bar,three,9899.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\dataset_test_20\bar\9899.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\EDIT\bar\r00002_c07_9899_original.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\EDIT\bar\r00002_c07_9899_three.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\EDIT\bar\r00002_c07_9899_prompt.txt,649,"Shot 1/3.
+Apply the following instruction exactly and keep all constraints.
+
+Change only the colour of all bars.
+
+Do not modify spacing, size, or alignment.
+
+Do not change axes or labels.
+
+Do not add or remove bars.
+
+Shot 2/3.
+Apply the following instruction exactly and keep all constraints.
+
+Change only the colour of all bars.
+
+Do not modify spacing, size, or alignment.
+
+Do not change axes or labels.
+
+Do not add or remove bars.
+
+Shot 3/3.
+Apply the following instruction exactly and keep all constraints.
+
+Change only the colour of all bars.
+
+Do not modify spacing, size, or alignment.
+
+Do not change axes or labels.
+
+Do not add or remove bars.",<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\EDIT\bar\r00002_c07_9899_three_shot1.png;<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\EDIT\bar\r00002_c07_9899_three_shot2.png,5,3,25584,3,0.5549999999999999,ok,
+2026-03-06T12:43:07.314028,bulk_5_per_group,2,8,GENERATE,pie,three,53178.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\dataset_test_20\pie\53178.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\GENERATE\pie\r00002_c08_53178_original.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\GENERATE\pie\r00002_c08_53178_three.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\GENERATE\pie\r00002_c08_53178_prompt.txt,748,"Shot 1/3.
+Apply the following instruction exactly and keep all constraints.
+
+The chart currently contains 8 slices.
+
+Add between 2 and 5 new slices.
+
+Maintain visual coherence.
+
+Do not remove existing slices.
+
+Do not add text.
+
+Preserve resolution.
+
+Shot 2/3.
+Apply the following instruction exactly and keep all constraints.
+
+The chart currently contains 8 slices.
+
+Add between 2 and 5 new slices.
+
+Maintain visual coherence.
+
+Do not remove existing slices.
+
+Do not add text.
+
+Preserve resolution.
+
+Shot 3/3.
+Apply the following instruction exactly and keep all constraints.
+
+The chart currently contains 8 slices.
+
+Add between 2 and 5 new slices.
+
+Maintain visual coherence.
+
+Do not remove existing slices.
+
+Do not add text.
+
+Preserve resolution.",<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\GENERATE\pie\r00002_c08_53178_three_shot1.png;<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\GENERATE\pie\r00002_c08_53178_three_shot2.png,8,5,25584,3,0.5549999999999999,ok,
+2026-03-06T12:44:43.338255,bulk_5_per_group,2,9,GENERATE,scatter,three,93323.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\dataset_test_20\scatter\93323.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\GENERATE\scatter\r00002_c09_93323_original.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\GENERATE\scatter\r00002_c09_93323_three.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\GENERATE\scatter\r00002_c09_93323_prompt.txt,679,"Shot 1/3.
+Apply the following instruction exactly and keep all constraints.
+
+The chart contains 47 points.
+
+Add between 3 and 10 new points.
+
+Keep style coherent.
+
+Do not modify axes or labels.
+
+Do not remove existing points.
+
+Shot 2/3.
+Apply the following instruction exactly and keep all constraints.
+
+The chart contains 47 points.
+
+Add between 3 and 10 new points.
+
+Keep style coherent.
+
+Do not modify axes or labels.
+
+Do not remove existing points.
+
+Shot 3/3.
+Apply the following instruction exactly and keep all constraints.
+
+The chart contains 47 points.
+
+Add between 3 and 10 new points.
+
+Keep style coherent.
+
+Do not modify axes or labels.
+
+Do not remove existing points.",<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\GENERATE\scatter\r00002_c09_93323_three_shot1.png;<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\GENERATE\scatter\r00002_c09_93323_three_shot2.png,47,24,25584,3,0.5549999999999999,ok,
+2026-03-06T12:46:27.509513,bulk_5_per_group,2,10,GENERATE,line,three,168761.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\dataset_test_20\line\168761.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\GENERATE\line\r00002_c10_168761_original.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\GENERATE\line\r00002_c10_168761_three.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\GENERATE\line\r00002_c10_168761_prompt.txt,664,"Shot 1/3.
+Apply the following instruction exactly and keep all constraints.
+
+The chart contains 8 lines.
+
+Add between 1 and 3 new lines.
+
+Keep visual style consistent.
+
+Add legend entry if necessary.
+
+Do not modify axes.
+
+Shot 2/3.
+Apply the following instruction exactly and keep all constraints.
+
+The chart contains 8 lines.
+
+Add between 1 and 3 new lines.
+
+Keep visual style consistent.
+
+Add legend entry if necessary.
+
+Do not modify axes.
+
+Shot 3/3.
+Apply the following instruction exactly and keep all constraints.
+
+The chart contains 8 lines.
+
+Add between 1 and 3 new lines.
+
+Keep visual style consistent.
+
+Add legend entry if necessary.
+
+Do not modify axes.",<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\GENERATE\line\r00002_c10_168761_three_shot1.png;<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\GENERATE\line\r00002_c10_168761_three_shot2.png,8,4,25584,3,0.5549999999999999,ok,
+2026-03-06T12:48:17.577109,bulk_5_per_group,2,11,GENERATE,bar,three,9899.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\dataset_test_20\bar\9899.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\GENERATE\bar\r00002_c11_9899_original.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\GENERATE\bar\r00002_c11_9899_three.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\GENERATE\bar\r00002_c11_9899_prompt.txt,748,"Shot 1/3.
+Apply the following instruction exactly and keep all constraints.
+
+The chart contains 6 bars.
+
+Add between 2 and 5 new bars.
+
+Maintain spacing and alignment.
+
+Do not remove existing bars.
+
+Do not modify axes or text.
+
+Preserve resolution.
+
+Shot 2/3.
+Apply the following instruction exactly and keep all constraints.
+
+The chart contains 6 bars.
+
+Add between 2 and 5 new bars.
+
+Maintain spacing and alignment.
+
+Do not remove existing bars.
+
+Do not modify axes or text.
+
+Preserve resolution.
+
+Shot 3/3.
+Apply the following instruction exactly and keep all constraints.
+
+The chart contains 6 bars.
+
+Add between 2 and 5 new bars.
+
+Maintain spacing and alignment.
+
+Do not remove existing bars.
+
+Do not modify axes or text.
+
+Preserve resolution.",<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\GENERATE\bar\r00002_c11_9899_three_shot1.png;<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\GENERATE\bar\r00002_c11_9899_three_shot2.png,6,3,25584,3,0.5549999999999999,ok,
+2026-03-06T12:49:57.276621,bulk_5_per_group,3,0,DELETE,pie,three,46473.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\dataset_test_20\pie\46473.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\DELETE\pie\r00003_c00_46473_original.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\DELETE\pie\r00003_c00_46473_three.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\DELETE\pie\r00003_c00_46473_prompt.txt,1099,"Shot 1/3.
+Apply the following instruction exactly and keep all constraints.
+
+Remove the pie slice with id=5.
+The chart contains 8 slices.
+
+After removal:
+
+The remaining slices must visually represent 100%.
+
+Do not modify colour, border, or position of the remaining slices.
+
+Do not create new slices.
+
+Preserve resolution and layout.
+
+Only edit the specified slice.
+
+Shot 2/3.
+Apply the following instruction exactly and keep all constraints.
+
+Remove the pie slice with id=5.
+The chart contains 8 slices.
+
+After removal:
+
+The remaining slices must visually represent 100%.
+
+Do not modify colour, border, or position of the remaining slices.
+
+Do not create new slices.
+
+Preserve resolution and layout.
+
+Only edit the specified slice.
+
+Shot 3/3.
+Apply the following instruction exactly and keep all constraints.
+
+Remove the pie slice with id=5.
+The chart contains 8 slices.
+
+After removal:
+
+The remaining slices must visually represent 100%.
+
+Do not modify colour, border, or position of the remaining slices.
+
+Do not create new slices.
+
+Preserve resolution and layout.
+
+Only edit the specified slice.",<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\DELETE\pie\r00003_c00_46473_three_shot1.png;<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\DELETE\pie\r00003_c00_46473_three_shot2.png,8,5,25584,3,0.5549999999999999,ok,
+2026-03-06T12:51:41.242635,bulk_5_per_group,3,1,DELETE,scatter,three,90036.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\dataset_test_20\scatter\90036.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\DELETE\scatter\r00003_c01_90036_original.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\DELETE\scatter\r00003_c01_90036_three.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\DELETE\scatter\r00003_c01_90036_prompt.txt,814,"Shot 1/3.
+Apply the following instruction exactly and keep all constraints.
+
+Remove the points with id=7.
+The chart contains 21 points.
+
+Do not change remaining points.
+
+Do not modify axes, gridlines, labels, or layout.
+
+Do not create new elements.
+
+Preserve resolution.
+
+Shot 2/3.
+Apply the following instruction exactly and keep all constraints.
+
+Remove the points with id=7.
+The chart contains 21 points.
+
+Do not change remaining points.
+
+Do not modify axes, gridlines, labels, or layout.
+
+Do not create new elements.
+
+Preserve resolution.
+
+Shot 3/3.
+Apply the following instruction exactly and keep all constraints.
+
+Remove the points with id=7.
+The chart contains 21 points.
+
+Do not change remaining points.
+
+Do not modify axes, gridlines, labels, or layout.
+
+Do not create new elements.
+
+Preserve resolution.",<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\DELETE\scatter\r00003_c01_90036_three_shot1.png;<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\DELETE\scatter\r00003_c01_90036_three_shot2.png,21,7,25584,3,0.5549999999999999,ok,
+2026-03-06T12:53:33.586334,bulk_5_per_group,3,2,DELETE,line,three,166536.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\dataset_test_20\line\166536.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\DELETE\line\r00003_c02_166536_original.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\DELETE\line\r00003_c02_166536_three.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\DELETE\line\r00003_c02_166536_prompt.txt,829,"Shot 1/3.
+Apply the following instruction exactly and keep all constraints.
+
+Remove the line with id=2.
+The chart contains 3 lines.
+
+If no lines remain, leave the chart empty.
+
+Do not modify remaining lines.
+
+Do not modify axes, grid, legend, or labels.
+
+Preserve resolution.
+
+Shot 2/3.
+Apply the following instruction exactly and keep all constraints.
+
+Remove the line with id=2.
+The chart contains 3 lines.
+
+If no lines remain, leave the chart empty.
+
+Do not modify remaining lines.
+
+Do not modify axes, grid, legend, or labels.
+
+Preserve resolution.
+
+Shot 3/3.
+Apply the following instruction exactly and keep all constraints.
+
+Remove the line with id=2.
+The chart contains 3 lines.
+
+If no lines remain, leave the chart empty.
+
+Do not modify remaining lines.
+
+Do not modify axes, grid, legend, or labels.
+
+Preserve resolution.",<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\DELETE\line\r00003_c02_166536_three_shot1.png;<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\DELETE\line\r00003_c02_166536_three_shot2.png,3,2,25584,3,0.5549999999999999,ok,
+2026-03-06T12:55:11.199863,bulk_5_per_group,3,3,DELETE,bar,three,11264.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\dataset_test_20\bar\11264.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\DELETE\bar\r00003_c03_11264_original.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\DELETE\bar\r00003_c03_11264_three.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\DELETE\bar\r00003_c03_11264_prompt.txt,742,"Shot 1/3.
+Apply the following instruction exactly and keep all constraints.
+
+Remove the bar with id=1.
+The chart contains 4 bars.
+
+Do not shift spacing or layout.
+
+Do not modify remaining bars.
+
+Do not change axes or labels.
+
+Preserve resolution.
+
+Shot 2/3.
+Apply the following instruction exactly and keep all constraints.
+
+Remove the bar with id=1.
+The chart contains 4 bars.
+
+Do not shift spacing or layout.
+
+Do not modify remaining bars.
+
+Do not change axes or labels.
+
+Preserve resolution.
+
+Shot 3/3.
+Apply the following instruction exactly and keep all constraints.
+
+Remove the bar with id=1.
+The chart contains 4 bars.
+
+Do not shift spacing or layout.
+
+Do not modify remaining bars.
+
+Do not change axes or labels.
+
+Preserve resolution.",<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\DELETE\bar\r00003_c03_11264_three_shot1.png;<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\DELETE\bar\r00003_c03_11264_three_shot2.png,4,1,25584,3,0.5549999999999999,ok,
+2026-03-06T12:56:46.081315,bulk_5_per_group,3,4,EDIT,pie,three,46473.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\dataset_test_20\pie\46473.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\EDIT\pie\r00003_c04_46473_original.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\EDIT\pie\r00003_c04_46473_three.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\EDIT\pie\r00003_c04_46473_prompt.txt,715,"Shot 1/3.
+Apply the following instruction exactly and keep all constraints.
+
+Change only the colour palette of the pie chart.
+The chart contains 8 slices.
+
+Do not add or remove slices.
+
+Do not modify layout or size.
+
+Only change colours.
+
+Shot 2/3.
+Apply the following instruction exactly and keep all constraints.
+
+Change only the colour palette of the pie chart.
+The chart contains 8 slices.
+
+Do not add or remove slices.
+
+Do not modify layout or size.
+
+Only change colours.
+
+Shot 3/3.
+Apply the following instruction exactly and keep all constraints.
+
+Change only the colour palette of the pie chart.
+The chart contains 8 slices.
+
+Do not add or remove slices.
+
+Do not modify layout or size.
+
+Only change colours.",<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\EDIT\pie\r00003_c04_46473_three_shot1.png;<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\EDIT\pie\r00003_c04_46473_three_shot2.png,8,4,25584,3,0.5549999999999999,ok,
+2026-03-06T12:58:11.602277,bulk_5_per_group,3,5,EDIT,scatter,three,90036.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\dataset_test_20\scatter\90036.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\EDIT\scatter\r00003_c05_90036_original.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\EDIT\scatter\r00003_c05_90036_three.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\EDIT\scatter\r00003_c05_90036_prompt.txt,583,"Shot 1/3.
+Apply the following instruction exactly and keep all constraints.
+
+Change only the colour of all points.
+
+Do not modify positions.
+
+Do not change axes or grid.
+
+Do not add new points.
+
+Shot 2/3.
+Apply the following instruction exactly and keep all constraints.
+
+Change only the colour of all points.
+
+Do not modify positions.
+
+Do not change axes or grid.
+
+Do not add new points.
+
+Shot 3/3.
+Apply the following instruction exactly and keep all constraints.
+
+Change only the colour of all points.
+
+Do not modify positions.
+
+Do not change axes or grid.
+
+Do not add new points.",<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\EDIT\scatter\r00003_c05_90036_three_shot1.png;<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\EDIT\scatter\r00003_c05_90036_three_shot2.png,30,15,25584,3,0.5549999999999999,ok,
+2026-03-06T12:59:58.998972,bulk_5_per_group,3,6,EDIT,line,three,166536.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\dataset_test_20\line\166536.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\EDIT\line\r00003_c06_166536_original.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\EDIT\line\r00003_c06_166536_three.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\EDIT\line\r00003_c06_166536_prompt.txt,718,"Shot 1/3.
+Apply the following instruction exactly and keep all constraints.
+
+Change only the colour of all lines and their points.
+
+Do not modify axes, grid, labels, or legend structure.
+
+Do not change layout.
+
+Do not add or remove lines.
+
+Shot 2/3.
+Apply the following instruction exactly and keep all constraints.
+
+Change only the colour of all lines and their points.
+
+Do not modify axes, grid, labels, or legend structure.
+
+Do not change layout.
+
+Do not add or remove lines.
+
+Shot 3/3.
+Apply the following instruction exactly and keep all constraints.
+
+Change only the colour of all lines and their points.
+
+Do not modify axes, grid, labels, or legend structure.
+
+Do not change layout.
+
+Do not add or remove lines.",<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\EDIT\line\r00003_c06_166536_three_shot1.png;<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\EDIT\line\r00003_c06_166536_three_shot2.png,3,2,25584,3,0.5549999999999999,ok,
+2026-03-06T13:01:40.354158,bulk_5_per_group,3,7,EDIT,bar,three,11264.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\dataset_test_20\bar\11264.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\EDIT\bar\r00003_c07_11264_original.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\EDIT\bar\r00003_c07_11264_three.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\EDIT\bar\r00003_c07_11264_prompt.txt,649,"Shot 1/3.
+Apply the following instruction exactly and keep all constraints.
+
+Change only the colour of all bars.
+
+Do not modify spacing, size, or alignment.
+
+Do not change axes or labels.
+
+Do not add or remove bars.
+
+Shot 2/3.
+Apply the following instruction exactly and keep all constraints.
+
+Change only the colour of all bars.
+
+Do not modify spacing, size, or alignment.
+
+Do not change axes or labels.
+
+Do not add or remove bars.
+
+Shot 3/3.
+Apply the following instruction exactly and keep all constraints.
+
+Change only the colour of all bars.
+
+Do not modify spacing, size, or alignment.
+
+Do not change axes or labels.
+
+Do not add or remove bars.",<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\EDIT\bar\r00003_c07_11264_three_shot1.png;<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\EDIT\bar\r00003_c07_11264_three_shot2.png,4,2,25584,3,0.5549999999999999,ok,
+2026-03-06T13:03:06.064914,bulk_5_per_group,3,8,GENERATE,pie,three,46473.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\dataset_test_20\pie\46473.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\GENERATE\pie\r00003_c08_46473_original.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\GENERATE\pie\r00003_c08_46473_three.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\GENERATE\pie\r00003_c08_46473_prompt.txt,748,"Shot 1/3.
+Apply the following instruction exactly and keep all constraints.
+
+The chart currently contains 8 slices.
+
+Add between 2 and 5 new slices.
+
+Maintain visual coherence.
+
+Do not remove existing slices.
+
+Do not add text.
+
+Preserve resolution.
+
+Shot 2/3.
+Apply the following instruction exactly and keep all constraints.
+
+The chart currently contains 8 slices.
+
+Add between 2 and 5 new slices.
+
+Maintain visual coherence.
+
+Do not remove existing slices.
+
+Do not add text.
+
+Preserve resolution.
+
+Shot 3/3.
+Apply the following instruction exactly and keep all constraints.
+
+The chart currently contains 8 slices.
+
+Add between 2 and 5 new slices.
+
+Maintain visual coherence.
+
+Do not remove existing slices.
+
+Do not add text.
+
+Preserve resolution.",<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\GENERATE\pie\r00003_c08_46473_three_shot1.png;<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\GENERATE\pie\r00003_c08_46473_three_shot2.png,8,4,25584,3,0.5549999999999999,ok,
+2026-03-06T13:04:37.299400,bulk_5_per_group,3,9,GENERATE,scatter,three,90036.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\dataset_test_20\scatter\90036.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\GENERATE\scatter\r00003_c09_90036_original.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\GENERATE\scatter\r00003_c09_90036_three.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\GENERATE\scatter\r00003_c09_90036_prompt.txt,679,"Shot 1/3.
+Apply the following instruction exactly and keep all constraints.
+
+The chart contains 18 points.
+
+Add between 3 and 10 new points.
+
+Keep style coherent.
+
+Do not modify axes or labels.
+
+Do not remove existing points.
+
+Shot 2/3.
+Apply the following instruction exactly and keep all constraints.
+
+The chart contains 18 points.
+
+Add between 3 and 10 new points.
+
+Keep style coherent.
+
+Do not modify axes or labels.
+
+Do not remove existing points.
+
+Shot 3/3.
+Apply the following instruction exactly and keep all constraints.
+
+The chart contains 18 points.
+
+Add between 3 and 10 new points.
+
+Keep style coherent.
+
+Do not modify axes or labels.
+
+Do not remove existing points.",<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\GENERATE\scatter\r00003_c09_90036_three_shot1.png;<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\GENERATE\scatter\r00003_c09_90036_three_shot2.png,18,10,25584,3,0.5549999999999999,ok,
+2026-03-06T13:06:23.024700,bulk_5_per_group,3,10,GENERATE,line,three,166536.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\dataset_test_20\line\166536.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\GENERATE\line\r00003_c10_166536_original.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\GENERATE\line\r00003_c10_166536_three.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\GENERATE\line\r00003_c10_166536_prompt.txt,664,"Shot 1/3.
+Apply the following instruction exactly and keep all constraints.
+
+The chart contains 3 lines.
+
+Add between 1 and 3 new lines.
+
+Keep visual style consistent.
+
+Add legend entry if necessary.
+
+Do not modify axes.
+
+Shot 2/3.
+Apply the following instruction exactly and keep all constraints.
+
+The chart contains 3 lines.
+
+Add between 1 and 3 new lines.
+
+Keep visual style consistent.
+
+Add legend entry if necessary.
+
+Do not modify axes.
+
+Shot 3/3.
+Apply the following instruction exactly and keep all constraints.
+
+The chart contains 3 lines.
+
+Add between 1 and 3 new lines.
+
+Keep visual style consistent.
+
+Add legend entry if necessary.
+
+Do not modify axes.",<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\GENERATE\line\r00003_c10_166536_three_shot1.png;<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\GENERATE\line\r00003_c10_166536_three_shot2.png,3,2,25584,3,0.5549999999999999,ok,
+2026-03-06T13:08:05.053505,bulk_5_per_group,3,11,GENERATE,bar,three,11264.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\dataset_test_20\bar\11264.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\GENERATE\bar\r00003_c11_11264_original.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\GENERATE\bar\r00003_c11_11264_three.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\GENERATE\bar\r00003_c11_11264_prompt.txt,748,"Shot 1/3.
+Apply the following instruction exactly and keep all constraints.
+
+The chart contains 4 bars.
+
+Add between 2 and 5 new bars.
+
+Maintain spacing and alignment.
+
+Do not remove existing bars.
+
+Do not modify axes or text.
+
+Preserve resolution.
+
+Shot 2/3.
+Apply the following instruction exactly and keep all constraints.
+
+The chart contains 4 bars.
+
+Add between 2 and 5 new bars.
+
+Maintain spacing and alignment.
+
+Do not remove existing bars.
+
+Do not modify axes or text.
+
+Preserve resolution.
+
+Shot 3/3.
+Apply the following instruction exactly and keep all constraints.
+
+The chart contains 4 bars.
+
+Add between 2 and 5 new bars.
+
+Maintain spacing and alignment.
+
+Do not remove existing bars.
+
+Do not modify axes or text.
+
+Preserve resolution.",<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\GENERATE\bar\r00003_c11_11264_three_shot1.png;<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\GENERATE\bar\r00003_c11_11264_three_shot2.png,4,2,25584,3,0.5549999999999999,ok,
+2026-03-06T13:09:52.326719,bulk_5_per_group,4,0,DELETE,pie,three,42849.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\dataset_test_20\pie\42849.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\DELETE\pie\r00004_c00_42849_original.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\DELETE\pie\r00004_c00_42849_three.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\DELETE\pie\r00004_c00_42849_prompt.txt,1099,"Shot 1/3.
+Apply the following instruction exactly and keep all constraints.
+
+Remove the pie slice with id=4.
+The chart contains 8 slices.
+
+After removal:
+
+The remaining slices must visually represent 100%.
+
+Do not modify colour, border, or position of the remaining slices.
+
+Do not create new slices.
+
+Preserve resolution and layout.
+
+Only edit the specified slice.
+
+Shot 2/3.
+Apply the following instruction exactly and keep all constraints.
+
+Remove the pie slice with id=4.
+The chart contains 8 slices.
+
+After removal:
+
+The remaining slices must visually represent 100%.
+
+Do not modify colour, border, or position of the remaining slices.
+
+Do not create new slices.
+
+Preserve resolution and layout.
+
+Only edit the specified slice.
+
+Shot 3/3.
+Apply the following instruction exactly and keep all constraints.
+
+Remove the pie slice with id=4.
+The chart contains 8 slices.
+
+After removal:
+
+The remaining slices must visually represent 100%.
+
+Do not modify colour, border, or position of the remaining slices.
+
+Do not create new slices.
+
+Preserve resolution and layout.
+
+Only edit the specified slice.",<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\DELETE\pie\r00004_c00_42849_three_shot1.png;<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\DELETE\pie\r00004_c00_42849_three_shot2.png,8,4,25584,3,0.5549999999999999,ok,
+2026-03-06T13:11:38.333453,bulk_5_per_group,4,1,DELETE,scatter,three,84021.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\dataset_test_20\scatter\84021.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\DELETE\scatter\r00004_c01_84021_original.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\DELETE\scatter\r00004_c01_84021_three.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\DELETE\scatter\r00004_c01_84021_prompt.txt,817,"Shot 1/3.
+Apply the following instruction exactly and keep all constraints.
+
+Remove the points with id=25.
+The chart contains 40 points.
+
+Do not change remaining points.
+
+Do not modify axes, gridlines, labels, or layout.
+
+Do not create new elements.
+
+Preserve resolution.
+
+Shot 2/3.
+Apply the following instruction exactly and keep all constraints.
+
+Remove the points with id=25.
+The chart contains 40 points.
+
+Do not change remaining points.
+
+Do not modify axes, gridlines, labels, or layout.
+
+Do not create new elements.
+
+Preserve resolution.
+
+Shot 3/3.
+Apply the following instruction exactly and keep all constraints.
+
+Remove the points with id=25.
+The chart contains 40 points.
+
+Do not change remaining points.
+
+Do not modify axes, gridlines, labels, or layout.
+
+Do not create new elements.
+
+Preserve resolution.",<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\DELETE\scatter\r00004_c01_84021_three_shot1.png;<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\DELETE\scatter\r00004_c01_84021_three_shot2.png,40,25,25584,3,0.5549999999999999,ok,
+2026-03-06T13:13:18.416554,bulk_5_per_group,4,2,DELETE,line,three,197852.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\dataset_test_20\line\197852.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\DELETE\line\r00004_c02_197852_original.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\DELETE\line\r00004_c02_197852_three.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\DELETE\line\r00004_c02_197852_prompt.txt,829,"Shot 1/3.
+Apply the following instruction exactly and keep all constraints.
+
+Remove the line with id=2.
+The chart contains 3 lines.
+
+If no lines remain, leave the chart empty.
+
+Do not modify remaining lines.
+
+Do not modify axes, grid, legend, or labels.
+
+Preserve resolution.
+
+Shot 2/3.
+Apply the following instruction exactly and keep all constraints.
+
+Remove the line with id=2.
+The chart contains 3 lines.
+
+If no lines remain, leave the chart empty.
+
+Do not modify remaining lines.
+
+Do not modify axes, grid, legend, or labels.
+
+Preserve resolution.
+
+Shot 3/3.
+Apply the following instruction exactly and keep all constraints.
+
+Remove the line with id=2.
+The chart contains 3 lines.
+
+If no lines remain, leave the chart empty.
+
+Do not modify remaining lines.
+
+Do not modify axes, grid, legend, or labels.
+
+Preserve resolution.",<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\DELETE\line\r00004_c02_197852_three_shot1.png;<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\DELETE\line\r00004_c02_197852_three_shot2.png,3,2,25584,3,0.5549999999999999,ok,
+2026-03-06T13:14:58.107473,bulk_5_per_group,4,3,DELETE,bar,three,20688.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\dataset_test_20\bar\20688.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\DELETE\bar\r00004_c03_20688_original.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\DELETE\bar\r00004_c03_20688_three.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\DELETE\bar\r00004_c03_20688_prompt.txt,742,"Shot 1/3.
+Apply the following instruction exactly and keep all constraints.
+
+Remove the bar with id=1.
+The chart contains 2 bars.
+
+Do not shift spacing or layout.
+
+Do not modify remaining bars.
+
+Do not change axes or labels.
+
+Preserve resolution.
+
+Shot 2/3.
+Apply the following instruction exactly and keep all constraints.
+
+Remove the bar with id=1.
+The chart contains 2 bars.
+
+Do not shift spacing or layout.
+
+Do not modify remaining bars.
+
+Do not change axes or labels.
+
+Preserve resolution.
+
+Shot 3/3.
+Apply the following instruction exactly and keep all constraints.
+
+Remove the bar with id=1.
+The chart contains 2 bars.
+
+Do not shift spacing or layout.
+
+Do not modify remaining bars.
+
+Do not change axes or labels.
+
+Preserve resolution.",<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\DELETE\bar\r00004_c03_20688_three_shot1.png;<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\DELETE\bar\r00004_c03_20688_three_shot2.png,2,1,25584,3,0.5549999999999999,ok,
+2026-03-06T13:16:36.180390,bulk_5_per_group,4,4,EDIT,pie,three,42849.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\dataset_test_20\pie\42849.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\EDIT\pie\r00004_c04_42849_original.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\EDIT\pie\r00004_c04_42849_three.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\EDIT\pie\r00004_c04_42849_prompt.txt,715,"Shot 1/3.
+Apply the following instruction exactly and keep all constraints.
+
+Change only the colour palette of the pie chart.
+The chart contains 8 slices.
+
+Do not add or remove slices.
+
+Do not modify layout or size.
+
+Only change colours.
+
+Shot 2/3.
+Apply the following instruction exactly and keep all constraints.
+
+Change only the colour palette of the pie chart.
+The chart contains 8 slices.
+
+Do not add or remove slices.
+
+Do not modify layout or size.
+
+Only change colours.
+
+Shot 3/3.
+Apply the following instruction exactly and keep all constraints.
+
+Change only the colour palette of the pie chart.
+The chart contains 8 slices.
+
+Do not add or remove slices.
+
+Do not modify layout or size.
+
+Only change colours.",<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\EDIT\pie\r00004_c04_42849_three_shot1.png;<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\EDIT\pie\r00004_c04_42849_three_shot2.png,8,3,25584,3,0.5549999999999999,ok,
+2026-03-06T13:18:12.728201,bulk_5_per_group,4,5,EDIT,scatter,three,84021.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\dataset_test_20\scatter\84021.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\EDIT\scatter\r00004_c05_84021_original.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\EDIT\scatter\r00004_c05_84021_three.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\EDIT\scatter\r00004_c05_84021_prompt.txt,583,"Shot 1/3.
+Apply the following instruction exactly and keep all constraints.
+
+Change only the colour of all points.
+
+Do not modify positions.
+
+Do not change axes or grid.
+
+Do not add new points.
+
+Shot 2/3.
+Apply the following instruction exactly and keep all constraints.
+
+Change only the colour of all points.
+
+Do not modify positions.
+
+Do not change axes or grid.
+
+Do not add new points.
+
+Shot 3/3.
+Apply the following instruction exactly and keep all constraints.
+
+Change only the colour of all points.
+
+Do not modify positions.
+
+Do not change axes or grid.
+
+Do not add new points.",<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\EDIT\scatter\r00004_c05_84021_three_shot1.png;<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\EDIT\scatter\r00004_c05_84021_three_shot2.png,45,23,25584,3,0.5549999999999999,ok,
+2026-03-06T13:20:06.380517,bulk_5_per_group,4,6,EDIT,line,three,197852.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\dataset_test_20\line\197852.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\EDIT\line\r00004_c06_197852_original.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\EDIT\line\r00004_c06_197852_three.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\EDIT\line\r00004_c06_197852_prompt.txt,718,"Shot 1/3.
+Apply the following instruction exactly and keep all constraints.
+
+Change only the colour of all lines and their points.
+
+Do not modify axes, grid, labels, or legend structure.
+
+Do not change layout.
+
+Do not add or remove lines.
+
+Shot 2/3.
+Apply the following instruction exactly and keep all constraints.
+
+Change only the colour of all lines and their points.
+
+Do not modify axes, grid, labels, or legend structure.
+
+Do not change layout.
+
+Do not add or remove lines.
+
+Shot 3/3.
+Apply the following instruction exactly and keep all constraints.
+
+Change only the colour of all lines and their points.
+
+Do not modify axes, grid, labels, or legend structure.
+
+Do not change layout.
+
+Do not add or remove lines.",<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\EDIT\line\r00004_c06_197852_three_shot1.png;<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\EDIT\line\r00004_c06_197852_three_shot2.png,12,5,25584,3,0.5549999999999999,ok,
+2026-03-06T13:21:41.000053,bulk_5_per_group,4,7,EDIT,bar,three,20688.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\dataset_test_20\bar\20688.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\EDIT\bar\r00004_c07_20688_original.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\EDIT\bar\r00004_c07_20688_three.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\EDIT\bar\r00004_c07_20688_prompt.txt,649,"Shot 1/3.
+Apply the following instruction exactly and keep all constraints.
+
+Change only the colour of all bars.
+
+Do not modify spacing, size, or alignment.
+
+Do not change axes or labels.
+
+Do not add or remove bars.
+
+Shot 2/3.
+Apply the following instruction exactly and keep all constraints.
+
+Change only the colour of all bars.
+
+Do not modify spacing, size, or alignment.
+
+Do not change axes or labels.
+
+Do not add or remove bars.
+
+Shot 3/3.
+Apply the following instruction exactly and keep all constraints.
+
+Change only the colour of all bars.
+
+Do not modify spacing, size, or alignment.
+
+Do not change axes or labels.
+
+Do not add or remove bars.",<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\EDIT\bar\r00004_c07_20688_three_shot1.png;<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\EDIT\bar\r00004_c07_20688_three_shot2.png,2,1,25584,3,0.5549999999999999,ok,
+2026-03-06T13:23:23.003950,bulk_5_per_group,4,8,GENERATE,pie,three,42849.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\dataset_test_20\pie\42849.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\GENERATE\pie\r00004_c08_42849_original.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\GENERATE\pie\r00004_c08_42849_three.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\GENERATE\pie\r00004_c08_42849_prompt.txt,748,"Shot 1/3.
+Apply the following instruction exactly and keep all constraints.
+
+The chart currently contains 8 slices.
+
+Add between 2 and 5 new slices.
+
+Maintain visual coherence.
+
+Do not remove existing slices.
+
+Do not add text.
+
+Preserve resolution.
+
+Shot 2/3.
+Apply the following instruction exactly and keep all constraints.
+
+The chart currently contains 8 slices.
+
+Add between 2 and 5 new slices.
+
+Maintain visual coherence.
+
+Do not remove existing slices.
+
+Do not add text.
+
+Preserve resolution.
+
+Shot 3/3.
+Apply the following instruction exactly and keep all constraints.
+
+The chart currently contains 8 slices.
+
+Add between 2 and 5 new slices.
+
+Maintain visual coherence.
+
+Do not remove existing slices.
+
+Do not add text.
+
+Preserve resolution.",<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\GENERATE\pie\r00004_c08_42849_three_shot1.png;<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\GENERATE\pie\r00004_c08_42849_three_shot2.png,8,5,25584,3,0.5549999999999999,ok,
+2026-03-06T13:25:10.042244,bulk_5_per_group,4,9,GENERATE,scatter,three,84021.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\dataset_test_20\scatter\84021.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\GENERATE\scatter\r00004_c09_84021_original.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\GENERATE\scatter\r00004_c09_84021_three.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\GENERATE\scatter\r00004_c09_84021_prompt.txt,679,"Shot 1/3.
+Apply the following instruction exactly and keep all constraints.
+
+The chart contains 40 points.
+
+Add between 3 and 10 new points.
+
+Keep style coherent.
+
+Do not modify axes or labels.
+
+Do not remove existing points.
+
+Shot 2/3.
+Apply the following instruction exactly and keep all constraints.
+
+The chart contains 40 points.
+
+Add between 3 and 10 new points.
+
+Keep style coherent.
+
+Do not modify axes or labels.
+
+Do not remove existing points.
+
+Shot 3/3.
+Apply the following instruction exactly and keep all constraints.
+
+The chart contains 40 points.
+
+Add between 3 and 10 new points.
+
+Keep style coherent.
+
+Do not modify axes or labels.
+
+Do not remove existing points.",<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\GENERATE\scatter\r00004_c09_84021_three_shot1.png;<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\GENERATE\scatter\r00004_c09_84021_three_shot2.png,40,25,25584,3,0.5549999999999999,ok,
+2026-03-06T13:27:02.344589,bulk_5_per_group,4,10,GENERATE,line,three,197852.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\dataset_test_20\line\197852.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\GENERATE\line\r00004_c10_197852_original.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\GENERATE\line\r00004_c10_197852_three.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\GENERATE\line\r00004_c10_197852_prompt.txt,667,"Shot 1/3.
+Apply the following instruction exactly and keep all constraints.
+
+The chart contains 12 lines.
+
+Add between 1 and 3 new lines.
+
+Keep visual style consistent.
+
+Add legend entry if necessary.
+
+Do not modify axes.
+
+Shot 2/3.
+Apply the following instruction exactly and keep all constraints.
+
+The chart contains 12 lines.
+
+Add between 1 and 3 new lines.
+
+Keep visual style consistent.
+
+Add legend entry if necessary.
+
+Do not modify axes.
+
+Shot 3/3.
+Apply the following instruction exactly and keep all constraints.
+
+The chart contains 12 lines.
+
+Add between 1 and 3 new lines.
+
+Keep visual style consistent.
+
+Add legend entry if necessary.
+
+Do not modify axes.",<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\GENERATE\line\r00004_c10_197852_three_shot1.png;<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\GENERATE\line\r00004_c10_197852_three_shot2.png,12,7,25584,3,0.5549999999999999,ok,
+2026-03-06T13:28:50.993985,bulk_5_per_group,4,11,GENERATE,bar,three,20688.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\dataset_test_20\bar\20688.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\GENERATE\bar\r00004_c11_20688_original.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\GENERATE\bar\r00004_c11_20688_three.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\GENERATE\bar\r00004_c11_20688_prompt.txt,748,"Shot 1/3.
+Apply the following instruction exactly and keep all constraints.
+
+The chart contains 2 bars.
+
+Add between 2 and 5 new bars.
+
+Maintain spacing and alignment.
+
+Do not remove existing bars.
+
+Do not modify axes or text.
+
+Preserve resolution.
+
+Shot 2/3.
+Apply the following instruction exactly and keep all constraints.
+
+The chart contains 2 bars.
+
+Add between 2 and 5 new bars.
+
+Maintain spacing and alignment.
+
+Do not remove existing bars.
+
+Do not modify axes or text.
+
+Preserve resolution.
+
+Shot 3/3.
+Apply the following instruction exactly and keep all constraints.
+
+The chart contains 2 bars.
+
+Add between 2 and 5 new bars.
+
+Maintain spacing and alignment.
+
+Do not remove existing bars.
+
+Do not modify axes or text.
+
+Preserve resolution.",<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\GENERATE\bar\r00004_c11_20688_three_shot1.png;<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\three\GENERATE\bar\r00004_c11_20688_three_shot2.png,2,1,25584,3,0.5549999999999999,ok,

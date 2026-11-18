@@ -1,0 +1,28 @@
+{
+  "executed": true,
+  "accuracy": 3,
+  "families": {
+    "URE": false,
+    "INC": false,
+    "LSE": false,
+    "LEG": false,
+    "TEX": true,
+    "NOA": false,
+    "OVE": false,
+    "QIS": false
+  },
+  "confidence_tier": "PASS_LIKELY",
+  "confirmed_regions": [],
+  "rationale": "All lines and points were recoloured to blue as requested; however, the x-axis labels are corrupted and unreadable, which is a minor text issue.",
+  "problems": [
+    "TEX"
+  ],
+  "change_fraction": 0.06199055989583333,
+  "route": "human_review",
+  "pair_id": "gold_line_EDIT_zero_08",
+  "source": "54677.png",
+  "category": "EDIT",
+  "chart": "line",
+  "method": "zero",
+  "output_path": "bulk_runs\\bulk_seq_001200\\outputs\\zero\\EDIT\\line\\r01447_c06_54677_zero.png"
+}

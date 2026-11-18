@@ -1,0 +1,26 @@
+{
+  "executed": true,
+  "accuracy": 3,
+  "families": {
+    "URE": false,
+    "INC": false,
+    "LSE": false,
+    "LEG": false,
+    "TEX": false,
+    "NOA": false,
+    "OVE": false,
+    "QIS": false
+  },
+  "confidence_tier": "PASS_LIKELY",
+  "confirmed_regions": [],
+  "rationale": "The pie chart's colours were changed to a new palette (green, red, purple, yellow) and the legend updated accordingly - the operation was executed with minor issues in the legend text order.",
+  "problems": [],
+  "change_fraction": 0.4676993815104167,
+  "route": "human_review",
+  "pair_id": "gold_pie_EDIT_three_02",
+  "source": "41901.png",
+  "category": "EDIT",
+  "chart": "pie",
+  "method": "three",
+  "output_path": "bulk_runs\\bulk_seq_000200\\outputs\\three\\EDIT\\pie\\r00668_c04_41901_three.png"
+}

@@ -1,0 +1,36 @@
+{
+  "executed": true,
+  "accuracy": 3,
+  "families": {
+    "URE": false,
+    "INC": false,
+    "LSE": false,
+    "LEG": false,
+    "TEX": false,
+    "NOA": false,
+    "OVE": false,
+    "QIS": false
+  },
+  "confidence_tier": "PASS_LIKELY",
+  "confirmed_regions": [
+    {
+      "bbox": [
+        10,
+        10,
+        980,
+        900
+      ],
+      "label": "added points in the upper right region"
+    }
+  ],
+  "rationale": "The operation added new points in the upper right of the scatter plot, consistent with the request to add 3-10 points; the total count is now greater than 196, and the new points match the existing style, though the exact count is uncertain.",
+  "problems": [],
+  "change_fraction": 0.05899658203125,
+  "route": "human_review",
+  "pair_id": "gold_scatter_GENERATE_zero_17",
+  "source": "55073.png",
+  "category": "GENERATE",
+  "chart": "scatter",
+  "method": "zero",
+  "output_path": "bulk_runs\\bulk_seq_001200\\outputs\\zero\\GENERATE\\scatter\\r01293_c09_55073_zero.png"
+}

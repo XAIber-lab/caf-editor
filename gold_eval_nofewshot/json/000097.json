@@ -1,0 +1,36 @@
+{
+  "executed": true,
+  "accuracy": 3,
+  "families": {
+    "URE": false,
+    "INC": false,
+    "LSE": false,
+    "LEG": false,
+    "TEX": false,
+    "NOA": false,
+    "OVE": false,
+    "QIS": false
+  },
+  "confidence_tier": "PASS_LIKELY",
+  "confirmed_regions": [
+    {
+      "bbox": [
+        40,
+        293,
+        970,
+        870
+      ],
+      "label": "new bars added for Molluscs & flichus, bears, guar oil seeds, Sugar beet, Under garments knitted, Wheat, Fertilizers manufactured"
+    }
+  ],
+  "rationale": "The operation added 5 new bars to the chart, increasing the total from 4 to 9, which is within the requested range of 2-5 new bars; the new bars are correctly styled and aligned, but the chart's layout has been altered by adding new categories, which is a minor structural change.",
+  "problems": [],
+  "change_fraction": 0.16031575520833333,
+  "route": "human_review",
+  "pair_id": "gold_bar_GENERATE_zero_07",
+  "source": "488.png",
+  "category": "GENERATE",
+  "chart": "bar",
+  "method": "zero",
+  "output_path": "bulk_runs\\bulk_seq_000200\\outputs\\zero\\GENERATE\\bar\\r00488_c11_488_zero.png"
+}

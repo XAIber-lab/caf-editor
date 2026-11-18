@@ -1,0 +1,31 @@
+{
+  "executed": false,
+  "accuracy": 2,
+  "families": {
+    "URE": true,
+    "INC": true,
+    "LSE": false,
+    "LEG": true,
+    "TEX": true,
+    "NOA": false,
+    "OVE": false,
+    "QIS": false
+  },
+  "confidence_tier": "FAIL_LIKELY",
+  "confirmed_regions": [],
+  "rationale": "The bar colours were changed but incorrectly: the legend entries were also recoloured and the text is corrupted, and the bar colours do not match the legend.",
+  "problems": [
+    "URE",
+    "INC",
+    "LEG",
+    "TEX"
+  ],
+  "change_fraction": 0.12989013671875,
+  "route": "human_review",
+  "pair_id": "gold_bar_EDIT_zero_03",
+  "source": "782.png",
+  "category": "EDIT",
+  "chart": "bar",
+  "method": "zero",
+  "output_path": "bulk_runs\\bulk_seq_000200\\outputs\\zero\\EDIT\\bar\\r00782_c07_782_zero.png"
+}

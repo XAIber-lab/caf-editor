@@ -1,0 +1,36 @@
+{
+  "executed": true,
+  "accuracy": 4,
+  "families": {
+    "URE": false,
+    "INC": false,
+    "LSE": false,
+    "LEG": false,
+    "TEX": false,
+    "NOA": false,
+    "OVE": false,
+    "QIS": false
+  },
+  "confidence_tier": "PASS_CONFIRMED",
+  "confirmed_regions": [
+    {
+      "bbox": [
+        60,
+        50,
+        970,
+        890
+      ],
+      "label": "all lines and points recoloured from yellow to blue"
+    }
+  ],
+  "rationale": "All lines and points were recoloured from yellow to blue, a clearly different palette, without altering geometry, layout, labels, or adding/removing elements.",
+  "problems": [],
+  "change_fraction": 0.04181559244791667,
+  "route": "auto_accept",
+  "pair_id": "gold_line_EDIT_three_07",
+  "source": "51197.png",
+  "category": "EDIT",
+  "chart": "line",
+  "method": "three",
+  "output_path": "bulk_runs\\bulk_seq_000200\\outputs\\three\\EDIT\\line\\r01094_c06_51197_three.png"
+}

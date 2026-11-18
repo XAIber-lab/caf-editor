@@ -1,0 +1,36 @@
+{
+  "executed": true,
+  "accuracy": 4,
+  "families": {
+    "URE": false,
+    "INC": false,
+    "LSE": false,
+    "LEG": false,
+    "TEX": false,
+    "NOA": false,
+    "OVE": false,
+    "QIS": false
+  },
+  "confidence_tier": "PASS_CONFIRMED",
+  "confirmed_regions": [
+    {
+      "bbox": [
+        100,
+        68,
+        980,
+        980
+      ],
+      "label": "new bars added for Trinidad Tobago, Barbados, Antigua and Barbuda, and Gibraltar"
+    }
+  ],
+  "rationale": "The operation added 4 new bars (Trinidad Tobago, Barbados, Antigua and Barbuda, and Gibraltar) to the chart, which is within the requested range of 2-5. The new bars maintain the same style, spacing, and alignment as the existing ones, with no other changes to the chart's structure, labels, or quality.",
+  "problems": [],
+  "change_fraction": 0.10900553385416667,
+  "route": "auto_accept",
+  "pair_id": "gold_bar_GENERATE_zero_05",
+  "source": "1470.png",
+  "category": "GENERATE",
+  "chart": "bar",
+  "method": "zero",
+  "output_path": "bulk_runs\\bulk_seq_001200\\outputs\\zero\\GENERATE\\bar\\r01470_c11_1470_zero.png"
+}

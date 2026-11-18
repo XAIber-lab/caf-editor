@@ -1,0 +1,30 @@
+{
+  "executed": false,
+  "accuracy": 2,
+  "families": {
+    "URE": false,
+    "INC": true,
+    "LSE": false,
+    "LEG": true,
+    "TEX": true,
+    "NOA": false,
+    "OVE": false,
+    "QIS": false
+  },
+  "confidence_tier": "FAIL_LIKELY",
+  "confirmed_regions": [],
+  "rationale": "The pie chart was completely redrawn with different colours and labels, and the legend was updated incorrectly - a structural change, not a simple deletion.",
+  "problems": [
+    "INC",
+    "LEG",
+    "TEX"
+  ],
+  "change_fraction": 0.35166748046875,
+  "route": "human_review",
+  "pair_id": "gold_pie_DELETE_three_05",
+  "source": "41580.png",
+  "category": "DELETE",
+  "chart": "pie",
+  "method": "three",
+  "output_path": "bulk_runs\\bulk_seq_000200\\outputs\\three\\DELETE\\pie\\r00563_c00_41580_three.png"
+}

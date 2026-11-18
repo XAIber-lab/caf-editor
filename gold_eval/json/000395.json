@@ -1,0 +1,26 @@
+{
+  "executed": true,
+  "accuracy": 4,
+  "families": {
+    "URE": false,
+    "INC": false,
+    "LSE": false,
+    "LEG": false,
+    "TEX": false,
+    "NOA": false,
+    "OVE": false,
+    "QIS": false
+  },
+  "confidence_tier": "PASS_CONFIRMED",
+  "confirmed_regions": [],
+  "rationale": "All points were recoloured from orange to blue, matching the request; no new elements, text, or layout changes occurred.",
+  "problems": [],
+  "change_fraction": 0.0734375,
+  "route": "auto_accept",
+  "pair_id": "gold_scatter_EDIT_zero_17",
+  "source": "53572.png",
+  "category": "EDIT",
+  "chart": "scatter",
+  "method": "zero",
+  "output_path": "bulk_runs\\bulk_seq_000200\\outputs\\zero\\EDIT\\scatter\\r01181_c05_53572_zero.png"
+}

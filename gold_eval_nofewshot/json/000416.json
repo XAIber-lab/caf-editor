@@ -1,0 +1,38 @@
+{
+  "executed": true,
+  "accuracy": 3,
+  "families": {
+    "URE": false,
+    "INC": false,
+    "LSE": true,
+    "LEG": false,
+    "TEX": false,
+    "NOA": false,
+    "OVE": false,
+    "QIS": false
+  },
+  "confidence_tier": "PASS_LIKELY",
+  "confirmed_regions": [
+    {
+      "bbox": [
+        100,
+        300,
+        550,
+        850
+      ],
+      "label": "new points added in the lower-left cluster"
+    }
+  ],
+  "rationale": "The operation added 5 new points within the requested range (3-10), maintaining the same style and color; however, the x-axis label '1997' is misplaced, indicating a minor layout error.",
+  "problems": [
+    "LSE"
+  ],
+  "change_fraction": 0.03727132161458333,
+  "route": "human_review",
+  "pair_id": "gold_scatter_GENERATE_zero_02",
+  "source": "48153.png",
+  "category": "GENERATE",
+  "chart": "scatter",
+  "method": "zero",
+  "output_path": "bulk_runs\\bulk_seq_000200\\outputs\\zero\\GENERATE\\scatter\\r00705_c09_48153_zero.png"
+}

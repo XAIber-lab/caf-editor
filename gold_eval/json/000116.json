@@ -1,0 +1,29 @@
+{
+  "executed": false,
+  "accuracy": 2,
+  "families": {
+    "URE": false,
+    "INC": true,
+    "LSE": false,
+    "LEG": false,
+    "TEX": true,
+    "NOA": false,
+    "OVE": false,
+    "QIS": false
+  },
+  "confidence_tier": "FAIL_LIKELY",
+  "confirmed_regions": [],
+  "rationale": "The line was not removed; instead, its style was changed (dashed to solid, different markers) and the y-axis label was corrupted - structural and textual changes occurred.",
+  "problems": [
+    "INC",
+    "TEX"
+  ],
+  "change_fraction": 0.05343505859375,
+  "route": "human_review",
+  "pair_id": "gold_line_DELETE_three_08",
+  "source": "48031.png",
+  "category": "DELETE",
+  "chart": "line",
+  "method": "three",
+  "output_path": "bulk_runs\\bulk_seq_000200\\outputs\\three\\DELETE\\line\\r00787_c02_48031_three.png"
+}

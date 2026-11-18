@@ -1,0 +1,38 @@
+{
+  "executed": true,
+  "accuracy": 3,
+  "families": {
+    "URE": false,
+    "INC": true,
+    "LSE": false,
+    "LEG": false,
+    "TEX": false,
+    "NOA": false,
+    "OVE": false,
+    "QIS": false
+  },
+  "confidence_tier": "PASS_LIKELY",
+  "confirmed_regions": [
+    {
+      "bbox": [
+        166,
+        88,
+        833,
+        924
+      ],
+      "label": "pie chart with changed color palette"
+    }
+  ],
+  "rationale": "The colour palette was changed as requested, but some slices were recoloured incorrectly (e.g., 1983.0 changed from green to yellow, 1986.0 from blue to red), indicating partial incorrect colouring.",
+  "problems": [
+    "INC"
+  ],
+  "change_fraction": 0.4459309895833333,
+  "route": "human_review",
+  "pair_id": "gold_pie_EDIT_zero_16",
+  "source": "40167.png",
+  "category": "EDIT",
+  "chart": "pie",
+  "method": "zero",
+  "output_path": "bulk_runs\\bulk_seq_000200\\outputs\\zero\\EDIT\\pie\\r00057_c04_40167_zero.png"
+}

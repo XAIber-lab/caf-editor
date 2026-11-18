@@ -1,0 +1,33 @@
+{
+  "executed": false,
+  "accuracy": 1,
+  "families": {
+    "URE": true,
+    "INC": true,
+    "LSE": true,
+    "LEG": false,
+    "TEX": true,
+    "NOA": false,
+    "OVE": true,
+    "QIS": true
+  },
+  "confidence_tier": "FAIL_CONFIRMED",
+  "confirmed_regions": [],
+  "rationale": "The image was completely transformed: points are now multicoloured, axes are mislabeled, and the title is corrupted - a massive overgeneration and structural failure.",
+  "problems": [
+    "URE",
+    "INC",
+    "LSE",
+    "TEX",
+    "OVE",
+    "QIS"
+  ],
+  "change_fraction": 0.08752034505208334,
+  "route": "auto_reject",
+  "pair_id": "gold_scatter_EDIT_three_09",
+  "source": "45961.png",
+  "category": "EDIT",
+  "chart": "scatter",
+  "method": "three",
+  "output_path": "bulk_runs\\bulk_seq_000200\\outputs\\three\\EDIT\\scatter\\r00514_c05_45961_three.png"
+}

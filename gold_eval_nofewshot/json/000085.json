@@ -1,0 +1,36 @@
+{
+  "executed": true,
+  "accuracy": 4,
+  "families": {
+    "URE": false,
+    "INC": false,
+    "LSE": false,
+    "LEG": false,
+    "TEX": false,
+    "NOA": false,
+    "OVE": false,
+    "QIS": false
+  },
+  "confidence_tier": "PASS_CONFIRMED",
+  "confirmed_regions": [
+    {
+      "bbox": [
+        90,
+        48,
+        970,
+        990
+      ],
+      "label": "new bars added for countries Algeria, Qatar, Saudi Arabia, India, Indonesia"
+    }
+  ],
+  "rationale": "The operation added 6 new bars (Algeria, Qatar, Saudi Arabia, India, Indonesia, and one more) between 2 and 5 new bars, maintaining spacing, alignment, and style; no other changes were made.",
+  "problems": [],
+  "change_fraction": 0.2583927408854167,
+  "route": "auto_accept",
+  "pair_id": "gold_bar_GENERATE_three_13",
+  "source": "1241.png",
+  "category": "GENERATE",
+  "chart": "bar",
+  "method": "three",
+  "output_path": "bulk_runs\\bulk_seq_001200\\outputs\\three\\GENERATE\\bar\\r01241_c11_1241_three.png"
+}

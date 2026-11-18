@@ -1,0 +1,36 @@
+{
+  "families": {
+    "NOACT": true,
+    "OVERGEN": false,
+    "UNREQ": false,
+    "COLOR": false,
+    "LAYOUT": false,
+    "LGND": false,
+    "TEXT": false,
+    "QUALITY": false
+  },
+  "occurrences": [
+    {
+      "family": "NOACT",
+      "subtype": "NOACT_NMA",
+      "grain": "IMG"
+    }
+  ],
+  "accuracy": 4,
+  "executed": true,
+  "confidence_tier": "PASS_CONFIRMED",
+  "rationale": "The requested change of adding 3-10 new points was successfully carried out, with the new points matching the existing style and no other modifications made to the chart.",
+  "confirmed_regions": [],
+  "problems": [
+    "NOACT"
+  ],
+  "data_integrity": 0,
+  "change_fraction": 0.05248046875,
+  "route": "auto_accept",
+  "pair_id": "gold_scatter_GENERATE_zero_11",
+  "source": "46519.png",
+  "category": "GENERATE",
+  "chart": "scatter",
+  "method": "zero",
+  "output_path": "bulk_runs\\bulk_seq_000200\\outputs\\zero\\GENERATE\\scatter\\r00559_c09_46519_zero.png"
+}

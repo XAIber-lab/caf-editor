@@ -1,0 +1,61 @@
+{
+  "executed": false,
+  "accuracy": 1,
+  "families": {
+    "URE": true,
+    "INC": true,
+    "LSE": true,
+    "LEG": true,
+    "TEX": true,
+    "NOA": false,
+    "OVE": true,
+    "QIS": false
+  },
+  "confidence_tier": "FAIL_CONFIRMED",
+  "confirmed_regions": [
+    {
+      "bbox": [
+        145,
+        800,
+        200,
+        930
+      ],
+      "label": "commodity label changed from 'Stuffed pasta' to 'Shelled peas'"
+    },
+    {
+      "bbox": [
+        430,
+        800,
+        480,
+        930
+      ],
+      "label": "commodity label changed from 'Goat or kid hides and skins, raw, nes' to 'Cape Verde fish fillets'"
+    },
+    {
+      "bbox": [
+        720,
+        800,
+        770,
+        930
+      ],
+      "label": "commodity label changed from 'Wrenches, hand-operated, with adjustable jaws' to 'Carcinus maenas crustaceans (fresh or premarinated)'"
+    }
+  ],
+  "rationale": "The operation was not executed because the bars were completely replaced with new data and labels, violating the constraints to only change bar colors and keep all other elements unchanged.",
+  "problems": [
+    "URE",
+    "INC",
+    "LSE",
+    "LEG",
+    "TEX",
+    "OVE"
+  ],
+  "change_fraction": 0.23510172526041667,
+  "route": "auto_reject",
+  "pair_id": "gold_bar_EDIT_three_04",
+  "source": "1276.png",
+  "category": "EDIT",
+  "chart": "bar",
+  "method": "three",
+  "output_path": "bulk_runs\\bulk_seq_001200\\outputs\\three\\EDIT\\bar\\r01276_c07_1276_three.png"
+}

@@ -1,0 +1,36 @@
+{
+  "executed": true,
+  "accuracy": 3,
+  "families": {
+    "URE": false,
+    "INC": false,
+    "LSE": false,
+    "LEG": false,
+    "TEX": false,
+    "NOA": false,
+    "OVE": false,
+    "QIS": false
+  },
+  "confidence_tier": "PASS_LIKELY",
+  "confirmed_regions": [
+    {
+      "bbox": [
+        140,
+        100,
+        970,
+        850
+      ],
+      "label": "new points added to the scatter plot"
+    }
+  ],
+  "rationale": "The operation added 7 new points to the scatter plot, increasing the total count to approximately 47, which is within the requested range of 3-10 additions. The new points match the existing style (orange squares), and no other elements were altered. The chart remains clear and uncluttered.",
+  "problems": [],
+  "change_fraction": 0.04119059244791667,
+  "route": "human_review",
+  "pair_id": "gold_scatter_GENERATE_zero_06",
+  "source": "53835.png",
+  "category": "GENERATE",
+  "chart": "scatter",
+  "method": "zero",
+  "output_path": "bulk_runs\\bulk_seq_001200\\outputs\\zero\\GENERATE\\scatter\\r01200_c09_53835_zero.png"
+}

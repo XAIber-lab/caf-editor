@@ -1,0 +1,318 @@
+{% extends "base.html" %}
+
+{# `st` = stato della scheda: vuoto su GET, le risposte inviate se il server
+   ha rifiutato il form (così il rater non riparte da zero). #}
+{% macro grain_buttons(code, codes) %}
+<div class="grain"{% if code not in st.subs %} hidden{% endif %}>
+  <span class="grainq">{{ t("grain_q") }}</span>
+  {% for g in grains if g[0] in codes %}
+  <label class="gb" title="{{ g[2][lang] }}">
+    <input type="radio" name="grain_{{ code }}" value="{{ g[0] }}"
+      {%- if st.grain.get(code) == g[0] %} checked{% endif %}> {{ g[1] }}</label>
+  {% endfor %}
+</div>
+{% endmacro %}
+
+{% macro subtype_row(s) %}
+<div class="sub">
+  <label class="subl">
+    <input type="checkbox" name="sub" value="{{ s[0] }}" class="subcb"
+      {%- if s[0] in st.subs %} checked{% endif %}>
+    {{ s[1] }}</label>
+  <span class="help">{{ s[2][lang] }}</span>
+  {% if s[3]|length > 1 %}{{ grain_buttons(s[0], s[3]) }}{% endif %}
+</div>
+{% endmacro %}
+
+{% block content %}
+<p class="progress">{{ t("progress").format(n=seq + 1, total=total) }}</p>
+<p class="mobilehint">{{ t("mobile_hint") | safe }}</p>
+
+<div class="images">
+  <figure>
+    <img src="{{ url_for('static', filename='gold/' + item['before_img']) }}" alt="BEFORE">
+    <figcaption>{{ t("caption_before") }}</figcaption>
+  </figure>
+  <figure>
+    <div class="boxwrap">
+      <img id="after-img" src="{{ url_for('static', filename='gold/' + item['after_img']) }}" alt="AFTER">
+      <canvas id="brushcanvas"></canvas>
+    </div>
+    <figcaption>{{ t("caption_after") }}</figcaption>
+    <div class="boxtools">
+      <label class="touchonly"><input type="radio" name="tool" value="scroll"> {{ t("brush_scroll") }}</label>
+      <label><input type="radio" name="tool" value="paint" checked> {{ t("brush_paint") }}</label>
+      <label><input type="radio" name="tool" value="erase"> {{ t("brush_erase") }}</label>
+      <label>{{ t("brush_size") }}
+        <input type="range" id="brushsize" min="1" max="5" value="2"></label>
+      <button type="button" id="brushclear">{{ t("brush_clear") }}</button>
+      <span id="brushcount"></span>
+    </div>
+  </figure>
+</div>
+
+<h3>{{ t("request_heading") }}</h3>
+<p><strong>{{ item['category'] }}</strong> {{ t("cat_" + item['category']) }}
+{{ t("on_chart").format(chart=item['chart_type']) | safe }}</p>
+<div class="request">{{ item['prompt_text'] }}</div>
+<div class="rulebox">{{ t("request_rule") | safe }}
+{%- if item['category'] in ('DELETE', 'GENERATE') %} {{ t("request_rule_count") | safe }}{% endif %}
+{%- if item['category'] == 'DELETE' and item['chart_type'] == 'pie' %} {{ t("request_rule_pie") | safe }}{% endif %}</div>
+
+{% if error %}<p class="error">{{ t(error) }}</p>{% endif %}
+
+<form method="post" id="rateform">
+  <input type="hidden" name="started" value="{{ st.started }}" id="started">
+  <input type="hidden" name="mask" value="{{ st.mask }}" id="mask">
+  <input type="hidden" name="vw" id="vw">
+  <input type="hidden" name="touch" id="touch">
+
+  <fieldset>
+    <legend>{{ t("families_legend") }}</legend>
+    <div class="rulebox">{{ t("families_rule") | safe }}</div>
+
+    {% for fam in families %}
+    <div class="q fam" data-fam="{{ fam.code }}">
+      <strong>{{ fam.code }}</strong>: {{ fam.question_en }}<br>
+      <span class="help">{{ fam.help[lang] }}</span><br>
+      {% set ans = st.fam.get(fam.code) %}
+      <label><input type="radio" name="{{ fam.code }}" value="1" required class="famyes"
+        {%- if ans == "1" %} checked{% endif %}> Yes</label>
+      <label><input type="radio" name="{{ fam.code }}" value="0" class="famno"
+        {%- if ans == "0" %} checked{% endif %}> No</label>
+
+      <div class="subs"{% if ans != "1" %} hidden{% endif %}>
+        <p class="subq">{{ t("subtypes_q") }}</p>
+        {% if fam.code in subgroups %}
+          {% for label, codes in subgroups[fam.code] %}
+          <p class="subgroup">{{ label[lang] }}</p>
+          {% for s in fam.subtypes if s[0] in codes %}{{ subtype_row(s) }}{% endfor %}
+          {% endfor %}
+        {% else %}
+          {% for s in fam.subtypes %}{{ subtype_row(s) }}{% endfor %}
+        {% endif %}
+        <div class="sub">
+          <label class="subl">
+            {% set oth = fam.code ~ "_OTHER" %}
+            <input type="checkbox" name="sub" value="{{ oth }}" class="subcb"
+              {%- if oth in st.subs %} checked{% endif %}>
+            {{ t("subtype_other") }}</label>
+          <input type="text" class="otherbox" name="other_{{ fam.code }}"
+                 maxlength="300" placeholder="{{ t('subtype_other_ph') }}"
+                 value="{{ st.other.get(fam.code, '') }}"{% if oth not in st.subs %} hidden{% endif %}>
+          {{ grain_buttons(fam.code + "_OTHER", ["IMG", "ELM", "PAR"]) }}
+        </div>
+      </div>
+    </div>
+    {% endfor %}
+  </fieldset>
+
+  <fieldset>
+    <legend>{{ t("brush_legend") }}</legend>
+    <div class="rulebox">{{ t("brush_rule") | safe }}</div>
+  </fieldset>
+
+  <fieldset>
+    <legend>{{ t("accuracy_legend") }}</legend>
+    <div class="rulebox">{{ t("accuracy_rule") }}</div>
+    {% for value, name, desc, help in accuracy_scale %}
+    <div class="q">
+      <label><input type="radio" name="accuracy" value="{{ value }}" required
+        {%- if st.accuracy == value|string %} checked{% endif %}>
+        <strong>{{ value }} — {{ name }}</strong> ({{ desc }})<br>
+        <span class="help">{{ help[lang] }}</span></label>
+    </div>
+    {% endfor %}
+  </fieldset>
+
+  <fieldset>
+    <legend>{{ t("comment_legend") }}</legend>
+    <textarea name="comment" rows="2" style="width:100%"
+      placeholder="{{ t('comment_ph') }}">{{ st.comment }}</textarea>
+  </fieldset>
+
+  <p id="formerr" class="warn" hidden></p>
+  <p id="brushwarn" class="warn" hidden>{{ t("brush_warn") }}</p>
+  <button type="submit" id="savebtn">{{ t("save") }}</button>
+</form>
+
+<p class="help">{{ t("resume_line") }} <code>{{ resume_url }}</code></p>
+
+<script>
+// il cronometro parte all'apertura della coppia; se la pagina torna da un
+// rifiuto del server il valore inviato resta quello (non riparte da zero)
+if (!document.getElementById("started").value)
+  document.getElementById("started").value = Date.now() / 1000;
+
+// dispositivo del giudizio (covariata): larghezza viewport e touch, all'invio
+const TOUCH = window.matchMedia("(pointer: coarse)").matches;
+document.getElementById("rateform").addEventListener("submit", () => {
+  document.getElementById("vw").value = window.innerWidth;
+  document.getElementById("touch").value = TOUCH ? 1 : 0;
+});
+
+// --- apertura progressiva: famiglia Yes -> sottotipi -> grana --------------
+(function () {
+  function closeAll(scope) {
+    scope.querySelectorAll(".subcb").forEach(cb => { cb.checked = false; });
+    scope.querySelectorAll(".grain input").forEach(r => { r.checked = false; });
+    scope.querySelectorAll(".grain, .otherbox").forEach(el => { el.hidden = true; });
+    scope.querySelectorAll(".otherbox").forEach(el => { el.value = ""; });
+  }
+  document.querySelectorAll(".fam").forEach(fam => {
+    const subs = fam.querySelector(".subs");
+    fam.querySelectorAll('input[type=radio]').forEach(r => {
+      r.addEventListener("change", () => {
+        const yes = fam.querySelector(".famyes").checked;
+        subs.hidden = !yes;
+        if (!yes) closeAll(subs);
+      });
+    });
+  });
+  // Controllo prima dell'invio, con le stesse regole del server
+  // (parse_occurrences): ogni Yes vuole almeno un sottotipo, "Altro" vuole il
+  // testo, ogni sottotipo con piu' grane vuole la grana. Registrato PRIMA
+  // dell'avviso del pennello: se blocca, l'avviso non scatta.
+  const ERR = {sub: {{ t("error_subtype") | tojson }}, grain: {{ t("error_grain") | tojson }}};
+  document.getElementById("rateform").addEventListener("submit", e => {
+    const box = document.getElementById("formerr");
+    document.querySelectorAll(".flag").forEach(el => el.classList.remove("flag"));
+    let err = null, where = null;
+    for (const fam of document.querySelectorAll(".fam")) {
+      if (!fam.querySelector(".famyes").checked) continue;
+      const ticked = [...fam.querySelectorAll(".subcb")].filter(cb => cb.checked);
+      if (!ticked.length) { err = ERR.sub; where = fam.querySelector(".subs"); break; }
+      for (const cb of ticked) {
+        const row = cb.closest(".sub");
+        const other = row.querySelector(".otherbox");
+        const grain = row.querySelector(".grain");
+        if (other && !other.value.trim()) { err = ERR.sub; where = row; break; }
+        if (grain && !grain.querySelector("input:checked")) { err = ERR.grain; where = row; break; }
+      }
+      if (err) break;
+    }
+    if (err) {
+      e.preventDefault();
+      e.stopImmediatePropagation();
+      box.textContent = err;
+      box.hidden = false;
+      where.classList.add("flag");
+      where.scrollIntoView({block: "center", behavior: "smooth"});
+    } else {
+      box.hidden = true;
+    }
+  });
+
+  document.querySelectorAll(".subcb").forEach(cb => {
+    cb.addEventListener("change", () => {
+      const row = cb.closest(".sub");
+      const grain = row.querySelector(".grain");
+      const other = row.querySelector(".otherbox");
+      if (grain) grain.hidden = !cb.checked;
+      if (other) other.hidden = !cb.checked;
+      if (!cb.checked) {
+        if (grain) grain.querySelectorAll("input").forEach(r => { r.checked = false; });
+        if (other) other.value = "";
+      }
+    });
+  });
+})();
+
+// --- pennello: maschera {{ grid }}x{{ grid }} sull'AFTER, esadecimale -------
+// La stringa ha {{ grid }}*{{ grid }}/4 caratteri: ogni carattere copre 4 celle
+// in ordine riga per riga, il bit più significativo è la prima delle quattro.
+(function () {
+  const G = {{ grid }};
+  const img = document.getElementById("after-img");
+  const canvas = document.getElementById("brushcanvas");
+  const ctx = canvas.getContext("2d");
+  const field = document.getElementById("mask");
+  const counter = document.getElementById("brushcount");
+  const cells = new Uint8Array(G * G);
+  let painting = false;
+  // maschera gia' disegnata (pagina tornata da un rifiuto del server)
+  if (field.value.length === G * G / 4)
+    for (let i = 0; i < field.value.length; i++) {
+      const v = parseInt(field.value[i], 16);
+      for (let b = 0; b < 4; b++) cells[i * 4 + b] = (v >> (3 - b)) & 1;
+    }
+
+  function toHex() {
+    let out = "";
+    for (let i = 0; i < cells.length; i += 4)
+      out += ((cells[i] << 3) | (cells[i + 1] << 2) |
+              (cells[i + 2] << 1) | cells[i + 3]).toString(16);
+    return out;
+  }
+  function marked() { return cells.reduce((a, b) => a + b, 0); }
+  function draw() {
+    ctx.clearRect(0, 0, canvas.width, canvas.height);
+    const w = canvas.width / G, h = canvas.height / G;
+    ctx.fillStyle = "rgba(229,57,53,.35)";
+    for (let r = 0; r < G; r++)
+      for (let c = 0; c < G; c++)
+        if (cells[r * G + c]) ctx.fillRect(c * w, r * h, w + .5, h + .5);
+    field.value = marked() ? toHex() : "";
+    counter.textContent = "{{ t('brush_covered') }}"
+      .replace("{n}", Math.round(100 * marked() / cells.length));
+  }
+  function sync() {
+    canvas.width = img.clientWidth;
+    canvas.height = img.clientHeight;
+    draw();
+  }
+  function paintAt(e) {
+    const rect = canvas.getBoundingClientRect();
+    const cx = Math.floor((e.clientX - rect.left) / rect.width * G);
+    const cy = Math.floor((e.clientY - rect.top) / rect.height * G);
+    const rad = +document.getElementById("brushsize").value - 1;
+    const on = document.querySelector('input[name=tool]:checked').value === "paint" ? 1 : 0;
+    for (let r = cy - rad; r <= cy + rad; r++)
+      for (let c = cx - rad; c <= cx + rad; c++)
+        if (r >= 0 && r < G && c >= 0 && c < G &&
+            (r - cy) ** 2 + (c - cx) ** 2 <= rad * rad + rad)
+          cells[r * G + c] = on;
+    draw();
+  }
+  canvas.addEventListener("pointerdown", e => {
+    e.preventDefault();
+    try { canvas.setPointerCapture(e.pointerId); } catch (_) { /* non fatale */ }
+    painting = true;
+    paintAt(e);
+  });
+  canvas.addEventListener("pointermove", e => { if (painting) paintAt(e); });
+  canvas.addEventListener("pointerup", () => { painting = false; });
+  canvas.addEventListener("pointercancel", () => { painting = false; });
+  document.getElementById("brushclear").onclick = () => { cells.fill(0); draw(); };
+  // Da touch si parte in "Scorri": il canvas non cattura il dito, così la
+  // pagina scorre e si ingrandisce; Pennello o Gomma lo riattivano.
+  function setTool() {
+    const tool = document.querySelector('input[name=tool]:checked').value;
+    canvas.classList.toggle("idle", tool === "scroll");
+  }
+  if (TOUCH) document.querySelector('input[name=tool][value=scroll]').checked = true;
+  document.querySelectorAll('input[name=tool]').forEach(r =>
+    r.addEventListener("change", setTool));
+  setTool();
+  if (img.complete) sync(); else img.addEventListener("load", sync);
+  window.addEventListener("resize", sync);
+
+  // Avviso morbido: problema segnalato (Yes) ma niente segnato sull'immagine.
+  // NOACT escluso: "la modifica non c'e'" non ha nulla da pennellare.
+  const paintable = {{ paintable | tojson }};
+  let warned = false;
+  document.getElementById("rateform").addEventListener("submit", e => {
+    const anyYes = paintable.some(c => {
+      const el = document.querySelector('input[name="' + c + '"][value="1"]');
+      return el && el.checked;
+    });
+    if (anyYes && marked() === 0 && !warned) {
+      e.preventDefault();
+      warned = true;
+      document.getElementById("brushwarn").hidden = false;
+      document.getElementById("savebtn").textContent = "{{ t('save_anyway') }}";
+    }
+  });
+})();
+</script>
+{% endblock %}

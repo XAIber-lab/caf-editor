@@ -1,0 +1,36 @@
+{
+  "executed": true,
+  "accuracy": 3,
+  "families": {
+    "URE": false,
+    "INC": false,
+    "LSE": false,
+    "LEG": false,
+    "TEX": false,
+    "NOA": false,
+    "OVE": false,
+    "QIS": false
+  },
+  "confidence_tier": "PASS_LIKELY",
+  "confirmed_regions": [
+    {
+      "bbox": [
+        88,
+        90,
+        984,
+        950
+      ],
+      "label": "added three new bars for 'Upper middle income' and 'Upper middle income' categories"
+    }
+  ],
+  "rationale": "The operation added three new bars, maintaining the chart's layout, colors, and alignment, with no unintended changes to text or structure.",
+  "problems": [],
+  "change_fraction": 0.5227360026041666,
+  "route": "human_review",
+  "pair_id": "gold_bar_GENERATE_zero_01",
+  "source": "935.png",
+  "category": "GENERATE",
+  "chart": "bar",
+  "method": "zero",
+  "output_path": "bulk_runs\\bulk_seq_000200\\outputs\\zero\\GENERATE\\bar\\r00935_c11_935_zero.png"
+}

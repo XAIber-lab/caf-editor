@@ -1,0 +1,47 @@
+{
+  "families": {
+    "NOACT": false,
+    "OVERGEN": false,
+    "UNREQ": false,
+    "COLOR": true,
+    "LAYOUT": true,
+    "LGND": false,
+    "TEXT": false,
+    "QUALITY": false
+  },
+  "occurrences": [
+    {
+      "family": "COLOR",
+      "subtype": "COLOR_ICA",
+      "grain": "PAR"
+    },
+    {
+      "family": "LAYOUT",
+      "subtype": "LAYOUT_MRM",
+      "grain": "PAR"
+    },
+    {
+      "family": "LAYOUT",
+      "subtype": "LAYOUT_VAL",
+      "grain": "PAR"
+    }
+  ],
+  "accuracy": 2,
+  "executed": true,
+  "confidence_tier": "FAIL_CONFIRMED",
+  "rationale": "Although several remaining points were recoloured, many original points are missing, some points retain the original purple, and the retained point positions are not fully preserved.",
+  "confirmed_regions": [],
+  "problems": [
+    "COLOR",
+    "LAYOUT"
+  ],
+  "data_integrity": 1,
+  "change_fraction": 0.050107421875,
+  "route": "auto_reject",
+  "pair_id": "gold_scatter_EDIT_zero_00",
+  "source": "55129.png",
+  "category": "EDIT",
+  "chart": "scatter",
+  "method": "zero",
+  "output_path": "bulk_runs\\bulk_seq_001200\\outputs\\zero\\EDIT\\scatter\\r01298_c05_55129_zero.png"
+}

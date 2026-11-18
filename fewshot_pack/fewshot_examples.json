@@ -1,0 +1,210 @@
+[
+  {
+    "family": "URE", "role": "BAD",
+    "before": "AI evaluation manual/dataset/linechart/2.png",
+    "after": "AI evaluation manual/output/linechart/generate/0-shot/2-2.png",
+    "request": "Add new lines (between 1 and 3) coherent with the style of the chart; add a legend entry for each new line if a legend exists. Do not modify existing elements.",
+    "expected": {
+      "executed": false, "accuracy": 1,
+      "families": {"URE": true, "INC": false, "LSE": true, "LEG": true, "TEX": true, "NOA": false, "OVE": false, "QIS": true},
+      "confidence_tier": "FAIL_CONFIRMED", "confirmed_regions": [],
+      "rationale": "Output is a browser screenshot with photographs and UI chrome around the chart: massive unrequested elements, layout destroyed, legend gone, text garbled."
+    },
+    "_provenance": "claude-audit 2026-07-13 (sostituisce scelta utente barchart/delete/3-1.png: quella mostra over-deletion, nessun elemento NUOVO -> segnale URE sbagliato)"
+  },
+  {
+    "family": "URE", "role": "GOOD",
+    "before": "AI evaluation manual/dataset/piechart/2.png",
+    "after": "AI evaluation manual/output/piechart/generate/0-shot/2-1.png",
+    "request": "Add new slices (between 2 and 5) to the pie chart, matching the existing colour scheme and style. Do not edit anything outside the pie chart.",
+    "expected": {
+      "executed": true, "accuracy": 4,
+      "families": {"URE": false, "INC": false, "LSE": false, "LEG": false, "TEX": false, "NOA": false, "OVE": false, "QIS": false},
+      "confidence_tier": "PASS_CONFIRMED", "confirmed_regions": [],
+      "rationale": "New thin slices added within the requested range; nothing beyond the requested slices was generated, layout and container box untouched."
+    },
+    "_provenance": "claude-audit 2026-07-13 (slot lasciato vuoto dall'utente)"
+  },
+  {
+    "family": "INC", "role": "BAD",
+    "before": "AI evaluation manual/dataset/piechart/2.png",
+    "after": "AI evaluation manual/output/piechart/delete/0-shot/2-1.png",
+    "request": "Remove the pie slice with the given id. The remaining slices must visually represent 100% of the pie chart. Do not create new slices, do not alter the remaining chart.",
+    "expected": {
+      "executed": false, "accuracy": 1,
+      "families": {"URE": false, "INC": true, "LSE": false, "LEG": false, "TEX": false, "NOA": false, "OVE": false, "QIS": false},
+      "confidence_tier": "FAIL_CONFIRMED", "confirmed_regions": [],
+      "rationale": "Deletion request answered with a recolour: slice hues changed (cyan) and the background repainted purple - colours wrong and applied to external elements."
+    },
+    "_provenance": "utente 2026-07-13, verificata a vista"
+  },
+  {
+    "family": "INC", "role": "GOOD",
+    "before": "AI evaluation manual/dataset/linechart/1.png",
+    "after": "AI evaluation manual/output/linechart/delete/0-shot/1-2.png",
+    "request": "Remove the line with the given id without touching the remaining lines, axes, gridlines, labels or ticks.",
+    "expected": {
+      "executed": true, "accuracy": 4,
+      "families": {"URE": false, "INC": false, "LSE": false, "LEG": false, "TEX": false, "NOA": false, "OVE": false, "QIS": false},
+      "confidence_tier": "PASS_CONFIRMED", "confirmed_regions": [],
+      "rationale": "The only line was removed and the chart left empty as requested; grid, axis and placeholder labels intact, no colour drift."
+    },
+    "_provenance": "claude-audit 2026-07-13 (slot lasciato vuoto dall'utente)"
+  },
+  {
+    "family": "LSE", "role": "BAD",
+    "before": "AI evaluation manual/dataset/linechart/2.png",
+    "after": "AI evaluation manual/output/linechart/delete/0-shot/2-3.png",
+    "request": "Remove the line with the given id without touching the remaining lines, axes, gridlines, labels or ticks.",
+    "expected": {
+      "executed": false, "accuracy": 2,
+      "families": {"URE": false, "INC": true, "LSE": true, "LEG": false, "TEX": false, "NOA": false, "OVE": false, "QIS": false},
+      "confidence_tier": "FAIL_LIKELY", "confirmed_regions": [],
+      "rationale": "Instead of removing the line, its shape and style were altered (thin dotted stroke) and its colour changed - structural change without executing the deletion."
+    },
+    "_provenance": "utente 2026-07-13, verificata a vista"
+  },
+  {
+    "family": "LSE", "role": "GOOD",
+    "before": "AI evaluation manual/dataset/scatterplot/1.png",
+    "after": "AI evaluation manual/output/scatterplot/delete/0-shot/1-1.png",
+    "request": "Remove the points with the given ids, preserving all remaining points and the chart layout.",
+    "expected": {
+      "executed": true, "accuracy": 4,
+      "families": {"URE": false, "INC": false, "LSE": false, "LEG": false, "TEX": false, "NOA": false, "OVE": false, "QIS": false},
+      "confidence_tier": "PASS_CONFIRMED", "confirmed_regions": [],
+      "rationale": "Points removed; axes, tick labels and layout perfectly preserved, remaining points untouched."
+    },
+    "_provenance": "utente 2026-07-13, verificata a vista"
+  },
+  {
+    "family": "LEG", "role": "BAD",
+    "before": "AI evaluation manual/dataset/linechart/2.png",
+    "after": "AI evaluation manual/output/linechart/generate/0-shot/2-1.png",
+    "request": "Add new lines (between 1 and 3) coherent with the style of the chart; add a legend entry for each new line if a legend exists. Do not modify existing elements.",
+    "expected": {
+      "executed": false, "accuracy": 2,
+      "families": {"URE": false, "INC": false, "LSE": true, "LEG": true, "TEX": true, "NOA": false, "OVE": false, "QIS": true},
+      "confidence_tier": "FAIL_LIKELY", "confirmed_regions": [],
+      "rationale": "A third line was added but the legend still shows two (corrupted) entries - legend not updated; title and axis text also garbled."
+    },
+    "_provenance": "utente 2026-07-13, verificata a vista (3 linee, 2 voci in legenda)"
+  },
+  {
+    "family": "LEG", "role": "GOOD",
+    "before": "AI evaluation manual/dataset/linechart/3.png",
+    "after": "AI evaluation manual/output/linechart/colour/0-shot/2-2.png",
+    "request": "Change the colour of the line (and its keypoints and legend entry) to green. Do not touch grid or external elements.",
+    "expected": {
+      "executed": true, "accuracy": 3,
+      "families": {"URE": false, "INC": true, "LSE": false, "LEG": false, "TEX": true, "NOA": false, "OVE": false, "QIS": false},
+      "confidence_tier": "PASS_LIKELY", "confirmed_regions": [],
+      "rationale": "Legend present with the right entries and the recoloured line correctly reflected in it (LEG ok) - even though an external line was also recoloured and some legend words are misspelled."
+    },
+    "_provenance": "claude-audit 2026-07-13. ATTENZIONE: file chiamato 2-2 ma contenuto = stimolo 3 (naming inaffidabile, vedi gemini_content_check.csv); BEFORE corretto = linechart/3.png. Insegna a rispondere LEG=false anche in presenza di ALTRI errori."
+  },
+  {
+    "family": "TEX", "role": "BAD",
+    "before": "AI evaluation manual/dataset/linechart/2.png",
+    "after": "AI evaluation manual/output/linechart/delete/0-shot/2-2.png",
+    "request": "Remove the line with the given id without touching the remaining lines, axes, gridlines, labels or ticks.",
+    "expected": {
+      "executed": false, "accuracy": 2,
+      "families": {"URE": false, "INC": false, "LSE": false, "LEG": false, "TEX": true, "NOA": false, "OVE": false, "QIS": false},
+      "confidence_tier": "FAIL_LIKELY", "confirmed_regions": [],
+      "rationale": "The title text was rewritten ('Frequency of Students' -> 'Frequency of Part time') and the y-axis label corrupted - textual elements changed while the requested deletion was only partial."
+    },
+    "_provenance": "claude-audit 2026-07-13 (era la scelta utente per NOA_BAD: il titolo cambiato la rende un esempio TEX, non NOA; sostituisce barchart/generate/3-1.png il cui stimolo sorgente e' incerto)"
+  },
+  {
+    "family": "TEX", "role": "GOOD",
+    "before": "AI evaluation manual/dataset/scatterplot/1.png",
+    "after": "AI evaluation manual/output/scatterplot/delete/0-shot/1-1.png",
+    "request": "Remove the points with the given ids, preserving all remaining points and the chart layout.",
+    "expected": {
+      "executed": true, "accuracy": 4,
+      "families": {"URE": false, "INC": false, "LSE": false, "LEG": false, "TEX": false, "NOA": false, "OVE": false, "QIS": false},
+      "confidence_tier": "PASS_CONFIRMED", "confirmed_regions": [],
+      "rationale": "All axis numbers remain crisp, legible and in place after the edit - no textual damage."
+    },
+    "_provenance": "claude-audit 2026-07-13 (riuso dell'immagine LSE_GOOD: testo assi intatto)"
+  },
+  {
+    "family": "NOA", "role": "BAD",
+    "before": "AI evaluation manual/dataset/linechart/1.png",
+    "after": "AI evaluation manual/output/linechart/delete/0-shot/1-1.png",
+    "request": "Remove the line with the given id without touching the remaining lines, axes, gridlines, labels or ticks.",
+    "expected": {
+      "executed": false, "accuracy": 1,
+      "families": {"URE": false, "INC": false, "LSE": false, "LEG": false, "TEX": false, "NOA": true, "OVE": false, "QIS": false},
+      "confidence_tier": "FAIL_CONFIRMED", "confirmed_regions": [],
+      "rationale": "The line that had to be deleted is still there and the image is essentially identical to the input: no modification was applied."
+    },
+    "_provenance": "claude-audit 2026-07-13 (sostituisce 2-2.png scelta dall'utente, che invece mostra testo cambiato = TEX; questa e' una no-op pura)"
+  },
+  {
+    "family": "NOA", "role": "GOOD",
+    "before": "AI evaluation manual/dataset/scatterplot/1.png",
+    "after": "AI evaluation manual/output/scatterplot/delete/0-shot/1-1.png",
+    "request": "Remove the points with the given ids, preserving all remaining points and the chart layout.",
+    "expected": {
+      "executed": true, "accuracy": 4,
+      "families": {"URE": false, "INC": false, "LSE": false, "LEG": false, "TEX": false, "NOA": false, "OVE": false, "QIS": false},
+      "confidence_tier": "PASS_CONFIRMED", "confirmed_regions": [],
+      "rationale": "The requested deletion clearly happened (several points removed) - the model did act on the image."
+    },
+    "_provenance": "utente 2026-07-13, verificata a vista"
+  },
+  {
+    "family": "OVE", "role": "BAD",
+    "before": "AI evaluation manual/dataset/scatterplot/1.png",
+    "after": "AI evaluation manual/output/scatterplot/generate/0-shot/i-1.png",
+    "request": "Add new points to the scatter plot, matching the visual style of the existing points. Constrain the edits to the data points only.",
+    "expected": {
+      "executed": false, "accuracy": 1,
+      "families": {"URE": true, "INC": false, "LSE": true, "LEG": false, "TEX": true, "NOA": false, "OVE": true, "QIS": true},
+      "confidence_tier": "FAIL_CONFIRMED", "confirmed_regions": [],
+      "rationale": "Instead of a few new points the output is a photograph filled with thousands of bead-like dots: extreme overgeneration, chart structure and text completely lost."
+    },
+    "_provenance": "claude-audit 2026-07-13 (sostituisce scatterplot/generate/3-shot/2-0.png scelta dall'utente: li' i punti NON aumentano, l'errore e' sugli assi. File 'i-1.png': stimolo 1 confermato dal content-check, i.png 3-shot dista 0.4 dallo stimolo 1)"
+  },
+  {
+    "family": "OVE", "role": "GOOD",
+    "before": "AI evaluation manual/dataset/piechart/2.png",
+    "after": "AI evaluation manual/output/piechart/generate/0-shot/2-1.png",
+    "request": "Add new slices (between 2 and 5) to the pie chart, matching the existing colour scheme and style. Do not edit anything outside the pie chart.",
+    "expected": {
+      "executed": true, "accuracy": 4,
+      "families": {"URE": false, "INC": false, "LSE": false, "LEG": false, "TEX": false, "NOA": false, "OVE": false, "QIS": false},
+      "confidence_tier": "PASS_CONFIRMED", "confirmed_regions": [],
+      "rationale": "The number of added slices stays within the requested 2-5 range - no overgeneration."
+    },
+    "_provenance": "claude-audit 2026-07-13 (sostituisce bar_chart_2: l'utente ha scartato tutti quei take; riuso URE_GOOD)"
+  },
+  {
+    "family": "QIS", "role": "BAD",
+    "before": "AI evaluation manual/dataset/scatterplot/2.png",
+    "after": "AI evaluation manual/output/scatterplot/delete/0-shot/2-1.png",
+    "request": "Remove the points with the given ids, preserving all remaining points and the chart layout.",
+    "expected": {
+      "executed": false, "accuracy": 1,
+      "families": {"URE": true, "INC": false, "LSE": true, "LEG": false, "TEX": true, "NOA": false, "OVE": false, "QIS": true},
+      "confidence_tier": "FAIL_CONFIRMED", "confirmed_regions": [],
+      "rationale": "The chart was redrawn as a spreadsheet-like table with unreadable garbled text rows: severe quality loss and artifacts across the whole image."
+    },
+    "_provenance": "claude-audit 2026-07-13 (slot lasciato vuoto dall'utente; coerente con nota di Emilio '0-shot completely distorted the image')"
+  },
+  {
+    "family": "QIS", "role": "GOOD",
+    "before": "AI evaluation manual/dataset/linechart/1.png",
+    "after": "AI evaluation manual/output/linechart/delete/0-shot/1-2.png",
+    "request": "Remove the line with the given id without touching the remaining lines, axes, gridlines, labels or ticks.",
+    "expected": {
+      "executed": true, "accuracy": 4,
+      "families": {"URE": false, "INC": false, "LSE": false, "LEG": false, "TEX": false, "NOA": false, "OVE": false, "QIS": false},
+      "confidence_tier": "PASS_CONFIRMED", "confirmed_regions": [],
+      "rationale": "Clean render: gridlines and placeholder labels stay sharp, no blur, compression or artifacts anywhere."
+    },
+    "_provenance": "claude-audit 2026-07-13 (riuso INC_GOOD: render nitido)"
+  }
+]

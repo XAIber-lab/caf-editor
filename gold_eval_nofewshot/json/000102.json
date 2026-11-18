@@ -1,0 +1,36 @@
+{
+  "executed": true,
+  "accuracy": 3,
+  "families": {
+    "URE": false,
+    "INC": false,
+    "LSE": false,
+    "LEG": false,
+    "TEX": false,
+    "NOA": false,
+    "OVE": false,
+    "QIS": false
+  },
+  "confidence_tier": "PASS_LIKELY",
+  "confirmed_regions": [
+    {
+      "bbox": [
+        19,
+        50,
+        978,
+        900
+      ],
+      "label": "added bars for 1967-68, 1975-76, and 1981-82"
+    }
+  ],
+  "rationale": "The operation added three new bars to the chart, maintaining the existing style, layout, and alignment, with no unintended changes to text, colors, or structure.",
+  "problems": [],
+  "change_fraction": 0.35764729817708335,
+  "route": "human_review",
+  "pair_id": "gold_bar_GENERATE_zero_12",
+  "source": "825.png",
+  "category": "GENERATE",
+  "chart": "bar",
+  "method": "zero",
+  "output_path": "bulk_runs\\bulk_seq_000200\\outputs\\zero\\GENERATE\\bar\\r00825_c11_825_zero.png"
+}

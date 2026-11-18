@@ -1,0 +1,52 @@
+{
+  "families": {
+    "NOACT": true,
+    "OVERGEN": false,
+    "UNREQ": false,
+    "COLOR": false,
+    "LAYOUT": true,
+    "LGND": false,
+    "TEXT": false,
+    "QUALITY": false
+  },
+  "occurrences": [
+    {
+      "family": "NOACT",
+      "subtype": "NOACT_IGN",
+      "grain": "ELM"
+    },
+    {
+      "family": "LAYOUT",
+      "subtype": "LAYOUT_SIZ",
+      "grain": "IMG"
+    },
+    {
+      "family": "LAYOUT",
+      "subtype": "LAYOUT_TRN",
+      "grain": "IMG"
+    },
+    {
+      "family": "LAYOUT",
+      "subtype": "LAYOUT_MRM",
+      "grain": "PAR"
+    }
+  ],
+  "accuracy": 2,
+  "executed": false,
+  "confidence_tier": "FAIL_LIKELY",
+  "rationale": "The requested added points are not clearly present, while the plot geometry shifts and several existing marks appear missing.",
+  "confirmed_regions": [],
+  "problems": [
+    "NOACT",
+    "LAYOUT"
+  ],
+  "data_integrity": 1,
+  "change_fraction": 0.05255615234375,
+  "route": "human_review",
+  "pair_id": "gold_scatter_GENERATE_zero_09",
+  "source": "49572.png",
+  "category": "GENERATE",
+  "chart": "scatter",
+  "method": "zero",
+  "output_path": "bulk_runs\\bulk_seq_000200\\outputs\\zero\\GENERATE\\scatter\\r00828_c09_49572_zero.png"
+}

@@ -1,0 +1,36 @@
+{
+  "families": {
+    "NOACT": false,
+    "OVERGEN": false,
+    "UNREQ": false,
+    "COLOR": false,
+    "LAYOUT": false,
+    "LGND": false,
+    "TEXT": true,
+    "QUALITY": false
+  },
+  "occurrences": [
+    {
+      "family": "TEXT",
+      "subtype": "TEXT_VAL",
+      "grain": "ELM"
+    }
+  ],
+  "accuracy": 3,
+  "executed": true,
+  "confidence_tier": "PASS_LIKELY",
+  "rationale": "Exactly one slice was removed and the remaining slices retain their colours, labels, proportions and full-pie layout, but the chart title changed unexpectedly.",
+  "confirmed_regions": [],
+  "problems": [
+    "TEXT"
+  ],
+  "data_integrity": 1,
+  "change_fraction": 0.07694254557291667,
+  "route": "human_review",
+  "pair_id": "gold_pie_DELETE_zero_01",
+  "source": "40377.png",
+  "category": "DELETE",
+  "chart": "pie",
+  "method": "zero",
+  "output_path": "bulk_runs\\bulk_seq_000200\\outputs\\zero\\DELETE\\pie\\r00129_c00_40377_zero.png"
+}

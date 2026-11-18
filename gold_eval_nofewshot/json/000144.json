@@ -1,0 +1,36 @@
+{
+  "executed": true,
+  "accuracy": 4,
+  "families": {
+    "URE": false,
+    "INC": false,
+    "LSE": false,
+    "LEG": false,
+    "TEX": false,
+    "NOA": false,
+    "OVE": false,
+    "QIS": false
+  },
+  "confidence_tier": "PASS_CONFIRMED",
+  "confirmed_regions": [
+    {
+      "bbox": [
+        64,
+        34,
+        978,
+        834
+      ],
+      "label": "line and points recolored from brown to red"
+    }
+  ],
+  "rationale": "The line and its points were successfully recolored from brown to red, using a clearly different palette, without altering any other aspect of the chart.",
+  "problems": [],
+  "change_fraction": 0.04432291666666666,
+  "route": "auto_accept",
+  "pair_id": "gold_line_EDIT_three_00",
+  "source": "44371.png",
+  "category": "EDIT",
+  "chart": "line",
+  "method": "three",
+  "output_path": "bulk_runs\\bulk_seq_000200\\outputs\\three\\EDIT\\line\\r00427_c06_44371_three.png"
+}

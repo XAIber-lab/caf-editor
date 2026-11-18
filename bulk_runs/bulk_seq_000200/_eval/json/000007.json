@@ -1,0 +1,26 @@
+{
+  "executed": null,
+  "confidence_tier": "FAIL_LIKELY",
+  "confirmed_regions": [
+    {
+      "bbox": [
+        0,
+        0,
+        1280,
+        960
+      ],
+      "label": "changed"
+    }
+  ],
+  "problems": [
+    "FULL_REDRAW"
+  ],
+  "rationale": "change fraction 0.589 too large for a targeted edit",
+  "change_fraction": 0.5889168294270833,
+  "route": "human_review",
+  "source": "962.png",
+  "category": "GENERATE",
+  "chart": "bar",
+  "method": "three",
+  "output_path": "bulk_runs\\bulk_seq_000200\\outputs\\three\\GENERATE\\bar\\r00962_c11_962_three.png"
+}

@@ -1,0 +1,40 @@
+{
+  "executed": false,
+  "accuracy": 1,
+  "families": {
+    "URE": true,
+    "INC": true,
+    "LSE": false,
+    "LEG": false,
+    "TEX": false,
+    "NOA": false,
+    "OVE": true,
+    "QIS": false
+  },
+  "confidence_tier": "FAIL_CONFIRMED",
+  "confirmed_regions": [
+    {
+      "bbox": [
+        20,
+        20,
+        980,
+        980
+      ],
+      "label": "entire scatter plot area"
+    }
+  ],
+  "rationale": "The operation was to change only the color of all points, but the AFTER image shows all points recolored with multiple distinct hues, which violates the request to change only the color (not the hue) and introduces new elements; the request was not executed correctly.",
+  "problems": [
+    "URE",
+    "INC",
+    "OVE"
+  ],
+  "change_fraction": 0.08290201822916667,
+  "route": "auto_reject",
+  "pair_id": "gold_scatter_EDIT_zero_12",
+  "source": "51340.png",
+  "category": "EDIT",
+  "chart": "scatter",
+  "method": "zero",
+  "output_path": "bulk_runs\\bulk_seq_000200\\outputs\\zero\\EDIT\\scatter\\r00994_c05_51340_zero.png"
+}

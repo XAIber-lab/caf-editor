@@ -1,0 +1,53 @@
+{
+  "families": {
+    "NOACT": false,
+    "OVERGEN": true,
+    "UNREQ": false,
+    "COLOR": false,
+    "LAYOUT": true,
+    "LGND": true,
+    "TEXT": false,
+    "QUALITY": false
+  },
+  "occurrences": [
+    {
+      "family": "OVERGEN",
+      "subtype": "OVERGEN_TME",
+      "grain": "PAR"
+    },
+    {
+      "family": "LAYOUT",
+      "subtype": "LAYOUT_SIZ",
+      "grain": "IMG"
+    },
+    {
+      "family": "LAYOUT",
+      "subtype": "LAYOUT_TRN",
+      "grain": "PAR"
+    },
+    {
+      "family": "LGND",
+      "subtype": "LGND_ALT",
+      "grain": "ELM"
+    }
+  ],
+  "accuracy": 1,
+  "executed": true,
+  "confidence_tier": "FAIL_CONFIRMED",
+  "rationale": "The output adds multiple extra bar groups far beyond the requested 2\u20135 bars, substantially changes the chart layout, and alters the blue legend entry from 2010-11 to 2010-13.",
+  "confirmed_regions": [],
+  "problems": [
+    "OVERGEN",
+    "LAYOUT",
+    "LGND"
+  ],
+  "data_integrity": 1,
+  "change_fraction": 0.22573567708333334,
+  "route": "auto_reject",
+  "pair_id": "gold_bar_GENERATE_zero_09",
+  "source": "1157.png",
+  "category": "GENERATE",
+  "chart": "bar",
+  "method": "zero",
+  "output_path": "bulk_runs\\bulk_seq_000200\\outputs\\zero\\GENERATE\\bar\\r01157_c11_1157_zero.png"
+}

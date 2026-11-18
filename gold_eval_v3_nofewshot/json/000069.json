@@ -1,0 +1,33 @@
+{
+  "families": {
+    "NOACT": false,
+    "OVERGEN": false,
+    "UNREQ": true,
+    "COLOR": true,
+    "LAYOUT": false,
+    "LGND": true,
+    "TEXT": true,
+    "QUALITY": false
+  },
+  "occurrences": [],
+  "accuracy": 1,
+  "executed": false,
+  "confidence_tier": "FAIL_CONFIRMED",
+  "rationale": "The requested change to recolour the bars was not carried out; instead, the bars were replaced with different colors and patterns, and the legend and axis labels were altered, violating the request to only change the colour of the bars without modifying geometry or labels.",
+  "confirmed_regions": [],
+  "problems": [
+    "UNREQ",
+    "COLOR",
+    "LGND",
+    "TEXT"
+  ],
+  "data_integrity": 0,
+  "change_fraction": 0.2965779622395833,
+  "route": "auto_reject",
+  "pair_id": "gold_bar_EDIT_zero_15",
+  "source": "440.png",
+  "category": "EDIT",
+  "chart": "bar",
+  "method": "zero",
+  "output_path": "bulk_runs\\bulk_seq_000200\\outputs\\zero\\EDIT\\bar\\r00440_c07_440_zero.png"
+}

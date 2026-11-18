@@ -1,0 +1,32 @@
+{
+  "families": {
+    "NOACT": false,
+    "OVERGEN": false,
+    "UNREQ": true,
+    "COLOR": true,
+    "LAYOUT": false,
+    "LGND": true,
+    "TEXT": false,
+    "QUALITY": false
+  },
+  "occurrences": [],
+  "accuracy": 1,
+  "executed": false,
+  "confidence_tier": "FAIL_CONFIRMED",
+  "rationale": "The requested change to recolour the bars was not carried out; instead, the entire chart was regenerated with new bars, new colours, new labels, and a new legend, violating the instruction to only change the colour of existing bars without modifying geometry, labels, or adding elements.",
+  "confirmed_regions": [],
+  "problems": [
+    "UNREQ",
+    "COLOR",
+    "LGND"
+  ],
+  "data_integrity": 0,
+  "change_fraction": 0.34346110026041665,
+  "route": "auto_reject",
+  "pair_id": "gold_bar_EDIT_zero_13",
+  "source": "1515.png",
+  "category": "EDIT",
+  "chart": "bar",
+  "method": "zero",
+  "output_path": "bulk_runs\\bulk_seq_001200\\outputs\\zero\\EDIT\\bar\\r01515_c07_1515_zero.png"
+}

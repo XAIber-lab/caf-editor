@@ -1,0 +1,36 @@
+{
+  "executed": true,
+  "accuracy": 3,
+  "families": {
+    "URE": false,
+    "INC": false,
+    "LSE": false,
+    "LEG": false,
+    "TEX": false,
+    "NOA": false,
+    "OVE": false,
+    "QIS": false
+  },
+  "confidence_tier": "PASS_LIKELY",
+  "confirmed_regions": [
+    {
+      "bbox": [
+        40,
+        68,
+        968,
+        947
+      ],
+      "label": "added bars for new years"
+    }
+  ],
+  "rationale": "The operation added 5 new bars (for years 1982, 1991, 1903, 1902, 1973) with correct styling and alignment, meeting the request to add 2-5 bars without altering existing elements or layout.",
+  "problems": [],
+  "change_fraction": 0.29103271484375,
+  "route": "human_review",
+  "pair_id": "gold_bar_GENERATE_zero_15",
+  "source": "435.png",
+  "category": "GENERATE",
+  "chart": "bar",
+  "method": "zero",
+  "output_path": "bulk_runs\\bulk_seq_000200\\outputs\\zero\\GENERATE\\bar\\r00435_c11_435_zero.png"
+}

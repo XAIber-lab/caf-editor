@@ -1,0 +1,28 @@
+{
+  "executed": true,
+  "accuracy": 3,
+  "families": {
+    "URE": false,
+    "INC": false,
+    "LSE": false,
+    "LEG": true,
+    "TEX": false,
+    "NOA": false,
+    "OVE": false,
+    "QIS": false
+  },
+  "confidence_tier": "PASS_LIKELY",
+  "confirmed_regions": [],
+  "rationale": "All bars were recoloured to new distinct hues (purple and orange) as requested; the legend was updated to reflect the new colours, though the labels are now incorrect.",
+  "problems": [
+    "LEG"
+  ],
+  "change_fraction": 0.22003255208333333,
+  "route": "human_review",
+  "pair_id": "gold_bar_EDIT_three_02",
+  "source": "1298.png",
+  "category": "EDIT",
+  "chart": "bar",
+  "method": "three",
+  "output_path": "bulk_runs\\bulk_seq_001200\\outputs\\three\\EDIT\\bar\\r01298_c07_1298_three.png"
+}

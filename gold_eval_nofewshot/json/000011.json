@@ -1,0 +1,38 @@
+{
+  "executed": false,
+  "accuracy": 1,
+  "families": {
+    "URE": false,
+    "INC": false,
+    "LSE": true,
+    "LEG": false,
+    "TEX": false,
+    "NOA": false,
+    "OVE": false,
+    "QIS": false
+  },
+  "confidence_tier": "FAIL_CONFIRMED",
+  "confirmed_regions": [
+    {
+      "bbox": [
+        0,
+        0,
+        1000,
+        1000
+      ],
+      "label": "the chart has been altered, with bars missing and layout changed"
+    }
+  ],
+  "rationale": "The operation was to delete the bar with id=3, but the AFTER image shows that multiple bars are missing and the layout is distorted, indicating a failure to execute the requested deletion correctly.",
+  "problems": [
+    "LSE"
+  ],
+  "change_fraction": 0.3148583984375,
+  "route": "auto_reject",
+  "pair_id": "gold_bar_DELETE_three_11",
+  "source": "1598.png",
+  "category": "DELETE",
+  "chart": "bar",
+  "method": "three",
+  "output_path": "bulk_runs\\bulk_seq_001200\\outputs\\three\\DELETE\\bar\\r01598_c03_1598_three.png"
+}

@@ -1,0 +1,33 @@
+{
+  "executed": null,
+  "confidence_tier": "UNCERTAIN",
+  "confirmed_regions": [
+    {
+      "bbox": [
+        0,
+        0,
+        1280,
+        960
+      ],
+      "label": "changed"
+    },
+    {
+      "bbox": [
+        570,
+        930,
+        780,
+        960
+      ],
+      "label": "changed"
+    }
+  ],
+  "problems": [],
+  "rationale": "localized change fraction 0.058",
+  "change_fraction": 0.05803059895833333,
+  "route": "human_review",
+  "source": "46459.png",
+  "category": "EDIT",
+  "chart": "line",
+  "method": "three",
+  "output_path": "bulk_runs\\bulk_seq_000200\\outputs\\three\\EDIT\\line\\r00643_c06_46459_three.png"
+}

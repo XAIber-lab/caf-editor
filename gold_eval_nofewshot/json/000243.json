@@ -1,0 +1,49 @@
+{
+  "executed": false,
+  "accuracy": 1,
+  "families": {
+    "URE": false,
+    "INC": false,
+    "LSE": true,
+    "LEG": true,
+    "TEX": true,
+    "NOA": false,
+    "OVE": false,
+    "QIS": false
+  },
+  "confidence_tier": "FAIL_CONFIRMED",
+  "confirmed_regions": [
+    {
+      "bbox": [
+        170,
+        70,
+        828,
+        938
+      ],
+      "label": "pie chart with different slice proportions"
+    },
+    {
+      "bbox": [
+        856,
+        50,
+        970,
+        210
+      ],
+      "label": "legend with incorrect labels and missing entries"
+    }
+  ],
+  "rationale": "The operation was not executed correctly because the pie chart now has different slice proportions and the legend is corrupted; the change appears to be a complete re-render rather than a simple deletion of one slice.",
+  "problems": [
+    "LSE",
+    "LEG",
+    "TEX"
+  ],
+  "change_fraction": 0.2991552734375,
+  "route": "auto_reject",
+  "pair_id": "gold_pie_DELETE_zero_09",
+  "source": "44283.png",
+  "category": "DELETE",
+  "chart": "pie",
+  "method": "zero",
+  "output_path": "bulk_runs\\bulk_seq_001200\\outputs\\zero\\DELETE\\pie\\r01473_c00_44283_zero.png"
+}

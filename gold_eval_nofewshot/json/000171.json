@@ -1,0 +1,43 @@
+{
+  "executed": false,
+  "accuracy": 1,
+  "families": {
+    "URE": true,
+    "INC": true,
+    "LSE": true,
+    "LEG": true,
+    "TEX": true,
+    "NOA": false,
+    "OVE": true,
+    "QIS": false
+  },
+  "confidence_tier": "FAIL_CONFIRMED",
+  "confirmed_regions": [
+    {
+      "bbox": [
+        0,
+        0,
+        998,
+        998
+      ],
+      "label": "entire chart area"
+    }
+  ],
+  "rationale": "The operation failed because the chart was completely replaced with a different dataset and layout, violating the constraints to only recolour lines and not alter geometry, labels, or structure.",
+  "problems": [
+    "URE",
+    "INC",
+    "LSE",
+    "LEG",
+    "TEX",
+    "OVE"
+  ],
+  "change_fraction": 0.08175699869791667,
+  "route": "auto_reject",
+  "pair_id": "gold_line_EDIT_zero_09",
+  "source": "43653.png",
+  "category": "EDIT",
+  "chart": "line",
+  "method": "zero",
+  "output_path": "bulk_runs\\bulk_seq_000200\\outputs\\zero\\EDIT\\line\\r00341_c06_43653_zero.png"
+}

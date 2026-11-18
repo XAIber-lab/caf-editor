@@ -1,0 +1,60 @@
+{
+  "executed": null,
+  "confidence_tier": "UNCERTAIN",
+  "confirmed_regions": [
+    {
+      "bbox": [
+        0,
+        0,
+        1260,
+        960
+      ],
+      "label": "changed"
+    },
+    {
+      "bbox": [
+        1140,
+        450,
+        1200,
+        510
+      ],
+      "label": "changed"
+    },
+    {
+      "bbox": [
+        1020,
+        210,
+        1080,
+        270
+      ],
+      "label": "changed"
+    },
+    {
+      "bbox": [
+        1080,
+        660,
+        1140,
+        720
+      ],
+      "label": "changed"
+    },
+    {
+      "bbox": [
+        990,
+        420,
+        1050,
+        480
+      ],
+      "label": "changed"
+    }
+  ],
+  "problems": [],
+  "rationale": "localized change fraction 0.088",
+  "change_fraction": 0.08849039713541666,
+  "route": "human_review",
+  "source": "45521.png",
+  "category": "DELETE",
+  "chart": "scatter",
+  "method": "three",
+  "output_path": "bulk_runs\\bulk_seq_000200\\outputs\\three\\DELETE\\scatter\\r00480_c01_45521_three.png"
+}

@@ -1,0 +1,36 @@
+{
+  "executed": true,
+  "accuracy": 3,
+  "families": {
+    "URE": false,
+    "INC": false,
+    "LSE": false,
+    "LEG": false,
+    "TEX": false,
+    "NOA": false,
+    "OVE": false,
+    "QIS": false
+  },
+  "confidence_tier": "PASS_LIKELY",
+  "confirmed_regions": [
+    {
+      "bbox": [
+        144,
+        84,
+        950,
+        884
+      ],
+      "label": "point with id=27 removed"
+    }
+  ],
+  "rationale": "The AFTER image shows one fewer point than the BEFORE image, consistent with the removal of a single point; no other changes are visible, indicating the operation was executed with minor uncertainty in ID assignment.",
+  "problems": [],
+  "change_fraction": 0.05050455729166667,
+  "route": "human_review",
+  "pair_id": "gold_scatter_DELETE_zero_08",
+  "source": "50386.png",
+  "category": "DELETE",
+  "chart": "scatter",
+  "method": "zero",
+  "output_path": "bulk_runs\\bulk_seq_000200\\outputs\\zero\\DELETE\\scatter\\r00902_c01_50386_zero.png"
+}

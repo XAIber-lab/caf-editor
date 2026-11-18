@@ -1,0 +1,43 @@
+{
+  "executed": false,
+  "accuracy": 1,
+  "families": {
+    "URE": true,
+    "INC": true,
+    "LSE": true,
+    "LEG": true,
+    "TEX": true,
+    "NOA": false,
+    "OVE": true,
+    "QIS": false
+  },
+  "confidence_tier": "FAIL_CONFIRMED",
+  "confirmed_regions": [
+    {
+      "bbox": [
+        0,
+        0,
+        998,
+        998
+      ],
+      "label": "entire chart area"
+    }
+  ],
+  "rationale": "The operation was not executed correctly because the chart was completely replaced with a different dataset and structure, violating the constraints of only changing bar colors and preserving the original layout and data.",
+  "problems": [
+    "URE",
+    "INC",
+    "LSE",
+    "LEG",
+    "TEX",
+    "OVE"
+  ],
+  "change_fraction": 0.31868082682291665,
+  "route": "auto_reject",
+  "pair_id": "gold_bar_EDIT_three_11",
+  "source": "1746.png",
+  "category": "EDIT",
+  "chart": "bar",
+  "method": "three",
+  "output_path": "bulk_runs\\bulk_seq_001200\\outputs\\three\\EDIT\\bar\\r01746_c07_1746_three.png"
+}

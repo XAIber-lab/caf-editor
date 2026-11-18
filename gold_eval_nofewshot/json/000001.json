@@ -1,0 +1,58 @@
+{
+  "executed": false,
+  "accuracy": 1,
+  "families": {
+    "URE": false,
+    "INC": false,
+    "LSE": true,
+    "LEG": true,
+    "TEX": true,
+    "NOA": false,
+    "OVE": false,
+    "QIS": false
+  },
+  "confidence_tier": "FAIL_CONFIRMED",
+  "confirmed_regions": [
+    {
+      "bbox": [
+        90,
+        74,
+        970,
+        884
+      ],
+      "label": "the bar at 1961.0 is missing"
+    },
+    {
+      "bbox": [
+        90,
+        74,
+        970,
+        884
+      ],
+      "label": "the bar at 1974.0 is present but the label is corrupted"
+    },
+    {
+      "bbox": [
+        90,
+        74,
+        970,
+        884
+      ],
+      "label": "the legend is missing"
+    }
+  ],
+  "rationale": "The operation was not executed correctly because both bars were removed and the legend and labels were corrupted, indicating a major structural and content error.",
+  "problems": [
+    "LSE",
+    "LEG",
+    "TEX"
+  ],
+  "change_fraction": 0.32989013671875,
+  "route": "auto_reject",
+  "pair_id": "gold_bar_DELETE_three_01",
+  "source": "563.png",
+  "category": "DELETE",
+  "chart": "bar",
+  "method": "three",
+  "output_path": "bulk_runs\\bulk_seq_000200\\outputs\\three\\DELETE\\bar\\r00563_c03_563_three.png"
+}

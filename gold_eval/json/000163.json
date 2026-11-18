@@ -1,0 +1,28 @@
+{
+  "executed": false,
+  "accuracy": 2,
+  "families": {
+    "URE": false,
+    "INC": true,
+    "LSE": false,
+    "LEG": false,
+    "TEX": false,
+    "NOA": false,
+    "OVE": false,
+    "QIS": false
+  },
+  "confidence_tier": "FAIL_LIKELY",
+  "confirmed_regions": [],
+  "rationale": "The line colours were changed but incorrectly: the blue line became teal and the pink line became orange, which is not a coherent palette change; the legend entries were also incorrectly swapped.",
+  "problems": [
+    "INC"
+  ],
+  "change_fraction": 0.05884928385416666,
+  "route": "human_review",
+  "pair_id": "gold_line_EDIT_zero_01",
+  "source": "51618.png",
+  "category": "EDIT",
+  "chart": "line",
+  "method": "zero",
+  "output_path": "bulk_runs\\bulk_seq_000200\\outputs\\zero\\EDIT\\line\\r01138_c06_51618_zero.png"
+}

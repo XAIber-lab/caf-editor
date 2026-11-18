@@ -1,0 +1,18 @@
+configurazione,tok_in,cached,tok_out,reasoning,seconds,cost,verdict
+gpt-5.6-luna low zero-shot (freddo),5151,4096,705,512,9.0,0.00113892,FAIL_CONFIRMED/exec=True
+gpt-5.6-luna low zero-shot (in cache),5151,4096,1061,809,9.7,0.00156612,FAIL_CONFIRMED/exec=True
+gpt-5.6-luna low few-shot (freddo),30087,29312,429,211,5.5,0.00125604,FAIL_CONFIRMED/exec=True
+gpt-5.6-luna low few-shot (in cache),30087,29312,375,194,5.6,0.00119124,FAIL_CONFIRMED/exec=True
+gpt-5.6-luna default zero-shot (freddo),5151,4096,1597,1311,14.3,0.00220932,FAIL_CONFIRMED/exec=True
+gpt-5.6-luna default zero-shot (in cache),5151,4096,1770,1537,17.4,0.00241692,FAIL_CONFIRMED/exec=True
+gpt-5.6-luna default few-shot (freddo),30087,0,661,451,7.9,0.0068106,FAIL_CONFIRMED/exec=True
+gpt-5.6-luna default few-shot (in cache),30087,29312,718,512,8.4,0.0016028400000000001,FAIL_CONFIRMED/exec=True
+gpt-5.6-terra low zero-shot (freddo),5151,4608,1222,927,14.3,0.016671599999999998,FAIL_CONFIRMED/exec=True
+gpt-5.6-terra low zero-shot (in cache),5151,4608,1262,1000,15.8,0.0171516,FAIL_CONFIRMED/exec=True
+gpt-5.6-terra low few-shot (freddo),30087,29824,638,397,9.1,0.0141468,FAIL_CONFIRMED/exec=True
+gpt-5.6-terra low few-shot (in cache),30087,29824,615,387,9.7,0.013870799999999999,FAIL_CONFIRMED/exec=True
+gpt-5.6-terra default zero-shot (freddo),5151,4608,1352,1023,15.1,0.018231599999999997,FAIL_CONFIRMED/exec=True
+gpt-5.6-terra default zero-shot (in cache),5151,4608,1700,1415,18.2,0.0224076,FAIL_CONFIRMED/exec=True
+gpt-5.6-terra default few-shot (freddo),30087,0,1074,824,14.0,0.073062,FAIL_CONFIRMED/exec=True
+gpt-5.6-terra default few-shot (in cache),30087,29824,945,659,13.6,0.0178308,FAIL_CONFIRMED/exec=False
+gpt-image-1.5 medium 1536x1024,400,0,1913,0,13.3,0.064185,immagine generata

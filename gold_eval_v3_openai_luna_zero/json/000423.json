@@ -1,0 +1,42 @@
+{
+  "families": {
+    "NOACT": true,
+    "OVERGEN": false,
+    "UNREQ": false,
+    "COLOR": false,
+    "LAYOUT": true,
+    "LGND": false,
+    "TEXT": false,
+    "QUALITY": false
+  },
+  "occurrences": [
+    {
+      "family": "NOACT",
+      "subtype": "NOACT_IGN",
+      "grain": "PAR"
+    },
+    {
+      "family": "LAYOUT",
+      "subtype": "LAYOUT_SIZ",
+      "grain": "IMG"
+    }
+  ],
+  "accuracy": 1,
+  "executed": false,
+  "confidence_tier": "FAIL_LIKELY",
+  "rationale": "The requested additional points are not clearly present, while the chart area and margins were noticeably resized or repositioned.",
+  "confirmed_regions": [],
+  "problems": [
+    "NOACT",
+    "LAYOUT"
+  ],
+  "data_integrity": 0,
+  "change_fraction": 0.05255615234375,
+  "route": "human_review",
+  "pair_id": "gold_scatter_GENERATE_zero_09",
+  "source": "49572.png",
+  "category": "GENERATE",
+  "chart": "scatter",
+  "method": "zero",
+  "output_path": "bulk_runs\\bulk_seq_000200\\outputs\\zero\\GENERATE\\scatter\\r00828_c09_49572_zero.png"
+}

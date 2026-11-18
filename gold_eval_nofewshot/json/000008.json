@@ -1,0 +1,38 @@
+{
+  "executed": false,
+  "accuracy": 1,
+  "families": {
+    "URE": false,
+    "INC": false,
+    "LSE": false,
+    "LEG": true,
+    "TEX": false,
+    "NOA": false,
+    "OVE": false,
+    "QIS": false
+  },
+  "confidence_tier": "FAIL_CONFIRMED",
+  "confirmed_regions": [
+    {
+      "bbox": [
+        87,
+        50,
+        980,
+        900
+      ],
+      "label": "the bar chart with two bars removed"
+    }
+  ],
+  "rationale": "The operation was not executed correctly because the bar with id=2 was not removed; instead, all bars were removed, and the legend was also removed, which is an incorrect modification.",
+  "problems": [
+    "LEG"
+  ],
+  "change_fraction": 0.32225423177083334,
+  "route": "auto_reject",
+  "pair_id": "gold_bar_DELETE_three_08",
+  "source": "758.png",
+  "category": "DELETE",
+  "chart": "bar",
+  "method": "three",
+  "output_path": "bulk_runs\\bulk_seq_000200\\outputs\\three\\DELETE\\bar\\r00758_c03_758_three.png"
+}

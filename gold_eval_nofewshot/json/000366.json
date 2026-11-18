@@ -1,0 +1,36 @@
+{
+  "executed": true,
+  "accuracy": 4,
+  "families": {
+    "URE": false,
+    "INC": false,
+    "LSE": false,
+    "LEG": false,
+    "TEX": false,
+    "NOA": false,
+    "OVE": false,
+    "QIS": false
+  },
+  "confidence_tier": "PASS_CONFIRMED",
+  "confirmed_regions": [
+    {
+      "bbox": [
+        60,
+        30,
+        940,
+        900
+      ],
+      "label": "all points recoloured from pink to blue"
+    }
+  ],
+  "rationale": "All points were recoloured from pink to blue, no other changes were made, and the operation was executed cleanly.",
+  "problems": [],
+  "change_fraction": 0.04696044921875,
+  "route": "auto_accept",
+  "pair_id": "gold_scatter_EDIT_three_06",
+  "source": "58685.png",
+  "category": "EDIT",
+  "chart": "scatter",
+  "method": "three",
+  "output_path": "bulk_runs\\bulk_seq_001200\\outputs\\three\\EDIT\\scatter\\r01591_c05_58685_three.png"
+}

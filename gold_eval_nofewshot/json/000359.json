@@ -1,0 +1,36 @@
+{
+  "executed": true,
+  "accuracy": 3,
+  "families": {
+    "URE": false,
+    "INC": false,
+    "LSE": false,
+    "LEG": false,
+    "TEX": false,
+    "NOA": false,
+    "OVE": false,
+    "QIS": false
+  },
+  "confidence_tier": "PASS_LIKELY",
+  "confirmed_regions": [
+    {
+      "bbox": [
+        83,
+        40,
+        980,
+        910
+      ],
+      "label": "a single point removed from the dense cluster near (x=0, y=1000)"
+    }
+  ],
+  "rationale": "The AFTER image shows one fewer point than the BEFORE image, consistent with the removal of a single point; no other changes are visible, and the point removed appears to be from the dense cluster near the origin, which is plausible for id=87.",
+  "problems": [],
+  "change_fraction": 0.07820882161458333,
+  "route": "human_review",
+  "pair_id": "gold_scatter_DELETE_zero_17",
+  "source": "52343.png",
+  "category": "DELETE",
+  "chart": "scatter",
+  "method": "zero",
+  "output_path": "bulk_runs\\bulk_seq_000200\\outputs\\zero\\DELETE\\scatter\\r01091_c01_52343_zero.png"
+}

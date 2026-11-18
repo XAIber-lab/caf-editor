@@ -1,0 +1,32 @@
+{
+  "families": {
+    "NOACT": false,
+    "OVERGEN": false,
+    "UNREQ": true,
+    "COLOR": true,
+    "LAYOUT": false,
+    "LGND": true,
+    "TEXT": false,
+    "QUALITY": false
+  },
+  "occurrences": [],
+  "accuracy": 1,
+  "executed": false,
+  "confidence_tier": "FAIL_CONFIRMED",
+  "rationale": "The requested change to recolour the bars was not made; instead, the chart was completely regenerated with new bars, colours, and a different legend, violating the instruction to only change the colour of existing bars.",
+  "confirmed_regions": [],
+  "problems": [
+    "UNREQ",
+    "COLOR",
+    "LGND"
+  ],
+  "data_integrity": 0,
+  "change_fraction": 0.365068359375,
+  "route": "auto_reject",
+  "pair_id": "gold_bar_EDIT_zero_11",
+  "source": "1754.png",
+  "category": "EDIT",
+  "chart": "bar",
+  "method": "zero",
+  "output_path": "bulk_runs\\bulk_seq_001200\\outputs\\zero\\EDIT\\bar\\r01754_c07_1754_zero.png"
+}

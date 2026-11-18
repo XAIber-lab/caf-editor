@@ -1,0 +1,36 @@
+{
+  "executed": true,
+  "accuracy": 4,
+  "families": {
+    "URE": false,
+    "INC": false,
+    "LSE": false,
+    "LEG": false,
+    "TEX": false,
+    "NOA": false,
+    "OVE": false,
+    "QIS": false
+  },
+  "confidence_tier": "PASS_CONFIRMED",
+  "confirmed_regions": [
+    {
+      "bbox": [
+        88,
+        70,
+        974,
+        974
+      ],
+      "label": "added bars for new states/UTs"
+    }
+  ],
+  "rationale": "The operation added 7 new bars (for Puducherry, Karnataka, Kerala, Lakshadweep, Maharashtra, D & Neer, and Sikkim) to the bar chart, maintaining the original style, spacing, and alignment, with no unintended changes to text, colors, or layout.",
+  "problems": [],
+  "change_fraction": 0.33314697265625,
+  "route": "auto_accept",
+  "pair_id": "gold_bar_GENERATE_three_10",
+  "source": "1498.png",
+  "category": "GENERATE",
+  "chart": "bar",
+  "method": "three",
+  "output_path": "bulk_runs\\bulk_seq_001200\\outputs\\three\\GENERATE\\bar\\r01498_c11_1498_three.png"
+}

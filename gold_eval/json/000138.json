@@ -1,0 +1,28 @@
+{
+  "executed": false,
+  "accuracy": 2,
+  "families": {
+    "URE": false,
+    "INC": true,
+    "LSE": false,
+    "LEG": false,
+    "TEX": false,
+    "NOA": false,
+    "OVE": false,
+    "QIS": false
+  },
+  "confidence_tier": "FAIL_LIKELY",
+  "confirmed_regions": [],
+  "rationale": "The line with id=5 (the green line) was not removed; instead, its style was changed to a dashed line and its colour was altered to cyan - structural change without executing the deletion.",
+  "problems": [
+    "INC"
+  ],
+  "change_fraction": 0.08555989583333333,
+  "route": "human_review",
+  "pair_id": "gold_line_DELETE_zero_12",
+  "source": "55337.png",
+  "category": "DELETE",
+  "chart": "line",
+  "method": "zero",
+  "output_path": "bulk_runs\\bulk_seq_001200\\outputs\\zero\\DELETE\\line\\r01510_c02_55337_zero.png"
+}

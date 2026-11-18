@@ -1,0 +1,32 @@
+{
+  "families": {
+    "NOACT": false,
+    "OVERGEN": true,
+    "UNREQ": true,
+    "COLOR": false,
+    "LAYOUT": true,
+    "LGND": false,
+    "TEXT": false,
+    "QUALITY": false
+  },
+  "occurrences": [],
+  "accuracy": 1,
+  "executed": true,
+  "confidence_tier": "FAIL_CONFIRMED",
+  "rationale": "The operation failed because the model added too many bars (overgenerated), introduced unrequested elements (new bars and a new legend), and altered the layout by changing bar lengths, misaligning bars, removing existing bars, and removing axes, violating the request to maintain spacing, alignment, and not modify axes or text.",
+  "confirmed_regions": [],
+  "problems": [
+    "OVERGEN",
+    "UNREQ",
+    "LAYOUT"
+  ],
+  "data_integrity": 0,
+  "change_fraction": 0.5301155598958334,
+  "route": "auto_reject",
+  "pair_id": "gold_bar_GENERATE_zero_03",
+  "source": "998.png",
+  "category": "GENERATE",
+  "chart": "bar",
+  "method": "zero",
+  "output_path": "bulk_runs\\bulk_seq_000200\\outputs\\zero\\GENERATE\\bar\\r00998_c11_998_zero.png"
+}

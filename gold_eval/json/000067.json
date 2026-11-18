@@ -1,0 +1,31 @@
+{
+  "executed": false,
+  "accuracy": 2,
+  "families": {
+    "URE": true,
+    "INC": true,
+    "LSE": false,
+    "LEG": true,
+    "TEX": true,
+    "NOA": false,
+    "OVE": false,
+    "QIS": false
+  },
+  "confidence_tier": "FAIL_LIKELY",
+  "confirmed_regions": [],
+  "rationale": "The bars were recoloured but the legend and title text were corrupted (garbled labels and wrong colours) - multiple elements changed incorrectly.",
+  "problems": [
+    "URE",
+    "INC",
+    "LEG",
+    "TEX"
+  ],
+  "change_fraction": 0.34346110026041665,
+  "route": "human_review",
+  "pair_id": "gold_bar_EDIT_zero_13",
+  "source": "1515.png",
+  "category": "EDIT",
+  "chart": "bar",
+  "method": "zero",
+  "output_path": "bulk_runs\\bulk_seq_001200\\outputs\\zero\\EDIT\\bar\\r01515_c07_1515_zero.png"
+}

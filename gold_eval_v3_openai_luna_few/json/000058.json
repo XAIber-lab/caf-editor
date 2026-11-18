@@ -1,0 +1,47 @@
+{
+  "families": {
+    "NOACT": false,
+    "OVERGEN": false,
+    "UNREQ": false,
+    "COLOR": false,
+    "LAYOUT": true,
+    "LGND": true,
+    "TEXT": false,
+    "QUALITY": false
+  },
+  "occurrences": [
+    {
+      "family": "LAYOUT",
+      "subtype": "LAYOUT_TRN",
+      "grain": "PAR"
+    },
+    {
+      "family": "LAYOUT",
+      "subtype": "LAYOUT_SIZ",
+      "grain": "PAR"
+    },
+    {
+      "family": "LGND",
+      "subtype": "LGND_OUT",
+      "grain": "ELM"
+    }
+  ],
+  "accuracy": 2,
+  "executed": true,
+  "confidence_tier": "FAIL_CONFIRMED",
+  "rationale": "All bars were recoloured, but the bar order and spacing changed substantially, and the legend no longer reliably matches the bars.",
+  "confirmed_regions": [],
+  "problems": [
+    "LAYOUT",
+    "LGND"
+  ],
+  "data_integrity": 1,
+  "change_fraction": 0.3537516276041667,
+  "route": "auto_reject",
+  "pair_id": "gold_bar_EDIT_zero_04",
+  "source": "1097.png",
+  "category": "EDIT",
+  "chart": "bar",
+  "method": "zero",
+  "output_path": "bulk_runs\\bulk_seq_000200\\outputs\\zero\\EDIT\\bar\\r01097_c07_1097_zero.png"
+}

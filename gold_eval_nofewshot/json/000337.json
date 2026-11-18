@@ -1,0 +1,39 @@
+{
+  "executed": false,
+  "accuracy": 1,
+  "families": {
+    "URE": false,
+    "INC": false,
+    "LSE": true,
+    "LEG": false,
+    "TEX": false,
+    "NOA": true,
+    "OVE": false,
+    "QIS": false
+  },
+  "confidence_tier": "FAIL_CONFIRMED",
+  "confirmed_regions": [
+    {
+      "bbox": [
+        50,
+        50,
+        950,
+        950
+      ],
+      "label": "the scatter plot has changed, with different y-axis labels and point positions"
+    }
+  ],
+  "rationale": "The operation was not executed because the y-axis label changed from '2003M01' to '200041', and the point count appears to have changed, indicating a layout error and no point was removed as requested.",
+  "problems": [
+    "LSE",
+    "NOA"
+  ],
+  "change_fraction": 0.04790608723958333,
+  "route": "auto_reject",
+  "pair_id": "gold_scatter_DELETE_three_13",
+  "source": "56348.png",
+  "category": "DELETE",
+  "chart": "scatter",
+  "method": "three",
+  "output_path": "bulk_runs\\bulk_seq_001200\\outputs\\three\\DELETE\\scatter\\r01384_c01_56348_three.png"
+}

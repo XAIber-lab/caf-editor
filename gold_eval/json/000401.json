@@ -1,0 +1,26 @@
+{
+  "executed": true,
+  "accuracy": 4,
+  "families": {
+    "URE": false,
+    "INC": false,
+    "LSE": false,
+    "LEG": false,
+    "TEX": false,
+    "NOA": false,
+    "OVE": false,
+    "QIS": false
+  },
+  "confidence_tier": "PASS_CONFIRMED",
+  "confirmed_regions": [],
+  "rationale": "The number of new points added is within the requested 3-10 range, style is coherent, and no other elements were altered.",
+  "problems": [],
+  "change_fraction": 0.03766276041666667,
+  "route": "auto_accept",
+  "pair_id": "gold_scatter_GENERATE_three_05",
+  "source": "46175.png",
+  "category": "GENERATE",
+  "chart": "scatter",
+  "method": "three",
+  "output_path": "bulk_runs\\bulk_seq_000200\\outputs\\three\\GENERATE\\scatter\\r00530_c09_46175_three.png"
+}

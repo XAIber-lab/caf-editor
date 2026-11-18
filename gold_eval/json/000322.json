@@ -1,0 +1,28 @@
+{
+  "executed": false,
+  "accuracy": 2,
+  "families": {
+    "URE": false,
+    "INC": true,
+    "LSE": false,
+    "LEG": false,
+    "TEX": false,
+    "NOA": false,
+    "OVE": false,
+    "QIS": false
+  },
+  "confidence_tier": "FAIL_LIKELY",
+  "confirmed_regions": [],
+  "rationale": "The chart has 10 slices, but the new slice is incorrectly colored (orange) and the label 'Poland' is duplicated - colour and label errors.",
+  "problems": [
+    "INC"
+  ],
+  "change_fraction": 0.21624186197916667,
+  "route": "human_review",
+  "pair_id": "gold_pie_GENERATE_zero_16",
+  "source": "44126.png",
+  "category": "GENERATE",
+  "chart": "pie",
+  "method": "zero",
+  "output_path": "bulk_runs\\bulk_seq_001200\\outputs\\zero\\GENERATE\\pie\\r01425_c08_44126_zero.png"
+}

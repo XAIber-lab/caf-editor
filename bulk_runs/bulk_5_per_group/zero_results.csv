@@ -1,0 +1,566 @@
+timestamp,run_name,round_index,cell_index,category,chart_type,method,source_image_name,source_image_path,original_image_path,output_path,prompt_path,prompt_length_chars,prompt_text,intermediate_output_paths,total_elements,target_id,detection_tokens,image_calls,estimated_cost_usd,status,error
+2026-03-06T11:48:25.817930,bulk_5_per_group,0,0,DELETE,pie,zero,56739.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\dataset_test_20\pie\56739.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\zero\DELETE\pie\r00000_c00_56739_original.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\zero\DELETE\pie\r00000_c00_56739_zero.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\zero\DELETE\pie\r00000_c00_56739_prompt.txt,288,"Remove the pie slice with id=5.
+The chart contains 8 slices.
+
+After removal:
+
+The remaining slices must visually represent 100%.
+
+Do not modify colour, border, or position of the remaining slices.
+
+Do not create new slices.
+
+Preserve resolution and layout.
+
+Only edit the specified slice.",,8,5,25584,1,0.185,ok,
+2026-03-06T11:50:12.252591,bulk_5_per_group,0,1,DELETE,scatter,zero,41132.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\dataset_test_20\scatter\41132.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\zero\DELETE\scatter\r00000_c01_41132_original.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\zero\DELETE\scatter\r00000_c01_41132_zero.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\zero\DELETE\scatter\r00000_c01_41132_prompt.txt,195,"Remove the points with id=75.
+The chart contains 150 points.
+
+Do not change remaining points.
+
+Do not modify axes, gridlines, labels, or layout.
+
+Do not create new elements.
+
+Preserve resolution.",,150,75,25584,1,0.185,ok,
+2026-03-06T11:52:01.851237,bulk_5_per_group,0,2,DELETE,line,zero,180524.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\dataset_test_20\line\180524.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\zero\DELETE\line\r00000_c02_180524_original.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\zero\DELETE\line\r00000_c02_180524_zero.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\zero\DELETE\line\r00000_c02_180524_prompt.txt,199,"Remove the line with id=5.
+The chart contains 10 lines.
+
+If no lines remain, leave the chart empty.
+
+Do not modify remaining lines.
+
+Do not modify axes, grid, legend, or labels.
+
+Preserve resolution.",,10,5,25584,1,0.185,ok,
+2026-03-06T11:53:41.763480,bulk_5_per_group,0,3,DELETE,bar,zero,35041.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\dataset_test_20\bar\35041.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\zero\DELETE\bar\r00000_c03_35041_original.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\zero\DELETE\bar\r00000_c03_35041_zero.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\zero\DELETE\bar\r00000_c03_35041_prompt.txt,169,"Remove the bar with id=2.
+The chart contains 4 bars.
+
+Do not shift spacing or layout.
+
+Do not modify remaining bars.
+
+Do not change axes or labels.
+
+Preserve resolution.",,4,2,25584,1,0.185,ok,
+2026-03-06T11:55:21.119167,bulk_5_per_group,0,4,EDIT,pie,zero,56739.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\dataset_test_20\pie\56739.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\zero\EDIT\pie\r00000_c04_56739_original.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\zero\EDIT\pie\r00000_c04_56739_zero.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\zero\EDIT\pie\r00000_c04_56739_prompt.txt,160,"Change only the colour palette of the pie chart.
+The chart contains 8 slices.
+
+Do not add or remove slices.
+
+Do not modify layout or size.
+
+Only change colours.",,8,4,25584,1,0.185,ok,
+2026-03-06T11:57:05.020382,bulk_5_per_group,0,5,EDIT,scatter,zero,41132.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\dataset_test_20\scatter\41132.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\zero\EDIT\scatter\r00000_c05_41132_original.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\zero\EDIT\scatter\r00000_c05_41132_zero.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\zero\EDIT\scatter\r00000_c05_41132_prompt.txt,116,"Change only the colour of all points.
+
+Do not modify positions.
+
+Do not change axes or grid.
+
+Do not add new points.",,200,75,25584,1,0.185,ok,
+2026-03-06T11:58:45.927189,bulk_5_per_group,0,6,EDIT,line,zero,180524.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\dataset_test_20\line\180524.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\zero\EDIT\line\r00000_c06_180524_original.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\zero\EDIT\line\r00000_c06_180524_zero.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\zero\EDIT\line\r00000_c06_180524_prompt.txt,161,"Change only the colour of all lines and their points.
+
+Do not modify axes, grid, labels, or legend structure.
+
+Do not change layout.
+
+Do not add or remove lines.",,11,5,25584,1,0.185,ok,
+2026-03-06T12:00:31.155682,bulk_5_per_group,0,7,EDIT,bar,zero,35041.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\dataset_test_20\bar\35041.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\zero\EDIT\bar\r00000_c07_35041_original.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\zero\EDIT\bar\r00000_c07_35041_zero.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\zero\EDIT\bar\r00000_c07_35041_prompt.txt,138,"Change only the colour of all bars.
+
+Do not modify spacing, size, or alignment.
+
+Do not change axes or labels.
+
+Do not add or remove bars.",,4,2,25584,1,0.185,ok,
+2026-03-06T12:02:13.760948,bulk_5_per_group,0,8,GENERATE,pie,zero,56739.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\dataset_test_20\pie\56739.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\zero\GENERATE\pie\r00000_c08_56739_original.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\zero\GENERATE\pie\r00000_c08_56739_zero.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\zero\GENERATE\pie\r00000_c08_56739_prompt.txt,171,"The chart currently contains 8 slices.
+
+Add between 2 and 5 new slices.
+
+Maintain visual coherence.
+
+Do not remove existing slices.
+
+Do not add text.
+
+Preserve resolution.",,8,5,25584,1,0.185,ok,
+2026-03-06T12:03:45.345803,bulk_5_per_group,0,9,GENERATE,scatter,zero,41132.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\dataset_test_20\scatter\41132.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\zero\GENERATE\scatter\r00000_c09_41132_original.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\zero\GENERATE\scatter\r00000_c09_41132_zero.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\zero\GENERATE\scatter\r00000_c09_41132_prompt.txt,149,"The chart contains 200 points.
+
+Add between 3 and 10 new points.
+
+Keep style coherent.
+
+Do not modify axes or labels.
+
+Do not remove existing points.",,200,75,25584,1,0.185,ok,
+2026-03-06T12:05:29.679627,bulk_5_per_group,0,10,GENERATE,line,zero,180524.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\dataset_test_20\line\180524.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\zero\GENERATE\line\r00000_c10_180524_original.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\zero\GENERATE\line\r00000_c10_180524_zero.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\zero\GENERATE\line\r00000_c10_180524_prompt.txt,143,"The chart contains 9 lines.
+
+Add between 1 and 3 new lines.
+
+Keep visual style consistent.
+
+Add legend entry if necessary.
+
+Do not modify axes.",,9,5,25584,1,0.185,ok,
+2026-03-06T12:07:17.137786,bulk_5_per_group,0,11,GENERATE,bar,zero,35041.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\dataset_test_20\bar\35041.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\zero\GENERATE\bar\r00000_c11_35041_original.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\zero\GENERATE\bar\r00000_c11_35041_zero.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\zero\GENERATE\bar\r00000_c11_35041_prompt.txt,171,"The chart contains 4 bars.
+
+Add between 2 and 5 new bars.
+
+Maintain spacing and alignment.
+
+Do not remove existing bars.
+
+Do not modify axes or text.
+
+Preserve resolution.",,4,2,25584,1,0.185,ok,
+2026-03-06T12:09:06.301083,bulk_5_per_group,1,0,DELETE,pie,zero,47635.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\dataset_test_20\pie\47635.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\zero\DELETE\pie\r00001_c00_47635_original.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\zero\DELETE\pie\r00001_c00_47635_zero.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\zero\DELETE\pie\r00001_c00_47635_prompt.txt,288,"Remove the pie slice with id=4.
+The chart contains 8 slices.
+
+After removal:
+
+The remaining slices must visually represent 100%.
+
+Do not modify colour, border, or position of the remaining slices.
+
+Do not create new slices.
+
+Preserve resolution and layout.
+
+Only edit the specified slice.",,8,4,25584,1,0.185,ok,
+2026-03-06T12:10:51.677086,bulk_5_per_group,1,1,DELETE,scatter,zero,101331.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\dataset_test_20\scatter\101331.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\zero\DELETE\scatter\r00001_c01_101331_original.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\zero\DELETE\scatter\r00001_c01_101331_zero.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\zero\DELETE\scatter\r00001_c01_101331_prompt.txt,195,"Remove the points with id=42.
+The chart contains 100 points.
+
+Do not change remaining points.
+
+Do not modify axes, gridlines, labels, or layout.
+
+Do not create new elements.
+
+Preserve resolution.",,100,42,25584,1,0.185,ok,
+2026-03-06T12:12:29.999103,bulk_5_per_group,1,2,DELETE,line,zero,44667.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\dataset_test_20\line\44667.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\zero\DELETE\line\r00001_c02_44667_original.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\zero\DELETE\line\r00001_c02_44667_zero.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\zero\DELETE\line\r00001_c02_44667_prompt.txt,198,"Remove the line with id=2.
+The chart contains 7 lines.
+
+If no lines remain, leave the chart empty.
+
+Do not modify remaining lines.
+
+Do not modify axes, grid, legend, or labels.
+
+Preserve resolution.",,7,2,25584,1,0.185,ok,
+2026-03-06T12:14:23.295677,bulk_5_per_group,1,3,DELETE,bar,zero,17204.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\dataset_test_20\bar\17204.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\zero\DELETE\bar\r00001_c03_17204_original.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\zero\DELETE\bar\r00001_c03_17204_zero.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\zero\DELETE\bar\r00001_c03_17204_prompt.txt,169,"Remove the bar with id=1.
+The chart contains 2 bars.
+
+Do not shift spacing or layout.
+
+Do not modify remaining bars.
+
+Do not change axes or labels.
+
+Preserve resolution.",,2,1,25584,1,0.185,ok,
+2026-03-06T12:15:56.990669,bulk_5_per_group,1,4,EDIT,pie,zero,47635.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\dataset_test_20\pie\47635.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\zero\EDIT\pie\r00001_c04_47635_original.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\zero\EDIT\pie\r00001_c04_47635_zero.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\zero\EDIT\pie\r00001_c04_47635_prompt.txt,161,"Change only the colour palette of the pie chart.
+The chart contains 10 slices.
+
+Do not add or remove slices.
+
+Do not modify layout or size.
+
+Only change colours.",,10,5,25584,1,0.185,ok,
+2026-03-06T12:17:33.645977,bulk_5_per_group,1,5,EDIT,scatter,zero,101331.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\dataset_test_20\scatter\101331.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\zero\EDIT\scatter\r00001_c05_101331_original.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\zero\EDIT\scatter\r00001_c05_101331_zero.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\zero\EDIT\scatter\r00001_c05_101331_prompt.txt,116,"Change only the colour of all points.
+
+Do not modify positions.
+
+Do not change axes or grid.
+
+Do not add new points.",,100,45,25584,1,0.185,ok,
+2026-03-06T12:19:07.606560,bulk_5_per_group,1,6,EDIT,line,zero,44667.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\dataset_test_20\line\44667.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\zero\EDIT\line\r00001_c06_44667_original.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\zero\EDIT\line\r00001_c06_44667_zero.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\zero\EDIT\line\r00001_c06_44667_prompt.txt,161,"Change only the colour of all lines and their points.
+
+Do not modify axes, grid, labels, or legend structure.
+
+Do not change layout.
+
+Do not add or remove lines.",,2,1,25584,1,0.185,ok,
+2026-03-06T12:20:56.815610,bulk_5_per_group,1,7,EDIT,bar,zero,17204.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\dataset_test_20\bar\17204.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\zero\EDIT\bar\r00001_c07_17204_original.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\zero\EDIT\bar\r00001_c07_17204_zero.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\zero\EDIT\bar\r00001_c07_17204_prompt.txt,138,"Change only the colour of all bars.
+
+Do not modify spacing, size, or alignment.
+
+Do not change axes or labels.
+
+Do not add or remove bars.",,2,1,25584,1,0.185,ok,
+2026-03-06T12:22:30.310384,bulk_5_per_group,1,8,GENERATE,pie,zero,47635.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\dataset_test_20\pie\47635.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\zero\GENERATE\pie\r00001_c08_47635_original.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\zero\GENERATE\pie\r00001_c08_47635_zero.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\zero\GENERATE\pie\r00001_c08_47635_prompt.txt,171,"The chart currently contains 9 slices.
+
+Add between 2 and 5 new slices.
+
+Maintain visual coherence.
+
+Do not remove existing slices.
+
+Do not add text.
+
+Preserve resolution.",,9,5,25584,1,0.185,ok,
+2026-03-06T12:24:03.419608,bulk_5_per_group,1,9,GENERATE,scatter,zero,101331.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\dataset_test_20\scatter\101331.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\zero\GENERATE\scatter\r00001_c09_101331_original.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\zero\GENERATE\scatter\r00001_c09_101331_zero.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\zero\GENERATE\scatter\r00001_c09_101331_prompt.txt,149,"The chart contains 138 points.
+
+Add between 3 and 10 new points.
+
+Keep style coherent.
+
+Do not modify axes or labels.
+
+Do not remove existing points.",,138,42,25584,1,0.185,ok,
+2026-03-06T12:25:42.534019,bulk_5_per_group,1,10,GENERATE,line,zero,44667.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\dataset_test_20\line\44667.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\zero\GENERATE\line\r00001_c10_44667_original.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\zero\GENERATE\line\r00001_c10_44667_zero.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\zero\GENERATE\line\r00001_c10_44667_prompt.txt,143,"The chart contains 3 lines.
+
+Add between 1 and 3 new lines.
+
+Keep visual style consistent.
+
+Add legend entry if necessary.
+
+Do not modify axes.",,3,2,25584,1,0.185,ok,
+2026-03-06T12:27:31.611127,bulk_5_per_group,1,11,GENERATE,bar,zero,17204.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\dataset_test_20\bar\17204.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\zero\GENERATE\bar\r00001_c11_17204_original.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\zero\GENERATE\bar\r00001_c11_17204_zero.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\zero\GENERATE\bar\r00001_c11_17204_prompt.txt,171,"The chart contains 2 bars.
+
+Add between 2 and 5 new bars.
+
+Maintain spacing and alignment.
+
+Do not remove existing bars.
+
+Do not modify axes or text.
+
+Preserve resolution.",,2,1,25584,1,0.185,ok,
+2026-03-06T12:29:07.831999,bulk_5_per_group,2,0,DELETE,pie,zero,53178.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\dataset_test_20\pie\53178.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\zero\DELETE\pie\r00002_c00_53178_original.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\zero\DELETE\pie\r00002_c00_53178_zero.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\zero\DELETE\pie\r00002_c00_53178_prompt.txt,288,"Remove the pie slice with id=4.
+The chart contains 8 slices.
+
+After removal:
+
+The remaining slices must visually represent 100%.
+
+Do not modify colour, border, or position of the remaining slices.
+
+Do not create new slices.
+
+Preserve resolution and layout.
+
+Only edit the specified slice.",,8,4,25584,1,0.185,ok,
+2026-03-06T12:30:36.623651,bulk_5_per_group,2,1,DELETE,scatter,zero,93323.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\dataset_test_20\scatter\93323.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\zero\DELETE\scatter\r00002_c01_93323_original.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\zero\DELETE\scatter\r00002_c01_93323_zero.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\zero\DELETE\scatter\r00002_c01_93323_prompt.txt,194,"Remove the points with id=24.
+The chart contains 50 points.
+
+Do not change remaining points.
+
+Do not modify axes, gridlines, labels, or layout.
+
+Do not create new elements.
+
+Preserve resolution.",,50,24,25584,1,0.185,ok,
+2026-03-06T12:32:22.277349,bulk_5_per_group,2,2,DELETE,line,zero,168761.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\dataset_test_20\line\168761.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\zero\DELETE\line\r00002_c02_168761_original.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\zero\DELETE\line\r00002_c02_168761_zero.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\zero\DELETE\line\r00002_c02_168761_prompt.txt,198,"Remove the line with id=4.
+The chart contains 8 lines.
+
+If no lines remain, leave the chart empty.
+
+Do not modify remaining lines.
+
+Do not modify axes, grid, legend, or labels.
+
+Preserve resolution.",,8,4,25584,1,0.185,ok,
+2026-03-06T12:34:06.765719,bulk_5_per_group,2,3,DELETE,bar,zero,9899.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\dataset_test_20\bar\9899.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\zero\DELETE\bar\r00002_c03_9899_original.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\zero\DELETE\bar\r00002_c03_9899_zero.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\zero\DELETE\bar\r00002_c03_9899_prompt.txt,169,"Remove the bar with id=3.
+The chart contains 5 bars.
+
+Do not shift spacing or layout.
+
+Do not modify remaining bars.
+
+Do not change axes or labels.
+
+Preserve resolution.",,5,3,25584,1,0.185,ok,
+2026-03-06T12:35:48.591930,bulk_5_per_group,2,4,EDIT,pie,zero,53178.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\dataset_test_20\pie\53178.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\zero\EDIT\pie\r00002_c04_53178_original.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\zero\EDIT\pie\r00002_c04_53178_zero.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\zero\EDIT\pie\r00002_c04_53178_prompt.txt,160,"Change only the colour palette of the pie chart.
+The chart contains 8 slices.
+
+Do not add or remove slices.
+
+Do not modify layout or size.
+
+Only change colours.",,8,5,25584,1,0.185,ok,
+2026-03-06T12:37:20.527747,bulk_5_per_group,2,5,EDIT,scatter,zero,93323.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\dataset_test_20\scatter\93323.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\zero\EDIT\scatter\r00002_c05_93323_original.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\zero\EDIT\scatter\r00002_c05_93323_zero.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\zero\EDIT\scatter\r00002_c05_93323_prompt.txt,116,"Change only the colour of all points.
+
+Do not modify positions.
+
+Do not change axes or grid.
+
+Do not add new points.",,48,23,25584,1,0.185,ok,
+2026-03-06T12:38:52.960607,bulk_5_per_group,2,6,EDIT,line,zero,168761.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\dataset_test_20\line\168761.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\zero\EDIT\line\r00002_c06_168761_original.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\zero\EDIT\line\r00002_c06_168761_zero.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\zero\EDIT\line\r00002_c06_168761_prompt.txt,161,"Change only the colour of all lines and their points.
+
+Do not modify axes, grid, labels, or legend structure.
+
+Do not change layout.
+
+Do not add or remove lines.",,9,5,25584,1,0.185,ok,
+2026-03-06T12:40:25.955154,bulk_5_per_group,2,7,EDIT,bar,zero,9899.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\dataset_test_20\bar\9899.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\zero\EDIT\bar\r00002_c07_9899_original.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\zero\EDIT\bar\r00002_c07_9899_zero.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\zero\EDIT\bar\r00002_c07_9899_prompt.txt,138,"Change only the colour of all bars.
+
+Do not modify spacing, size, or alignment.
+
+Do not change axes or labels.
+
+Do not add or remove bars.",,5,3,25584,1,0.185,ok,
+2026-03-06T12:42:04.407205,bulk_5_per_group,2,8,GENERATE,pie,zero,53178.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\dataset_test_20\pie\53178.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\zero\GENERATE\pie\r00002_c08_53178_original.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\zero\GENERATE\pie\r00002_c08_53178_zero.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\zero\GENERATE\pie\r00002_c08_53178_prompt.txt,171,"The chart currently contains 8 slices.
+
+Add between 2 and 5 new slices.
+
+Maintain visual coherence.
+
+Do not remove existing slices.
+
+Do not add text.
+
+Preserve resolution.",,8,5,25584,1,0.185,ok,
+2026-03-06T12:43:32.463448,bulk_5_per_group,2,9,GENERATE,scatter,zero,93323.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\dataset_test_20\scatter\93323.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\zero\GENERATE\scatter\r00002_c09_93323_original.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\zero\GENERATE\scatter\r00002_c09_93323_zero.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\zero\GENERATE\scatter\r00002_c09_93323_prompt.txt,148,"The chart contains 47 points.
+
+Add between 3 and 10 new points.
+
+Keep style coherent.
+
+Do not modify axes or labels.
+
+Do not remove existing points.",,47,24,25584,1,0.185,ok,
+2026-03-06T12:45:09.182580,bulk_5_per_group,2,10,GENERATE,line,zero,168761.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\dataset_test_20\line\168761.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\zero\GENERATE\line\r00002_c10_168761_original.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\zero\GENERATE\line\r00002_c10_168761_zero.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\zero\GENERATE\line\r00002_c10_168761_prompt.txt,143,"The chart contains 8 lines.
+
+Add between 1 and 3 new lines.
+
+Keep visual style consistent.
+
+Add legend entry if necessary.
+
+Do not modify axes.",,8,4,25584,1,0.185,ok,
+2026-03-06T12:46:53.813501,bulk_5_per_group,2,11,GENERATE,bar,zero,9899.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\dataset_test_20\bar\9899.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\zero\GENERATE\bar\r00002_c11_9899_original.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\zero\GENERATE\bar\r00002_c11_9899_zero.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\zero\GENERATE\bar\r00002_c11_9899_prompt.txt,171,"The chart contains 6 bars.
+
+Add between 2 and 5 new bars.
+
+Maintain spacing and alignment.
+
+Do not remove existing bars.
+
+Do not modify axes or text.
+
+Preserve resolution.",,6,3,25584,1,0.185,ok,
+2026-03-06T12:48:46.340168,bulk_5_per_group,3,0,DELETE,pie,zero,46473.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\dataset_test_20\pie\46473.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\zero\DELETE\pie\r00003_c00_46473_original.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\zero\DELETE\pie\r00003_c00_46473_zero.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\zero\DELETE\pie\r00003_c00_46473_prompt.txt,288,"Remove the pie slice with id=5.
+The chart contains 8 slices.
+
+After removal:
+
+The remaining slices must visually represent 100%.
+
+Do not modify colour, border, or position of the remaining slices.
+
+Do not create new slices.
+
+Preserve resolution and layout.
+
+Only edit the specified slice.",,8,5,25584,1,0.185,ok,
+2026-03-06T12:50:20.644675,bulk_5_per_group,3,1,DELETE,scatter,zero,90036.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\dataset_test_20\scatter\90036.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\zero\DELETE\scatter\r00003_c01_90036_original.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\zero\DELETE\scatter\r00003_c01_90036_zero.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\zero\DELETE\scatter\r00003_c01_90036_prompt.txt,193,"Remove the points with id=7.
+The chart contains 21 points.
+
+Do not change remaining points.
+
+Do not modify axes, gridlines, labels, or layout.
+
+Do not create new elements.
+
+Preserve resolution.",,21,7,25584,1,0.185,ok,
+2026-03-06T12:52:10.710678,bulk_5_per_group,3,2,DELETE,line,zero,166536.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\dataset_test_20\line\166536.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\zero\DELETE\line\r00003_c02_166536_original.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\zero\DELETE\line\r00003_c02_166536_zero.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\zero\DELETE\line\r00003_c02_166536_prompt.txt,198,"Remove the line with id=2.
+The chart contains 3 lines.
+
+If no lines remain, leave the chart empty.
+
+Do not modify remaining lines.
+
+Do not modify axes, grid, legend, or labels.
+
+Preserve resolution.",,3,2,25584,1,0.185,ok,
+2026-03-06T12:53:59.372665,bulk_5_per_group,3,3,DELETE,bar,zero,11264.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\dataset_test_20\bar\11264.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\zero\DELETE\bar\r00003_c03_11264_original.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\zero\DELETE\bar\r00003_c03_11264_zero.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\zero\DELETE\bar\r00003_c03_11264_prompt.txt,169,"Remove the bar with id=1.
+The chart contains 4 bars.
+
+Do not shift spacing or layout.
+
+Do not modify remaining bars.
+
+Do not change axes or labels.
+
+Preserve resolution.",,4,1,25584,1,0.185,ok,
+2026-03-06T12:55:40.287686,bulk_5_per_group,3,4,EDIT,pie,zero,46473.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\dataset_test_20\pie\46473.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\zero\EDIT\pie\r00003_c04_46473_original.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\zero\EDIT\pie\r00003_c04_46473_zero.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\zero\EDIT\pie\r00003_c04_46473_prompt.txt,160,"Change only the colour palette of the pie chart.
+The chart contains 8 slices.
+
+Do not add or remove slices.
+
+Do not modify layout or size.
+
+Only change colours.",,8,4,25584,1,0.185,ok,
+2026-03-06T12:57:07.787821,bulk_5_per_group,3,5,EDIT,scatter,zero,90036.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\dataset_test_20\scatter\90036.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\zero\EDIT\scatter\r00003_c05_90036_original.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\zero\EDIT\scatter\r00003_c05_90036_zero.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\zero\EDIT\scatter\r00003_c05_90036_prompt.txt,116,"Change only the colour of all points.
+
+Do not modify positions.
+
+Do not change axes or grid.
+
+Do not add new points.",,30,15,25584,1,0.185,ok,
+2026-03-06T12:58:43.217371,bulk_5_per_group,3,6,EDIT,line,zero,166536.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\dataset_test_20\line\166536.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\zero\EDIT\line\r00003_c06_166536_original.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\zero\EDIT\line\r00003_c06_166536_zero.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\zero\EDIT\line\r00003_c06_166536_prompt.txt,161,"Change only the colour of all lines and their points.
+
+Do not modify axes, grid, labels, or legend structure.
+
+Do not change layout.
+
+Do not add or remove lines.",,3,2,25584,1,0.185,ok,
+2026-03-06T13:00:23.579252,bulk_5_per_group,3,7,EDIT,bar,zero,11264.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\dataset_test_20\bar\11264.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\zero\EDIT\bar\r00003_c07_11264_original.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\zero\EDIT\bar\r00003_c07_11264_zero.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\zero\EDIT\bar\r00003_c07_11264_prompt.txt,138,"Change only the colour of all bars.
+
+Do not modify spacing, size, or alignment.
+
+Do not change axes or labels.
+
+Do not add or remove bars.",,4,2,25584,1,0.185,ok,
+2026-03-06T13:02:02.149718,bulk_5_per_group,3,8,GENERATE,pie,zero,46473.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\dataset_test_20\pie\46473.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\zero\GENERATE\pie\r00003_c08_46473_original.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\zero\GENERATE\pie\r00003_c08_46473_zero.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\zero\GENERATE\pie\r00003_c08_46473_prompt.txt,171,"The chart currently contains 8 slices.
+
+Add between 2 and 5 new slices.
+
+Maintain visual coherence.
+
+Do not remove existing slices.
+
+Do not add text.
+
+Preserve resolution.",,8,4,25584,1,0.185,ok,
+2026-03-06T13:03:30.652624,bulk_5_per_group,3,9,GENERATE,scatter,zero,90036.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\dataset_test_20\scatter\90036.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\zero\GENERATE\scatter\r00003_c09_90036_original.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\zero\GENERATE\scatter\r00003_c09_90036_zero.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\zero\GENERATE\scatter\r00003_c09_90036_prompt.txt,148,"The chart contains 18 points.
+
+Add between 3 and 10 new points.
+
+Keep style coherent.
+
+Do not modify axes or labels.
+
+Do not remove existing points.",,18,10,25584,1,0.185,ok,
+2026-03-06T13:05:06.945765,bulk_5_per_group,3,10,GENERATE,line,zero,166536.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\dataset_test_20\line\166536.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\zero\GENERATE\line\r00003_c10_166536_original.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\zero\GENERATE\line\r00003_c10_166536_zero.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\zero\GENERATE\line\r00003_c10_166536_prompt.txt,143,"The chart contains 3 lines.
+
+Add between 1 and 3 new lines.
+
+Keep visual style consistent.
+
+Add legend entry if necessary.
+
+Do not modify axes.",,3,2,25584,1,0.185,ok,
+2026-03-06T13:06:49.319638,bulk_5_per_group,3,11,GENERATE,bar,zero,11264.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\dataset_test_20\bar\11264.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\zero\GENERATE\bar\r00003_c11_11264_original.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\zero\GENERATE\bar\r00003_c11_11264_zero.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\zero\GENERATE\bar\r00003_c11_11264_prompt.txt,171,"The chart contains 4 bars.
+
+Add between 2 and 5 new bars.
+
+Maintain spacing and alignment.
+
+Do not remove existing bars.
+
+Do not modify axes or text.
+
+Preserve resolution.",,4,2,25584,1,0.185,ok,
+2026-03-06T13:08:34.099763,bulk_5_per_group,4,0,DELETE,pie,zero,42849.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\dataset_test_20\pie\42849.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\zero\DELETE\pie\r00004_c00_42849_original.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\zero\DELETE\pie\r00004_c00_42849_zero.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\zero\DELETE\pie\r00004_c00_42849_prompt.txt,288,"Remove the pie slice with id=4.
+The chart contains 8 slices.
+
+After removal:
+
+The remaining slices must visually represent 100%.
+
+Do not modify colour, border, or position of the remaining slices.
+
+Do not create new slices.
+
+Preserve resolution and layout.
+
+Only edit the specified slice.",,8,4,25584,1,0.185,ok,
+2026-03-06T13:10:17.623985,bulk_5_per_group,4,1,DELETE,scatter,zero,84021.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\dataset_test_20\scatter\84021.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\zero\DELETE\scatter\r00004_c01_84021_original.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\zero\DELETE\scatter\r00004_c01_84021_zero.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\zero\DELETE\scatter\r00004_c01_84021_prompt.txt,194,"Remove the points with id=25.
+The chart contains 40 points.
+
+Do not change remaining points.
+
+Do not modify axes, gridlines, labels, or layout.
+
+Do not create new elements.
+
+Preserve resolution.",,40,25,25584,1,0.185,ok,
+2026-03-06T13:12:04.148429,bulk_5_per_group,4,2,DELETE,line,zero,197852.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\dataset_test_20\line\197852.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\zero\DELETE\line\r00004_c02_197852_original.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\zero\DELETE\line\r00004_c02_197852_zero.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\zero\DELETE\line\r00004_c02_197852_prompt.txt,198,"Remove the line with id=2.
+The chart contains 3 lines.
+
+If no lines remain, leave the chart empty.
+
+Do not modify remaining lines.
+
+Do not modify axes, grid, legend, or labels.
+
+Preserve resolution.",,3,2,25584,1,0.185,ok,
+2026-03-06T13:13:43.918154,bulk_5_per_group,4,3,DELETE,bar,zero,20688.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\dataset_test_20\bar\20688.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\zero\DELETE\bar\r00004_c03_20688_original.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\zero\DELETE\bar\r00004_c03_20688_zero.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\zero\DELETE\bar\r00004_c03_20688_prompt.txt,169,"Remove the bar with id=1.
+The chart contains 2 bars.
+
+Do not shift spacing or layout.
+
+Do not modify remaining bars.
+
+Do not change axes or labels.
+
+Preserve resolution.",,2,1,25584,1,0.185,ok,
+2026-03-06T13:15:22.373576,bulk_5_per_group,4,4,EDIT,pie,zero,42849.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\dataset_test_20\pie\42849.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\zero\EDIT\pie\r00004_c04_42849_original.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\zero\EDIT\pie\r00004_c04_42849_zero.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\zero\EDIT\pie\r00004_c04_42849_prompt.txt,160,"Change only the colour palette of the pie chart.
+The chart contains 8 slices.
+
+Do not add or remove slices.
+
+Do not modify layout or size.
+
+Only change colours.",,8,3,25584,1,0.185,ok,
+2026-03-06T13:17:03.769852,bulk_5_per_group,4,5,EDIT,scatter,zero,84021.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\dataset_test_20\scatter\84021.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\zero\EDIT\scatter\r00004_c05_84021_original.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\zero\EDIT\scatter\r00004_c05_84021_zero.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\zero\EDIT\scatter\r00004_c05_84021_prompt.txt,116,"Change only the colour of all points.
+
+Do not modify positions.
+
+Do not change axes or grid.
+
+Do not add new points.",,45,23,25584,1,0.185,ok,
+2026-03-06T13:18:41.611484,bulk_5_per_group,4,6,EDIT,line,zero,197852.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\dataset_test_20\line\197852.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\zero\EDIT\line\r00004_c06_197852_original.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\zero\EDIT\line\r00004_c06_197852_zero.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\zero\EDIT\line\r00004_c06_197852_prompt.txt,161,"Change only the colour of all lines and their points.
+
+Do not modify axes, grid, labels, or legend structure.
+
+Do not change layout.
+
+Do not add or remove lines.",,12,5,25584,1,0.185,ok,
+2026-03-06T13:20:35.680193,bulk_5_per_group,4,7,EDIT,bar,zero,20688.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\dataset_test_20\bar\20688.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\zero\EDIT\bar\r00004_c07_20688_original.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\zero\EDIT\bar\r00004_c07_20688_zero.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\zero\EDIT\bar\r00004_c07_20688_prompt.txt,138,"Change only the colour of all bars.
+
+Do not modify spacing, size, or alignment.
+
+Do not change axes or labels.
+
+Do not add or remove bars.",,2,1,25584,1,0.185,ok,
+2026-03-06T13:22:06.292666,bulk_5_per_group,4,8,GENERATE,pie,zero,42849.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\dataset_test_20\pie\42849.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\zero\GENERATE\pie\r00004_c08_42849_original.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\zero\GENERATE\pie\r00004_c08_42849_zero.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\zero\GENERATE\pie\r00004_c08_42849_prompt.txt,171,"The chart currently contains 8 slices.
+
+Add between 2 and 5 new slices.
+
+Maintain visual coherence.
+
+Do not remove existing slices.
+
+Do not add text.
+
+Preserve resolution.",,8,5,25584,1,0.185,ok,
+2026-03-06T13:23:52.595220,bulk_5_per_group,4,9,GENERATE,scatter,zero,84021.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\dataset_test_20\scatter\84021.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\zero\GENERATE\scatter\r00004_c09_84021_original.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\zero\GENERATE\scatter\r00004_c09_84021_zero.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\zero\GENERATE\scatter\r00004_c09_84021_prompt.txt,148,"The chart contains 40 points.
+
+Add between 3 and 10 new points.
+
+Keep style coherent.
+
+Do not modify axes or labels.
+
+Do not remove existing points.",,40,25,25584,1,0.185,ok,
+2026-03-06T13:25:39.174430,bulk_5_per_group,4,10,GENERATE,line,zero,197852.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\dataset_test_20\line\197852.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\zero\GENERATE\line\r00004_c10_197852_original.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\zero\GENERATE\line\r00004_c10_197852_zero.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\zero\GENERATE\line\r00004_c10_197852_prompt.txt,144,"The chart contains 12 lines.
+
+Add between 1 and 3 new lines.
+
+Keep visual style consistent.
+
+Add legend entry if necessary.
+
+Do not modify axes.",,12,7,25584,1,0.185,ok,
+2026-03-06T13:27:31.330248,bulk_5_per_group,4,11,GENERATE,bar,zero,20688.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\dataset_test_20\bar\20688.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\zero\GENERATE\bar\r00004_c11_20688_original.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\zero\GENERATE\bar\r00004_c11_20688_zero.png,<HOME>/Desktop\AI-Assisted Nightmare\Adobe Chart Dataset\AiAM\bulk_runs\bulk_5_per_group\outputs\zero\GENERATE\bar\r00004_c11_20688_prompt.txt,171,"The chart contains 2 bars.
+
+Add between 2 and 5 new bars.
+
+Maintain spacing and alignment.
+
+Do not remove existing bars.
+
+Do not modify axes or text.
+
+Preserve resolution.",,2,1,25584,1,0.185,ok,

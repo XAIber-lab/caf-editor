@@ -1,0 +1,36 @@
+{
+  "executed": true,
+  "accuracy": 3,
+  "families": {
+    "URE": false,
+    "INC": false,
+    "LSE": false,
+    "LEG": false,
+    "TEX": false,
+    "NOA": false,
+    "OVE": false,
+    "QIS": false
+  },
+  "confidence_tier": "PASS_LIKELY",
+  "confirmed_regions": [
+    {
+      "bbox": [
+        130,
+        100,
+        970,
+        850
+      ],
+      "label": "a single point removed from the scatter plot, reducing the total count from 134 to 133"
+    }
+  ],
+  "rationale": "The AFTER image shows one fewer point than the BEFORE image, consistent with the removal of a single point; no other changes are visible, indicating the operation was executed with minor uncertainty in identifying the exact point with id=87.",
+  "problems": [],
+  "change_fraction": 0.05388427734375,
+  "route": "human_review",
+  "pair_id": "gold_scatter_DELETE_zero_15",
+  "source": "52267.png",
+  "category": "DELETE",
+  "chart": "scatter",
+  "method": "zero",
+  "output_path": "bulk_runs\\bulk_seq_000200\\outputs\\zero\\DELETE\\scatter\\r01085_c01_52267_zero.png"
+}

@@ -1,0 +1,49 @@
+{
+  "executed": true,
+  "accuracy": 2,
+  "families": {
+    "URE": false,
+    "INC": false,
+    "LSE": true,
+    "LEG": true,
+    "TEX": true,
+    "NOA": false,
+    "OVE": false,
+    "QIS": false
+  },
+  "confidence_tier": "PASS_LIKELY",
+  "confirmed_regions": [
+    {
+      "bbox": [
+        216,
+        117,
+        794,
+        860
+      ],
+      "label": "pie chart with one slice removed"
+    },
+    {
+      "bbox": [
+        60,
+        770,
+        268,
+        980
+      ],
+      "label": "legend showing only two entries"
+    }
+  ],
+  "rationale": "The operation removed one slice (id=2), but the remaining slices do not sum to 100% (91.1% + 8.9% = 100%), and the legend and labels were incorrectly updated, indicating a major structural and labeling error.",
+  "problems": [
+    "LSE",
+    "LEG",
+    "TEX"
+  ],
+  "change_fraction": 0.4350333658854167,
+  "route": "human_review",
+  "pair_id": "gold_pie_DELETE_three_00",
+  "source": "44881.png",
+  "category": "DELETE",
+  "chart": "pie",
+  "method": "three",
+  "output_path": "bulk_runs\\bulk_seq_001200\\outputs\\three\\DELETE\\pie\\r01672_c00_44881_three.png"
+}

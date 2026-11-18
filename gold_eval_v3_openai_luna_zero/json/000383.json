@@ -1,0 +1,42 @@
+{
+  "families": {
+    "NOACT": false,
+    "OVERGEN": false,
+    "UNREQ": false,
+    "COLOR": false,
+    "LAYOUT": true,
+    "LGND": false,
+    "TEXT": true,
+    "QUALITY": false
+  },
+  "occurrences": [
+    {
+      "family": "LAYOUT",
+      "subtype": "LAYOUT_VAL",
+      "grain": "PAR"
+    },
+    {
+      "family": "TEXT",
+      "subtype": "TEXT_VAL",
+      "grain": "PAR"
+    }
+  ],
+  "accuracy": 3,
+  "executed": true,
+  "confidence_tier": "FAIL_LIKELY",
+  "rationale": "All points were recoloured without apparent additions, but the x-axis tick values changed, altering the chart's represented values despite the instruction not to change axes.",
+  "confirmed_regions": [],
+  "problems": [
+    "LAYOUT",
+    "TEXT"
+  ],
+  "data_integrity": 1,
+  "change_fraction": 0.034752604166666666,
+  "route": "human_review",
+  "pair_id": "gold_scatter_EDIT_zero_05",
+  "source": "43524.png",
+  "category": "EDIT",
+  "chart": "scatter",
+  "method": "zero",
+  "output_path": "bulk_runs\\bulk_seq_000200\\outputs\\zero\\EDIT\\scatter\\r00305_c05_43524_zero.png"
+}

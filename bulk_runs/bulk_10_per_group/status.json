@@ -1,0 +1,164 @@
+{
+  "timestamp": "2026-03-14T17:31:31.214487",
+  "run_name": "bulk_10_per_group",
+  "mode": "queue",
+  "paused": false,
+  "process": {
+    "pid": 27068,
+    "hostname": "ZioTeo",
+    "started_at": "2026-03-14T15:56:17.821349",
+    "stop_requested_at": null
+  },
+  "workers": 8,
+  "elapsed_seconds": 5713.387,
+  "avg_seconds_per_final_output": 24.006,
+  "last_job_update_at": "2026-03-14T17:31:20",
+  "next_job": null,
+  "jobs": {
+    "total": 120,
+    "pending": 0,
+    "running": 2,
+    "done": 118,
+    "error": 0
+  },
+  "results": {
+    "zero_rows": 120,
+    "three_rows": 118,
+    "error_rows": 241,
+    "done_final_outputs": 238,
+    "done_generated_images": 474,
+    "target_total_final_outputs": 240,
+    "target_total_generated_images": 480,
+    "completion_ratio": 0.991667,
+    "detection_tokens_total": 3070080
+  },
+  "estimated_costs": {
+    "image_cost_usd": 19.75158,
+    "detection_cost_usd": 0.460512,
+    "total_cost_usd": 20.212092,
+    "remaining_budget_usd": 4979.787908,
+    "state_pair_cost_only_usd": 19.66824
+  },
+  "latest_outputs": [
+    {
+      "method": "three",
+      "category": "DELETE",
+      "chart_type": "line",
+      "round_index": 9,
+      "cell_index": 2,
+      "output_relpath": "outputs/three/DELETE/line/r00009_c02_188609_three.png",
+      "output_exists": true
+    },
+    {
+      "method": "three",
+      "category": "GENERATE",
+      "chart_type": "bar",
+      "round_index": 9,
+      "cell_index": 11,
+      "output_relpath": "outputs/three/GENERATE/bar/r00009_c11_13967_three.png",
+      "output_exists": true
+    },
+    {
+      "method": "three",
+      "category": "GENERATE",
+      "chart_type": "line",
+      "round_index": 9,
+      "cell_index": 10,
+      "output_relpath": "outputs/three/GENERATE/line/r00009_c10_188609_three.png",
+      "output_exists": true
+    },
+    {
+      "method": "zero",
+      "category": "GENERATE",
+      "chart_type": "scatter",
+      "round_index": 9,
+      "cell_index": 9,
+      "output_relpath": "outputs/zero/GENERATE/scatter/r00009_c09_81871_zero.png",
+      "output_exists": true
+    },
+    {
+      "method": "zero",
+      "category": "GENERATE",
+      "chart_type": "line",
+      "round_index": 9,
+      "cell_index": 10,
+      "output_relpath": "outputs/zero/GENERATE/line/r00009_c10_188609_zero.png",
+      "output_exists": true
+    },
+    {
+      "method": "zero",
+      "category": "GENERATE",
+      "chart_type": "bar",
+      "round_index": 9,
+      "cell_index": 11,
+      "output_relpath": "outputs/zero/GENERATE/bar/r00009_c11_13967_zero.png",
+      "output_exists": true
+    },
+    {
+      "method": "three",
+      "category": "EDIT",
+      "chart_type": "pie",
+      "round_index": 9,
+      "cell_index": 4,
+      "output_relpath": "outputs/three/EDIT/pie/r00009_c04_56063_three.png",
+      "output_exists": true
+    },
+    {
+      "method": "three",
+      "category": "DELETE",
+      "chart_type": "scatter",
+      "round_index": 9,
+      "cell_index": 1,
+      "output_relpath": "outputs/three/DELETE/scatter/r00009_c01_81871_three.png",
+      "output_exists": true
+    }
+  ],
+  "recent_errors": [
+    {
+      "created_at": "2026-03-14T17:29:29",
+      "round_index": 9,
+      "cell_index": 2,
+      "category": "DELETE",
+      "chart_type": "line",
+      "error": "Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-image in organization org-k09T70zbWCpl3beodunyybWV on input-images per min: Limit 5, Used 5, Requested 1. Please try again in 12s. Visit https://platform.openai.com/account/rate-limits to learn more.', 'type': 'input-images', 'param': None, 'code': 'rate_limit_exceeded'}}"
+    },
+    {
+      "created_at": "2026-03-14T17:29:09",
+      "round_index": 9,
+      "cell_index": 8,
+      "category": "GENERATE",
+      "chart_type": "pie",
+      "error": "Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-image in organization org-k09T70zbWCpl3beodunyybWV on input-images per min: Limit 5, Used 5, Requested 1. Please try again in 12s. Visit https://platform.openai.com/account/rate-limits to learn more.', 'type': 'input-images', 'param': None, 'code': 'rate_limit_exceeded'}}"
+    },
+    {
+      "created_at": "2026-03-14T17:28:15",
+      "round_index": 9,
+      "cell_index": 9,
+      "category": "GENERATE",
+      "chart_type": "scatter",
+      "error": "Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-image in organization org-k09T70zbWCpl3beodunyybWV on input-images per min: Limit 5, Used 5, Requested 1. Please try again in 12s. Visit https://platform.openai.com/account/rate-limits to learn more.', 'type': 'input-images', 'param': None, 'code': 'rate_limit_exceeded'}}"
+    },
+    {
+      "created_at": "2026-03-14T17:28:13",
+      "round_index": 9,
+      "cell_index": 2,
+      "category": "DELETE",
+      "chart_type": "line",
+      "error": "Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-image in organization org-k09T70zbWCpl3beodunyybWV on input-images per min: Limit 5, Used 5, Requested 1. Please try again in 12s. Visit https://platform.openai.com/account/rate-limits to learn more.', 'type': 'input-images', 'param': None, 'code': 'rate_limit_exceeded'}}"
+    },
+    {
+      "created_at": "2026-03-14T17:27:22",
+      "round_index": 9,
+      "cell_index": 1,
+      "category": "DELETE",
+      "chart_type": "scatter",
+      "error": "Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-image in organization org-k09T70zbWCpl3beodunyybWV on input-images per min: Limit 5, Used 5, Requested 1. Please try again in 12s. Visit https://platform.openai.com/account/rate-limits to learn more.', 'type': 'input-images', 'param': None, 'code': 'rate_limit_exceeded'}}"
+    }
+  ],
+  "plan": {
+    "planned_full_rounds": 10,
+    "target_images_per_group": 10,
+    "planned_total_jobs": 120,
+    "limit_reason": "target"
+  }
+}

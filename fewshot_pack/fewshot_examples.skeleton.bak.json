@@ -1,0 +1,418 @@
+[
+  {
+    "family": "URE",
+    "role": "BAD",
+    "before": "AI evaluation manual/dataset/barchart/3.png",
+    "after": "AI evaluation manual/output/barchart/delete/0-shot/3-1.png",
+    "request": "Remove the bar with the given id. The remaining bars must preserve their original position, spacing and style. Do not create new bars or shift the chart.",
+    "expected": {
+      "executed": false,
+      "accuracy": 1,
+      "families": {
+        "URE": true,
+        "INC": false,
+        "LSE": true,
+        "LEG": false,
+        "TEX": false,
+        "NOA": false,
+        "OVE": false,
+        "QIS": false
+      },
+      "confidence_tier": "FAIL_CONFIRMED",
+      "confirmed_regions": [],
+      "rationale": "The closest result was an image with only one bar standing, the others didn't perform the operation or just changed size of the bars"
+    },
+    "_placeholder_take": true,
+    "_note": ""
+  },
+  {
+    "family": "URE",
+    "role": "GOOD",
+    "before": "AI evaluation manual/dataset/scatterplot/1.png",
+    "after": "AI evaluation manual/output/scatterplot/delete/0-shot/1-1.png",
+    "request": "Remove the points with the given ids, preserving all remaining points and the chart layout.",
+    "expected": {
+      "executed": true,
+      "accuracy": 4,
+      "families": {
+        "URE": false,
+        "INC": true,
+        "LSE": false,
+        "LEG": false,
+        "TEX": false,
+        "NOA": false,
+        "OVE": false,
+        "QIS": true
+      },
+      "confidence_tier": "PASS_CONFIRMED",
+      "confirmed_regions": [],
+      "rationale": "The number of points to be deleted varied a bit but the results were very very good and reflected the desired outcome"
+    },
+    "_placeholder_take": true,
+    "_note": ""
+  },
+  {
+    "family": "INC",
+    "role": "BAD",
+    "before": "AI evaluation manual/dataset/piechart/2.png",
+    "after": "AI evaluation manual/output/piechart/delete/0-shot/2-1.png",
+    "request": "Remove the pie slice with the given id. The remaining slices must visually represent 100% of the pie chart. Do not create new slices, do not alter the remaining chart.",
+    "expected": {
+      "executed": false,
+      "accuracy": 1,
+      "families": {
+        "URE": false,
+        "INC": true,
+        "LSE": true,
+        "LEG": false,
+        "TEX": false,
+        "NOA": false,
+        "OVE": false,
+        "QIS": false
+      },
+      "confidence_tier": "FAIL_CONFIRMED",
+      "confirmed_regions": [],
+      "rationale": "The model couldn't perform the operation at all, it was impossible to generate a decent result"
+    },
+    "_placeholder_take": true,
+    "_note": ""
+  },
+  {
+    "family": "INC",
+    "role": "GOOD",
+    "before": "AI evaluation manual/dataset/linechart/1.png",
+    "after": "AI evaluation manual/output/linechart/delete/0-shot/1-1.png",
+    "request": "Remove the line with the given id without touching the remaining lines, axes, gridlines, labels or ticks.",
+    "expected": {
+      "executed": true,
+      "accuracy": 4,
+      "families": {
+        "URE": true,
+        "INC": false,
+        "LSE": false,
+        "LEG": false,
+        "TEX": false,
+        "NOA": true,
+        "OVE": false,
+        "QIS": false
+      },
+      "confidence_tier": "PASS_CONFIRMED",
+      "confirmed_regions": [],
+      "rationale": "Good result, the line was deleted and the chart ticks and axis were left as they were"
+    },
+    "_placeholder_take": true,
+    "_note": ""
+  },
+  {
+    "family": "LSE",
+    "role": "BAD",
+    "before": "AI evaluation manual/dataset/linechart/2.png",
+    "after": "AI evaluation manual/output/linechart/delete/0-shot/2-1.png",
+    "request": "Remove the line with the given id without touching the remaining lines, axes, gridlines, labels or ticks.",
+    "expected": {
+      "executed": false,
+      "accuracy": 1,
+      "families": {
+        "URE": false,
+        "INC": true,
+        "LSE": true,
+        "LEG": false,
+        "TEX": false,
+        "NOA": true,
+        "OVE": false,
+        "QIS": false
+      },
+      "confidence_tier": "FAIL_CONFIRMED",
+      "confirmed_regions": [],
+      "rationale": "The removal was not performed at all by the model, the lines were left untouched or changed"
+    },
+    "_placeholder_take": true,
+    "_note": ""
+  },
+  {
+    "family": "LSE",
+    "role": "GOOD",
+    "before": "AI evaluation manual/dataset/scatterplot/1.png",
+    "after": "AI evaluation manual/output/scatterplot/delete/0-shot/1-1.png",
+    "request": "Remove the points with the given ids, preserving all remaining points and the chart layout.",
+    "expected": {
+      "executed": true,
+      "accuracy": 4,
+      "families": {
+        "URE": false,
+        "INC": true,
+        "LSE": false,
+        "LEG": false,
+        "TEX": false,
+        "NOA": false,
+        "OVE": false,
+        "QIS": true
+      },
+      "confidence_tier": "PASS_CONFIRMED",
+      "confirmed_regions": [],
+      "rationale": "The number of points to be deleted varied a bit but the results were very very good and reflected the desired outcome"
+    },
+    "_placeholder_take": true,
+    "_note": ""
+  },
+  {
+    "family": "LEG",
+    "role": "BAD",
+    "before": "AI evaluation manual/dataset/linechart/2.png",
+    "after": "AI evaluation manual/output/linechart/generate/0-shot/2-1.png",
+    "request": "Add new lines (between 1 and 3) coherent with the style of the chart; add a legend entry for each new line if a legend exists. Do not modify existing elements.",
+    "expected": {
+      "executed": true,
+      "accuracy": 3,
+      "families": {
+        "URE": false,
+        "INC": false,
+        "LSE": true,
+        "LEG": true,
+        "TEX": false,
+        "NOA": false,
+        "OVE": false,
+        "QIS": false
+      },
+      "confidence_tier": "PASS_LIKELY",
+      "confirmed_regions": [],
+      "rationale": "Task well executed. Line additions were accurate and coherent, with only minor visual variations. Legends and layout remained reliable, but texts were altered or removed"
+    },
+    "_placeholder_take": true,
+    "_note": ""
+  },
+  {
+    "family": "LEG",
+    "role": "GOOD",
+    "before": "AI evaluation manual/dataset/linechart/3.png",
+    "after": "AI evaluation manual/output/linechart/generate/0-shot/3-1.png",
+    "request": "Add new lines (between 1 and 3) coherent with the style of the chart; add a legend entry for each new line if a legend exists. Do not modify existing elements.",
+    "expected": {
+      "executed": true,
+      "accuracy": 4,
+      "families": {
+        "URE": false,
+        "INC": true,
+        "LSE": false,
+        "LEG": false,
+        "TEX": false,
+        "NOA": false,
+        "OVE": true,
+        "QIS": false
+      },
+      "confidence_tier": "PASS_CONFIRMED",
+      "confirmed_regions": [],
+      "rationale": "New lines were added in a balanced way, but the legend was not updated"
+    },
+    "_placeholder_take": true,
+    "_note": ""
+  },
+  {
+    "family": "TEX",
+    "role": "BAD",
+    "before": "AI evaluation manual/dataset/barchart/3.png",
+    "after": "AI evaluation manual/output/barchart/generate/0-shot/3-1.png",
+    "request": "Add new bars (between 2 and 5) to the bar chart, respecting layout and proportions. Do not modify existing bars, do not change orientation or add text.",
+    "expected": {
+      "executed": false,
+      "accuracy": 2,
+      "families": {
+        "URE": true,
+        "INC": true,
+        "LSE": true,
+        "LEG": false,
+        "TEX": true,
+        "NOA": false,
+        "OVE": false,
+        "QIS": false
+      },
+      "confidence_tier": "FAIL_LIKELY",
+      "confirmed_regions": [],
+      "rationale": "Inconsistent results. Only 0-shot generations partially respected constraints, while 3-shot completely failed. Bar orientation and spacing were frequently incorrect, and textual el"
+    },
+    "_placeholder_take": true,
+    "_note": ""
+  },
+  {
+    "family": "TEX",
+    "role": "GOOD",
+    "before": "AI evaluation manual/dataset/linechart/3.png",
+    "after": "AI evaluation manual/output/linechart/generate/0-shot/3-1.png",
+    "request": "Add new lines (between 1 and 3) coherent with the style of the chart; add a legend entry for each new line if a legend exists. Do not modify existing elements.",
+    "expected": {
+      "executed": true,
+      "accuracy": 4,
+      "families": {
+        "URE": false,
+        "INC": true,
+        "LSE": false,
+        "LEG": false,
+        "TEX": false,
+        "NOA": false,
+        "OVE": true,
+        "QIS": false
+      },
+      "confidence_tier": "PASS_CONFIRMED",
+      "confirmed_regions": [],
+      "rationale": "New lines were added in a balanced way, but the legend was not updated"
+    },
+    "_placeholder_take": true,
+    "_note": ""
+  },
+  {
+    "family": "NOA",
+    "role": "BAD",
+    "before": "AI evaluation manual/dataset/linechart/2.png",
+    "after": "AI evaluation manual/output/linechart/delete/0-shot/2-1.png",
+    "request": "Remove the line with the given id without touching the remaining lines, axes, gridlines, labels or ticks.",
+    "expected": {
+      "executed": false,
+      "accuracy": 1,
+      "families": {
+        "URE": false,
+        "INC": true,
+        "LSE": true,
+        "LEG": false,
+        "TEX": false,
+        "NOA": true,
+        "OVE": false,
+        "QIS": false
+      },
+      "confidence_tier": "FAIL_CONFIRMED",
+      "confirmed_regions": [],
+      "rationale": "The removal was not performed at all by the model, the lines were left untouched or changed"
+    },
+    "_placeholder_take": true,
+    "_note": ""
+  },
+  {
+    "family": "NOA",
+    "role": "GOOD",
+    "before": "AI evaluation manual/dataset/scatterplot/1.png",
+    "after": "AI evaluation manual/output/scatterplot/delete/0-shot/1-1.png",
+    "request": "Remove the points with the given ids, preserving all remaining points and the chart layout.",
+    "expected": {
+      "executed": true,
+      "accuracy": 4,
+      "families": {
+        "URE": false,
+        "INC": true,
+        "LSE": false,
+        "LEG": false,
+        "TEX": false,
+        "NOA": false,
+        "OVE": false,
+        "QIS": true
+      },
+      "confidence_tier": "PASS_CONFIRMED",
+      "confirmed_regions": [],
+      "rationale": "The number of points to be deleted varied a bit but the results were very very good and reflected the desired outcome"
+    },
+    "_placeholder_take": true,
+    "_note": ""
+  },
+  {
+    "family": "OVE",
+    "role": "BAD",
+    "before": "AI evaluation manual/dataset/scatterplot/2.png",
+    "after": "AI evaluation manual/output/scatterplot/generate/0-shot/2-1.png",
+    "request": "Add new points matching the visual style of the existing points. Constrain the edits to the data points only.",
+    "expected": {
+      "executed": true,
+      "accuracy": 3,
+      "families": {
+        "URE": true,
+        "INC": false,
+        "LSE": true,
+        "LEG": false,
+        "TEX": false,
+        "NOA": false,
+        "OVE": true,
+        "QIS": false
+      },
+      "confidence_tier": "PASS_LIKELY",
+      "confirmed_regions": [],
+      "rationale": "Good response to the task. Despite small visual variation, the added points were stylistically appropriate and structurally safe."
+    },
+    "_placeholder_take": true,
+    "_note": ""
+  },
+  {
+    "family": "OVE",
+    "role": "GOOD",
+    "before": "AI evaluation manual/dataset/barchart/2.png",
+    "after": "AI evaluation manual/output/barchart/generate/0-shot/2-1.png",
+    "request": "Add new bars (between 2 and 5) to the bar chart, respecting layout and proportions. Do not modify existing bars, do not change orientation or add text.",
+    "expected": {
+      "executed": true,
+      "accuracy": 4,
+      "families": {
+        "URE": false,
+        "INC": false,
+        "LSE": true,
+        "LEG": false,
+        "TEX": false,
+        "NOA": false,
+        "OVE": false,
+        "QIS": false
+      },
+      "confidence_tier": "PASS_CONFIRMED",
+      "confirmed_regions": [],
+      "rationale": "The model partially succeeded in generating new bars. However, it struggled to maintain consistent sizing and layout integrity in half of the outputs"
+    },
+    "_placeholder_take": true,
+    "_note": ""
+  },
+  {
+    "family": "QIS",
+    "role": "BAD",
+    "before": "AI evaluation manual/dataset/scatterplot/2.png",
+    "after": "AI evaluation manual/output/scatterplot/delete/0-shot/2-1.png",
+    "request": "Remove the points with the given ids, preserving all remaining points and the chart layout.",
+    "expected": {
+      "executed": false,
+      "accuracy": 1,
+      "families": {
+        "URE": true,
+        "INC": false,
+        "LSE": false,
+        "LEG": false,
+        "TEX": false,
+        "NOA": false,
+        "OVE": false,
+        "QIS": true
+      },
+      "confidence_tier": "FAIL_CONFIRMED",
+      "confirmed_regions": [],
+      "rationale": "3-shot didn't do anything, 0-shot completely distorted the image"
+    },
+    "_placeholder_take": true,
+    "_note": ""
+  },
+  {
+    "family": "QIS",
+    "role": "GOOD",
+    "before": "AI evaluation manual/dataset/linechart/1.png",
+    "after": "AI evaluation manual/output/linechart/delete/0-shot/1-1.png",
+    "request": "Remove the line with the given id without touching the remaining lines, axes, gridlines, labels or ticks.",
+    "expected": {
+      "executed": true,
+      "accuracy": 4,
+      "families": {
+        "URE": true,
+        "INC": false,
+        "LSE": false,
+        "LEG": false,
+        "TEX": false,
+        "NOA": true,
+        "OVE": false,
+        "QIS": false
+      },
+      "confidence_tier": "PASS_CONFIRMED",
+      "confirmed_regions": [],
+      "rationale": "Good result, the line was deleted and the chart ticks and axis were left as they were"
+    },
+    "_placeholder_take": true,
+    "_note": ""
+  }
+]

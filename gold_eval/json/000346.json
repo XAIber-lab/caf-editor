@@ -1,0 +1,29 @@
+{
+  "executed": false,
+  "accuracy": 1,
+  "families": {
+    "URE": false,
+    "INC": false,
+    "LSE": true,
+    "LEG": false,
+    "TEX": true,
+    "NOA": false,
+    "OVE": false,
+    "QIS": false
+  },
+  "confidence_tier": "FAIL_CONFIRMED",
+  "confirmed_regions": [],
+  "rationale": "The chart is completely redrawn with different axis labels and a different title, indicating a structural change rather than a single point removal.",
+  "problems": [
+    "LSE",
+    "TEX"
+  ],
+  "change_fraction": 0.03520182291666667,
+  "route": "auto_reject",
+  "pair_id": "gold_scatter_DELETE_zero_04",
+  "source": "42637.png",
+  "category": "DELETE",
+  "chart": "scatter",
+  "method": "zero",
+  "output_path": "bulk_runs\\bulk_seq_000200\\outputs\\zero\\DELETE\\scatter\\r00228_c01_42637_zero.png"
+}

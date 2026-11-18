@@ -1,0 +1,26 @@
+{
+  "executed": true,
+  "accuracy": 3,
+  "families": {
+    "URE": false,
+    "INC": false,
+    "LSE": false,
+    "LEG": false,
+    "TEX": false,
+    "NOA": false,
+    "OVE": false,
+    "QIS": false
+  },
+  "confidence_tier": "PASS_LIKELY",
+  "confirmed_regions": [],
+  "rationale": "The pie chart's colours were changed to a new palette, and the layout and labels are preserved; however, the 'Europe & Central Asia' slice shows a slight increase in percentage (8.8% to 8.9%), indicating a minor numerical error.",
+  "problems": [],
+  "change_fraction": 0.3998111979166667,
+  "route": "human_review",
+  "pair_id": "gold_pie_EDIT_zero_07",
+  "source": "41828.png",
+  "category": "EDIT",
+  "chart": "pie",
+  "method": "zero",
+  "output_path": "bulk_runs\\bulk_seq_000200\\outputs\\zero\\EDIT\\pie\\r00648_c04_41828_zero.png"
+}

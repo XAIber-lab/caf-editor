@@ -1,0 +1,36 @@
+{
+  "executed": true,
+  "accuracy": 4,
+  "families": {
+    "URE": false,
+    "INC": false,
+    "LSE": false,
+    "LEG": false,
+    "TEX": false,
+    "NOA": false,
+    "OVE": false,
+    "QIS": false
+  },
+  "confidence_tier": "PASS_CONFIRMED",
+  "confirmed_regions": [
+    {
+      "bbox": [
+        60,
+        38,
+        970,
+        920
+      ],
+      "label": "all scatter points recoloured from pink to blue"
+    }
+  ],
+  "rationale": "All 30 points were uniformly recoloured from pink to blue without altering positions, layout, or adding/removing elements, satisfying the request cleanly.",
+  "problems": [],
+  "change_fraction": 0.05323649088541667,
+  "route": "auto_accept",
+  "pair_id": "gold_scatter_EDIT_zero_02",
+  "source": "48377.png",
+  "category": "EDIT",
+  "chart": "scatter",
+  "method": "zero",
+  "output_path": "bulk_runs\\bulk_seq_000200\\outputs\\zero\\EDIT\\scatter\\r00727_c05_48377_zero.png"
+}

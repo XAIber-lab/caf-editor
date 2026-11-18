@@ -1,0 +1,30 @@
+{
+  "families": {
+    "NOACT": false,
+    "OVERGEN": false,
+    "UNREQ": false,
+    "COLOR": false,
+    "LAYOUT": true,
+    "LGND": false,
+    "TEXT": false,
+    "QUALITY": false
+  },
+  "occurrences": [],
+  "accuracy": 1,
+  "executed": false,
+  "confidence_tier": "FAIL_CONFIRMED",
+  "rationale": "The requested operation was not carried out; the point with id=12 was not removed, and the plotted values have changed, indicating a complete failure to execute the instruction.",
+  "confirmed_regions": [],
+  "problems": [
+    "LAYOUT"
+  ],
+  "data_integrity": 0,
+  "change_fraction": 0.05205159505208334,
+  "route": "auto_reject",
+  "pair_id": "gold_scatter_DELETE_three_01",
+  "source": "50755.png",
+  "category": "DELETE",
+  "chart": "scatter",
+  "method": "three",
+  "output_path": "bulk_runs\\bulk_seq_000200\\outputs\\three\\DELETE\\scatter\\r00938_c01_50755_three.png"
+}

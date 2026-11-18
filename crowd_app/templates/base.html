@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="{{ lang }}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chart Edit Rating</title>
+<style>
+  body { font-family: system-ui, sans-serif; margin: 0 auto; max-width: 1100px;
+         padding: 1rem; color: #222; }
+  header.top { display: flex; justify-content: flex-end; gap: .4rem; }
+  .langswitch a { text-decoration: none; font-size: .95rem; padding: .15rem .55rem;
+                  border: 1px solid #ccc; border-radius: 4px; color: #222; }
+  .langswitch a.active { background: #222; color: #fff; border-color: #222; }
+  .images { display: flex; gap: 1rem; flex-wrap: wrap; }
+  .images figure { flex: 1 1 45%; margin: 0; text-align: center; }
+  .images img { max-width: 100%; border: 1px solid #ccc; display: block; }
+  .images figcaption { font-weight: 600; margin-top: .3rem; }
+  .boxwrap { position: relative; display: inline-block; max-width: 100%; }
+  .boxwrap canvas { position: absolute; left: 0; top: 0; cursor: crosshair;
+                    touch-action: none; }
+  /* strumento "Scorri" (solo touch): il dito muove e ingrandisce la pagina */
+  .boxwrap canvas.idle { pointer-events: none; }
+  .touchonly, .mobilehint { display: none; }
+  .boxtools { margin-top: .35rem; font-size: .85rem; color: #666; }
+  .boxtools button { font-size: .8rem; padding: .15rem .6rem; margin-left: .4rem;
+                     cursor: pointer; }
+  .request { background: #f5f5f5; border-left: 4px solid #888; padding: .7rem 1rem;
+             white-space: pre-wrap; font-family: monospace; font-size: .85rem;
+             max-height: 12rem; overflow-y: auto; }
+  fieldset { border: 1px solid #ddd; margin: .6rem 0; padding: .5rem .8rem; }
+  legend { font-weight: 600; }
+  .q { margin: .45rem 0; }
+  .q label { margin-right: 1.2rem; }
+  .error { color: #b00020; font-weight: 600; }
+  .help { color: #666; font-size: .85rem; font-style: italic; }
+  .rulebox { background: #fff8e1; border: 1px solid #e0c96f; padding: .5rem .8rem;
+             margin: .4rem 0 .8rem; border-radius: 4px; }
+  .warn { background: #fdecea; border: 1px solid #e5a3a3; padding: .5rem .8rem;
+          border-radius: 4px; font-weight: 600; }
+  .progress { color: #666; }
+  .flag { outline: 2px solid #b00020; outline-offset: 3px; border-radius: 3px; }
+
+  /* apertura progressiva: sottotipi e grana */
+  .subs { margin: .5rem 0 .2rem 1.2rem; padding: .5rem .8rem;
+          border-left: 3px solid #1f4e5f; background: #f4f8f9; }
+  .subq { margin: 0 0 .45rem; font-weight: 600; font-size: .92rem; }
+  .subgroup { margin: .6rem 0 .2rem; font-size: .8rem; letter-spacing: .04em;
+              text-transform: uppercase; color: #1f4e5f; }
+  .sub { margin: .3rem 0 .45rem; }
+  .sub .subl { font-size: .93rem; }
+  .sub .help { display: block; margin-left: 1.5rem; }
+  .otherbox { margin: .25rem 0 0 1.5rem; width: calc(100% - 1.5rem);
+              padding: .25rem .4rem; }
+  .grain { margin: .3rem 0 .1rem 1.5rem; font-size: .85rem; }
+  .grainq { color: #555; margin-right: .4rem; }
+  .gb { display: inline-block; margin-right: .7rem; white-space: nowrap; }
+  .boxtools label { margin-right: .7rem; }
+  .boxtools input[type=range] { vertical-align: middle; width: 5rem; }
+  #brushcount { display: inline-block; white-space: nowrap; margin-left: .4rem; }
+  form.inline { display: inline-block; margin-right: .6rem; }
+  button.secondary { background: #eee; }
+  button[type=submit] { font-size: 1rem; padding: .5rem 1.6rem; margin-top: .8rem;
+                        cursor: pointer; }
+
+  /* telefono: BEFORE sopra AFTER a tutta larghezza, bersagli più grandi */
+  @media (pointer: coarse) { .touchonly { display: inline; } }
+  @media (max-width: 700px) {
+    body { padding: .6rem; }
+    .images { gap: .5rem; }
+    .images figure { flex-basis: 100%; }
+    .mobilehint { display: block; font-size: .85rem; color: #555;
+                  background: #f4f8f9; border-left: 3px solid #1f4e5f;
+                  padding: .4rem .6rem; margin: .4rem 0; }
+    .request { font-size: .78rem; max-height: 9rem; padding: .5rem .6rem; }
+    fieldset { padding: .4rem .5rem; margin: .5rem 0; }
+    .q label, .gb, .boxtools label { display: inline-block; padding: .3rem 0;
+                                     margin-right: .9rem; }
+    .subs { margin-left: .2rem; padding: .4rem .5rem; }
+    .sub .help, .grain { margin-left: .9rem; }
+    .otherbox { margin-left: .9rem; width: calc(100% - .9rem); }
+    .boxtools button { margin: .2rem .5rem .2rem 0; padding: .3rem .7rem; }
+    .boxtools input[type=range] { width: 6rem; }
+    input[type=radio], input[type=checkbox] { transform: scale(1.2);
+                                             margin-right: .35rem; }
+    button[type=submit] { width: 100%; padding: .75rem; }
+  }
+</style>
+</head>
+<body>
+<header class="top">
+  <nav class="langswitch">
+    <a href="?lang=it" class="{{ 'active' if lang == 'it' else '' }}">🇮🇹 IT</a>
+    <a href="?lang=en" class="{{ 'active' if lang == 'en' else '' }}">🇬🇧 EN</a>
+  </nav>
+</header>
+{% block content %}{% endblock %}
+</body>
+</html>

@@ -1,0 +1,92 @@
+{
+  "executed": false,
+  "accuracy": 1,
+  "families": {
+    "URE": false,
+    "INC": false,
+    "LSE": true,
+    "LEG": false,
+    "TEX": false,
+    "NOA": false,
+    "OVE": false,
+    "QIS": false
+  },
+  "confidence_tier": "FAIL_CONFIRMED",
+  "confirmed_regions": [
+    {
+      "bbox": [
+        50,
+        38,
+        980,
+        920
+      ],
+      "label": "axis labels changed from '1974' to 'YAJIS' and '1962' to '1962'"
+    },
+    {
+      "bbox": [
+        50,
+        38,
+        980,
+        920
+      ],
+      "label": "x-axis label changed from '1962' to '1962'"
+    },
+    {
+      "bbox": [
+        50,
+        38,
+        980,
+        920
+      ],
+      "label": "y-axis label changed from '1974' to 'YAJIS'"
+    },
+    {
+      "bbox": [
+        50,
+        38,
+        980,
+        920
+      ],
+      "label": "x-axis tick labels changed from '15', '20', '25', '30', '35' to '12', '22', '17', '49', '34'"
+    },
+    {
+      "bbox": [
+        50,
+        38,
+        980,
+        920
+      ],
+      "label": "y-axis tick labels changed from '5', '10', '15', '20', '25', '30', '35', '40' to '10', '15', '20', '25', '30', '35', '40'"
+    },
+    {
+      "bbox": [
+        50,
+        38,
+        980,
+        920
+      ],
+      "label": "point at (x=22, y=10) is missing in AFTER image"
+    },
+    {
+      "bbox": [
+        50,
+        38,
+        980,
+        920
+      ],
+      "label": "point at (x=15, y=38) is missing in AFTER image"
+    }
+  ],
+  "rationale": "The operation was not executed correctly because the axes were altered (incorrect labels and tick values) and multiple points were removed instead of just one, indicating a major structural error.",
+  "problems": [
+    "LSE"
+  ],
+  "change_fraction": 0.05184000651041667,
+  "route": "auto_reject",
+  "pair_id": "gold_scatter_DELETE_zero_05",
+  "source": "40855.png",
+  "category": "DELETE",
+  "chart": "scatter",
+  "method": "zero",
+  "output_path": "bulk_runs\\bulk_seq_000200\\outputs\\zero\\DELETE\\scatter\\r00068_c01_40855_zero.png"
+}

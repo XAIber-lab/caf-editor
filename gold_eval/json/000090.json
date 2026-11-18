@@ -1,0 +1,26 @@
+{
+  "executed": true,
+  "accuracy": 4,
+  "families": {
+    "URE": false,
+    "INC": false,
+    "LSE": false,
+    "LEG": false,
+    "TEX": false,
+    "NOA": false,
+    "OVE": false,
+    "QIS": false
+  },
+  "confidence_tier": "PASS_CONFIRMED",
+  "confirmed_regions": [],
+  "rationale": "The chart was expanded with 5 new bars (Sudan, Mozambique, Angola, Zambia, Yemen) matching the existing style and layout; no text or structural elements were altered.",
+  "problems": [],
+  "change_fraction": 0.3334814453125,
+  "route": "auto_accept",
+  "pair_id": "gold_bar_GENERATE_zero_00",
+  "source": "1539.png",
+  "category": "GENERATE",
+  "chart": "bar",
+  "method": "zero",
+  "output_path": "bulk_runs\\bulk_seq_001200\\outputs\\zero\\GENERATE\\bar\\r01539_c11_1539_zero.png"
+}

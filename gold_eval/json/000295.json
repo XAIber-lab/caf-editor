@@ -1,0 +1,29 @@
+{
+  "executed": true,
+  "accuracy": 3,
+  "families": {
+    "URE": false,
+    "INC": true,
+    "LSE": false,
+    "LEG": false,
+    "TEX": true,
+    "NOA": false,
+    "OVE": false,
+    "QIS": false
+  },
+  "confidence_tier": "PASS_LIKELY",
+  "confirmed_regions": [],
+  "rationale": "New slices were added within the requested range, but the chart's colour scheme was altered (e.g., blue became cyan) and the labels are corrupted (e.g., '2011.0' changed to '1968.0') - minor issues in colour and text.",
+  "problems": [
+    "INC",
+    "TEX"
+  ],
+  "change_fraction": 0.43771158854166664,
+  "route": "human_review",
+  "pair_id": "gold_pie_GENERATE_three_07",
+  "source": "41094.png",
+  "category": "GENERATE",
+  "chart": "pie",
+  "method": "three",
+  "output_path": "bulk_runs\\bulk_seq_000200\\outputs\\three\\GENERATE\\pie\\r00384_c08_41094_three.png"
+}

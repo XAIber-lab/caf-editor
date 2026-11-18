@@ -1,0 +1,26 @@
+{
+  "executed": true,
+  "accuracy": 3,
+  "families": {
+    "URE": false,
+    "INC": false,
+    "LSE": false,
+    "LEG": false,
+    "TEX": false,
+    "NOA": false,
+    "OVE": false,
+    "QIS": false
+  },
+  "confidence_tier": "PASS_LIKELY",
+  "confirmed_regions": [],
+  "rationale": "One new line added with correct style; legend updated with new entry; no layout or text changes.",
+  "problems": [],
+  "change_fraction": 0.06656168619791666,
+  "route": "human_review",
+  "pair_id": "gold_line_GENERATE_zero_00",
+  "source": "42883.png",
+  "category": "GENERATE",
+  "chart": "line",
+  "method": "zero",
+  "output_path": "bulk_runs\\bulk_seq_000200\\outputs\\zero\\GENERATE\\line\\r00256_c10_42883_zero.png"
+}

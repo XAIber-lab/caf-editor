@@ -1,0 +1,26 @@
+{
+  "executed": false,
+  "accuracy": 1,
+  "families": {
+    "URE": false,
+    "INC": false,
+    "LSE": false,
+    "LEG": false,
+    "TEX": false,
+    "NOA": false,
+    "OVE": false,
+    "QIS": false
+  },
+  "confidence_tier": "FAIL_CONFIRMED",
+  "confirmed_regions": [],
+  "rationale": "The chart shows a different set of points; the point at (x=2, y=2) is missing in the after image while others are present - the edit is not a simple removal of id=27 but a different point deletion, so the operation was not correctly executed.",
+  "problems": [],
+  "change_fraction": 0.05050455729166667,
+  "route": "auto_reject",
+  "pair_id": "gold_scatter_DELETE_zero_08",
+  "source": "50386.png",
+  "category": "DELETE",
+  "chart": "scatter",
+  "method": "zero",
+  "output_path": "bulk_runs\\bulk_seq_000200\\outputs\\zero\\DELETE\\scatter\\r00902_c01_50386_zero.png"
+}

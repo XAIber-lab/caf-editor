@@ -1,0 +1,36 @@
+{
+  "executed": true,
+  "accuracy": 3,
+  "families": {
+    "URE": false,
+    "INC": false,
+    "LSE": false,
+    "LEG": false,
+    "TEX": false,
+    "NOA": false,
+    "OVE": false,
+    "QIS": false
+  },
+  "confidence_tier": "PASS_LIKELY",
+  "confirmed_regions": [
+    {
+      "bbox": [
+        0,
+        0,
+        990,
+        990
+      ],
+      "label": "all points recoloured to various distinct colors"
+    }
+  ],
+  "rationale": "All points were recoloured to clearly different colors without altering positions, axes, or adding new elements, though the color palette is varied rather than a single new hue.",
+  "problems": [],
+  "change_fraction": 0.047986653645833335,
+  "route": "human_review",
+  "pair_id": "gold_scatter_EDIT_three_01",
+  "source": "58009.png",
+  "category": "EDIT",
+  "chart": "scatter",
+  "method": "three",
+  "output_path": "bulk_runs\\bulk_seq_001200\\outputs\\three\\EDIT\\scatter\\r01524_c05_58009_three.png"
+}

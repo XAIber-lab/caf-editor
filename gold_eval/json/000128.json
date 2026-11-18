@@ -1,0 +1,28 @@
+{
+  "executed": false,
+  "accuracy": 2,
+  "families": {
+    "URE": false,
+    "INC": true,
+    "LSE": false,
+    "LEG": false,
+    "TEX": false,
+    "NOA": false,
+    "OVE": false,
+    "QIS": false
+  },
+  "confidence_tier": "FAIL_LIKELY",
+  "confirmed_regions": [],
+  "rationale": "The line with id=2 (the dashed magenta line) was not removed; instead, the chart was redrawn with a different set of lines and a different legend - structural change and incorrect colouring.",
+  "problems": [
+    "INC"
+  ],
+  "change_fraction": 0.07530029296875,
+  "route": "human_review",
+  "pair_id": "gold_line_DELETE_zero_02",
+  "source": "49180.png",
+  "category": "DELETE",
+  "chart": "line",
+  "method": "zero",
+  "output_path": "bulk_runs\\bulk_seq_000200\\outputs\\zero\\DELETE\\line\\r00905_c02_49180_zero.png"
+}

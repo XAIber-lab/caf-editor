@@ -1,0 +1,42 @@
+{
+  "executed": false,
+  "accuracy": 1,
+  "families": {
+    "URE": true,
+    "INC": false,
+    "LSE": true,
+    "LEG": true,
+    "TEX": true,
+    "NOA": false,
+    "OVE": true,
+    "QIS": false
+  },
+  "confidence_tier": "FAIL_CONFIRMED",
+  "confirmed_regions": [
+    {
+      "bbox": [
+        130,
+        50,
+        970,
+        910
+      ],
+      "label": "the entire bar chart area"
+    }
+  ],
+  "rationale": "The operation was not executed correctly because the chart was completely replaced with new data and labels, the x-axis labels were changed from years to '2017.0', the y-axis label was altered, and a new country 'Cakistan' was added, which was not requested.",
+  "problems": [
+    "URE",
+    "LSE",
+    "LEG",
+    "TEX",
+    "OVE"
+  ],
+  "change_fraction": 0.19909749348958333,
+  "route": "auto_reject",
+  "pair_id": "gold_bar_GENERATE_zero_08",
+  "source": "724.png",
+  "category": "GENERATE",
+  "chart": "bar",
+  "method": "zero",
+  "output_path": "bulk_runs\\bulk_seq_000200\\outputs\\zero\\GENERATE\\bar\\r00724_c11_724_zero.png"
+}

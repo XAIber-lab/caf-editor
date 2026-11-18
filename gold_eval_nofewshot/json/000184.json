@@ -1,0 +1,43 @@
+{
+  "executed": false,
+  "accuracy": 1,
+  "families": {
+    "URE": true,
+    "INC": true,
+    "LSE": true,
+    "LEG": true,
+    "TEX": true,
+    "NOA": false,
+    "OVE": true,
+    "QIS": false
+  },
+  "confidence_tier": "FAIL_CONFIRMED",
+  "confirmed_regions": [
+    {
+      "bbox": [
+        0,
+        0,
+        998,
+        998
+      ],
+      "label": "the entire chart area shows significant changes"
+    }
+  ],
+  "rationale": "The operation was not executed correctly because the AFTER image contains numerous unrequested elements, incorrect colors, altered layout, a changed legend, corrupted text, and far more than the requested number of new lines.",
+  "problems": [
+    "URE",
+    "INC",
+    "LSE",
+    "LEG",
+    "TEX",
+    "OVE"
+  ],
+  "change_fraction": 0.07601725260416667,
+  "route": "auto_reject",
+  "pair_id": "gold_line_GENERATE_three_04",
+  "source": "49751.png",
+  "category": "GENERATE",
+  "chart": "line",
+  "method": "three",
+  "output_path": "bulk_runs\\bulk_seq_000200\\outputs\\three\\GENERATE\\line\\r00960_c10_49751_three.png"
+}

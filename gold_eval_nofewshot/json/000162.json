@@ -1,0 +1,43 @@
+{
+  "executed": false,
+  "accuracy": 1,
+  "families": {
+    "URE": true,
+    "INC": true,
+    "LSE": true,
+    "LEG": true,
+    "TEX": true,
+    "NOA": false,
+    "OVE": true,
+    "QIS": false
+  },
+  "confidence_tier": "FAIL_CONFIRMED",
+  "confirmed_regions": [
+    {
+      "bbox": [
+        60,
+        40,
+        960,
+        850
+      ],
+      "label": "the entire chart has been replaced with different data and colors"
+    }
+  ],
+  "rationale": "The operation was not executed correctly because the entire chart was replaced with new data and colors, violating the constraints of only changing the color of existing lines and not altering the data or layout.",
+  "problems": [
+    "URE",
+    "INC",
+    "LSE",
+    "LEG",
+    "TEX",
+    "OVE"
+  ],
+  "change_fraction": 0.05912109375,
+  "route": "auto_reject",
+  "pair_id": "gold_line_EDIT_zero_00",
+  "source": "45580.png",
+  "category": "EDIT",
+  "chart": "line",
+  "method": "zero",
+  "output_path": "bulk_runs\\bulk_seq_000200\\outputs\\zero\\EDIT\\line\\r00563_c06_45580_zero.png"
+}

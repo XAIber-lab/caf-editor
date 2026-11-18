@@ -1,0 +1,26 @@
+{
+  "executed": false,
+  "accuracy": 1,
+  "families": {
+    "URE": false,
+    "INC": false,
+    "LSE": false,
+    "LEG": false,
+    "TEX": false,
+    "NOA": false,
+    "OVE": false,
+    "QIS": false
+  },
+  "confidence_tier": "FAIL_CONFIRMED",
+  "confirmed_regions": [],
+  "rationale": "The image is identical to the input: no new points were added, no modification was applied.",
+  "problems": [],
+  "change_fraction": 0.06070149739583333,
+  "route": "auto_reject",
+  "pair_id": "gold_scatter_GENERATE_three_09",
+  "source": "49477.png",
+  "category": "GENERATE",
+  "chart": "scatter",
+  "method": "three",
+  "output_path": "bulk_runs\\bulk_seq_000200\\outputs\\three\\GENERATE\\scatter\\r00821_c09_49477_three.png"
+}

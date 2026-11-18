@@ -1,0 +1,28 @@
+{
+  "families": {
+    "NOACT": false,
+    "OVERGEN": false,
+    "UNREQ": false,
+    "COLOR": false,
+    "LAYOUT": false,
+    "LGND": false,
+    "TEXT": false,
+    "QUALITY": false
+  },
+  "occurrences": [],
+  "accuracy": 4,
+  "executed": true,
+  "confidence_tier": "PASS_CONFIRMED",
+  "rationale": "The requested operation to add 2-5 new bars was successfully carried out, resulting in a chart with multiple new bars, maintaining spacing, alignment, and the original style, with no unintended changes to text, colors, or layout.",
+  "confirmed_regions": [],
+  "problems": [],
+  "data_integrity": 0,
+  "change_fraction": 0.5463850911458333,
+  "route": "auto_accept",
+  "pair_id": "gold_bar_GENERATE_three_08",
+  "source": "575.png",
+  "category": "GENERATE",
+  "chart": "bar",
+  "method": "three",
+  "output_path": "bulk_runs\\bulk_seq_000200\\outputs\\three\\GENERATE\\bar\\r00575_c11_575_three.png"
+}

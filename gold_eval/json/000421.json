@@ -1,0 +1,26 @@
+{
+  "executed": null,
+  "confidence_tier": "UNCERTAIN",
+  "confirmed_regions": [],
+  "problems": [],
+  "rationale": "judge error: HTTPConnectionPool(host='192.168.33.21', port=8000): Max retries exceeded with url: /v1/chat/completions (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x000001A3019F9220>: Failed to establish a new connection: [WinError 10051] A socket operation was attempted to an unreachable network'))",
+  "families": {
+    "URE": false,
+    "INC": false,
+    "LSE": false,
+    "LEG": false,
+    "TEX": false,
+    "NOA": false,
+    "OVE": false,
+    "QIS": false
+  },
+  "accuracy": null,
+  "change_fraction": 0.054029134114583335,
+  "route": "human_review",
+  "pair_id": "gold_scatter_GENERATE_zero_07",
+  "source": "50489.png",
+  "category": "GENERATE",
+  "chart": "scatter",
+  "method": "zero",
+  "output_path": "bulk_runs\\bulk_seq_000200\\outputs\\zero\\GENERATE\\scatter\\r00912_c09_50489_zero.png"
+}

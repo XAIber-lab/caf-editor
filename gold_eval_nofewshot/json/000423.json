@@ -1,0 +1,54 @@
+{
+  "executed": true,
+  "accuracy": 3,
+  "families": {
+    "URE": false,
+    "INC": false,
+    "LSE": false,
+    "LEG": false,
+    "TEX": false,
+    "NOA": false,
+    "OVE": false,
+    "QIS": false
+  },
+  "confidence_tier": "PASS_CONFIRMED",
+  "confirmed_regions": [
+    {
+      "bbox": [
+        150,
+        700,
+        350,
+        850
+      ],
+      "label": "new points added in the lower-left cluster"
+    },
+    {
+      "bbox": [
+        450,
+        550,
+        550,
+        650
+      ],
+      "label": "new points added in the middle-right area"
+    },
+    {
+      "bbox": [
+        650,
+        550,
+        700,
+        600
+      ],
+      "label": "new points added near the 15000 x-axis mark"
+    }
+  ],
+  "rationale": "The operation was executed correctly by adding 7 new points (within the 3-10 range) to the scatter plot, maintaining the original style, color, and layout; no other changes were introduced.",
+  "problems": [],
+  "change_fraction": 0.05255615234375,
+  "route": "auto_accept",
+  "pair_id": "gold_scatter_GENERATE_zero_09",
+  "source": "49572.png",
+  "category": "GENERATE",
+  "chart": "scatter",
+  "method": "zero",
+  "output_path": "bulk_runs\\bulk_seq_000200\\outputs\\zero\\GENERATE\\scatter\\r00828_c09_49572_zero.png"
+}

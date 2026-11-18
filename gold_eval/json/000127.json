@@ -1,0 +1,30 @@
+{
+  "executed": false,
+  "accuracy": 2,
+  "families": {
+    "URE": false,
+    "INC": true,
+    "LSE": false,
+    "LEG": true,
+    "TEX": true,
+    "NOA": false,
+    "OVE": false,
+    "QIS": false
+  },
+  "confidence_tier": "FAIL_LIKELY",
+  "confirmed_regions": [],
+  "rationale": "The line with id=1 (the pink one) was removed, but the legend and title were altered - legend missing '2016' and title text corrupted - so the edit was incomplete and incorrect.",
+  "problems": [
+    "INC",
+    "LEG",
+    "TEX"
+  ],
+  "change_fraction": 0.07301839192708333,
+  "route": "human_review",
+  "pair_id": "gold_line_DELETE_zero_01",
+  "source": "41399.png",
+  "category": "DELETE",
+  "chart": "line",
+  "method": "zero",
+  "output_path": "bulk_runs\\bulk_seq_000200\\outputs\\zero\\DELETE\\line\\r00117_c02_41399_zero.png"
+}

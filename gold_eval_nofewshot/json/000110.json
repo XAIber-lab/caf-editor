@@ -1,0 +1,40 @@
+{
+  "executed": false,
+  "accuracy": 1,
+  "families": {
+    "URE": false,
+    "INC": false,
+    "LSE": true,
+    "LEG": true,
+    "TEX": true,
+    "NOA": false,
+    "OVE": false,
+    "QIS": false
+  },
+  "confidence_tier": "FAIL_CONFIRMED",
+  "confirmed_regions": [
+    {
+      "bbox": [
+        1,
+        1,
+        999,
+        999
+      ],
+      "label": "the entire chart has been replaced with a different one"
+    }
+  ],
+  "rationale": "The operation was to delete line id=2 from a chart with 3 lines, but the AFTER image shows a completely different chart with different data, labels, and lines, indicating the operation was not executed and the image was replaced.",
+  "problems": [
+    "LSE",
+    "LEG",
+    "TEX"
+  ],
+  "change_fraction": 0.08096923828125,
+  "route": "auto_reject",
+  "pair_id": "gold_line_DELETE_three_02",
+  "source": "54681.png",
+  "category": "DELETE",
+  "chart": "line",
+  "method": "three",
+  "output_path": "bulk_runs\\bulk_seq_001200\\outputs\\three\\DELETE\\line\\r01448_c02_54681_three.png"
+}

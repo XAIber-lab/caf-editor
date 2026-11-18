@@ -1,0 +1,47 @@
+{
+  "executed": true,
+  "accuracy": 3,
+  "families": {
+    "URE": false,
+    "INC": false,
+    "LSE": false,
+    "LEG": true,
+    "TEX": false,
+    "NOA": false,
+    "OVE": false,
+    "QIS": false
+  },
+  "confidence_tier": "PASS_LIKELY",
+  "confirmed_regions": [
+    {
+      "bbox": [
+        178,
+        84,
+        824,
+        924
+      ],
+      "label": "pie chart with new color palette"
+    },
+    {
+      "bbox": [
+        870,
+        50,
+        975,
+        210
+      ],
+      "label": "legend with updated colors"
+    }
+  ],
+  "rationale": "The pie chart's color palette was changed to a different set of hues, but the legend was not updated to reflect the new colors, making the legend incorrect.",
+  "problems": [
+    "LEG"
+  ],
+  "change_fraction": 0.44701253255208334,
+  "route": "human_review",
+  "pair_id": "gold_pie_EDIT_zero_04",
+  "source": "40770.png",
+  "category": "EDIT",
+  "chart": "pie",
+  "method": "zero",
+  "output_path": "bulk_runs\\bulk_seq_000200\\outputs\\zero\\EDIT\\pie\\r00269_c04_40770_zero.png"
+}

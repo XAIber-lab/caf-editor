@@ -1,0 +1,36 @@
+{
+  "executed": true,
+  "accuracy": 3,
+  "families": {
+    "URE": false,
+    "INC": false,
+    "LSE": false,
+    "LEG": false,
+    "TEX": false,
+    "NOA": false,
+    "OVE": false,
+    "QIS": false
+  },
+  "confidence_tier": "PASS_LIKELY",
+  "confirmed_regions": [
+    {
+      "bbox": [
+        727,
+        98,
+        740,
+        118
+      ],
+      "label": "point with id=53 removed"
+    }
+  ],
+  "rationale": "The point at approximately (170000, 410000) was removed, reducing the total count from 105 to 104, while all other visual elements remain unchanged.",
+  "problems": [],
+  "change_fraction": 0.05308512369791667,
+  "route": "human_review",
+  "pair_id": "gold_scatter_DELETE_three_14",
+  "source": "46519.png",
+  "category": "DELETE",
+  "chart": "scatter",
+  "method": "three",
+  "output_path": "bulk_runs\\bulk_seq_000200\\outputs\\three\\DELETE\\scatter\\r00559_c01_46519_three.png"
+}

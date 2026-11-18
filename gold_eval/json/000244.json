@@ -1,0 +1,28 @@
+{
+  "executed": false,
+  "accuracy": 2,
+  "families": {
+    "URE": false,
+    "INC": true,
+    "LSE": false,
+    "LEG": false,
+    "TEX": false,
+    "NOA": false,
+    "OVE": false,
+    "QIS": false
+  },
+  "confidence_tier": "FAIL_LIKELY",
+  "confirmed_regions": [],
+  "rationale": "The pie chart has been altered: the number of slices is now 7, but the percentages and colours are all wrong - the remaining slices are recoloured and the values are incorrect, indicating a structural change rather than a clean deletion.",
+  "problems": [
+    "INC"
+  ],
+  "change_fraction": 0.14054850260416665,
+  "route": "human_review",
+  "pair_id": "gold_pie_DELETE_zero_10",
+  "source": "40447.png",
+  "category": "DELETE",
+  "chart": "pie",
+  "method": "zero",
+  "output_path": "bulk_runs\\bulk_seq_000200\\outputs\\zero\\DELETE\\pie\\r00152_c00_40447_zero.png"
+}

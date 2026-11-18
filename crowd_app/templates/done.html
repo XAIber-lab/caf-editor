@@ -1,0 +1,15 @@
+{% extends "base.html" %}
+{% block content %}
+<h1>{{ t("title_h1") }}</h1>
+<p>{{ t(message_key) }}</p>
+{% if ask_final %}
+<form method="post" action="{{ url_for('final_comment', token=token) }}">
+  <fieldset>
+    <legend>{{ t("final_legend") }}</legend>
+    <textarea name="final_comment" rows="4" style="width:100%"
+      placeholder="{{ t('final_ph') }}"></textarea>
+  </fieldset>
+  <button type="submit">{{ t("final_send") }}</button>
+</form>
+{% endif %}
+{% endblock %}

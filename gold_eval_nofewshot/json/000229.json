@@ -1,0 +1,29 @@
+{
+  "executed": false,
+  "accuracy": 1,
+  "families": {
+    "URE": false,
+    "INC": false,
+    "LSE": true,
+    "LEG": false,
+    "TEX": false,
+    "NOA": true,
+    "OVE": false,
+    "QIS": false
+  },
+  "confidence_tier": "FAIL_CONFIRMED",
+  "confirmed_regions": [],
+  "rationale": "The operation was not executed because the AFTER image shows a different pie chart with different labels and percentages, indicating a complete replacement rather than the removal of a single slice; no slice was removed, and the chart structure changed significantly.",
+  "problems": [
+    "LSE",
+    "NOA"
+  ],
+  "change_fraction": 0.4416373697916667,
+  "route": "auto_reject",
+  "pair_id": "gold_pie_DELETE_three_13",
+  "source": "43201.png",
+  "category": "DELETE",
+  "chart": "pie",
+  "method": "three",
+  "output_path": "bulk_runs\\bulk_seq_000200\\outputs\\three\\DELETE\\pie\\r01109_c00_43201_three.png"
+}

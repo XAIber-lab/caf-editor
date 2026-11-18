@@ -1,0 +1,38 @@
+{
+  "executed": true,
+  "accuracy": 3,
+  "families": {
+    "URE": false,
+    "INC": false,
+    "LSE": false,
+    "LEG": true,
+    "TEX": false,
+    "NOA": false,
+    "OVE": false,
+    "QIS": false
+  },
+  "confidence_tier": "PASS_LIKELY",
+  "confirmed_regions": [
+    {
+      "bbox": [
+        28,
+        30,
+        970,
+        960
+      ],
+      "label": "added three new lines (1990, 1991) and updated legend"
+    }
+  ],
+  "rationale": "The operation added three new lines (1990, 1991) and updated the legend, but the legend was not properly integrated into the layout, making it a minor structural issue.",
+  "problems": [
+    "LEG"
+  ],
+  "change_fraction": 0.10505289713541667,
+  "route": "human_review",
+  "pair_id": "gold_line_GENERATE_zero_11",
+  "source": "56627.png",
+  "category": "GENERATE",
+  "chart": "line",
+  "method": "zero",
+  "output_path": "bulk_runs\\bulk_seq_001200\\outputs\\zero\\GENERATE\\line\\r01645_c10_56627_zero.png"
+}

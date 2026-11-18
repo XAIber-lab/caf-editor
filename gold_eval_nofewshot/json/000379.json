@@ -1,0 +1,36 @@
+{
+  "executed": true,
+  "accuracy": 4,
+  "families": {
+    "URE": false,
+    "INC": false,
+    "LSE": false,
+    "LEG": false,
+    "TEX": false,
+    "NOA": false,
+    "OVE": false,
+    "QIS": false
+  },
+  "confidence_tier": "PASS_CONFIRMED",
+  "confirmed_regions": [
+    {
+      "bbox": [
+        50,
+        40,
+        978,
+        940
+      ],
+      "label": "all scatter points recoloured from blue to red"
+    }
+  ],
+  "rationale": "All points were recoloured from blue to red without altering positions, layout, or adding elements, satisfying the request cleanly.",
+  "problems": [],
+  "change_fraction": 0.052560221354166665,
+  "route": "auto_accept",
+  "pair_id": "gold_scatter_EDIT_zero_01",
+  "source": "50755.png",
+  "category": "EDIT",
+  "chart": "scatter",
+  "method": "zero",
+  "output_path": "bulk_runs\\bulk_seq_000200\\outputs\\zero\\EDIT\\scatter\\r00938_c05_50755_zero.png"
+}

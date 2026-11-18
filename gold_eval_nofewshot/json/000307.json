@@ -1,0 +1,45 @@
+{
+  "executed": true,
+  "accuracy": 4,
+  "families": {
+    "URE": false,
+    "INC": false,
+    "LSE": false,
+    "LEG": false,
+    "TEX": false,
+    "NOA": false,
+    "OVE": false,
+    "QIS": false
+  },
+  "confidence_tier": "PASS_CONFIRMED",
+  "confirmed_regions": [
+    {
+      "bbox": [
+        167,
+        85,
+        828,
+        950
+      ],
+      "label": "pie chart with 6 slices"
+    },
+    {
+      "bbox": [
+        840,
+        50,
+        980,
+        310
+      ],
+      "label": "legend with 6 entries"
+    }
+  ],
+  "rationale": "The operation added 2 new slices to the pie chart, increasing the total from 4 to 6, which is within the requested range of 2-5 new slices; the new slices are visually coherent with the existing style, and no other changes were made.",
+  "problems": [],
+  "change_fraction": 0.13684163411458333,
+  "route": "auto_accept",
+  "pair_id": "gold_pie_GENERATE_zero_01",
+  "source": "41027.png",
+  "category": "GENERATE",
+  "chart": "pie",
+  "method": "zero",
+  "output_path": "bulk_runs\\bulk_seq_000200\\outputs\\zero\\GENERATE\\pie\\r00357_c08_41027_zero.png"
+}

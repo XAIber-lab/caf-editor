@@ -1,0 +1,6 @@
+run_name;scope;count;error
+bulk_seq_001200;total;107;No image_generation_call result returned by Responses API.
+bulk_seq_000200;total;237;No image_generation_call result returned by Responses API.
+bulk_seq_000200;total;95;Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-image in organization org-k09T70zbWCpl3beodunyybWV on input-images per min: Limit 5, Used 5, Requested 1. Please try again in 12s. Visit https://platform.openai.com/account/rate-limits to learn more.', 'type': 'input-images', 'param': None, 'code': 'rate_limit_exceeded'}}
+bulk_10_per_group;total;219;Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-image in organization org-k09T70zbWCpl3beodunyybWV on input-images per min: Limit 5, Used 5, Requested 1. Please try again in 12s. Visit https://platform.openai.com/account/rate-limits to learn more.', 'type': 'input-images', 'param': None, 'code': 'rate_limit_exceeded'}}
+bulk_10_per_group;total;22;No image_generation_call result returned by Responses API.

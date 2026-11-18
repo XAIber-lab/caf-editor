@@ -1,0 +1,28 @@
+{
+  "executed": true,
+  "accuracy": 3,
+  "families": {
+    "URE": false,
+    "INC": false,
+    "LSE": false,
+    "LEG": true,
+    "TEX": false,
+    "NOA": false,
+    "OVE": false,
+    "QIS": false
+  },
+  "confidence_tier": "PASS_LIKELY",
+  "confirmed_regions": [],
+  "rationale": "All bars were recoloured to new distinct hues (blue and green) as requested; the legend was updated to reflect the new colours, though the labels are swapped - minor issue.",
+  "problems": [
+    "LEG"
+  ],
+  "change_fraction": 0.15804931640625,
+  "route": "human_review",
+  "pair_id": "gold_bar_EDIT_zero_12",
+  "source": "846.png",
+  "category": "EDIT",
+  "chart": "bar",
+  "method": "zero",
+  "output_path": "bulk_runs\\bulk_seq_000200\\outputs\\zero\\EDIT\\bar\\r00846_c07_846_zero.png"
+}

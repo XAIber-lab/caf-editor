@@ -1,0 +1,32 @@
+{
+  "executed": false,
+  "accuracy": 1,
+  "families": {
+    "URE": true,
+    "INC": false,
+    "LSE": true,
+    "LEG": true,
+    "TEX": true,
+    "NOA": false,
+    "OVE": false,
+    "QIS": true
+  },
+  "confidence_tier": "FAIL_CONFIRMED",
+  "confirmed_regions": [],
+  "rationale": "The chart was completely redrawn with different data, labels, and layout - not a simple deletion but a full replacement.",
+  "problems": [
+    "URE",
+    "LSE",
+    "LEG",
+    "TEX",
+    "QIS"
+  ],
+  "change_fraction": 0.083623046875,
+  "route": "auto_reject",
+  "pair_id": "gold_line_DELETE_three_01",
+  "source": "54420.png",
+  "category": "DELETE",
+  "chart": "line",
+  "method": "three",
+  "output_path": "bulk_runs\\bulk_seq_001200\\outputs\\three\\DELETE\\line\\r01424_c02_54420_three.png"
+}

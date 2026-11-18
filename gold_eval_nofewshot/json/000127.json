@@ -1,0 +1,38 @@
+{
+  "executed": true,
+  "accuracy": 3,
+  "families": {
+    "URE": false,
+    "INC": false,
+    "LSE": false,
+    "LEG": true,
+    "TEX": false,
+    "NOA": false,
+    "OVE": false,
+    "QIS": false
+  },
+  "confidence_tier": "PASS_LIKELY",
+  "confirmed_regions": [
+    {
+      "bbox": [
+        60,
+        50,
+        950,
+        820
+      ],
+      "label": "the chart area showing the lines and labels"
+    }
+  ],
+  "rationale": "The line for 2006 was removed, leaving two lines (2013 and 2016), but the legend was not updated to reflect this change, and the x-axis labels were truncated, indicating minor layout and legend issues.",
+  "problems": [
+    "LEG"
+  ],
+  "change_fraction": 0.07301839192708333,
+  "route": "human_review",
+  "pair_id": "gold_line_DELETE_zero_01",
+  "source": "41399.png",
+  "category": "DELETE",
+  "chart": "line",
+  "method": "zero",
+  "output_path": "bulk_runs\\bulk_seq_000200\\outputs\\zero\\DELETE\\line\\r00117_c02_41399_zero.png"
+}

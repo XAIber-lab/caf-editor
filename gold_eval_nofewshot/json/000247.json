@@ -1,0 +1,36 @@
+{
+  "executed": true,
+  "accuracy": 3,
+  "families": {
+    "URE": false,
+    "INC": false,
+    "LSE": false,
+    "LEG": false,
+    "TEX": false,
+    "NOA": false,
+    "OVE": false,
+    "QIS": false
+  },
+  "confidence_tier": "PASS_LIKELY",
+  "confirmed_regions": [
+    {
+      "bbox": [
+        499,
+        70,
+        536,
+        100
+      ],
+      "label": "slice with id=4 removed"
+    }
+  ],
+  "rationale": "The pie chart in the AFTER image has one fewer slice than the BEFORE image, and the remaining slices sum to 100%, indicating the requested slice was removed without altering other elements.",
+  "problems": [],
+  "change_fraction": 0.13847574869791668,
+  "route": "human_review",
+  "pair_id": "gold_pie_DELETE_zero_13",
+  "source": "42914.png",
+  "category": "DELETE",
+  "chart": "pie",
+  "method": "zero",
+  "output_path": "bulk_runs\\bulk_seq_000200\\outputs\\zero\\DELETE\\pie\\r01027_c00_42914_zero.png"
+}

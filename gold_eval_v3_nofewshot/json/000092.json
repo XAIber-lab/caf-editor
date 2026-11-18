@@ -1,0 +1,32 @@
+{
+  "families": {
+    "NOACT": false,
+    "OVERGEN": true,
+    "UNREQ": true,
+    "COLOR": false,
+    "LAYOUT": false,
+    "LGND": false,
+    "TEXT": true,
+    "QUALITY": false
+  },
+  "occurrences": [],
+  "accuracy": 1,
+  "executed": true,
+  "confidence_tier": "FAIL_CONFIRMED",
+  "rationale": "The request was to add 2-5 bars, but the model added two new bars (2008, 2006) and altered the existing bars' lengths, which violates the instruction to maintain plotted values and spacing; additionally, the chart title and text were corrupted, and new decorative elements were added, making the result incorrect.",
+  "confirmed_regions": [],
+  "problems": [
+    "OVERGEN",
+    "UNREQ",
+    "TEXT"
+  ],
+  "data_integrity": 0,
+  "change_fraction": 0.446240234375,
+  "route": "auto_reject",
+  "pair_id": "gold_bar_GENERATE_zero_02",
+  "source": "174.png",
+  "category": "GENERATE",
+  "chart": "bar",
+  "method": "zero",
+  "output_path": "bulk_runs\\bulk_seq_000200\\outputs\\zero\\GENERATE\\bar\\r00174_c11_174_zero.png"
+}

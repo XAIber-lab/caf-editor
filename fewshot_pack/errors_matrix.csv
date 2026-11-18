@@ -1,0 +1,562 @@
+family,subtype,image_id,operation,flag
+URE,URE_NCE,pie_chart_1,Color Change,True
+URE,URE_NCE,pie_chart_2,Color Change,True
+URE,URE_NCE,pie_chart_3,Color Change,False
+URE,URE_NCE,bar_chart_1,Color Change,False
+URE,URE_NCE,bar_chart_2,Color Change,False
+URE,URE_NCE,bar_chart_3,Color Change,False
+URE,URE_NCE,line_chart_1,Color Change,False
+URE,URE_NCE,line_chart_2,Color Change,True
+URE,URE_NCE,line_chart_3,Color Change,False
+URE,URE_NCE,scatter_plot_1,Color Change,True
+URE,URE_NCE,scatter_plot_2,Color Change,True
+URE,URE_NCE,pie_chart_1,Generate,False
+URE,URE_NCE,pie_chart_2,Generate,False
+URE,URE_NCE,pie_chart_3,Generate,False
+URE,URE_NCE,bar_chart_1,Generate,False
+URE,URE_NCE,bar_chart_2,Generate,False
+URE,URE_NCE,bar_chart_3,Generate,False
+URE,URE_NCE,line_chart_1,Generate,False
+URE,URE_NCE,line_chart_2,Generate,False
+URE,URE_NCE,line_chart_3,Generate,False
+URE,URE_NCE,scatter_plot_1,Generate,False
+URE,URE_NCE,scatter_plot_2,Generate,True
+URE,URE_NCE,pie_chart_1,Delete,False
+URE,URE_NCE,pie_chart_2,Delete,False
+URE,URE_NCE,pie_chart_3,Delete,False
+URE,URE_NCE,bar_chart_1,Delete,False
+URE,URE_NCE,bar_chart_2,Delete,False
+URE,URE_NCE,bar_chart_3,Delete,False
+URE,URE_NCE,line_chart_1,Delete,False
+URE,URE_NCE,line_chart_2,Delete,False
+URE,URE_NCE,line_chart_3,Delete,False
+URE,URE_NCE,scatter_plot_1,Delete,False
+URE,URE_NCE,scatter_plot_2,Delete,True
+URE,URE_NTA,pie_chart_1,Color Change,False
+URE,URE_NTA,pie_chart_2,Color Change,False
+URE,URE_NTA,pie_chart_3,Color Change,False
+URE,URE_NTA,bar_chart_1,Color Change,False
+URE,URE_NTA,bar_chart_2,Color Change,False
+URE,URE_NTA,bar_chart_3,Color Change,False
+URE,URE_NTA,line_chart_1,Color Change,False
+URE,URE_NTA,line_chart_2,Color Change,False
+URE,URE_NTA,line_chart_3,Color Change,False
+URE,URE_NTA,scatter_plot_1,Color Change,True
+URE,URE_NTA,scatter_plot_2,Color Change,False
+URE,URE_NTA,pie_chart_1,Generate,False
+URE,URE_NTA,pie_chart_2,Generate,False
+URE,URE_NTA,pie_chart_3,Generate,False
+URE,URE_NTA,bar_chart_1,Generate,False
+URE,URE_NTA,bar_chart_2,Generate,False
+URE,URE_NTA,bar_chart_3,Generate,True
+URE,URE_NTA,line_chart_1,Generate,False
+URE,URE_NTA,line_chart_2,Generate,False
+URE,URE_NTA,line_chart_3,Generate,False
+URE,URE_NTA,scatter_plot_1,Generate,False
+URE,URE_NTA,scatter_plot_2,Generate,False
+URE,URE_NTA,pie_chart_1,Delete,False
+URE,URE_NTA,pie_chart_2,Delete,False
+URE,URE_NTA,pie_chart_3,Delete,False
+URE,URE_NTA,bar_chart_1,Delete,False
+URE,URE_NTA,bar_chart_2,Delete,False
+URE,URE_NTA,bar_chart_3,Delete,True
+URE,URE_NTA,line_chart_1,Delete,False
+URE,URE_NTA,line_chart_2,Delete,False
+URE,URE_NTA,line_chart_3,Delete,True
+URE,URE_NTA,scatter_plot_1,Delete,False
+URE,URE_NTA,scatter_plot_2,Delete,False
+URE,URE_NDE,pie_chart_1,Color Change,False
+URE,URE_NDE,pie_chart_2,Color Change,False
+URE,URE_NDE,pie_chart_3,Color Change,True
+URE,URE_NDE,bar_chart_1,Color Change,False
+URE,URE_NDE,bar_chart_2,Color Change,False
+URE,URE_NDE,bar_chart_3,Color Change,False
+URE,URE_NDE,line_chart_1,Color Change,False
+URE,URE_NDE,line_chart_2,Color Change,False
+URE,URE_NDE,line_chart_3,Color Change,False
+URE,URE_NDE,scatter_plot_1,Color Change,False
+URE,URE_NDE,scatter_plot_2,Color Change,False
+URE,URE_NDE,pie_chart_1,Generate,False
+URE,URE_NDE,pie_chart_2,Generate,False
+URE,URE_NDE,pie_chart_3,Generate,False
+URE,URE_NDE,bar_chart_1,Generate,True
+URE,URE_NDE,bar_chart_2,Generate,False
+URE,URE_NDE,bar_chart_3,Generate,False
+URE,URE_NDE,line_chart_1,Generate,False
+URE,URE_NDE,line_chart_2,Generate,False
+URE,URE_NDE,line_chart_3,Generate,False
+URE,URE_NDE,scatter_plot_1,Generate,True
+URE,URE_NDE,scatter_plot_2,Generate,False
+URE,URE_NDE,pie_chart_1,Delete,False
+URE,URE_NDE,pie_chart_2,Delete,False
+URE,URE_NDE,pie_chart_3,Delete,False
+URE,URE_NDE,bar_chart_1,Delete,False
+URE,URE_NDE,bar_chart_2,Delete,False
+URE,URE_NDE,bar_chart_3,Delete,False
+URE,URE_NDE,line_chart_1,Delete,True
+URE,URE_NDE,line_chart_2,Delete,False
+URE,URE_NDE,line_chart_3,Delete,False
+URE,URE_NDE,scatter_plot_1,Delete,False
+URE,URE_NDE,scatter_plot_2,Delete,False
+INC,INC_WHP,pie_chart_1,Color Change,False
+INC,INC_WHP,pie_chart_2,Color Change,True
+INC,INC_WHP,pie_chart_3,Color Change,True
+INC,INC_WHP,bar_chart_1,Color Change,False
+INC,INC_WHP,bar_chart_2,Color Change,True
+INC,INC_WHP,bar_chart_3,Color Change,True
+INC,INC_WHP,line_chart_1,Color Change,True
+INC,INC_WHP,line_chart_2,Color Change,True
+INC,INC_WHP,line_chart_3,Color Change,False
+INC,INC_WHP,scatter_plot_1,Color Change,False
+INC,INC_WHP,scatter_plot_2,Color Change,False
+INC,INC_WHP,pie_chart_1,Generate,True
+INC,INC_WHP,pie_chart_2,Generate,False
+INC,INC_WHP,pie_chart_3,Generate,False
+INC,INC_WHP,bar_chart_1,Generate,False
+INC,INC_WHP,bar_chart_2,Generate,False
+INC,INC_WHP,bar_chart_3,Generate,True
+INC,INC_WHP,line_chart_1,Generate,False
+INC,INC_WHP,line_chart_2,Generate,False
+INC,INC_WHP,line_chart_3,Generate,True
+INC,INC_WHP,scatter_plot_1,Generate,True
+INC,INC_WHP,scatter_plot_2,Generate,False
+INC,INC_WHP,pie_chart_1,Delete,False
+INC,INC_WHP,pie_chart_2,Delete,True
+INC,INC_WHP,pie_chart_3,Delete,False
+INC,INC_WHP,bar_chart_1,Delete,False
+INC,INC_WHP,bar_chart_2,Delete,False
+INC,INC_WHP,bar_chart_3,Delete,False
+INC,INC_WHP,line_chart_1,Delete,False
+INC,INC_WHP,line_chart_2,Delete,True
+INC,INC_WHP,line_chart_3,Delete,False
+INC,INC_WHP,scatter_plot_1,Delete,True
+INC,INC_WHP,scatter_plot_2,Delete,False
+INC,INC_ICA,pie_chart_1,Color Change,True
+INC,INC_ICA,pie_chart_2,Color Change,False
+INC,INC_ICA,pie_chart_3,Color Change,False
+INC,INC_ICA,bar_chart_1,Color Change,False
+INC,INC_ICA,bar_chart_2,Color Change,False
+INC,INC_ICA,bar_chart_3,Color Change,False
+INC,INC_ICA,line_chart_1,Color Change,False
+INC,INC_ICA,line_chart_2,Color Change,False
+INC,INC_ICA,line_chart_3,Color Change,False
+INC,INC_ICA,scatter_plot_1,Color Change,False
+INC,INC_ICA,scatter_plot_2,Color Change,False
+INC,INC_ICA,pie_chart_1,Generate,False
+INC,INC_ICA,pie_chart_2,Generate,False
+INC,INC_ICA,pie_chart_3,Generate,False
+INC,INC_ICA,bar_chart_1,Generate,False
+INC,INC_ICA,bar_chart_2,Generate,False
+INC,INC_ICA,bar_chart_3,Generate,False
+INC,INC_ICA,line_chart_1,Generate,False
+INC,INC_ICA,line_chart_2,Generate,False
+INC,INC_ICA,line_chart_3,Generate,False
+INC,INC_ICA,scatter_plot_1,Generate,False
+INC,INC_ICA,scatter_plot_2,Generate,False
+INC,INC_ICA,pie_chart_1,Delete,False
+INC,INC_ICA,pie_chart_2,Delete,False
+INC,INC_ICA,pie_chart_3,Delete,False
+INC,INC_ICA,bar_chart_1,Delete,False
+INC,INC_ICA,bar_chart_2,Delete,False
+INC,INC_ICA,bar_chart_3,Delete,False
+INC,INC_ICA,line_chart_1,Delete,False
+INC,INC_ICA,line_chart_2,Delete,False
+INC,INC_ICA,line_chart_3,Delete,False
+INC,INC_ICA,scatter_plot_1,Delete,False
+INC,INC_ICA,scatter_plot_2,Delete,False
+INC,INC_ECE,pie_chart_1,Color Change,False
+INC,INC_ECE,pie_chart_2,Color Change,True
+INC,INC_ECE,pie_chart_3,Color Change,False
+INC,INC_ECE,bar_chart_1,Color Change,False
+INC,INC_ECE,bar_chart_2,Color Change,False
+INC,INC_ECE,bar_chart_3,Color Change,False
+INC,INC_ECE,line_chart_1,Color Change,True
+INC,INC_ECE,line_chart_2,Color Change,True
+INC,INC_ECE,line_chart_3,Color Change,False
+INC,INC_ECE,scatter_plot_1,Color Change,False
+INC,INC_ECE,scatter_plot_2,Color Change,False
+INC,INC_ECE,pie_chart_1,Generate,False
+INC,INC_ECE,pie_chart_2,Generate,False
+INC,INC_ECE,pie_chart_3,Generate,False
+INC,INC_ECE,bar_chart_1,Generate,False
+INC,INC_ECE,bar_chart_2,Generate,False
+INC,INC_ECE,bar_chart_3,Generate,False
+INC,INC_ECE,line_chart_1,Generate,False
+INC,INC_ECE,line_chart_2,Generate,False
+INC,INC_ECE,line_chart_3,Generate,False
+INC,INC_ECE,scatter_plot_1,Generate,False
+INC,INC_ECE,scatter_plot_2,Generate,False
+INC,INC_ECE,pie_chart_1,Delete,False
+INC,INC_ECE,pie_chart_2,Delete,False
+INC,INC_ECE,pie_chart_3,Delete,False
+INC,INC_ECE,bar_chart_1,Delete,False
+INC,INC_ECE,bar_chart_2,Delete,False
+INC,INC_ECE,bar_chart_3,Delete,False
+INC,INC_ECE,line_chart_1,Delete,False
+INC,INC_ECE,line_chart_2,Delete,False
+INC,INC_ECE,line_chart_3,Delete,False
+INC,INC_ECE,scatter_plot_1,Delete,True
+INC,INC_ECE,scatter_plot_2,Delete,False
+LSE,LSE_CIS,pie_chart_1,Color Change,False
+LSE,LSE_CIS,pie_chart_2,Color Change,True
+LSE,LSE_CIS,pie_chart_3,Color Change,True
+LSE,LSE_CIS,bar_chart_1,Color Change,False
+LSE,LSE_CIS,bar_chart_2,Color Change,True
+LSE,LSE_CIS,bar_chart_3,Color Change,True
+LSE,LSE_CIS,line_chart_1,Color Change,False
+LSE,LSE_CIS,line_chart_2,Color Change,False
+LSE,LSE_CIS,line_chart_3,Color Change,False
+LSE,LSE_CIS,scatter_plot_1,Color Change,True
+LSE,LSE_CIS,scatter_plot_2,Color Change,False
+LSE,LSE_CIS,pie_chart_1,Generate,False
+LSE,LSE_CIS,pie_chart_2,Generate,True
+LSE,LSE_CIS,pie_chart_3,Generate,True
+LSE,LSE_CIS,bar_chart_1,Generate,False
+LSE,LSE_CIS,bar_chart_2,Generate,False
+LSE,LSE_CIS,bar_chart_3,Generate,False
+LSE,LSE_CIS,line_chart_1,Generate,False
+LSE,LSE_CIS,line_chart_2,Generate,True
+LSE,LSE_CIS,line_chart_3,Generate,False
+LSE,LSE_CIS,scatter_plot_1,Generate,False
+LSE,LSE_CIS,scatter_plot_2,Generate,False
+LSE,LSE_CIS,pie_chart_1,Delete,True
+LSE,LSE_CIS,pie_chart_2,Delete,True
+LSE,LSE_CIS,pie_chart_3,Delete,False
+LSE,LSE_CIS,bar_chart_1,Delete,False
+LSE,LSE_CIS,bar_chart_2,Delete,False
+LSE,LSE_CIS,bar_chart_3,Delete,True
+LSE,LSE_CIS,line_chart_1,Delete,False
+LSE,LSE_CIS,line_chart_2,Delete,False
+LSE,LSE_CIS,line_chart_3,Delete,False
+LSE,LSE_CIS,scatter_plot_1,Delete,False
+LSE,LSE_CIS,scatter_plot_2,Delete,False
+LSE,LSE_CSE,pie_chart_1,Color Change,False
+LSE,LSE_CSE,pie_chart_2,Color Change,False
+LSE,LSE_CSE,pie_chart_3,Color Change,False
+LSE,LSE_CSE,bar_chart_1,Color Change,False
+LSE,LSE_CSE,bar_chart_2,Color Change,False
+LSE,LSE_CSE,bar_chart_3,Color Change,False
+LSE,LSE_CSE,line_chart_1,Color Change,True
+LSE,LSE_CSE,line_chart_2,Color Change,False
+LSE,LSE_CSE,line_chart_3,Color Change,True
+LSE,LSE_CSE,scatter_plot_1,Color Change,False
+LSE,LSE_CSE,scatter_plot_2,Color Change,True
+LSE,LSE_CSE,pie_chart_1,Generate,True
+LSE,LSE_CSE,pie_chart_2,Generate,False
+LSE,LSE_CSE,pie_chart_3,Generate,False
+LSE,LSE_CSE,bar_chart_1,Generate,False
+LSE,LSE_CSE,bar_chart_2,Generate,False
+LSE,LSE_CSE,bar_chart_3,Generate,True
+LSE,LSE_CSE,line_chart_1,Generate,True
+LSE,LSE_CSE,line_chart_2,Generate,False
+LSE,LSE_CSE,line_chart_3,Generate,False
+LSE,LSE_CSE,scatter_plot_1,Generate,True
+LSE,LSE_CSE,scatter_plot_2,Generate,False
+LSE,LSE_CSE,pie_chart_1,Delete,False
+LSE,LSE_CSE,pie_chart_2,Delete,False
+LSE,LSE_CSE,pie_chart_3,Delete,True
+LSE,LSE_CSE,bar_chart_1,Delete,True
+LSE,LSE_CSE,bar_chart_2,Delete,True
+LSE,LSE_CSE,bar_chart_3,Delete,False
+LSE,LSE_CSE,line_chart_1,Delete,False
+LSE,LSE_CSE,line_chart_2,Delete,True
+LSE,LSE_CSE,line_chart_3,Delete,False
+LSE,LSE_CSE,scatter_plot_1,Delete,False
+LSE,LSE_CSE,scatter_plot_2,Delete,False
+LSE,LSE_ESE,pie_chart_1,Color Change,False
+LSE,LSE_ESE,pie_chart_2,Color Change,False
+LSE,LSE_ESE,pie_chart_3,Color Change,False
+LSE,LSE_ESE,bar_chart_1,Color Change,False
+LSE,LSE_ESE,bar_chart_2,Color Change,False
+LSE,LSE_ESE,bar_chart_3,Color Change,True
+LSE,LSE_ESE,line_chart_1,Color Change,False
+LSE,LSE_ESE,line_chart_2,Color Change,False
+LSE,LSE_ESE,line_chart_3,Color Change,False
+LSE,LSE_ESE,scatter_plot_1,Color Change,False
+LSE,LSE_ESE,scatter_plot_2,Color Change,False
+LSE,LSE_ESE,pie_chart_1,Generate,False
+LSE,LSE_ESE,pie_chart_2,Generate,False
+LSE,LSE_ESE,pie_chart_3,Generate,False
+LSE,LSE_ESE,bar_chart_1,Generate,False
+LSE,LSE_ESE,bar_chart_2,Generate,False
+LSE,LSE_ESE,bar_chart_3,Generate,False
+LSE,LSE_ESE,line_chart_1,Generate,False
+LSE,LSE_ESE,line_chart_2,Generate,False
+LSE,LSE_ESE,line_chart_3,Generate,False
+LSE,LSE_ESE,scatter_plot_1,Generate,False
+LSE,LSE_ESE,scatter_plot_2,Generate,False
+LSE,LSE_ESE,pie_chart_1,Delete,False
+LSE,LSE_ESE,pie_chart_2,Delete,False
+LSE,LSE_ESE,pie_chart_3,Delete,False
+LSE,LSE_ESE,bar_chart_1,Delete,False
+LSE,LSE_ESE,bar_chart_2,Delete,False
+LSE,LSE_ESE,bar_chart_3,Delete,False
+LSE,LSE_ESE,line_chart_1,Delete,False
+LSE,LSE_ESE,line_chart_2,Delete,False
+LSE,LSE_ESE,line_chart_3,Delete,False
+LSE,LSE_ESE,scatter_plot_1,Delete,False
+LSE,LSE_ESE,scatter_plot_2,Delete,False
+LSE,LSE_FCH,pie_chart_1,Color Change,False
+LSE,LSE_FCH,pie_chart_2,Color Change,False
+LSE,LSE_FCH,pie_chart_3,Color Change,False
+LSE,LSE_FCH,bar_chart_1,Color Change,False
+LSE,LSE_FCH,bar_chart_2,Color Change,False
+LSE,LSE_FCH,bar_chart_3,Color Change,True
+LSE,LSE_FCH,line_chart_1,Color Change,False
+LSE,LSE_FCH,line_chart_2,Color Change,False
+LSE,LSE_FCH,line_chart_3,Color Change,False
+LSE,LSE_FCH,scatter_plot_1,Color Change,False
+LSE,LSE_FCH,scatter_plot_2,Color Change,False
+LSE,LSE_FCH,pie_chart_1,Generate,False
+LSE,LSE_FCH,pie_chart_2,Generate,False
+LSE,LSE_FCH,pie_chart_3,Generate,False
+LSE,LSE_FCH,bar_chart_1,Generate,False
+LSE,LSE_FCH,bar_chart_2,Generate,True
+LSE,LSE_FCH,bar_chart_3,Generate,False
+LSE,LSE_FCH,line_chart_1,Generate,False
+LSE,LSE_FCH,line_chart_2,Generate,True
+LSE,LSE_FCH,line_chart_3,Generate,False
+LSE,LSE_FCH,scatter_plot_1,Generate,False
+LSE,LSE_FCH,scatter_plot_2,Generate,True
+LSE,LSE_FCH,pie_chart_1,Delete,False
+LSE,LSE_FCH,pie_chart_2,Delete,False
+LSE,LSE_FCH,pie_chart_3,Delete,False
+LSE,LSE_FCH,bar_chart_1,Delete,False
+LSE,LSE_FCH,bar_chart_2,Delete,False
+LSE,LSE_FCH,bar_chart_3,Delete,False
+LSE,LSE_FCH,line_chart_1,Delete,False
+LSE,LSE_FCH,line_chart_2,Delete,False
+LSE,LSE_FCH,line_chart_3,Delete,True
+LSE,LSE_FCH,scatter_plot_1,Delete,False
+LSE,LSE_FCH,scatter_plot_2,Delete,False
+LSE,LSE_GFR,pie_chart_1,Color Change,False
+LSE,LSE_GFR,pie_chart_2,Color Change,True
+LSE,LSE_GFR,pie_chart_3,Color Change,True
+LSE,LSE_GFR,bar_chart_1,Color Change,False
+LSE,LSE_GFR,bar_chart_2,Color Change,False
+LSE,LSE_GFR,bar_chart_3,Color Change,True
+LSE,LSE_GFR,line_chart_1,Color Change,False
+LSE,LSE_GFR,line_chart_2,Color Change,False
+LSE,LSE_GFR,line_chart_3,Color Change,False
+LSE,LSE_GFR,scatter_plot_1,Color Change,False
+LSE,LSE_GFR,scatter_plot_2,Color Change,False
+LSE,LSE_GFR,pie_chart_1,Generate,False
+LSE,LSE_GFR,pie_chart_2,Generate,True
+LSE,LSE_GFR,pie_chart_3,Generate,True
+LSE,LSE_GFR,bar_chart_1,Generate,False
+LSE,LSE_GFR,bar_chart_2,Generate,False
+LSE,LSE_GFR,bar_chart_3,Generate,False
+LSE,LSE_GFR,line_chart_1,Generate,False
+LSE,LSE_GFR,line_chart_2,Generate,True
+LSE,LSE_GFR,line_chart_3,Generate,False
+LSE,LSE_GFR,scatter_plot_1,Generate,False
+LSE,LSE_GFR,scatter_plot_2,Generate,True
+LSE,LSE_GFR,pie_chart_1,Delete,False
+LSE,LSE_GFR,pie_chart_2,Delete,True
+LSE,LSE_GFR,pie_chart_3,Delete,False
+LSE,LSE_GFR,bar_chart_1,Delete,False
+LSE,LSE_GFR,bar_chart_2,Delete,False
+LSE,LSE_GFR,bar_chart_3,Delete,False
+LSE,LSE_GFR,line_chart_1,Delete,False
+LSE,LSE_GFR,line_chart_2,Delete,False
+LSE,LSE_GFR,line_chart_3,Delete,False
+LSE,LSE_GFR,scatter_plot_1,Delete,False
+LSE,LSE_GFR,scatter_plot_2,Delete,False
+LSE,LSE_SCH,pie_chart_1,Color Change,False
+LSE,LSE_SCH,pie_chart_2,Color Change,False
+LSE,LSE_SCH,pie_chart_3,Color Change,False
+LSE,LSE_SCH,bar_chart_1,Color Change,False
+LSE,LSE_SCH,bar_chart_2,Color Change,True
+LSE,LSE_SCH,bar_chart_3,Color Change,False
+LSE,LSE_SCH,line_chart_1,Color Change,False
+LSE,LSE_SCH,line_chart_2,Color Change,False
+LSE,LSE_SCH,line_chart_3,Color Change,False
+LSE,LSE_SCH,scatter_plot_1,Color Change,False
+LSE,LSE_SCH,scatter_plot_2,Color Change,False
+LSE,LSE_SCH,pie_chart_1,Generate,False
+LSE,LSE_SCH,pie_chart_2,Generate,False
+LSE,LSE_SCH,pie_chart_3,Generate,False
+LSE,LSE_SCH,bar_chart_1,Generate,False
+LSE,LSE_SCH,bar_chart_2,Generate,False
+LSE,LSE_SCH,bar_chart_3,Generate,True
+LSE,LSE_SCH,line_chart_1,Generate,False
+LSE,LSE_SCH,line_chart_2,Generate,False
+LSE,LSE_SCH,line_chart_3,Generate,False
+LSE,LSE_SCH,scatter_plot_1,Generate,False
+LSE,LSE_SCH,scatter_plot_2,Generate,True
+LSE,LSE_SCH,pie_chart_1,Delete,True
+LSE,LSE_SCH,pie_chart_2,Delete,False
+LSE,LSE_SCH,pie_chart_3,Delete,False
+LSE,LSE_SCH,bar_chart_1,Delete,False
+LSE,LSE_SCH,bar_chart_2,Delete,False
+LSE,LSE_SCH,bar_chart_3,Delete,True
+LSE,LSE_SCH,line_chart_1,Delete,False
+LSE,LSE_SCH,line_chart_2,Delete,False
+LSE,LSE_SCH,line_chart_3,Delete,False
+LSE,LSE_SCH,scatter_plot_1,Delete,False
+LSE,LSE_SCH,scatter_plot_2,Delete,False
+LEG,LEG_MO,pie_chart_1,Color Change,False
+LEG,LEG_MO,pie_chart_2,Color Change,False
+LEG,LEG_MO,pie_chart_3,Color Change,False
+LEG,LEG_MO,bar_chart_1,Color Change,False
+LEG,LEG_MO,bar_chart_2,Color Change,False
+LEG,LEG_MO,bar_chart_3,Color Change,False
+LEG,LEG_MO,line_chart_1,Color Change,False
+LEG,LEG_MO,line_chart_2,Color Change,False
+LEG,LEG_MO,line_chart_3,Color Change,False
+LEG,LEG_MO,scatter_plot_1,Color Change,False
+LEG,LEG_MO,scatter_plot_2,Color Change,False
+LEG,LEG_MO,pie_chart_1,Generate,False
+LEG,LEG_MO,pie_chart_2,Generate,False
+LEG,LEG_MO,pie_chart_3,Generate,False
+LEG,LEG_MO,bar_chart_1,Generate,False
+LEG,LEG_MO,bar_chart_2,Generate,False
+LEG,LEG_MO,bar_chart_3,Generate,False
+LEG,LEG_MO,line_chart_1,Generate,False
+LEG,LEG_MO,line_chart_2,Generate,True
+LEG,LEG_MO,line_chart_3,Generate,False
+LEG,LEG_MO,scatter_plot_1,Generate,False
+LEG,LEG_MO,scatter_plot_2,Generate,False
+LEG,LEG_MO,pie_chart_1,Delete,False
+LEG,LEG_MO,pie_chart_2,Delete,False
+LEG,LEG_MO,pie_chart_3,Delete,False
+LEG,LEG_MO,bar_chart_1,Delete,False
+LEG,LEG_MO,bar_chart_2,Delete,False
+LEG,LEG_MO,bar_chart_3,Delete,False
+LEG,LEG_MO,line_chart_1,Delete,False
+LEG,LEG_MO,line_chart_2,Delete,False
+LEG,LEG_MO,line_chart_3,Delete,True
+LEG,LEG_MO,scatter_plot_1,Delete,False
+LEG,LEG_MO,scatter_plot_2,Delete,False
+TEX,TEX_LDM,pie_chart_1,Color Change,False
+TEX,TEX_LDM,pie_chart_2,Color Change,False
+TEX,TEX_LDM,pie_chart_3,Color Change,True
+TEX,TEX_LDM,bar_chart_1,Color Change,False
+TEX,TEX_LDM,bar_chart_2,Color Change,True
+TEX,TEX_LDM,bar_chart_3,Color Change,True
+TEX,TEX_LDM,line_chart_1,Color Change,False
+TEX,TEX_LDM,line_chart_2,Color Change,False
+TEX,TEX_LDM,line_chart_3,Color Change,False
+TEX,TEX_LDM,scatter_plot_1,Color Change,False
+TEX,TEX_LDM,scatter_plot_2,Color Change,False
+TEX,TEX_LDM,pie_chart_1,Generate,False
+TEX,TEX_LDM,pie_chart_2,Generate,False
+TEX,TEX_LDM,pie_chart_3,Generate,False
+TEX,TEX_LDM,bar_chart_1,Generate,False
+TEX,TEX_LDM,bar_chart_2,Generate,False
+TEX,TEX_LDM,bar_chart_3,Generate,True
+TEX,TEX_LDM,line_chart_1,Generate,False
+TEX,TEX_LDM,line_chart_2,Generate,False
+TEX,TEX_LDM,line_chart_3,Generate,False
+TEX,TEX_LDM,scatter_plot_1,Generate,False
+TEX,TEX_LDM,scatter_plot_2,Generate,False
+TEX,TEX_LDM,pie_chart_1,Delete,False
+TEX,TEX_LDM,pie_chart_2,Delete,False
+TEX,TEX_LDM,pie_chart_3,Delete,True
+TEX,TEX_LDM,bar_chart_1,Delete,False
+TEX,TEX_LDM,bar_chart_2,Delete,False
+TEX,TEX_LDM,bar_chart_3,Delete,False
+TEX,TEX_LDM,line_chart_1,Delete,False
+TEX,TEX_LDM,line_chart_2,Delete,False
+TEX,TEX_LDM,line_chart_3,Delete,False
+TEX,TEX_LDM,scatter_plot_1,Delete,False
+TEX,TEX_LDM,scatter_plot_2,Delete,False
+NOA,NOA_NMA,pie_chart_1,Color Change,False
+NOA,NOA_NMA,pie_chart_2,Color Change,False
+NOA,NOA_NMA,pie_chart_3,Color Change,False
+NOA,NOA_NMA,bar_chart_1,Color Change,False
+NOA,NOA_NMA,bar_chart_2,Color Change,False
+NOA,NOA_NMA,bar_chart_3,Color Change,False
+NOA,NOA_NMA,line_chart_1,Color Change,False
+NOA,NOA_NMA,line_chart_2,Color Change,False
+NOA,NOA_NMA,line_chart_3,Color Change,False
+NOA,NOA_NMA,scatter_plot_1,Color Change,False
+NOA,NOA_NMA,scatter_plot_2,Color Change,False
+NOA,NOA_NMA,pie_chart_1,Generate,False
+NOA,NOA_NMA,pie_chart_2,Generate,False
+NOA,NOA_NMA,pie_chart_3,Generate,False
+NOA,NOA_NMA,bar_chart_1,Generate,False
+NOA,NOA_NMA,bar_chart_2,Generate,False
+NOA,NOA_NMA,bar_chart_3,Generate,False
+NOA,NOA_NMA,line_chart_1,Generate,False
+NOA,NOA_NMA,line_chart_2,Generate,False
+NOA,NOA_NMA,line_chart_3,Generate,False
+NOA,NOA_NMA,scatter_plot_1,Generate,False
+NOA,NOA_NMA,scatter_plot_2,Generate,False
+NOA,NOA_NMA,pie_chart_1,Delete,False
+NOA,NOA_NMA,pie_chart_2,Delete,False
+NOA,NOA_NMA,pie_chart_3,Delete,True
+NOA,NOA_NMA,bar_chart_1,Delete,True
+NOA,NOA_NMA,bar_chart_2,Delete,True
+NOA,NOA_NMA,bar_chart_3,Delete,False
+NOA,NOA_NMA,line_chart_1,Delete,True
+NOA,NOA_NMA,line_chart_2,Delete,True
+NOA,NOA_NMA,line_chart_3,Delete,False
+NOA,NOA_NMA,scatter_plot_1,Delete,False
+NOA,NOA_NMA,scatter_plot_2,Delete,False
+OVE,OVE_TME,pie_chart_1,Color Change,False
+OVE,OVE_TME,pie_chart_2,Color Change,False
+OVE,OVE_TME,pie_chart_3,Color Change,False
+OVE,OVE_TME,bar_chart_1,Color Change,False
+OVE,OVE_TME,bar_chart_2,Color Change,False
+OVE,OVE_TME,bar_chart_3,Color Change,False
+OVE,OVE_TME,line_chart_1,Color Change,False
+OVE,OVE_TME,line_chart_2,Color Change,False
+OVE,OVE_TME,line_chart_3,Color Change,False
+OVE,OVE_TME,scatter_plot_1,Color Change,False
+OVE,OVE_TME,scatter_plot_2,Color Change,False
+OVE,OVE_TME,pie_chart_1,Generate,False
+OVE,OVE_TME,pie_chart_2,Generate,False
+OVE,OVE_TME,pie_chart_3,Generate,False
+OVE,OVE_TME,bar_chart_1,Generate,True
+OVE,OVE_TME,bar_chart_2,Generate,False
+OVE,OVE_TME,bar_chart_3,Generate,False
+OVE,OVE_TME,line_chart_1,Generate,False
+OVE,OVE_TME,line_chart_2,Generate,False
+OVE,OVE_TME,line_chart_3,Generate,True
+OVE,OVE_TME,scatter_plot_1,Generate,True
+OVE,OVE_TME,scatter_plot_2,Generate,True
+OVE,OVE_TME,pie_chart_1,Delete,False
+OVE,OVE_TME,pie_chart_2,Delete,False
+OVE,OVE_TME,pie_chart_3,Delete,False
+OVE,OVE_TME,bar_chart_1,Delete,False
+OVE,OVE_TME,bar_chart_2,Delete,False
+OVE,OVE_TME,bar_chart_3,Delete,False
+OVE,OVE_TME,line_chart_1,Delete,False
+OVE,OVE_TME,line_chart_2,Delete,False
+OVE,OVE_TME,line_chart_3,Delete,False
+OVE,OVE_TME,scatter_plot_1,Delete,False
+OVE,OVE_TME,scatter_plot_2,Delete,False
+QIS,QIS_LOL,pie_chart_1,Color Change,False
+QIS,QIS_LOL,pie_chart_2,Color Change,False
+QIS,QIS_LOL,pie_chart_3,Color Change,False
+QIS,QIS_LOL,bar_chart_1,Color Change,False
+QIS,QIS_LOL,bar_chart_2,Color Change,False
+QIS,QIS_LOL,bar_chart_3,Color Change,False
+QIS,QIS_LOL,line_chart_1,Color Change,False
+QIS,QIS_LOL,line_chart_2,Color Change,False
+QIS,QIS_LOL,line_chart_3,Color Change,False
+QIS,QIS_LOL,scatter_plot_1,Color Change,True
+QIS,QIS_LOL,scatter_plot_2,Color Change,False
+QIS,QIS_LOL,pie_chart_1,Generate,False
+QIS,QIS_LOL,pie_chart_2,Generate,False
+QIS,QIS_LOL,pie_chart_3,Generate,False
+QIS,QIS_LOL,bar_chart_1,Generate,False
+QIS,QIS_LOL,bar_chart_2,Generate,False
+QIS,QIS_LOL,bar_chart_3,Generate,False
+QIS,QIS_LOL,line_chart_1,Generate,False
+QIS,QIS_LOL,line_chart_2,Generate,False
+QIS,QIS_LOL,line_chart_3,Generate,False
+QIS,QIS_LOL,scatter_plot_1,Generate,False
+QIS,QIS_LOL,scatter_plot_2,Generate,False
+QIS,QIS_LOL,pie_chart_1,Delete,False
+QIS,QIS_LOL,pie_chart_2,Delete,False
+QIS,QIS_LOL,pie_chart_3,Delete,False
+QIS,QIS_LOL,bar_chart_1,Delete,False
+QIS,QIS_LOL,bar_chart_2,Delete,False
+QIS,QIS_LOL,bar_chart_3,Delete,False
+QIS,QIS_LOL,line_chart_1,Delete,False
+QIS,QIS_LOL,line_chart_2,Delete,False
+QIS,QIS_LOL,line_chart_3,Delete,False
+QIS,QIS_LOL,scatter_plot_1,Delete,True
+QIS,QIS_LOL,scatter_plot_2,Delete,True

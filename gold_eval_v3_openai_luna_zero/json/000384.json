@@ -1,0 +1,42 @@
+{
+  "families": {
+    "NOACT": false,
+    "OVERGEN": false,
+    "UNREQ": false,
+    "COLOR": true,
+    "LAYOUT": true,
+    "LGND": false,
+    "TEXT": false,
+    "QUALITY": false
+  },
+  "occurrences": [
+    {
+      "family": "COLOR",
+      "subtype": "COLOR_ECE",
+      "grain": "PAR"
+    },
+    {
+      "family": "LAYOUT",
+      "subtype": "LAYOUT_VAL",
+      "grain": "PAR"
+    }
+  ],
+  "accuracy": 2,
+  "executed": true,
+  "confidence_tier": "FAIL_LIKELY",
+  "rationale": "All points were recoloured red, but plotted point values/positions appear changed and the gridlines were also recoloured or restyled.",
+  "confirmed_regions": [],
+  "problems": [
+    "COLOR",
+    "LAYOUT"
+  ],
+  "data_integrity": 1,
+  "change_fraction": 0.05463785807291666,
+  "route": "human_review",
+  "pair_id": "gold_scatter_EDIT_zero_06",
+  "source": "53408.png",
+  "category": "EDIT",
+  "chart": "scatter",
+  "method": "zero",
+  "output_path": "bulk_runs\\bulk_seq_000200\\outputs\\zero\\EDIT\\scatter\\r01167_c05_53408_zero.png"
+}

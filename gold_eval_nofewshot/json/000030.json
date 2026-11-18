@@ -1,0 +1,72 @@
+{
+  "executed": false,
+  "accuracy": 1,
+  "families": {
+    "URE": false,
+    "INC": false,
+    "LSE": false,
+    "LEG": false,
+    "TEX": false,
+    "NOA": false,
+    "OVE": false,
+    "QIS": false
+  },
+  "confidence_tier": "FAIL_CONFIRMED",
+  "confirmed_regions": [
+    {
+      "bbox": [
+        117,
+        884,
+        168,
+        900
+      ],
+      "label": "bar for Heavily indebted poor countries (HIPC)"
+    },
+    {
+      "bbox": [
+        280,
+        884,
+        330,
+        900
+      ],
+      "label": "bar for High income"
+    },
+    {
+      "bbox": [
+        443,
+        884,
+        493,
+        900
+      ],
+      "label": "bar for Central Europe and the Baltics"
+    },
+    {
+      "bbox": [
+        606,
+        884,
+        656,
+        900
+      ],
+      "label": "bar for European Union"
+    },
+    {
+      "bbox": [
+        769,
+        884,
+        819,
+        900
+      ],
+      "label": "bar for South Asia (IDA & IBRD)"
+    }
+  ],
+  "rationale": "The operation was not executed because the bar corresponding to 'Central Europe and the Baltics' was removed instead of the bar with id=3, which should be the third bar from the left; the change is incorrect and the requested bar was not removed.",
+  "problems": [],
+  "change_fraction": 0.12429768880208333,
+  "route": "auto_reject",
+  "pair_id": "gold_bar_DELETE_zero_12",
+  "source": "968.png",
+  "category": "DELETE",
+  "chart": "bar",
+  "method": "zero",
+  "output_path": "bulk_runs\\bulk_seq_000200\\outputs\\zero\\DELETE\\bar\\r00968_c03_968_zero.png"
+}

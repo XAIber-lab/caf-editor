@@ -1,0 +1,36 @@
+{
+  "executed": true,
+  "accuracy": 3,
+  "families": {
+    "URE": false,
+    "INC": false,
+    "LSE": false,
+    "LEG": false,
+    "TEX": false,
+    "NOA": false,
+    "OVE": false,
+    "QIS": false
+  },
+  "confidence_tier": "PASS_LIKELY",
+  "confirmed_regions": [
+    {
+      "bbox": [
+        100,
+        50,
+        970,
+        900
+      ],
+      "label": "added points in the scatter plot"
+    }
+  ],
+  "rationale": "The operation added new points to the scatter plot, increasing the total count beyond 45, with consistent style and no unintended changes to layout, labels, or colors.",
+  "problems": [],
+  "change_fraction": 0.054029134114583335,
+  "route": "human_review",
+  "pair_id": "gold_scatter_GENERATE_zero_07",
+  "source": "50489.png",
+  "category": "GENERATE",
+  "chart": "scatter",
+  "method": "zero",
+  "output_path": "bulk_runs\\bulk_seq_000200\\outputs\\zero\\GENERATE\\scatter\\r00912_c09_50489_zero.png"
+}

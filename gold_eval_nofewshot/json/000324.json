@@ -1,0 +1,36 @@
+{
+  "executed": true,
+  "accuracy": 3,
+  "families": {
+    "URE": false,
+    "INC": false,
+    "LSE": false,
+    "LEG": false,
+    "TEX": false,
+    "NOA": false,
+    "OVE": false,
+    "QIS": false
+  },
+  "confidence_tier": "PASS_LIKELY",
+  "confirmed_regions": [
+    {
+      "bbox": [
+        100,
+        820,
+        115,
+        840
+      ],
+      "label": "point with id=7 removed"
+    }
+  ],
+  "rationale": "The point at approximately (0.0, 0.0) was removed, reducing the total count from 11 to 10, which aligns with the request to delete the point with id=7; no other changes were made.",
+  "problems": [],
+  "change_fraction": 0.03269368489583333,
+  "route": "human_review",
+  "pair_id": "gold_scatter_DELETE_three_00",
+  "source": "59352.png",
+  "category": "DELETE",
+  "chart": "scatter",
+  "method": "three",
+  "output_path": "bulk_runs\\bulk_seq_001200\\outputs\\three\\DELETE\\scatter\\r01664_c01_59352_three.png"
+}

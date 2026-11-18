@@ -1,0 +1,30 @@
+{
+  "executed": false,
+  "accuracy": 1,
+  "families": {
+    "URE": true,
+    "INC": false,
+    "LSE": true,
+    "LEG": false,
+    "TEX": true,
+    "NOA": false,
+    "OVE": false,
+    "QIS": false
+  },
+  "confidence_tier": "FAIL_CONFIRMED",
+  "confirmed_regions": [],
+  "rationale": "The bar for 'Composition leather...' was removed but the chart title and axis labels are corrupted and the x-axis scale is wrong - text and layout changed.",
+  "problems": [
+    "URE",
+    "LSE",
+    "TEX"
+  ],
+  "change_fraction": 0.10509114583333333,
+  "route": "auto_reject",
+  "pair_id": "gold_bar_DELETE_zero_05",
+  "source": "1336.png",
+  "category": "DELETE",
+  "chart": "bar",
+  "method": "zero",
+  "output_path": "bulk_runs\\bulk_seq_001200\\outputs\\zero\\DELETE\\bar\\r01336_c03_1336_zero.png"
+}

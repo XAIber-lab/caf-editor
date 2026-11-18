@@ -1,0 +1,33 @@
+{
+  "executed": false,
+  "accuracy": 1,
+  "families": {
+    "URE": true,
+    "INC": false,
+    "LSE": true,
+    "LEG": true,
+    "TEX": true,
+    "NOA": false,
+    "OVE": true,
+    "QIS": true
+  },
+  "confidence_tier": "FAIL_CONFIRMED",
+  "confirmed_regions": [],
+  "rationale": "The chart was completely redrawn with different data, labels, and layout - a massive overgeneration and structural change, not a simple deletion.",
+  "problems": [
+    "URE",
+    "LSE",
+    "LEG",
+    "TEX",
+    "OVE",
+    "QIS"
+  ],
+  "change_fraction": 0.47363932291666666,
+  "route": "auto_reject",
+  "pair_id": "gold_bar_DELETE_three_06",
+  "source": "1610.png",
+  "category": "DELETE",
+  "chart": "bar",
+  "method": "three",
+  "output_path": "bulk_runs\\bulk_seq_001200\\outputs\\three\\DELETE\\bar\\r01610_c03_1610_three.png"
+}

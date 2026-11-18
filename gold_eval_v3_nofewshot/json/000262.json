@@ -1,0 +1,33 @@
+{
+  "families": {
+    "NOACT": false,
+    "OVERGEN": true,
+    "UNREQ": true,
+    "COLOR": false,
+    "LAYOUT": false,
+    "LGND": true,
+    "TEXT": true,
+    "QUALITY": false
+  },
+  "occurrences": [],
+  "accuracy": 1,
+  "executed": true,
+  "confidence_tier": "FAIL_CONFIRMED",
+  "rationale": "The request was to change only the colour palette, but the model added new slices, changed the legend and text, and altered the chart's values, violating all constraints.",
+  "confirmed_regions": [],
+  "problems": [
+    "OVERGEN",
+    "UNREQ",
+    "LGND",
+    "TEXT"
+  ],
+  "data_integrity": 0,
+  "change_fraction": 0.49415934244791665,
+  "route": "auto_reject",
+  "pair_id": "gold_pie_EDIT_three_10",
+  "source": "40240.png",
+  "category": "EDIT",
+  "chart": "pie",
+  "method": "three",
+  "output_path": "bulk_runs\\bulk_seq_000200\\outputs\\three\\EDIT\\pie\\r00081_c04_40240_three.png"
+}

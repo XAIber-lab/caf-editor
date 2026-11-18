@@ -1,0 +1,30 @@
+{
+  "families": {
+    "NOACT": false,
+    "OVERGEN": true,
+    "UNREQ": false,
+    "COLOR": false,
+    "LAYOUT": false,
+    "LGND": false,
+    "TEXT": false,
+    "QUALITY": false
+  },
+  "occurrences": [],
+  "accuracy": 2,
+  "executed": true,
+  "confidence_tier": "PASS_LIKELY",
+  "rationale": "The operation was partially executed with major problems: more than 10 new points were added, exceeding the requested range of 3-10, and the existing points were altered in position and density, indicating a significant overgeneration and layout change.",
+  "confirmed_regions": [],
+  "problems": [
+    "OVERGEN"
+  ],
+  "data_integrity": 0,
+  "change_fraction": 0.054029134114583335,
+  "route": "human_review",
+  "pair_id": "gold_scatter_GENERATE_zero_07",
+  "source": "50489.png",
+  "category": "GENERATE",
+  "chart": "scatter",
+  "method": "zero",
+  "output_path": "bulk_runs\\bulk_seq_000200\\outputs\\zero\\GENERATE\\scatter\\r00912_c09_50489_zero.png"
+}

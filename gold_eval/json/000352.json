@@ -1,0 +1,28 @@
+{
+  "executed": false,
+  "accuracy": 2,
+  "families": {
+    "URE": false,
+    "INC": true,
+    "LSE": false,
+    "LEG": false,
+    "TEX": false,
+    "NOA": false,
+    "OVE": false,
+    "QIS": false
+  },
+  "confidence_tier": "FAIL_LIKELY",
+  "confirmed_regions": [],
+  "rationale": "The point at id=57 was not removed; instead, the entire chart was recoloured (green to dark green) and the gridlines changed style - structural and colour changes occurred.",
+  "problems": [
+    "INC"
+  ],
+  "change_fraction": 0.07869140625,
+  "route": "human_review",
+  "pair_id": "gold_scatter_DELETE_zero_10",
+  "source": "40446.png",
+  "category": "DELETE",
+  "chart": "scatter",
+  "method": "zero",
+  "output_path": "bulk_runs\\bulk_seq_000200\\outputs\\zero\\DELETE\\scatter\\r00035_c01_40446_zero.png"
+}

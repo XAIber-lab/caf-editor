@@ -1,0 +1,26 @@
+{
+  "executed": false,
+  "accuracy": 2,
+  "families": {
+    "URE": false,
+    "INC": false,
+    "LSE": false,
+    "LEG": false,
+    "TEX": false,
+    "NOA": false,
+    "OVE": false,
+    "QIS": false
+  },
+  "confidence_tier": "FAIL_LIKELY",
+  "confirmed_regions": [],
+  "rationale": "The line with id=4 (Trinidad and Tobago) was not removed; instead, the entire chart was redrawn with different data points and styles - a structural change, not a deletion.",
+  "problems": [],
+  "change_fraction": 0.05700439453125,
+  "route": "human_review",
+  "pair_id": "gold_line_DELETE_zero_08",
+  "source": "48841.png",
+  "category": "DELETE",
+  "chart": "line",
+  "method": "zero",
+  "output_path": "bulk_runs\\bulk_seq_000200\\outputs\\zero\\DELETE\\line\\r00876_c02_48841_zero.png"
+}

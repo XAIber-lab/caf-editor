@@ -1,0 +1,26 @@
+{
+  "executed": true,
+  "accuracy": 3,
+  "families": {
+    "URE": false,
+    "INC": false,
+    "LSE": false,
+    "LEG": false,
+    "TEX": false,
+    "NOA": false,
+    "OVE": false,
+    "QIS": false
+  },
+  "confidence_tier": "PASS_LIKELY",
+  "confirmed_regions": [],
+  "rationale": "New points added in the correct style and within the requested range; no text or layout changes, no overgeneration.",
+  "problems": [],
+  "change_fraction": 0.06357177734375,
+  "route": "human_review",
+  "pair_id": "gold_scatter_GENERATE_three_11",
+  "source": "49395.png",
+  "category": "GENERATE",
+  "chart": "scatter",
+  "method": "three",
+  "output_path": "bulk_runs\\bulk_seq_000200\\outputs\\three\\GENERATE\\scatter\\r00812_c09_49395_three.png"
+}

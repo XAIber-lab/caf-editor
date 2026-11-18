@@ -1,0 +1,28 @@
+{
+  "executed": false,
+  "accuracy": 1,
+  "families": {
+    "URE": false,
+    "INC": false,
+    "LSE": false,
+    "LEG": false,
+    "TEX": false,
+    "NOA": true,
+    "OVE": false,
+    "QIS": false
+  },
+  "confidence_tier": "FAIL_CONFIRMED",
+  "confirmed_regions": [],
+  "rationale": "The AFTER image is identical to the BEFORE image, so no slice was removed; the operation was not executed.",
+  "problems": [
+    "NOA"
+  ],
+  "change_fraction": 0.1688671875,
+  "route": "auto_reject",
+  "pair_id": "gold_pie_DELETE_zero_17",
+  "source": "42614.png",
+  "category": "DELETE",
+  "chart": "pie",
+  "method": "zero",
+  "output_path": "bulk_runs\\bulk_seq_000200\\outputs\\zero\\DELETE\\pie\\r00926_c00_42614_zero.png"
+}

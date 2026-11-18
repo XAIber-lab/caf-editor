@@ -1,0 +1,39 @@
+{
+  "executed": true,
+  "accuracy": 3,
+  "families": {
+    "URE": false,
+    "INC": false,
+    "LSE": true,
+    "LEG": false,
+    "TEX": true,
+    "NOA": false,
+    "OVE": false,
+    "QIS": false
+  },
+  "confidence_tier": "PASS_LIKELY",
+  "confirmed_regions": [
+    {
+      "bbox": [
+        117,
+        32,
+        980,
+        900
+      ],
+      "label": "the bar for 'Composition leather, in slabs, sheets or strip' is missing"
+    }
+  ],
+  "rationale": "The bar corresponding to 'Composition leather, in slabs, sheets or strip' (assigned id=1) is missing in the AFTER image, while the bar for 'Woven fabric of jute/bast fibres, unbleached/bleached' (assigned id=2) remains, indicating the wrong bar was removed; the chart's layout changed and text labels were corrupted.",
+  "problems": [
+    "LSE",
+    "TEX"
+  ],
+  "change_fraction": 0.10509114583333333,
+  "route": "human_review",
+  "pair_id": "gold_bar_DELETE_zero_05",
+  "source": "1336.png",
+  "category": "DELETE",
+  "chart": "bar",
+  "method": "zero",
+  "output_path": "bulk_runs\\bulk_seq_001200\\outputs\\zero\\DELETE\\bar\\r01336_c03_1336_zero.png"
+}

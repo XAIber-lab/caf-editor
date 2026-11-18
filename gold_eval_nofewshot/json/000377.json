@@ -1,0 +1,40 @@
+{
+  "executed": false,
+  "accuracy": 1,
+  "families": {
+    "URE": true,
+    "INC": true,
+    "LSE": false,
+    "LEG": false,
+    "TEX": false,
+    "NOA": false,
+    "OVE": true,
+    "QIS": false
+  },
+  "confidence_tier": "FAIL_CONFIRMED",
+  "confirmed_regions": [
+    {
+      "bbox": [
+        34,
+        70,
+        970,
+        950
+      ],
+      "label": "all points changed to multiple colors"
+    }
+  ],
+  "rationale": "The operation was not executed correctly because the points were recolored to multiple different colors instead of a single new color, and new elements (multiple colors) were generated beyond the requested change, violating URE and INC.",
+  "problems": [
+    "URE",
+    "INC",
+    "OVE"
+  ],
+  "change_fraction": 0.07570556640625,
+  "route": "auto_reject",
+  "pair_id": "gold_scatter_EDIT_three_17",
+  "source": "53756.png",
+  "category": "EDIT",
+  "chart": "scatter",
+  "method": "three",
+  "output_path": "bulk_runs\\bulk_seq_000200\\outputs\\three\\EDIT\\scatter\\r01192_c05_53756_three.png"
+}

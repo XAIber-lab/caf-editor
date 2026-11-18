@@ -1,0 +1,48 @@
+{
+  "executed": true,
+  "accuracy": 2,
+  "families": {
+    "URE": false,
+    "INC": true,
+    "LSE": false,
+    "LEG": true,
+    "TEX": false,
+    "NOA": false,
+    "OVE": false,
+    "QIS": false
+  },
+  "confidence_tier": "PASS_LIKELY",
+  "confirmed_regions": [
+    {
+      "bbox": [
+        62,
+        119,
+        668,
+        918
+      ],
+      "label": "pie chart with added slices"
+    },
+    {
+      "bbox": [
+        738,
+        165,
+        968,
+        853
+      ],
+      "label": "legend with updated entries"
+    }
+  ],
+  "rationale": "The operation added new slices, but the legend is incorrect (e.g., 'Cates' instead of 'Kerala', missing 'Himachal', and duplicate 'Kerala'), and colors are misapplied, making the edit partially flawed.",
+  "problems": [
+    "INC",
+    "LEG"
+  ],
+  "change_fraction": 0.51205322265625,
+  "route": "human_review",
+  "pair_id": "gold_pie_GENERATE_three_09",
+  "source": "40942.png",
+  "category": "GENERATE",
+  "chart": "pie",
+  "method": "three",
+  "output_path": "bulk_runs\\bulk_seq_000200\\outputs\\three\\GENERATE\\pie\\r00323_c08_40942_three.png"
+}

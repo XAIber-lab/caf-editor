@@ -1,0 +1,36 @@
+{
+  "executed": true,
+  "accuracy": 3,
+  "families": {
+    "URE": false,
+    "INC": false,
+    "LSE": false,
+    "LEG": false,
+    "TEX": false,
+    "NOA": false,
+    "OVE": false,
+    "QIS": false
+  },
+  "confidence_tier": "PASS_LIKELY",
+  "confirmed_regions": [
+    {
+      "bbox": [
+        78,
+        125,
+        964,
+        880
+      ],
+      "label": "added a new bar for 1993.0"
+    }
+  ],
+  "rationale": "The operation added one new bar for 1993.0, increasing the total from 3 to 4 bars, which is within the requested range of 2-5 new bars; the layout, colors, and text are preserved, but the x-axis label is misaligned, indicating a minor layout issue.",
+  "problems": [],
+  "change_fraction": 0.37604085286458333,
+  "route": "human_review",
+  "pair_id": "gold_bar_GENERATE_zero_06",
+  "source": "1673.png",
+  "category": "GENERATE",
+  "chart": "bar",
+  "method": "zero",
+  "output_path": "bulk_runs\\bulk_seq_001200\\outputs\\zero\\GENERATE\\bar\\r01673_c11_1673_zero.png"
+}

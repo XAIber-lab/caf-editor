@@ -1,0 +1,47 @@
+{
+  "families": {
+    "NOACT": false,
+    "OVERGEN": false,
+    "UNREQ": false,
+    "COLOR": true,
+    "LAYOUT": false,
+    "LGND": true,
+    "TEXT": false,
+    "QUALITY": false
+  },
+  "occurrences": [
+    {
+      "family": "COLOR",
+      "subtype": "COLOR_WHP",
+      "grain": "PAR"
+    },
+    {
+      "family": "COLOR",
+      "subtype": "COLOR_ICA",
+      "grain": "PAR"
+    },
+    {
+      "family": "LGND",
+      "subtype": "LGND_OUT",
+      "grain": "ELM"
+    }
+  ],
+  "accuracy": 2,
+  "executed": true,
+  "confidence_tier": "FAIL_LIKELY",
+  "rationale": "The requested change to recolour all bars was partially executed but incorrectly applied, with bars recoloured to blue and green instead of the requested distinct colours, and the legend was not updated to reflect the new colours, making the chart misleading.",
+  "confirmed_regions": [],
+  "problems": [
+    "COLOR",
+    "LGND"
+  ],
+  "data_integrity": 1,
+  "change_fraction": 0.24261311848958333,
+  "route": "human_review",
+  "pair_id": "gold_bar_EDIT_zero_05",
+  "source": "1423.png",
+  "category": "EDIT",
+  "chart": "bar",
+  "method": "zero",
+  "output_path": "bulk_runs\\bulk_seq_001200\\outputs\\zero\\EDIT\\bar\\r01423_c07_1423_zero.png"
+}

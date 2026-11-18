@@ -1,0 +1,47 @@
+{
+  "families": {
+    "NOACT": false,
+    "OVERGEN": false,
+    "UNREQ": false,
+    "COLOR": false,
+    "LAYOUT": true,
+    "LGND": true,
+    "TEXT": false,
+    "QUALITY": false
+  },
+  "occurrences": [
+    {
+      "family": "LAYOUT",
+      "subtype": "LAYOUT_VAL",
+      "grain": "ELM"
+    },
+    {
+      "family": "LAYOUT",
+      "subtype": "LAYOUT_MRM",
+      "grain": "ELM"
+    },
+    {
+      "family": "LGND",
+      "subtype": "LGND_OUT",
+      "grain": "ELM"
+    }
+  ],
+  "accuracy": 1,
+  "executed": true,
+  "confidence_tier": "FAIL_CONFIRMED",
+  "rationale": "The requested operation was not carried out; the chart in AFTER has fewer slices than BEFORE, but the remaining slices have changed proportions and the legend is outdated, indicating a failure to remove only one slice while preserving the original proportions and legend.",
+  "confirmed_regions": [],
+  "problems": [
+    "LAYOUT",
+    "LGND"
+  ],
+  "data_integrity": 1,
+  "change_fraction": 0.32699137369791664,
+  "route": "auto_reject",
+  "pair_id": "gold_pie_DELETE_three_07",
+  "source": "41170.png",
+  "category": "DELETE",
+  "chart": "pie",
+  "method": "three",
+  "output_path": "bulk_runs\\bulk_seq_000200\\outputs\\three\\DELETE\\pie\\r00413_c00_41170_three.png"
+}

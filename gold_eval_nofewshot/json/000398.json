@@ -1,0 +1,38 @@
+{
+  "executed": true,
+  "accuracy": 3,
+  "families": {
+    "URE": false,
+    "INC": true,
+    "LSE": false,
+    "LEG": false,
+    "TEX": false,
+    "NOA": false,
+    "OVE": false,
+    "QIS": false
+  },
+  "confidence_tier": "PASS_LIKELY",
+  "confirmed_regions": [
+    {
+      "bbox": [
+        143,
+        50,
+        970,
+        900
+      ],
+      "label": "added points in the scatter plot"
+    }
+  ],
+  "rationale": "The operation added new points to the scatter plot, but the color was changed from light purple to a darker purple, which is an incorrect color application.",
+  "problems": [
+    "INC"
+  ],
+  "change_fraction": 0.04570719401041667,
+  "route": "human_review",
+  "pair_id": "gold_scatter_GENERATE_three_02",
+  "source": "48262.png",
+  "category": "GENERATE",
+  "chart": "scatter",
+  "method": "three",
+  "output_path": "bulk_runs\\bulk_seq_000200\\outputs\\three\\GENERATE\\scatter\\r00717_c09_48262_three.png"
+}

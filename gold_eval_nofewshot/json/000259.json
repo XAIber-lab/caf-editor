@@ -1,0 +1,36 @@
+{
+  "executed": true,
+  "accuracy": 3,
+  "families": {
+    "URE": false,
+    "INC": false,
+    "LSE": false,
+    "LEG": false,
+    "TEX": false,
+    "NOA": false,
+    "OVE": false,
+    "QIS": false
+  },
+  "confidence_tier": "PASS_LIKELY",
+  "confirmed_regions": [
+    {
+      "bbox": [
+        186,
+        74,
+        814,
+        898
+      ],
+      "label": "pie chart with new color palette"
+    }
+  ],
+  "rationale": "The pie chart's color palette was changed to a clearly different set of hues, and no other elements were altered, though the United States slice was incorrectly recolored to match Zambia's original color.",
+  "problems": [],
+  "change_fraction": 0.4550325520833333,
+  "route": "human_review",
+  "pair_id": "gold_pie_EDIT_three_07",
+  "source": "41645.png",
+  "category": "EDIT",
+  "chart": "pie",
+  "method": "three",
+  "output_path": "bulk_runs\\bulk_seq_000200\\outputs\\three\\EDIT\\pie\\r00586_c04_41645_three.png"
+}

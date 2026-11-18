@@ -1,0 +1,38 @@
+{
+  "executed": false,
+  "accuracy": 1,
+  "families": {
+    "URE": false,
+    "INC": false,
+    "LSE": true,
+    "LEG": false,
+    "TEX": false,
+    "NOA": false,
+    "OVE": false,
+    "QIS": false
+  },
+  "confidence_tier": "FAIL_CONFIRMED",
+  "confirmed_regions": [
+    {
+      "bbox": [
+        120,
+        80,
+        980,
+        937
+      ],
+      "label": "the bar for Latvia is missing in the after image"
+    }
+  ],
+  "rationale": "The operation was to delete the bar with id=2, but the after image shows that the entire Latvia bar group (both 2002 and 2005) has been removed, which is a structural change beyond the requested deletion, and the remaining bars are misaligned, indicating a layout error.",
+  "problems": [
+    "LSE"
+  ],
+  "change_fraction": 0.25587890625,
+  "route": "auto_reject",
+  "pair_id": "gold_bar_DELETE_three_07",
+  "source": "496.png",
+  "category": "DELETE",
+  "chart": "bar",
+  "method": "three",
+  "output_path": "bulk_runs\\bulk_seq_000200\\outputs\\three\\DELETE\\bar\\r00496_c03_496_three.png"
+}

@@ -1,0 +1,36 @@
+{
+  "families": {
+    "NOACT": false,
+    "OVERGEN": false,
+    "UNREQ": false,
+    "COLOR": false,
+    "LAYOUT": true,
+    "LGND": false,
+    "TEXT": false,
+    "QUALITY": false
+  },
+  "occurrences": [
+    {
+      "family": "LAYOUT",
+      "subtype": "LAYOUT_SCH",
+      "grain": "ELM"
+    }
+  ],
+  "accuracy": 2,
+  "executed": true,
+  "confidence_tier": "PASS_LIKELY",
+  "rationale": "The requested operation to add bars was partially executed, but the chart's structure was fundamentally altered: the x-axis labels changed from 'SSD' and 'BMU' to '355', '250', and '1515', and the bar patterns and colors are inconsistent with the original, indicating a major layout and data mismatch.",
+  "confirmed_regions": [],
+  "problems": [
+    "LAYOUT"
+  ],
+  "data_integrity": 0,
+  "change_fraction": 0.2610042317708333,
+  "route": "human_review",
+  "pair_id": "gold_bar_GENERATE_zero_04",
+  "source": "1184.png",
+  "category": "GENERATE",
+  "chart": "bar",
+  "method": "zero",
+  "output_path": "bulk_runs\\bulk_seq_000200\\outputs\\zero\\GENERATE\\bar\\r01184_c11_1184_zero.png"
+}

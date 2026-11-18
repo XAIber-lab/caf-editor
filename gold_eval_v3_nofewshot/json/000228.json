@@ -1,0 +1,32 @@
+{
+  "families": {
+    "NOACT": false,
+    "OVERGEN": true,
+    "UNREQ": true,
+    "COLOR": false,
+    "LAYOUT": false,
+    "LGND": true,
+    "TEXT": false,
+    "QUALITY": false
+  },
+  "occurrences": [],
+  "accuracy": 1,
+  "executed": false,
+  "confidence_tier": "FAIL_CONFIRMED",
+  "rationale": "The operation failed because the chart was altered in multiple incorrect ways: new slices were added (OVERGEN), new categories appeared in the legend (UNREQ_NCE), the legend was updated with new entries not in the original chart (UNREQ_NTA), and the legend no longer matches the chart (LGND_OUT). The requested removal of one slice was not carried out correctly.",
+  "confirmed_regions": [],
+  "problems": [
+    "OVERGEN",
+    "UNREQ",
+    "LGND"
+  ],
+  "data_integrity": 0,
+  "change_fraction": 0.44202880859375,
+  "route": "auto_reject",
+  "pair_id": "gold_pie_DELETE_three_12",
+  "source": "41794.png",
+  "category": "DELETE",
+  "chart": "pie",
+  "method": "three",
+  "output_path": "bulk_runs\\bulk_seq_000200\\outputs\\three\\DELETE\\pie\\r00638_c00_41794_three.png"
+}

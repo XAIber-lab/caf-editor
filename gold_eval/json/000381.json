@@ -1,0 +1,30 @@
+{
+  "executed": false,
+  "accuracy": 2,
+  "families": {
+    "URE": true,
+    "INC": true,
+    "LSE": false,
+    "LEG": false,
+    "TEX": true,
+    "NOA": false,
+    "OVE": false,
+    "QIS": false
+  },
+  "confidence_tier": "FAIL_LIKELY",
+  "confirmed_regions": [],
+  "rationale": "The points were recoloured but not uniformly; multiple hues were applied instead of a single new colour, and the title text is corrupted.",
+  "problems": [
+    "URE",
+    "INC",
+    "TEX"
+  ],
+  "change_fraction": 0.0352197265625,
+  "route": "human_review",
+  "pair_id": "gold_scatter_EDIT_zero_03",
+  "source": "49820.png",
+  "category": "EDIT",
+  "chart": "scatter",
+  "method": "zero",
+  "output_path": "bulk_runs\\bulk_seq_000200\\outputs\\zero\\EDIT\\scatter\\r00848_c05_49820_zero.png"
+}

@@ -1,0 +1,36 @@
+{
+  "families": {
+    "NOACT": false,
+    "OVERGEN": false,
+    "UNREQ": true,
+    "COLOR": false,
+    "LAYOUT": false,
+    "LGND": false,
+    "TEXT": false,
+    "QUALITY": false
+  },
+  "occurrences": [
+    {
+      "family": "UNREQ",
+      "subtype": "UNREQ_NCE",
+      "grain": "ELM"
+    }
+  ],
+  "accuracy": 3,
+  "executed": true,
+  "confidence_tier": "PASS_LIKELY",
+  "rationale": "The requested change of adding 2-5 new slices was partially fulfilled by adding one new slice, but the new slice's color does not match the existing palette, and the chart now appears to have more than 6 slices, which may violate the instruction to not add more if it would clutter.",
+  "confirmed_regions": [],
+  "problems": [
+    "UNREQ"
+  ],
+  "data_integrity": 1,
+  "change_fraction": 0.16562906901041666,
+  "route": "human_review",
+  "pair_id": "gold_pie_GENERATE_zero_08",
+  "source": "43422.png",
+  "category": "GENERATE",
+  "chart": "pie",
+  "method": "zero",
+  "output_path": "bulk_runs\\bulk_seq_000200\\outputs\\zero\\GENERATE\\pie\\r01182_c08_43422_zero.png"
+}

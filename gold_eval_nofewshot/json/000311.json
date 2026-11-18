@@ -1,0 +1,47 @@
+{
+  "executed": true,
+  "accuracy": 3,
+  "families": {
+    "URE": false,
+    "INC": false,
+    "LSE": false,
+    "LEG": true,
+    "TEX": false,
+    "NOA": false,
+    "OVE": false,
+    "QIS": false
+  },
+  "confidence_tier": "PASS_LIKELY",
+  "confirmed_regions": [
+    {
+      "bbox": [
+        170,
+        80,
+        829,
+        924
+      ],
+      "label": "pie chart with 8 slices"
+    },
+    {
+      "bbox": [
+        860,
+        10,
+        905,
+        368
+      ],
+      "label": "color legend on the right"
+    }
+  ],
+  "rationale": "The operation added 3 new slices, increasing the total from 5 to 8, which is within the requested range of 2-5 new slices; however, the legend was not updated to reflect the new categories, and the original legend was removed, making the legend incorrect.",
+  "problems": [
+    "LEG"
+  ],
+  "change_fraction": 0.2602587890625,
+  "route": "human_review",
+  "pair_id": "gold_pie_GENERATE_zero_05",
+  "source": "41676.png",
+  "category": "GENERATE",
+  "chart": "pie",
+  "method": "zero",
+  "output_path": "bulk_runs\\bulk_seq_000200\\outputs\\zero\\GENERATE\\pie\\r00597_c08_41676_zero.png"
+}

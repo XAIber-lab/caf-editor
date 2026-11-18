@@ -1,0 +1,36 @@
+{
+  "executed": true,
+  "accuracy": 4,
+  "families": {
+    "URE": false,
+    "INC": false,
+    "LSE": false,
+    "LEG": false,
+    "TEX": false,
+    "NOA": false,
+    "OVE": false,
+    "QIS": false
+  },
+  "confidence_tier": "PASS_CONFIRMED",
+  "confirmed_regions": [
+    {
+      "bbox": [
+        0,
+        0,
+        990,
+        990
+      ],
+      "label": "The bar corresponding to 'Foliage, branches, for bouquets, etc. - fresh' has been removed, leaving only the bar for 'Lead bars, rods, profiles and wire'."
+    }
+  ],
+  "rationale": "The operation was to delete the bar with id=1. In the before image, there are two bars; the one for 'Foliage, branches...' is the topmost and thus assigned id=1. In the after image, this bar is absent, leaving only the 'Lead bars...' bar. No other changes occurred, and the remaining bar, labels, and layout are preserved.",
+  "problems": [],
+  "change_fraction": 0.18018636067708332,
+  "route": "auto_accept",
+  "pair_id": "gold_bar_DELETE_zero_00",
+  "source": "1047.png",
+  "category": "DELETE",
+  "chart": "bar",
+  "method": "zero",
+  "output_path": "bulk_runs\\bulk_seq_000200\\outputs\\zero\\DELETE\\bar\\r01047_c03_1047_zero.png"
+}

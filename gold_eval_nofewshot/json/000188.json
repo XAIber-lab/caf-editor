@@ -1,0 +1,43 @@
+{
+  "executed": false,
+  "accuracy": 1,
+  "families": {
+    "URE": true,
+    "INC": true,
+    "LSE": true,
+    "LEG": true,
+    "TEX": true,
+    "NOA": false,
+    "OVE": true,
+    "QIS": false
+  },
+  "confidence_tier": "FAIL_CONFIRMED",
+  "confirmed_regions": [
+    {
+      "bbox": [
+        40,
+        40,
+        960,
+        900
+      ],
+      "label": "the entire chart has been replaced with a different dataset and style"
+    }
+  ],
+  "rationale": "The operation was not executed as requested; the chart was completely replaced with a different dataset and style, adding far more than the requested 1-3 new lines, changing colors, layout, and legend, and introducing new, unrequested elements.",
+  "problems": [
+    "URE",
+    "INC",
+    "LSE",
+    "LEG",
+    "TEX",
+    "OVE"
+  ],
+  "change_fraction": 0.09928548177083334,
+  "route": "auto_reject",
+  "pair_id": "gold_line_GENERATE_three_08",
+  "source": "46057.png",
+  "category": "GENERATE",
+  "chart": "line",
+  "method": "three",
+  "output_path": "bulk_runs\\bulk_seq_000200\\outputs\\three\\GENERATE\\line\\r00594_c10_46057_three.png"
+}

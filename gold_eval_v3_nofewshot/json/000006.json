@@ -1,0 +1,33 @@
+{
+  "families": {
+    "NOACT": false,
+    "OVERGEN": true,
+    "UNREQ": true,
+    "COLOR": false,
+    "LAYOUT": true,
+    "LGND": true,
+    "TEXT": false,
+    "QUALITY": false
+  },
+  "occurrences": [],
+  "accuracy": 1,
+  "executed": true,
+  "confidence_tier": "FAIL_CONFIRMED",
+  "rationale": "The operation failed: the requested bar removal was not carried out, instead the chart was completely regenerated with incorrect bars, missing data, and an outdated legend.",
+  "confirmed_regions": [],
+  "problems": [
+    "OVERGEN",
+    "UNREQ",
+    "LAYOUT",
+    "LGND"
+  ],
+  "data_integrity": 0,
+  "change_fraction": 0.47363932291666666,
+  "route": "auto_reject",
+  "pair_id": "gold_bar_DELETE_three_06",
+  "source": "1610.png",
+  "category": "DELETE",
+  "chart": "bar",
+  "method": "three",
+  "output_path": "bulk_runs\\bulk_seq_001200\\outputs\\three\\DELETE\\bar\\r01610_c03_1610_three.png"
+}

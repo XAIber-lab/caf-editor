@@ -1,0 +1,30 @@
+{
+  "executed": false,
+  "accuracy": 1,
+  "families": {
+    "URE": false,
+    "INC": false,
+    "LSE": true,
+    "LEG": false,
+    "TEX": true,
+    "NOA": true,
+    "OVE": false,
+    "QIS": false
+  },
+  "confidence_tier": "FAIL_CONFIRMED",
+  "confirmed_regions": [],
+  "rationale": "The operation was not executed; the AFTER image shows a completely different chart with different data and labels, not a deletion of line id=7 from the original chart.",
+  "problems": [
+    "LSE",
+    "TEX",
+    "NOA"
+  ],
+  "change_fraction": 0.08313313802083333,
+  "route": "auto_reject",
+  "pair_id": "gold_line_DELETE_three_15",
+  "source": "41784.png",
+  "category": "DELETE",
+  "chart": "line",
+  "method": "three",
+  "output_path": "bulk_runs\\bulk_seq_000200\\outputs\\three\\DELETE\\line\\r00150_c02_41784_three.png"
+}

@@ -1,0 +1,34 @@
+{
+  "executed": false,
+  "accuracy": 1,
+  "families": {
+    "URE": true,
+    "INC": true,
+    "LSE": true,
+    "LEG": true,
+    "TEX": true,
+    "NOA": false,
+    "OVE": true,
+    "QIS": true
+  },
+  "confidence_tier": "FAIL_CONFIRMED",
+  "confirmed_regions": [],
+  "rationale": "The image was completely transformed: all points changed to different shapes and multiple colours, axes and labels corrupted, and new elements added - a catastrophic failure of the requested edit.",
+  "problems": [
+    "URE",
+    "INC",
+    "LSE",
+    "LEG",
+    "TEX",
+    "OVE",
+    "QIS"
+  ],
+  "change_fraction": 0.047986653645833335,
+  "route": "auto_reject",
+  "pair_id": "gold_scatter_EDIT_three_01",
+  "source": "58009.png",
+  "category": "EDIT",
+  "chart": "scatter",
+  "method": "three",
+  "output_path": "bulk_runs\\bulk_seq_001200\\outputs\\three\\EDIT\\scatter\\r01524_c05_58009_three.png"
+}

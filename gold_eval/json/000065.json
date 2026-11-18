@@ -1,0 +1,30 @@
+{
+  "executed": false,
+  "accuracy": 2,
+  "families": {
+    "URE": true,
+    "INC": true,
+    "LSE": false,
+    "LEG": true,
+    "TEX": false,
+    "NOA": false,
+    "OVE": false,
+    "QIS": false
+  },
+  "confidence_tier": "FAIL_LIKELY",
+  "confirmed_regions": [],
+  "rationale": "The bars were recoloured but the legend entries were also changed (new colours, new text) and the chart title was altered - multiple unrequested modifications occurred.",
+  "problems": [
+    "URE",
+    "INC",
+    "LEG"
+  ],
+  "change_fraction": 0.365068359375,
+  "route": "human_review",
+  "pair_id": "gold_bar_EDIT_zero_11",
+  "source": "1754.png",
+  "category": "EDIT",
+  "chart": "bar",
+  "method": "zero",
+  "output_path": "bulk_runs\\bulk_seq_001200\\outputs\\zero\\EDIT\\bar\\r01754_c07_1754_zero.png"
+}

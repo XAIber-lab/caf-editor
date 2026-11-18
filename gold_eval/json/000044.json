@@ -1,0 +1,30 @@
+{
+  "executed": false,
+  "accuracy": 2,
+  "families": {
+    "URE": false,
+    "INC": true,
+    "LSE": false,
+    "LEG": true,
+    "TEX": true,
+    "NOA": false,
+    "OVE": false,
+    "QIS": false
+  },
+  "confidence_tier": "FAIL_LIKELY",
+  "confirmed_regions": [],
+  "rationale": "All bars were recoloured but the legend entries are wrong (e.g. 'Armenia' now shows blue, 'Curacao' shows yellow) - INC and LEG errors.",
+  "problems": [
+    "INC",
+    "LEG",
+    "TEX"
+  ],
+  "change_fraction": 0.5560115559895833,
+  "route": "human_review",
+  "pair_id": "gold_bar_EDIT_three_08",
+  "source": "551.png",
+  "category": "EDIT",
+  "chart": "bar",
+  "method": "three",
+  "output_path": "bulk_runs\\bulk_seq_000200\\outputs\\three\\EDIT\\bar\\r00551_c07_551_three.png"
+}

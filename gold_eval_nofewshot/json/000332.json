@@ -1,0 +1,38 @@
+{
+  "executed": false,
+  "accuracy": 1,
+  "families": {
+    "URE": false,
+    "INC": false,
+    "LSE": true,
+    "LEG": false,
+    "TEX": false,
+    "NOA": false,
+    "OVE": false,
+    "QIS": false
+  },
+  "confidence_tier": "FAIL_CONFIRMED",
+  "confirmed_regions": [
+    {
+      "bbox": [
+        40,
+        30,
+        970,
+        900
+      ],
+      "label": "the scatter plot has changed, with different point positions and a different grid layout"
+    }
+  ],
+  "rationale": "The operation was not executed because the AFTER image shows a different chart with altered point positions and a different grid, indicating a complete change rather than the removal of a single point.",
+  "problems": [
+    "LSE"
+  ],
+  "change_fraction": 0.0338232421875,
+  "route": "auto_reject",
+  "pair_id": "gold_scatter_DELETE_three_08",
+  "source": "46699.png",
+  "category": "DELETE",
+  "chart": "scatter",
+  "method": "three",
+  "output_path": "bulk_runs\\bulk_seq_000200\\outputs\\three\\DELETE\\scatter\\r00571_c01_46699_three.png"
+}

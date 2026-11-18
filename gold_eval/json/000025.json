@@ -1,0 +1,26 @@
+{
+  "executed": false,
+  "accuracy": 1,
+  "families": {
+    "URE": false,
+    "INC": false,
+    "LSE": false,
+    "LEG": false,
+    "TEX": false,
+    "NOA": false,
+    "OVE": false,
+    "QIS": false
+  },
+  "confidence_tier": "FAIL_CONFIRMED",
+  "confirmed_regions": [],
+  "rationale": "The bar with id=2 (the red bar in the '2XX' group) was not removed; instead, the entire chart was redrawn with different data values and a different layout.",
+  "problems": [],
+  "change_fraction": 0.27113199869791665,
+  "route": "auto_reject",
+  "pair_id": "gold_bar_DELETE_zero_07",
+  "source": "280.png",
+  "category": "DELETE",
+  "chart": "bar",
+  "method": "zero",
+  "output_path": "bulk_runs\\bulk_seq_000200\\outputs\\zero\\DELETE\\bar\\r00280_c03_280_zero.png"
+}

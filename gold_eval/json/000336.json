@@ -1,0 +1,29 @@
+{
+  "executed": false,
+  "accuracy": 1,
+  "families": {
+    "URE": false,
+    "INC": false,
+    "LSE": true,
+    "LEG": false,
+    "TEX": true,
+    "NOA": false,
+    "OVE": false,
+    "QIS": false
+  },
+  "confidence_tier": "FAIL_CONFIRMED",
+  "confirmed_regions": [],
+  "rationale": "The y-axis label is corrupted ('2010' and 'IN/Y pazzet') and the title is garbled - textual elements changed, so the operation failed.",
+  "problems": [
+    "LSE",
+    "TEX"
+  ],
+  "change_fraction": 0.04332845052083333,
+  "route": "auto_reject",
+  "pair_id": "gold_scatter_DELETE_three_12",
+  "source": "51809.png",
+  "category": "DELETE",
+  "chart": "scatter",
+  "method": "three",
+  "output_path": "bulk_runs\\bulk_seq_000200\\outputs\\three\\DELETE\\scatter\\r01041_c01_51809_three.png"
+}

@@ -1,0 +1,36 @@
+{
+  "executed": true,
+  "accuracy": 3,
+  "families": {
+    "URE": false,
+    "INC": false,
+    "LSE": false,
+    "LEG": false,
+    "TEX": false,
+    "NOA": false,
+    "OVE": false,
+    "QIS": false
+  },
+  "confidence_tier": "PASS_LIKELY",
+  "confirmed_regions": [
+    {
+      "bbox": [
+        900,
+        105,
+        918,
+        123
+      ],
+      "label": "point at (3.0, 3.0) removed"
+    }
+  ],
+  "rationale": "The point at the top-right corner (approximately x=3.0, y=3.0) was removed, reducing the total count from 40 to 39, which aligns with the request to delete the point with id=25; no other changes were observed.",
+  "problems": [],
+  "change_fraction": 0.038543294270833334,
+  "route": "human_review",
+  "pair_id": "gold_scatter_DELETE_three_06",
+  "source": "53226.png",
+  "category": "DELETE",
+  "chart": "scatter",
+  "method": "three",
+  "output_path": "bulk_runs\\bulk_seq_000200\\outputs\\three\\DELETE\\scatter\\r01155_c01_53226_three.png"
+}

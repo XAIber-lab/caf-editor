@@ -1,0 +1,31 @@
+{
+  "executed": false,
+  "accuracy": 1,
+  "families": {
+    "URE": true,
+    "INC": false,
+    "LSE": true,
+    "LEG": true,
+    "TEX": true,
+    "NOA": false,
+    "OVE": false,
+    "QIS": false
+  },
+  "confidence_tier": "FAIL_CONFIRMED",
+  "confirmed_regions": [],
+  "rationale": "The chart was completely redrawn with different data, labels, and layout - not a simple deletion of one bar.",
+  "problems": [
+    "URE",
+    "LSE",
+    "LEG",
+    "TEX"
+  ],
+  "change_fraction": 0.42976725260416665,
+  "route": "auto_reject",
+  "pair_id": "gold_bar_DELETE_three_15",
+  "source": "372.png",
+  "category": "DELETE",
+  "chart": "bar",
+  "method": "three",
+  "output_path": "bulk_runs\\bulk_seq_000200\\outputs\\three\\DELETE\\bar\\r00372_c03_372_three.png"
+}

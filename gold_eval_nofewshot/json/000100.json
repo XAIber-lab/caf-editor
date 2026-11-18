@@ -1,0 +1,41 @@
+{
+  "executed": true,
+  "accuracy": 2,
+  "families": {
+    "URE": true,
+    "INC": false,
+    "LSE": true,
+    "LEG": false,
+    "TEX": true,
+    "NOA": false,
+    "OVE": true,
+    "QIS": false
+  },
+  "confidence_tier": "FAIL_LIKELY",
+  "confirmed_regions": [
+    {
+      "bbox": [
+        100,
+        50,
+        980,
+        900
+      ],
+      "label": "new bars added at the bottom of the chart"
+    }
+  ],
+  "rationale": "The operation added new bars, but the chart was fundamentally altered by adding a new category ('World') and changing the y-axis scale, which violates the constraints of the request.",
+  "problems": [
+    "URE",
+    "LSE",
+    "TEX",
+    "OVE"
+  ],
+  "change_fraction": 0.36913492838541667,
+  "route": "human_review",
+  "pair_id": "gold_bar_GENERATE_zero_10",
+  "source": "152.png",
+  "category": "GENERATE",
+  "chart": "bar",
+  "method": "zero",
+  "output_path": "bulk_runs\\bulk_seq_000200\\outputs\\zero\\GENERATE\\bar\\r00152_c11_152_zero.png"
+}

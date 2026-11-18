@@ -1,0 +1,48 @@
+{
+  "executed": false,
+  "accuracy": 1,
+  "families": {
+    "URE": false,
+    "INC": false,
+    "LSE": true,
+    "LEG": false,
+    "TEX": true,
+    "NOA": false,
+    "OVE": false,
+    "QIS": false
+  },
+  "confidence_tier": "FAIL_CONFIRMED",
+  "confirmed_regions": [
+    {
+      "bbox": [
+        70,
+        814,
+        984,
+        964
+      ],
+      "label": "x-axis labels changed from 'Business forms, interleafed carbon sets, etc' to 'Berggrunni reil Prithus etal' and 'Pattwog Recc'"
+    },
+    {
+      "bbox": [
+        70,
+        30,
+        984,
+        814
+      ],
+      "label": "bars changed from two groups to four groups"
+    }
+  ],
+  "rationale": "The operation was not executed because the chart was completely replaced with a different dataset instead of removing the bar with id=5; the layout changed, labels were corrupted, and the original structure was lost.",
+  "problems": [
+    "LSE",
+    "TEX"
+  ],
+  "change_fraction": 0.15845784505208332,
+  "route": "auto_reject",
+  "pair_id": "gold_bar_DELETE_three_17",
+  "source": "475.png",
+  "category": "DELETE",
+  "chart": "bar",
+  "method": "three",
+  "output_path": "bulk_runs\\bulk_seq_000200\\outputs\\three\\DELETE\\bar\\r00475_c03_475_three.png"
+}

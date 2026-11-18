@@ -1,0 +1,36 @@
+{
+  "executed": true,
+  "accuracy": 4,
+  "families": {
+    "URE": false,
+    "INC": false,
+    "LSE": false,
+    "LEG": false,
+    "TEX": false,
+    "NOA": false,
+    "OVE": false,
+    "QIS": false
+  },
+  "confidence_tier": "PASS_CONFIRMED",
+  "confirmed_regions": [
+    {
+      "bbox": [
+        10,
+        10,
+        980,
+        980
+      ],
+      "label": "entire line chart with recoloured lines and points"
+    }
+  ],
+  "rationale": "The operation to recolour all lines and their points was executed correctly with a clearly different palette (green and purple), no new elements were added, layout and structure are unchanged, the legend was updated, labels are intact, and the change is visible without quality loss.",
+  "problems": [],
+  "change_fraction": 0.08736165364583333,
+  "route": "auto_accept",
+  "pair_id": "gold_line_EDIT_three_16",
+  "source": "55299.png",
+  "category": "EDIT",
+  "chart": "line",
+  "method": "three",
+  "output_path": "bulk_runs\\bulk_seq_001200\\outputs\\three\\EDIT\\line\\r01504_c06_55299_three.png"
+}

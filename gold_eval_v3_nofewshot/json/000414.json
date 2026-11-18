@@ -1,0 +1,31 @@
+{
+  "families": {
+    "NOACT": false,
+    "OVERGEN": true,
+    "UNREQ": false,
+    "COLOR": false,
+    "LAYOUT": true,
+    "LGND": false,
+    "TEXT": false,
+    "QUALITY": false
+  },
+  "occurrences": [],
+  "accuracy": 2,
+  "executed": true,
+  "confidence_tier": "FAIL_LIKELY",
+  "rationale": "The operation was partially executed with major layout and geometric errors, including added points, distorted axes, shifted data, and changed point shapes, making the result flawed.",
+  "confirmed_regions": [],
+  "problems": [
+    "OVERGEN",
+    "LAYOUT"
+  ],
+  "data_integrity": 0,
+  "change_fraction": 0.03411458333333333,
+  "route": "human_review",
+  "pair_id": "gold_scatter_GENERATE_zero_00",
+  "source": "40834.png",
+  "category": "GENERATE",
+  "chart": "scatter",
+  "method": "zero",
+  "output_path": "bulk_runs\\bulk_seq_000200\\outputs\\zero\\GENERATE\\scatter\\r00065_c09_40834_zero.png"
+}

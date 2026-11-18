@@ -1,0 +1,42 @@
+{
+  "families": {
+    "NOACT": false,
+    "OVERGEN": false,
+    "UNREQ": false,
+    "COLOR": true,
+    "LAYOUT": false,
+    "LGND": true,
+    "TEXT": false,
+    "QUALITY": false
+  },
+  "occurrences": [
+    {
+      "family": "COLOR",
+      "subtype": "COLOR_WHP",
+      "grain": "ELM"
+    },
+    {
+      "family": "LGND",
+      "subtype": "LGND_OUT",
+      "grain": "ELM"
+    }
+  ],
+  "accuracy": 2,
+  "executed": true,
+  "confidence_tier": "PASS_LIKELY",
+  "rationale": "The bars were recolored, but the legend was not updated to reflect the new colors, and the bar colors are not clearly distinguishable from the original request.",
+  "confirmed_regions": [],
+  "problems": [
+    "COLOR",
+    "LGND"
+  ],
+  "data_integrity": 1,
+  "change_fraction": 0.22003255208333333,
+  "route": "human_review",
+  "pair_id": "gold_bar_EDIT_three_02",
+  "source": "1298.png",
+  "category": "EDIT",
+  "chart": "bar",
+  "method": "three",
+  "output_path": "bulk_runs\\bulk_seq_001200\\outputs\\three\\EDIT\\bar\\r01298_c07_1298_three.png"
+}

@@ -1,0 +1,28 @@
+{
+  "executed": true,
+  "accuracy": 3,
+  "families": {
+    "URE": false,
+    "INC": false,
+    "LSE": false,
+    "LEG": true,
+    "TEX": false,
+    "NOA": false,
+    "OVE": false,
+    "QIS": false
+  },
+  "confidence_tier": "PASS_LIKELY",
+  "confirmed_regions": [],
+  "rationale": "One slice was removed and the remaining slices sum to 100%; however, the legend is incomplete and missing the 'Daman and Diu' entry, which is a minor error.",
+  "problems": [
+    "LEG"
+  ],
+  "change_fraction": 0.4350333658854167,
+  "route": "human_review",
+  "pair_id": "gold_pie_DELETE_three_00",
+  "source": "44881.png",
+  "category": "DELETE",
+  "chart": "pie",
+  "method": "three",
+  "output_path": "bulk_runs\\bulk_seq_001200\\outputs\\three\\DELETE\\pie\\r01672_c00_44881_three.png"
+}

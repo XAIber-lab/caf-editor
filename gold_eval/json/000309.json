@@ -1,0 +1,28 @@
+{
+  "executed": true,
+  "accuracy": 3,
+  "families": {
+    "URE": false,
+    "INC": true,
+    "LSE": false,
+    "LEG": false,
+    "TEX": false,
+    "NOA": false,
+    "OVE": false,
+    "QIS": false
+  },
+  "confidence_tier": "PASS_LIKELY",
+  "confirmed_regions": [],
+  "rationale": "New slices were added within the requested range, but the legend was incorrectly updated with duplicate 'Black' entries and the colour for 'White' was changed.",
+  "problems": [
+    "INC"
+  ],
+  "change_fraction": 0.1876904296875,
+  "route": "human_review",
+  "pair_id": "gold_pie_GENERATE_zero_03",
+  "source": "43719.png",
+  "category": "GENERATE",
+  "chart": "pie",
+  "method": "zero",
+  "output_path": "bulk_runs\\bulk_seq_001200\\outputs\\zero\\GENERATE\\pie\\r01285_c08_43719_zero.png"
+}

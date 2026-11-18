@@ -1,0 +1,30 @@
+{
+  "executed": false,
+  "accuracy": 2,
+  "families": {
+    "URE": true,
+    "INC": true,
+    "LSE": false,
+    "LEG": false,
+    "TEX": true,
+    "NOA": false,
+    "OVE": false,
+    "QIS": false
+  },
+  "confidence_tier": "FAIL_LIKELY",
+  "confirmed_regions": [],
+  "rationale": "The chart's colour palette was changed, but the labels were corrupted (e.g., 'New Zealand' duplicated, 'Mauritania' recoloured) and text is garbled - a major structural and textual error.",
+  "problems": [
+    "URE",
+    "INC",
+    "TEX"
+  ],
+  "change_fraction": 0.40923665364583334,
+  "route": "human_review",
+  "pair_id": "gold_pie_EDIT_three_12",
+  "source": "42033.png",
+  "category": "EDIT",
+  "chart": "pie",
+  "method": "three",
+  "output_path": "bulk_runs\\bulk_seq_000200\\outputs\\three\\EDIT\\pie\\r00719_c04_42033_three.png"
+}

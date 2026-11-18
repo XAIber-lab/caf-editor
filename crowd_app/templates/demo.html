@@ -1,0 +1,24 @@
+{% extends "base.html" %}
+{% block content %}
+<h1>{{ t("demo_h1") }}</h1>
+<p>{{ t("demo_intro") }}</p>
+
+{% if error %}<p class="error">{{ t("demo_error") }}</p>{% endif %}
+
+<form method="post">
+  {% for field, question, options in demographics %}
+  <fieldset>
+    <legend>{{ question[lang] }}</legend>
+    {% for value, label in options %}
+    <div class="q">
+      <label><input type="radio" name="{{ field }}" value="{{ value }}" required>
+        {{ label[lang] }}</label>
+    </div>
+    {% endfor %}
+  </fieldset>
+  {% endfor %}
+  <button type="submit">{{ t("demo_btn") }}</button>
+</form>
+
+<p class="help">{{ t("resume_line") }} <code>{{ resume_url }}</code></p>
+{% endblock %}

@@ -1,0 +1,36 @@
+{
+  "families": {
+    "NOACT": false,
+    "OVERGEN": false,
+    "UNREQ": false,
+    "COLOR": true,
+    "LAYOUT": false,
+    "LGND": false,
+    "TEXT": false,
+    "QUALITY": false
+  },
+  "occurrences": [
+    {
+      "family": "COLOR",
+      "subtype": "COLOR_WHP",
+      "grain": "ELM"
+    }
+  ],
+  "accuracy": 3,
+  "executed": true,
+  "confidence_tier": "PASS_CONFIRMED",
+  "rationale": "The colour palette was changed as requested, but the change is not fully correct because the United States slice was recoloured to orange instead of the requested new colour, and the Zambia slice was incorrectly recoloured to blue, making the change partially wrong.",
+  "confirmed_regions": [],
+  "problems": [
+    "COLOR"
+  ],
+  "data_integrity": 0,
+  "change_fraction": 0.4550325520833333,
+  "route": "auto_accept",
+  "pair_id": "gold_pie_EDIT_three_07",
+  "source": "41645.png",
+  "category": "EDIT",
+  "chart": "pie",
+  "method": "three",
+  "output_path": "bulk_runs\\bulk_seq_000200\\outputs\\three\\EDIT\\pie\\r00586_c04_41645_three.png"
+}

@@ -1,0 +1,31 @@
+{
+  "executed": false,
+  "accuracy": 1,
+  "families": {
+    "URE": true,
+    "INC": false,
+    "LSE": true,
+    "LEG": false,
+    "TEX": true,
+    "NOA": false,
+    "OVE": true,
+    "QIS": false
+  },
+  "confidence_tier": "FAIL_CONFIRMED",
+  "confirmed_regions": [],
+  "rationale": "The chart was completely redrawn with new data points, labels, and a different layout - not a simple addition of lines as requested.",
+  "problems": [
+    "URE",
+    "LSE",
+    "TEX",
+    "OVE"
+  ],
+  "change_fraction": 0.05259114583333333,
+  "route": "auto_reject",
+  "pair_id": "gold_line_GENERATE_zero_02",
+  "source": "45102.png",
+  "category": "GENERATE",
+  "chart": "line",
+  "method": "zero",
+  "output_path": "bulk_runs\\bulk_seq_000200\\outputs\\zero\\GENERATE\\line\\r00502_c10_45102_zero.png"
+}

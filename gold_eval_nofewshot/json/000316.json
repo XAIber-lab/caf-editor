@@ -1,0 +1,36 @@
+{
+  "executed": true,
+  "accuracy": 3,
+  "families": {
+    "URE": false,
+    "INC": false,
+    "LSE": false,
+    "LEG": false,
+    "TEX": false,
+    "NOA": false,
+    "OVE": false,
+    "QIS": false
+  },
+  "confidence_tier": "PASS_LIKELY",
+  "confirmed_regions": [
+    {
+      "bbox": [
+        200,
+        80,
+        820,
+        918
+      ],
+      "label": "pie chart with added slices"
+    }
+  ],
+  "rationale": "The operation added 3 new slices (Maize, f. OTHER FOOD ARTICLES, and two new slices at 5.0% and 6.8%), increasing the total from 8 to 11 slices, which is within the requested range of 2-5 new slices; no text was added, no existing slices were removed, and the chart maintains visual coherence.",
+  "problems": [],
+  "change_fraction": 0.242880859375,
+  "route": "human_review",
+  "pair_id": "gold_pie_GENERATE_zero_10",
+  "source": "40069.png",
+  "category": "GENERATE",
+  "chart": "pie",
+  "method": "zero",
+  "output_path": "bulk_runs\\bulk_seq_000200\\outputs\\zero\\GENERATE\\pie\\r00023_c08_40069_zero.png"
+}

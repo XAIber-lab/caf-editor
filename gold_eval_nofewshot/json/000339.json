@@ -1,0 +1,39 @@
+{
+  "executed": false,
+  "accuracy": 1,
+  "families": {
+    "URE": false,
+    "INC": false,
+    "LSE": true,
+    "LEG": false,
+    "TEX": true,
+    "NOA": false,
+    "OVE": false,
+    "QIS": false
+  },
+  "confidence_tier": "FAIL_CONFIRMED",
+  "confirmed_regions": [
+    {
+      "bbox": [
+        20,
+        50,
+        980,
+        920
+      ],
+      "label": "the entire scatter plot has changed, including axes labels and point distribution"
+    }
+  ],
+  "rationale": "The AFTER image is not a valid deletion of point id=75; the entire chart structure, including axes, labels, and point distribution, has been altered, indicating a complete replacement rather than a single-point removal.",
+  "problems": [
+    "LSE",
+    "TEX"
+  ],
+  "change_fraction": 0.09432047526041666,
+  "route": "auto_reject",
+  "pair_id": "gold_scatter_DELETE_three_15",
+  "source": "45461.png",
+  "category": "DELETE",
+  "chart": "scatter",
+  "method": "three",
+  "output_path": "bulk_runs\\bulk_seq_000200\\outputs\\three\\DELETE\\scatter\\r00476_c01_45461_three.png"
+}

@@ -1,0 +1,30 @@
+{
+  "families": {
+    "NOACT": false,
+    "OVERGEN": true,
+    "UNREQ": false,
+    "COLOR": false,
+    "LAYOUT": false,
+    "LGND": false,
+    "TEXT": false,
+    "QUALITY": false
+  },
+  "occurrences": [],
+  "accuracy": 2,
+  "executed": true,
+  "confidence_tier": "PASS_LIKELY",
+  "rationale": "The request was to add 3-10 new points, but the image shows a significant increase in the number of points, indicating overgeneration, and the points are now more densely clustered, suggesting a major change in the data distribution.",
+  "confirmed_regions": [],
+  "problems": [
+    "OVERGEN"
+  ],
+  "data_integrity": 0,
+  "change_fraction": 0.09018636067708333,
+  "route": "human_review",
+  "pair_id": "gold_scatter_GENERATE_zero_15",
+  "source": "43421.png",
+  "category": "GENERATE",
+  "chart": "scatter",
+  "method": "zero",
+  "output_path": "bulk_runs\\bulk_seq_000200\\outputs\\zero\\GENERATE\\scatter\\r00299_c09_43421_zero.png"
+}

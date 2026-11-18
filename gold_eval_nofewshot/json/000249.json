@@ -1,0 +1,39 @@
+{
+  "executed": false,
+  "accuracy": 1,
+  "families": {
+    "URE": false,
+    "INC": false,
+    "LSE": true,
+    "LEG": false,
+    "TEX": true,
+    "NOA": false,
+    "OVE": false,
+    "QIS": false
+  },
+  "confidence_tier": "FAIL_CONFIRMED",
+  "confirmed_regions": [
+    {
+      "bbox": [
+        178,
+        80,
+        820,
+        920
+      ],
+      "label": "pie chart with different slice counts and percentages"
+    }
+  ],
+  "rationale": "The AFTER image shows a different pie chart with different slice counts and percentages, indicating that the operation was not executed correctly; the chart was completely replaced rather than having one slice removed.",
+  "problems": [
+    "LSE",
+    "TEX"
+  ],
+  "change_fraction": 0.2510481770833333,
+  "route": "auto_reject",
+  "pair_id": "gold_pie_DELETE_zero_15",
+  "source": "44532.png",
+  "category": "DELETE",
+  "chart": "pie",
+  "method": "zero",
+  "output_path": "bulk_runs\\bulk_seq_001200\\outputs\\zero\\DELETE\\pie\\r01556_c00_44532_zero.png"
+}

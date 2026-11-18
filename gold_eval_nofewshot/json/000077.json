@@ -1,0 +1,35 @@
+{
+  "executed": false,
+  "accuracy": 1,
+  "families": {
+    "URE": true,
+    "INC": true,
+    "LSE": true,
+    "LEG": true,
+    "TEX": true,
+    "NOA": true,
+    "OVE": true,
+    "QIS": true
+  },
+  "confidence_tier": "FAIL_CONFIRMED",
+  "confirmed_regions": [],
+  "rationale": "The AFTER image shows a completely different chart with altered labels, colors, and structure, violating all constraints and failing to execute the requested operation.",
+  "problems": [
+    "URE",
+    "INC",
+    "LSE",
+    "LEG",
+    "TEX",
+    "NOA",
+    "OVE",
+    "QIS"
+  ],
+  "change_fraction": 0.54158203125,
+  "route": "auto_reject",
+  "pair_id": "gold_bar_GENERATE_three_05",
+  "source": "1494.png",
+  "category": "GENERATE",
+  "chart": "bar",
+  "method": "three",
+  "output_path": "bulk_runs\\bulk_seq_001200\\outputs\\three\\GENERATE\\bar\\r01494_c11_1494_three.png"
+}

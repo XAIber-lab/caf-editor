@@ -1,0 +1,43 @@
+{
+  "executed": false,
+  "accuracy": 1,
+  "families": {
+    "URE": true,
+    "INC": true,
+    "LSE": true,
+    "LEG": true,
+    "TEX": true,
+    "NOA": false,
+    "OVE": true,
+    "QIS": false
+  },
+  "confidence_tier": "FAIL_CONFIRMED",
+  "confirmed_regions": [
+    {
+      "bbox": [
+        100,
+        80,
+        970,
+        830
+      ],
+      "label": "entire bar chart area"
+    }
+  ],
+  "rationale": "The operation was not executed correctly because the bar colours were changed, but the legend was also altered, new elements were added, and the layout was changed, violating the constraints.",
+  "problems": [
+    "URE",
+    "INC",
+    "LSE",
+    "LEG",
+    "TEX",
+    "OVE"
+  ],
+  "change_fraction": 0.22003255208333333,
+  "route": "auto_reject",
+  "pair_id": "gold_bar_EDIT_three_02",
+  "source": "1298.png",
+  "category": "EDIT",
+  "chart": "bar",
+  "method": "three",
+  "output_path": "bulk_runs\\bulk_seq_001200\\outputs\\three\\EDIT\\bar\\r01298_c07_1298_three.png"
+}

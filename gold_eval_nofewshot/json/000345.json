@@ -1,0 +1,36 @@
+{
+  "executed": true,
+  "accuracy": 3,
+  "families": {
+    "URE": false,
+    "INC": false,
+    "LSE": false,
+    "LEG": false,
+    "TEX": false,
+    "NOA": false,
+    "OVE": false,
+    "QIS": false
+  },
+  "confidence_tier": "PASS_LIKELY",
+  "confirmed_regions": [
+    {
+      "bbox": [
+        380,
+        200,
+        390,
+        210
+      ],
+      "label": "point at x=19, y=20, which is the 15th point in the sequence"
+    }
+  ],
+  "rationale": "The point at approximately (19, 20) is missing in the AFTER image, consistent with the removal of the 15th point; no other changes are visible.",
+  "problems": [],
+  "change_fraction": 0.0466748046875,
+  "route": "human_review",
+  "pair_id": "gold_scatter_DELETE_zero_03",
+  "source": "58958.png",
+  "category": "DELETE",
+  "chart": "scatter",
+  "method": "zero",
+  "output_path": "bulk_runs\\bulk_seq_001200\\outputs\\zero\\DELETE\\scatter\\r01626_c01_58958_zero.png"
+}

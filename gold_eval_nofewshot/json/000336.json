@@ -1,0 +1,40 @@
+{
+  "executed": false,
+  "accuracy": 1,
+  "families": {
+    "URE": false,
+    "INC": false,
+    "LSE": true,
+    "LEG": false,
+    "TEX": true,
+    "NOA": true,
+    "OVE": false,
+    "QIS": false
+  },
+  "confidence_tier": "FAIL_CONFIRMED",
+  "confirmed_regions": [
+    {
+      "bbox": [
+        50,
+        50,
+        970,
+        900
+      ],
+      "label": "the entire scatter plot area"
+    }
+  ],
+  "rationale": "The operation was not executed because the y-axis label changed from 'Electric power consumption (kWh per capita)' to 'IN/Y pazztet', the layout changed, and no point was removed; the chart appears to have been replaced entirely.",
+  "problems": [
+    "LSE",
+    "TEX",
+    "NOA"
+  ],
+  "change_fraction": 0.04332845052083333,
+  "route": "auto_reject",
+  "pair_id": "gold_scatter_DELETE_three_12",
+  "source": "51809.png",
+  "category": "DELETE",
+  "chart": "scatter",
+  "method": "three",
+  "output_path": "bulk_runs\\bulk_seq_000200\\outputs\\three\\DELETE\\scatter\\r01041_c01_51809_three.png"
+}

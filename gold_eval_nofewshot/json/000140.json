@@ -1,0 +1,28 @@
+{
+  "executed": false,
+  "accuracy": 1,
+  "families": {
+    "URE": false,
+    "INC": false,
+    "LSE": false,
+    "LEG": false,
+    "TEX": false,
+    "NOA": true,
+    "OVE": false,
+    "QIS": false
+  },
+  "confidence_tier": "FAIL_CONFIRMED",
+  "confirmed_regions": [],
+  "rationale": "The operation was to remove the line with id=5, but the AFTER image shows a different chart with a different set of lines and labels, indicating no line was removed and the chart was completely replaced.",
+  "problems": [
+    "NOA"
+  ],
+  "change_fraction": 0.09492594401041667,
+  "route": "auto_reject",
+  "pair_id": "gold_line_DELETE_zero_14",
+  "source": "52762.png",
+  "category": "DELETE",
+  "chart": "line",
+  "method": "zero",
+  "output_path": "bulk_runs\\bulk_seq_001200\\outputs\\zero\\DELETE\\line\\r01249_c02_52762_zero.png"
+}

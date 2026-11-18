@@ -1,0 +1,36 @@
+{
+  "executed": true,
+  "accuracy": 3,
+  "families": {
+    "URE": false,
+    "INC": false,
+    "LSE": false,
+    "LEG": false,
+    "TEX": false,
+    "NOA": false,
+    "OVE": false,
+    "QIS": false
+  },
+  "confidence_tier": "PASS_LIKELY",
+  "confirmed_regions": [
+    {
+      "bbox": [
+        237,
+        85,
+        750,
+        860
+      ],
+      "label": "pie chart with one slice removed"
+    }
+  ],
+  "rationale": "The pie chart in the AFTER image has one less slice than the BEFORE image, and the remaining slices sum to 100%, indicating the correct removal of one slice; however, the labels and layout are slightly altered, suggesting minor structural changes.",
+  "problems": [],
+  "change_fraction": 0.40688395182291665,
+  "route": "human_review",
+  "pair_id": "gold_pie_DELETE_three_14",
+  "source": "43339.png",
+  "category": "DELETE",
+  "chart": "pie",
+  "method": "three",
+  "output_path": "bulk_runs\\bulk_seq_000200\\outputs\\three\\DELETE\\pie\\r01156_c00_43339_three.png"
+}

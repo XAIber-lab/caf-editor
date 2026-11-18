@@ -1,0 +1,29 @@
+{
+  "executed": false,
+  "accuracy": 2,
+  "families": {
+    "URE": false,
+    "INC": true,
+    "LSE": false,
+    "LEG": false,
+    "TEX": true,
+    "NOA": false,
+    "OVE": false,
+    "QIS": false
+  },
+  "confidence_tier": "FAIL_LIKELY",
+  "confirmed_regions": [],
+  "rationale": "The line was not removed but recoloured (green to dark olive) and the y-axis label text is corrupted - structural change without executing the deletion.",
+  "problems": [
+    "INC",
+    "TEX"
+  ],
+  "change_fraction": 0.08418538411458333,
+  "route": "human_review",
+  "pair_id": "gold_line_DELETE_three_11",
+  "source": "52749.png",
+  "category": "DELETE",
+  "chart": "line",
+  "method": "three",
+  "output_path": "bulk_runs\\bulk_seq_001200\\outputs\\three\\DELETE\\line\\r01248_c02_52749_three.png"
+}

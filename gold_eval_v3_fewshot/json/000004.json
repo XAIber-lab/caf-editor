@@ -1,0 +1,28 @@
+{
+  "executed": null,
+  "confidence_tier": "UNCERTAIN",
+  "confirmed_regions": [],
+  "problems": [],
+  "rationale": "judge error: ('Connection aborted.', ConnectionResetError(10054, 'An existing connection was forcibly closed by the remote host', None, 10054, None))",
+  "families": {
+    "NOACT": false,
+    "OVERGEN": false,
+    "UNREQ": false,
+    "COLOR": false,
+    "LAYOUT": false,
+    "LGND": false,
+    "TEXT": false,
+    "QUALITY": false
+  },
+  "occurrences": [],
+  "data_integrity": 0,
+  "accuracy": null,
+  "change_fraction": 0.2735164388020833,
+  "route": "human_review",
+  "pair_id": "gold_bar_DELETE_three_04",
+  "source": "1171.png",
+  "category": "DELETE",
+  "chart": "bar",
+  "method": "three",
+  "output_path": "bulk_runs\\bulk_seq_000200\\outputs\\three\\DELETE\\bar\\r01171_c03_1171_three.png"
+}

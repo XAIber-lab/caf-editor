@@ -1,0 +1,29 @@
+{
+  "executed": false,
+  "accuracy": 2,
+  "families": {
+    "URE": false,
+    "INC": false,
+    "LSE": true,
+    "LEG": false,
+    "TEX": true,
+    "NOA": false,
+    "OVE": false,
+    "QIS": false
+  },
+  "confidence_tier": "FAIL_LIKELY",
+  "confirmed_regions": [],
+  "rationale": "The bar for Latvia was removed but the bar for Belarus was also altered (its height changed) and the title text is corrupted - structural and textual changes occurred.",
+  "problems": [
+    "LSE",
+    "TEX"
+  ],
+  "change_fraction": 0.25587890625,
+  "route": "human_review",
+  "pair_id": "gold_bar_DELETE_three_07",
+  "source": "496.png",
+  "category": "DELETE",
+  "chart": "bar",
+  "method": "three",
+  "output_path": "bulk_runs\\bulk_seq_000200\\outputs\\three\\DELETE\\bar\\r00496_c03_496_three.png"
+}

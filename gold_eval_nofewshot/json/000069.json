@@ -1,0 +1,38 @@
+{
+  "executed": true,
+  "accuracy": 3,
+  "families": {
+    "URE": false,
+    "INC": false,
+    "LSE": false,
+    "LEG": true,
+    "TEX": false,
+    "NOA": false,
+    "OVE": false,
+    "QIS": false
+  },
+  "confidence_tier": "PASS_LIKELY",
+  "confirmed_regions": [
+    {
+      "bbox": [
+        100,
+        60,
+        940,
+        880
+      ],
+      "label": "all bars recoloured from green/yellow to blue/red"
+    }
+  ],
+  "rationale": "All bars were recoloured to new distinct colors (blue and red), but the legend was incorrectly updated to show the wrong labels for the colors, making it a minor error.",
+  "problems": [
+    "LEG"
+  ],
+  "change_fraction": 0.2965779622395833,
+  "route": "human_review",
+  "pair_id": "gold_bar_EDIT_zero_15",
+  "source": "440.png",
+  "category": "EDIT",
+  "chart": "bar",
+  "method": "zero",
+  "output_path": "bulk_runs\\bulk_seq_000200\\outputs\\zero\\EDIT\\bar\\r00440_c07_440_zero.png"
+}

@@ -1,0 +1,41 @@
+{
+  "executed": false,
+  "accuracy": 1,
+  "families": {
+    "URE": true,
+    "INC": false,
+    "LSE": true,
+    "LEG": true,
+    "TEX": true,
+    "NOA": false,
+    "OVE": false,
+    "QIS": false
+  },
+  "confidence_tier": "FAIL_CONFIRMED",
+  "confirmed_regions": [
+    {
+      "bbox": [
+        100,
+        20,
+        980,
+        900
+      ],
+      "label": "the chart has been altered with different lines and a changed legend"
+    }
+  ],
+  "rationale": "The operation was not executed correctly; the line with id=3 was not removed, and the chart was fundamentally altered with new lines, a changed legend, and incorrect labels.",
+  "problems": [
+    "URE",
+    "LSE",
+    "LEG",
+    "TEX"
+  ],
+  "change_fraction": 0.10935384114583334,
+  "route": "auto_reject",
+  "pair_id": "gold_line_DELETE_three_09",
+  "source": "49090.png",
+  "category": "DELETE",
+  "chart": "line",
+  "method": "three",
+  "output_path": "bulk_runs\\bulk_seq_000200\\outputs\\three\\DELETE\\line\\r00898_c02_49090_three.png"
+}

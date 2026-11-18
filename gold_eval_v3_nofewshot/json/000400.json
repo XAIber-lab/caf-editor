@@ -1,0 +1,31 @@
+{
+  "families": {
+    "NOACT": false,
+    "OVERGEN": true,
+    "UNREQ": false,
+    "COLOR": false,
+    "LAYOUT": true,
+    "LGND": false,
+    "TEXT": false,
+    "QUALITY": false
+  },
+  "occurrences": [],
+  "accuracy": 2,
+  "executed": true,
+  "confidence_tier": "FAIL_LIKELY",
+  "rationale": "The operation was not carried out correctly; the chart was completely regenerated with different point shapes, positions, and axis limits, violating the instruction to only add points while keeping the style and layout coherent.",
+  "confirmed_regions": [],
+  "problems": [
+    "OVERGEN",
+    "LAYOUT"
+  ],
+  "data_integrity": 0,
+  "change_fraction": 0.06800048828125,
+  "route": "human_review",
+  "pair_id": "gold_scatter_GENERATE_three_04",
+  "source": "46172.png",
+  "category": "GENERATE",
+  "chart": "scatter",
+  "method": "three",
+  "output_path": "bulk_runs\\bulk_seq_000200\\outputs\\three\\GENERATE\\scatter\\r00529_c09_46172_three.png"
+}

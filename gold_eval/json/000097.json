@@ -1,0 +1,26 @@
+{
+  "executed": true,
+  "accuracy": 4,
+  "families": {
+    "URE": false,
+    "INC": false,
+    "LSE": false,
+    "LEG": false,
+    "TEX": false,
+    "NOA": false,
+    "OVE": false,
+    "QIS": false
+  },
+  "confidence_tier": "PASS_CONFIRMED",
+  "confirmed_regions": [],
+  "rationale": "The chart now contains 4 new bars (total 7) within the requested 2-5 range, with correct spacing, alignment, and style; no text or layout was altered.",
+  "problems": [],
+  "change_fraction": 0.16031575520833333,
+  "route": "auto_accept",
+  "pair_id": "gold_bar_GENERATE_zero_07",
+  "source": "488.png",
+  "category": "GENERATE",
+  "chart": "bar",
+  "method": "zero",
+  "output_path": "bulk_runs\\bulk_seq_000200\\outputs\\zero\\GENERATE\\bar\\r00488_c11_488_zero.png"
+}

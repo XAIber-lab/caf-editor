@@ -1,0 +1,14 @@
+{
+  "version": "judge_v3_taxonomy_v3",
+  "template_fingerprint": "f7f7b5fcc48e",
+  "backend": "openai",
+  "model": "gpt-5.6-luna",
+  "host": "http://localhost:11434",
+  "fewshot": "fewshot_pack/fewshot_examples.json",
+  "source": "gold_manifest.csv",
+  "sample": 0,
+  "seed": 42,
+  "temperature": 0,
+  "reasoning_effort": "low",
+  "image_detail": "high"
+}

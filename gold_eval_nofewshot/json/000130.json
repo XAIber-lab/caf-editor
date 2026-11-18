@@ -1,0 +1,48 @@
+{
+  "executed": false,
+  "accuracy": 1,
+  "families": {
+    "URE": false,
+    "INC": true,
+    "LSE": false,
+    "LEG": true,
+    "TEX": false,
+    "NOA": false,
+    "OVE": false,
+    "QIS": false
+  },
+  "confidence_tier": "FAIL_CONFIRMED",
+  "confirmed_regions": [
+    {
+      "bbox": [
+        700,
+        100,
+        750,
+        150
+      ],
+      "label": "legend changed from 2001, 2008, 2011 to 2001, 2008"
+    },
+    {
+      "bbox": [
+        600,
+        100,
+        650,
+        150
+      ],
+      "label": "line with id=2 is missing"
+    }
+  ],
+  "rationale": "The operation was not executed correctly because the line with id=2 was not removed; instead, the chart was altered by changing the legend and colors, and the line with id=2 was not identified or removed.",
+  "problems": [
+    "INC",
+    "LEG"
+  ],
+  "change_fraction": 0.09348307291666667,
+  "route": "auto_reject",
+  "pair_id": "gold_line_DELETE_zero_04",
+  "source": "55882.png",
+  "category": "DELETE",
+  "chart": "line",
+  "method": "zero",
+  "output_path": "bulk_runs\\bulk_seq_001200\\outputs\\zero\\DELETE\\line\\r01569_c02_55882_zero.png"
+}

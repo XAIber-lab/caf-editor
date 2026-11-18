@@ -1,0 +1,28 @@
+{
+  "executed": false,
+  "accuracy": 2,
+  "families": {
+    "URE": false,
+    "INC": true,
+    "LSE": false,
+    "LEG": false,
+    "TEX": false,
+    "NOA": false,
+    "OVE": false,
+    "QIS": false
+  },
+  "confidence_tier": "FAIL_LIKELY",
+  "confirmed_regions": [],
+  "rationale": "The pie chart was altered by changing the number of slices and their percentages, which violates the instruction to only remove one slice; the remaining slices were recoloured and the layout changed.",
+  "problems": [
+    "INC"
+  ],
+  "change_fraction": 0.22293212890625,
+  "route": "human_review",
+  "pair_id": "gold_pie_DELETE_zero_04",
+  "source": "45066.png",
+  "category": "DELETE",
+  "chart": "pie",
+  "method": "zero",
+  "output_path": "bulk_runs\\bulk_seq_001200\\outputs\\zero\\DELETE\\pie\\r01728_c00_45066_zero.png"
+}

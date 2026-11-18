@@ -1,0 +1,26 @@
+{
+  "executed": true,
+  "accuracy": 4,
+  "families": {
+    "URE": false,
+    "INC": false,
+    "LSE": false,
+    "LEG": false,
+    "TEX": false,
+    "NOA": false,
+    "OVE": false,
+    "QIS": false
+  },
+  "confidence_tier": "PASS_CONFIRMED",
+  "confirmed_regions": [],
+  "rationale": "All five slices were recoloured to a clearly different palette; layout, labels, and legend are unchanged and correct.",
+  "problems": [],
+  "change_fraction": 0.46001627604166667,
+  "route": "auto_accept",
+  "pair_id": "gold_pie_EDIT_zero_05",
+  "source": "42283.png",
+  "category": "EDIT",
+  "chart": "pie",
+  "method": "zero",
+  "output_path": "bulk_runs\\bulk_seq_000200\\outputs\\zero\\EDIT\\pie\\r00818_c04_42283_zero.png"
+}

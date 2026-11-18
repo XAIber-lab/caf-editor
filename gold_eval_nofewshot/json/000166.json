@@ -1,0 +1,43 @@
+{
+  "executed": false,
+  "accuracy": 1,
+  "families": {
+    "URE": true,
+    "INC": true,
+    "LSE": true,
+    "LEG": true,
+    "TEX": true,
+    "NOA": false,
+    "OVE": true,
+    "QIS": false
+  },
+  "confidence_tier": "FAIL_CONFIRMED",
+  "confirmed_regions": [
+    {
+      "bbox": [
+        1,
+        1,
+        999,
+        999
+      ],
+      "label": "the entire chart has been altered, including axes, labels, and data points"
+    }
+  ],
+  "rationale": "The operation was not executed correctly because the chart was completely transformed, with new data, labels, and a different structure; the requested change to line colors was not applied, and the legend and axes were altered.",
+  "problems": [
+    "URE",
+    "INC",
+    "LSE",
+    "LEG",
+    "TEX",
+    "OVE"
+  ],
+  "change_fraction": 0.14589274088541668,
+  "route": "auto_reject",
+  "pair_id": "gold_line_EDIT_zero_04",
+  "source": "51136.png",
+  "category": "EDIT",
+  "chart": "line",
+  "method": "zero",
+  "output_path": "bulk_runs\\bulk_seq_000200\\outputs\\zero\\EDIT\\line\\r01091_c06_51136_zero.png"
+}

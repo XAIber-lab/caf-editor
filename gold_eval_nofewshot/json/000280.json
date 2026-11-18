@@ -1,0 +1,48 @@
+{
+  "executed": true,
+  "accuracy": 3,
+  "families": {
+    "URE": false,
+    "INC": false,
+    "LSE": false,
+    "LEG": true,
+    "TEX": true,
+    "NOA": false,
+    "OVE": false,
+    "QIS": false
+  },
+  "confidence_tier": "PASS_LIKELY",
+  "confirmed_regions": [
+    {
+      "bbox": [
+        183,
+        84,
+        816,
+        924
+      ],
+      "label": "pie chart with new color palette"
+    },
+    {
+      "bbox": [
+        820,
+        50,
+        980,
+        520
+      ],
+      "label": "legend with updated color labels"
+    }
+  ],
+  "rationale": "The colour palette was changed as requested, but the legend and labels were incorrectly updated with new, incorrect text, making the chart misleading despite the colour change being visible.",
+  "problems": [
+    "LEG",
+    "TEX"
+  ],
+  "change_fraction": 0.46965983072916667,
+  "route": "human_review",
+  "pair_id": "gold_pie_EDIT_zero_10",
+  "source": "40440.png",
+  "category": "EDIT",
+  "chart": "pie",
+  "method": "zero",
+  "output_path": "bulk_runs\\bulk_seq_000200\\outputs\\zero\\EDIT\\pie\\r00149_c04_40440_zero.png"
+}

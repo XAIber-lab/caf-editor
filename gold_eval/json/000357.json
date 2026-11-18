@@ -1,0 +1,26 @@
+{
+  "executed": false,
+  "accuracy": 1,
+  "families": {
+    "URE": false,
+    "INC": false,
+    "LSE": false,
+    "LEG": false,
+    "TEX": false,
+    "NOA": false,
+    "OVE": false,
+    "QIS": false
+  },
+  "confidence_tier": "FAIL_CONFIRMED",
+  "confirmed_regions": [],
+  "rationale": "The number of points is drastically reduced and the distribution is altered, indicating a major structural change rather than a single point removal.",
+  "problems": [],
+  "change_fraction": 0.05388427734375,
+  "route": "auto_reject",
+  "pair_id": "gold_scatter_DELETE_zero_15",
+  "source": "52267.png",
+  "category": "DELETE",
+  "chart": "scatter",
+  "method": "zero",
+  "output_path": "bulk_runs\\bulk_seq_000200\\outputs\\zero\\DELETE\\scatter\\r01085_c01_52267_zero.png"
+}

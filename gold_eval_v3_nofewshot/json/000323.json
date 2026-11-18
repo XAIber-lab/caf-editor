@@ -1,0 +1,36 @@
+{
+  "families": {
+    "NOACT": true,
+    "OVERGEN": false,
+    "UNREQ": false,
+    "COLOR": false,
+    "LAYOUT": false,
+    "LGND": false,
+    "TEXT": false,
+    "QUALITY": false
+  },
+  "occurrences": [
+    {
+      "family": "NOACT",
+      "subtype": "NOACT_NMA",
+      "grain": "IMG"
+    }
+  ],
+  "accuracy": 1,
+  "executed": false,
+  "confidence_tier": "FAIL_CONFIRMED",
+  "rationale": "The requested change was not carried out; the text and legend were removed, and no new slices were added, making the operation missing.",
+  "confirmed_regions": [],
+  "problems": [
+    "NOACT"
+  ],
+  "data_integrity": 0,
+  "change_fraction": 0.19150472005208333,
+  "route": "auto_reject",
+  "pair_id": "gold_pie_GENERATE_zero_17",
+  "source": "43706.png",
+  "category": "GENERATE",
+  "chart": "pie",
+  "method": "zero",
+  "output_path": "bulk_runs\\bulk_seq_001200\\outputs\\zero\\GENERATE\\pie\\r01280_c08_43706_zero.png"
+}

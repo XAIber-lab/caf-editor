@@ -1,0 +1,26 @@
+{
+  "executed": null,
+  "confidence_tier": "UNCERTAIN",
+  "confirmed_regions": [],
+  "problems": [],
+  "rationale": "judge error: Expecting ',' delimiter: line 645 column 16 (char 57521)",
+  "families": {
+    "URE": false,
+    "INC": false,
+    "LSE": false,
+    "LEG": false,
+    "TEX": false,
+    "NOA": false,
+    "OVE": false,
+    "QIS": false
+  },
+  "accuracy": null,
+  "change_fraction": 0.049109700520833334,
+  "route": "human_review",
+  "pair_id": "gold_scatter_DELETE_zero_13",
+  "source": "54796.png",
+  "category": "DELETE",
+  "chart": "scatter",
+  "method": "zero",
+  "output_path": "bulk_runs\\bulk_seq_001200\\outputs\\zero\\DELETE\\scatter\\r01267_c01_54796_zero.png"
+}

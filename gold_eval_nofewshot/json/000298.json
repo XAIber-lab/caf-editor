@@ -1,0 +1,43 @@
+{
+  "executed": false,
+  "accuracy": 1,
+  "families": {
+    "URE": true,
+    "INC": true,
+    "LSE": true,
+    "LEG": true,
+    "TEX": true,
+    "NOA": false,
+    "OVE": true,
+    "QIS": false
+  },
+  "confidence_tier": "FAIL_CONFIRMED",
+  "confirmed_regions": [
+    {
+      "bbox": [
+        231,
+        75,
+        828,
+        947
+      ],
+      "label": "pie chart with multiple slices"
+    }
+  ],
+  "rationale": "The operation was not executed correctly because the AFTER image shows a completely different pie chart with different categories, percentages, and colors, indicating a full replacement rather than the addition of 2-5 new slices to the original chart.",
+  "problems": [
+    "URE",
+    "INC",
+    "LSE",
+    "LEG",
+    "TEX",
+    "OVE"
+  ],
+  "change_fraction": 0.47373046875,
+  "route": "auto_reject",
+  "pair_id": "gold_pie_GENERATE_three_10",
+  "source": "43728.png",
+  "category": "GENERATE",
+  "chart": "pie",
+  "method": "three",
+  "output_path": "bulk_runs\\bulk_seq_001200\\outputs\\three\\GENERATE\\pie\\r01291_c08_43728_three.png"
+}

@@ -1,0 +1,33 @@
+{
+  "executed": false,
+  "accuracy": 1,
+  "families": {
+    "URE": true,
+    "INC": false,
+    "LSE": true,
+    "LEG": true,
+    "TEX": true,
+    "NOA": false,
+    "OVE": true,
+    "QIS": true
+  },
+  "confidence_tier": "FAIL_CONFIRMED",
+  "confirmed_regions": [],
+  "rationale": "The chart was completely replaced with a different layout (multiple charts instead of one), new labels, and garbled text - massive overgeneration and corruption of the original structure.",
+  "problems": [
+    "URE",
+    "LSE",
+    "LEG",
+    "TEX",
+    "OVE",
+    "QIS"
+  ],
+  "change_fraction": 0.22573567708333334,
+  "route": "auto_reject",
+  "pair_id": "gold_bar_GENERATE_zero_09",
+  "source": "1157.png",
+  "category": "GENERATE",
+  "chart": "bar",
+  "method": "zero",
+  "output_path": "bulk_runs\\bulk_seq_000200\\outputs\\zero\\GENERATE\\bar\\r01157_c11_1157_zero.png"
+}

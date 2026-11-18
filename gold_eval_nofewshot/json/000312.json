@@ -1,0 +1,52 @@
+{
+  "executed": false,
+  "accuracy": 1,
+  "families": {
+    "URE": true,
+    "INC": true,
+    "LSE": true,
+    "LEG": true,
+    "TEX": true,
+    "NOA": false,
+    "OVE": true,
+    "QIS": false
+  },
+  "confidence_tier": "FAIL_CONFIRMED",
+  "confirmed_regions": [
+    {
+      "bbox": [
+        185,
+        75,
+        827,
+        900
+      ],
+      "label": "pie chart with 6 slices"
+    },
+    {
+      "bbox": [
+        24,
+        825,
+        185,
+        980
+      ],
+      "label": "legend with 6 entries"
+    }
+  ],
+  "rationale": "The operation was not executed correctly because the chart was completely replaced with a different pie chart, the legend was changed, and new elements were added without following the requested structure or target_id.",
+  "problems": [
+    "URE",
+    "INC",
+    "LSE",
+    "LEG",
+    "TEX",
+    "OVE"
+  ],
+  "change_fraction": 0.194765625,
+  "route": "auto_reject",
+  "pair_id": "gold_pie_GENERATE_zero_06",
+  "source": "44272.png",
+  "category": "GENERATE",
+  "chart": "pie",
+  "method": "zero",
+  "output_path": "bulk_runs\\bulk_seq_001200\\outputs\\zero\\GENERATE\\pie\\r01468_c08_44272_zero.png"
+}

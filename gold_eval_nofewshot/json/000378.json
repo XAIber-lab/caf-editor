@@ -1,0 +1,40 @@
+{
+  "executed": false,
+  "accuracy": 1,
+  "families": {
+    "URE": true,
+    "INC": true,
+    "LSE": false,
+    "LEG": false,
+    "TEX": false,
+    "NOA": false,
+    "OVE": true,
+    "QIS": false
+  },
+  "confidence_tier": "FAIL_CONFIRMED",
+  "confirmed_regions": [
+    {
+      "bbox": [
+        50,
+        30,
+        970,
+        900
+      ],
+      "label": "all scatter points changed to different colors"
+    }
+  ],
+  "rationale": "The operation requested was to change only the color of all points, but the AFTER image shows that the points were recolored to multiple different hues (red, orange, green, blue, purple) and the number of points increased from 19 to 11, violating the request to only change color without adding elements.",
+  "problems": [
+    "URE",
+    "INC",
+    "OVE"
+  ],
+  "change_fraction": 0.050107421875,
+  "route": "auto_reject",
+  "pair_id": "gold_scatter_EDIT_zero_00",
+  "source": "55129.png",
+  "category": "EDIT",
+  "chart": "scatter",
+  "method": "zero",
+  "output_path": "bulk_runs\\bulk_seq_001200\\outputs\\zero\\EDIT\\scatter\\r01298_c05_55129_zero.png"
+}

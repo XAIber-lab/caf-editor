@@ -1,0 +1,26 @@
+{
+  "executed": true,
+  "accuracy": 4,
+  "families": {
+    "URE": false,
+    "INC": false,
+    "LSE": false,
+    "LEG": false,
+    "TEX": false,
+    "NOA": false,
+    "OVE": false,
+    "QIS": false
+  },
+  "confidence_tier": "PASS_CONFIRMED",
+  "confirmed_regions": [],
+  "rationale": "One slice (Mauritania) was removed, the remaining three slices are unchanged in colour, position, and size, and the chart still represents 100% - the operation was executed cleanly.",
+  "problems": [],
+  "change_fraction": 0.24091145833333333,
+  "route": "auto_accept",
+  "pair_id": "gold_pie_DELETE_zero_02",
+  "source": "42003.png",
+  "category": "DELETE",
+  "chart": "pie",
+  "method": "zero",
+  "output_path": "bulk_runs\\bulk_seq_000200\\outputs\\zero\\DELETE\\pie\\r00710_c00_42003_zero.png"
+}

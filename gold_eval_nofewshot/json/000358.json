@@ -1,0 +1,36 @@
+{
+  "executed": true,
+  "accuracy": 3,
+  "families": {
+    "URE": false,
+    "INC": false,
+    "LSE": false,
+    "LEG": false,
+    "TEX": false,
+    "NOA": false,
+    "OVE": false,
+    "QIS": false
+  },
+  "confidence_tier": "PASS_LIKELY",
+  "confirmed_regions": [
+    {
+      "bbox": [
+        145,
+        680,
+        800,
+        850
+      ],
+      "label": "a cluster of points near the lower-left region where one point appears to be missing"
+    }
+  ],
+  "rationale": "The AFTER image shows one fewer point than the BEFORE image, consistent with the removal of a single point; no other changes are visible, though the point at id=75 cannot be definitively identified without labels.",
+  "problems": [],
+  "change_fraction": 0.07059895833333334,
+  "route": "human_review",
+  "pair_id": "gold_scatter_DELETE_zero_16",
+  "source": "48111.png",
+  "category": "DELETE",
+  "chart": "scatter",
+  "method": "zero",
+  "output_path": "bulk_runs\\bulk_seq_000200\\outputs\\zero\\DELETE\\scatter\\r00701_c01_48111_zero.png"
+}

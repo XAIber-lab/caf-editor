@@ -1,0 +1,38 @@
+{
+  "executed": false,
+  "accuracy": 1,
+  "families": {
+    "URE": false,
+    "INC": false,
+    "LSE": true,
+    "LEG": false,
+    "TEX": false,
+    "NOA": false,
+    "OVE": false,
+    "QIS": false
+  },
+  "confidence_tier": "FAIL_CONFIRMED",
+  "confirmed_regions": [
+    {
+      "bbox": [
+        0,
+        0,
+        990,
+        990
+      ],
+      "label": "The y-axis scale has changed from 1e7 to 1.4e7 in the BEFORE image to 1.36e7 to 1.12e7 in the AFTER image, indicating a layout change."
+    }
+  ],
+  "rationale": "The operation was not executed because the point with id=33 was not removed; instead, the entire plot's y-axis scale was altered, changing the layout and making the comparison invalid.",
+  "problems": [
+    "LSE"
+  ],
+  "change_fraction": 0.05583170572916667,
+  "route": "auto_reject",
+  "pair_id": "gold_scatter_DELETE_zero_09",
+  "source": "46181.png",
+  "category": "DELETE",
+  "chart": "scatter",
+  "method": "zero",
+  "output_path": "bulk_runs\\bulk_seq_000200\\outputs\\zero\\DELETE\\scatter\\r00531_c01_46181_zero.png"
+}

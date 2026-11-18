@@ -1,0 +1,31 @@
+{
+  "executed": false,
+  "accuracy": 2,
+  "families": {
+    "URE": true,
+    "INC": true,
+    "LSE": false,
+    "LEG": true,
+    "TEX": true,
+    "NOA": false,
+    "OVE": false,
+    "QIS": false
+  },
+  "confidence_tier": "FAIL_LIKELY",
+  "confirmed_regions": [],
+  "rationale": "The chart was completely recoloured with new hues and a new legend, and the title text is corrupted - a massive unrequested change instead of a simple colour adjustment.",
+  "problems": [
+    "URE",
+    "INC",
+    "LEG",
+    "TEX"
+  ],
+  "change_fraction": 0.49205322265625,
+  "route": "human_review",
+  "pair_id": "gold_bar_EDIT_zero_02",
+  "source": "1570.png",
+  "category": "EDIT",
+  "chart": "bar",
+  "method": "zero",
+  "output_path": "bulk_runs\\bulk_seq_001200\\outputs\\zero\\EDIT\\bar\\r01570_c07_1570_zero.png"
+}

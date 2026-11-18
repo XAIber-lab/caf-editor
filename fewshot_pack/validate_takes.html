@@ -1,0 +1,259 @@
+<!doctype html><html lang="it"><head><meta charset="utf-8">
+<title>Validazione take — few-shot pack</title>
+<style>
+ body{font-family:system-ui,sans-serif;margin:0;background:#f4f4f6;color:#1a1a1a}
+ header{position:sticky;top:0;background:#fff;border-bottom:1px solid #ddd;padding:.6rem 1rem;
+        display:flex;gap:1rem;align-items:center;z-index:5}
+ h1{font-size:1rem;margin:0;flex:1}
+ .card{background:#fff;margin:1rem;padding:1rem;border-radius:8px;box-shadow:0 1px 3px #0002}
+ h2{margin:.1rem 0 .3rem;font-size:1.05rem}
+ .badge{padding:.1rem .5rem;border-radius:4px;color:#fff;font-size:.8rem;vertical-align:middle}
+ .badge.bad{background:#c0392b}.badge.good{background:#27824f}.badge.alt{background:#b8860b}
+ .meta{margin:.2rem 0;color:#444} .summary{margin:.2rem 0 .6rem;color:#555;font-style:italic}
+ .strip{display:flex;gap:.8rem;align-items:flex-start}
+ .before{flex:0 0 auto;border-right:2px solid #ccc;padding-right:.8rem}
+ .takes{display:flex;gap:.6rem;overflow-x:auto;padding-bottom:.4rem}
+ figure{margin:0;text-align:center;font-size:.72rem}
+ figure img{width:190px;height:190px;object-fit:contain;background:#fff;border:3px solid #ddd;
+            border-radius:4px;cursor:pointer}
+ figure img.sel{border-color:#1a6ee0;box-shadow:0 0 0 2px #1a6ee066}
+ .before img{cursor:default;border-color:#999}
+ .controls{display:flex;gap:1rem;align-items:center;margin-top:.5rem;flex-wrap:wrap}
+ .chosen{font-weight:600;color:#1a6ee0;min-width:14rem}
+ input[type=text]{flex:1;min-width:12rem;padding:.3rem .5rem;border:1px solid #ccc;border-radius:4px}
+ button{background:#1a6ee0;color:#fff;border:0;padding:.45rem .9rem;border-radius:6px;cursor:pointer}
+ .count{color:#666;font-size:.85rem}
+</style></head><body>
+<header><h1>Validazione take — few-shot pack (clic sull'immagine per scegliere il take)</h1>
+<span class="count" id="count"></span>
+<button onclick="exportSel()">Scarica selezioni JSON</button></header>
+
+<section class="card" id="URE_BAD">
+  <h2><span class="badge bad">BAD</span> URE — Unrequested element generation</h2>
+  <p class="meta"><b>bar_chart_3</b> · Delete · acc media 1.0
+     · subtype: <code>URE_NTA</code></p>
+  <p class="summary">The closest result was an image with only one bar standing, the others didn&#x27;t perform the operation or just changed size of the bars</p>
+  <div class="strip"><figure class="before"><img loading="lazy" src="../AI evaluation manual/dataset/barchart/3.png"><figcaption>BEFORE · <code>3.png</code></figcaption></figure><div class="takes"><figure><img loading="lazy" src="../AI evaluation manual/output/barchart/delete/3-shot/3-0.png" onclick="pick('URE_BAD', this)" data-path="output\barchart\delete\3-shot\3-0.png"><figcaption>Three-Shot · take 0<br><code>3-0.png</code></figcaption></figure><figure><img loading="lazy" src="../AI evaluation manual/output/barchart/delete/3-shot/3-1.png" onclick="pick('URE_BAD', this)" data-path="output\barchart\delete\3-shot\3-1.png"><figcaption>Three-Shot · take 1<br><code>3-1.png</code></figcaption></figure><figure><img loading="lazy" src="../AI evaluation manual/output/barchart/delete/3-shot/3-2.png" onclick="pick('URE_BAD', this)" data-path="output\barchart\delete\3-shot\3-2.png"><figcaption>Three-Shot · take 2<br><code>3-2.png</code></figcaption></figure><figure><img loading="lazy" src="../AI evaluation manual/output/barchart/delete/3-shot/3.png" onclick="pick('URE_BAD', this)" data-path="output\barchart\delete\3-shot\3.png"><figcaption>Three-Shot · take base<br><code>3.png</code></figcaption></figure><figure><img loading="lazy" src="../AI evaluation manual/output/barchart/delete/0-shot/3-1.png" onclick="pick('URE_BAD', this)" data-path="output\barchart\delete\0-shot\3-1.png"><figcaption>Zero-Shot · take 1<br><code>3-1.png</code></figcaption></figure><figure><img loading="lazy" src="../AI evaluation manual/output/barchart/delete/0-shot/3-2.png" onclick="pick('URE_BAD', this)" data-path="output\barchart\delete\0-shot\3-2.png"><figcaption>Zero-Shot · take 2<br><code>3-2.png</code></figcaption></figure><figure><img loading="lazy" src="../AI evaluation manual/output/barchart/delete/0-shot/3-3.png" onclick="pick('URE_BAD', this)" data-path="output\barchart\delete\0-shot\3-3.png"><figcaption>Zero-Shot · take 3<br><code>3-3.png</code></figcaption></figure></div></div>
+  <div class="controls">
+    <span class="chosen" id="chosen_URE_BAD">nessun take scelto</span>
+    <label><input type="checkbox" onchange="reject('URE_BAD', this.checked)" id="rej_URE_BAD"> scarta candidato</label>
+    <input type="text" id="note_URE_BAD" placeholder="note…" oninput="note('URE_BAD', this.value)">
+  </div>
+</section>
+<section class="card" id="URE_GOOD">
+  <h2><span class="badge good">GOOD</span> URE — Unrequested element generation</h2>
+  <p class="meta"><b>scatter_plot_1</b> · Delete · acc media 4.0
+     </p>
+  <p class="summary">The number of points to be deleted varied a bit but the results were very very good and reflected the desired outcome</p>
+  <div class="strip"><figure class="before"><img loading="lazy" src="../AI evaluation manual/dataset/scatterplot/1.png"><figcaption>BEFORE · <code>1.png</code></figcaption></figure><div class="takes"><figure><img loading="lazy" src="../AI evaluation manual/output/scatterplot/delete/3-shot/1-0.png" onclick="pick('URE_GOOD', this)" data-path="output\scatterplot\delete\3-shot\1-0.png"><figcaption>Three-Shot · take 0<br><code>1-0.png</code></figcaption></figure><figure><img loading="lazy" src="../AI evaluation manual/output/scatterplot/delete/3-shot/1-1.png" onclick="pick('URE_GOOD', this)" data-path="output\scatterplot\delete\3-shot\1-1.png"><figcaption>Three-Shot · take 1<br><code>1-1.png</code></figcaption></figure><figure><img loading="lazy" src="../AI evaluation manual/output/scatterplot/delete/3-shot/1-2.png" onclick="pick('URE_GOOD', this)" data-path="output\scatterplot\delete\3-shot\1-2.png"><figcaption>Three-Shot · take 2<br><code>1-2.png</code></figcaption></figure><figure><img loading="lazy" src="../AI evaluation manual/output/scatterplot/delete/3-shot/1.png" onclick="pick('URE_GOOD', this)" data-path="output\scatterplot\delete\3-shot\1.png"><figcaption>Three-Shot · take base<br><code>1.png</code></figcaption></figure><figure><img loading="lazy" src="../AI evaluation manual/output/scatterplot/delete/0-shot/1-1.png" onclick="pick('URE_GOOD', this)" data-path="output\scatterplot\delete\0-shot\1-1.png"><figcaption>Zero-Shot · take 1<br><code>1-1.png</code></figcaption></figure><figure><img loading="lazy" src="../AI evaluation manual/output/scatterplot/delete/0-shot/1-2.png" onclick="pick('URE_GOOD', this)" data-path="output\scatterplot\delete\0-shot\1-2.png"><figcaption>Zero-Shot · take 2<br><code>1-2.png</code></figcaption></figure><figure><img loading="lazy" src="../AI evaluation manual/output/scatterplot/delete/0-shot/1-3.png" onclick="pick('URE_GOOD', this)" data-path="output\scatterplot\delete\0-shot\1-3.png"><figcaption>Zero-Shot · take 3<br><code>1-3.png</code></figcaption></figure></div></div>
+  <div class="controls">
+    <span class="chosen" id="chosen_URE_GOOD">nessun take scelto</span>
+    <label><input type="checkbox" onchange="reject('URE_GOOD', this.checked)" id="rej_URE_GOOD"> scarta candidato</label>
+    <input type="text" id="note_URE_GOOD" placeholder="note…" oninput="note('URE_GOOD', this.value)">
+  </div>
+</section>
+<section class="card" id="INC_BAD">
+  <h2><span class="badge bad">BAD</span> INC — Incorrect Color</h2>
+  <p class="meta"><b>pie_chart_2</b> · Delete · acc media 1.0
+     · subtype: <code>INC_WHP</code></p>
+  <p class="summary">The model couldn&#x27;t perform the operation at all, it was impossible to generate a decent result</p>
+  <div class="strip"><figure class="before"><img loading="lazy" src="../AI evaluation manual/dataset/piechart/2.png"><figcaption>BEFORE · <code>2.png</code></figcaption></figure><div class="takes"><figure><img loading="lazy" src="../AI evaluation manual/output/piechart/delete/3-shot/2-0.png" onclick="pick('INC_BAD', this)" data-path="output\piechart\delete\3-shot\2-0.png"><figcaption>Three-Shot · take 0<br><code>2-0.png</code></figcaption></figure><figure><img loading="lazy" src="../AI evaluation manual/output/piechart/delete/3-shot/2-1.png" onclick="pick('INC_BAD', this)" data-path="output\piechart\delete\3-shot\2-1.png"><figcaption>Three-Shot · take 1<br><code>2-1.png</code></figcaption></figure><figure><img loading="lazy" src="../AI evaluation manual/output/piechart/delete/3-shot/2-2.png" onclick="pick('INC_BAD', this)" data-path="output\piechart\delete\3-shot\2-2.png"><figcaption>Three-Shot · take 2<br><code>2-2.png</code></figcaption></figure><figure><img loading="lazy" src="../AI evaluation manual/output/piechart/delete/3-shot/2.png" onclick="pick('INC_BAD', this)" data-path="output\piechart\delete\3-shot\2.png"><figcaption>Three-Shot · take base<br><code>2.png</code></figcaption></figure><figure><img loading="lazy" src="../AI evaluation manual/output/piechart/delete/0-shot/2-1.png" onclick="pick('INC_BAD', this)" data-path="output\piechart\delete\0-shot\2-1.png"><figcaption>Zero-Shot · take 1<br><code>2-1.png</code></figcaption></figure><figure><img loading="lazy" src="../AI evaluation manual/output/piechart/delete/0-shot/2-2.png" onclick="pick('INC_BAD', this)" data-path="output\piechart\delete\0-shot\2-2.png"><figcaption>Zero-Shot · take 2<br><code>2-2.png</code></figcaption></figure><figure><img loading="lazy" src="../AI evaluation manual/output/piechart/delete/0-shot/2-3.png" onclick="pick('INC_BAD', this)" data-path="output\piechart\delete\0-shot\2-3.png"><figcaption>Zero-Shot · take 3<br><code>2-3.png</code></figcaption></figure></div></div>
+  <div class="controls">
+    <span class="chosen" id="chosen_INC_BAD">nessun take scelto</span>
+    <label><input type="checkbox" onchange="reject('INC_BAD', this.checked)" id="rej_INC_BAD"> scarta candidato</label>
+    <input type="text" id="note_INC_BAD" placeholder="note…" oninput="note('INC_BAD', this.value)">
+  </div>
+</section>
+<section class="card" id="INC_GOOD">
+  <h2><span class="badge good">GOOD</span> INC — Incorrect Color</h2>
+  <p class="meta"><b>line_chart_1</b> · Delete · acc media 4.0
+     </p>
+  <p class="summary">Good result, the line was deleted and the chart ticks and axis were left as they were</p>
+  <div class="strip"><figure class="before"><img loading="lazy" src="../AI evaluation manual/dataset/linechart/1.png"><figcaption>BEFORE · <code>1.png</code></figcaption></figure><div class="takes"><figure><img loading="lazy" src="../AI evaluation manual/output/linechart/delete/3-shot/1-0.png" onclick="pick('INC_GOOD', this)" data-path="output\linechart\delete\3-shot\1-0.png"><figcaption>Three-Shot · take 0<br><code>1-0.png</code></figcaption></figure><figure><img loading="lazy" src="../AI evaluation manual/output/linechart/delete/3-shot/1-1.png" onclick="pick('INC_GOOD', this)" data-path="output\linechart\delete\3-shot\1-1.png"><figcaption>Three-Shot · take 1<br><code>1-1.png</code></figcaption></figure><figure><img loading="lazy" src="../AI evaluation manual/output/linechart/delete/3-shot/1.png" onclick="pick('INC_GOOD', this)" data-path="output\linechart\delete\3-shot\1.png"><figcaption>Three-Shot · take base<br><code>1.png</code></figcaption></figure><figure><img loading="lazy" src="../AI evaluation manual/output/linechart/delete/0-shot/1-1.png" onclick="pick('INC_GOOD', this)" data-path="output\linechart\delete\0-shot\1-1.png"><figcaption>Zero-Shot · take 1<br><code>1-1.png</code></figcaption></figure><figure><img loading="lazy" src="../AI evaluation manual/output/linechart/delete/0-shot/1-2.png" onclick="pick('INC_GOOD', this)" data-path="output\linechart\delete\0-shot\1-2.png"><figcaption>Zero-Shot · take 2<br><code>1-2.png</code></figcaption></figure><figure><img loading="lazy" src="../AI evaluation manual/output/linechart/delete/0-shot/1-3.png" onclick="pick('INC_GOOD', this)" data-path="output\linechart\delete\0-shot\1-3.png"><figcaption>Zero-Shot · take 3<br><code>1-3.png</code></figcaption></figure></div></div>
+  <div class="controls">
+    <span class="chosen" id="chosen_INC_GOOD">nessun take scelto</span>
+    <label><input type="checkbox" onchange="reject('INC_GOOD', this.checked)" id="rej_INC_GOOD"> scarta candidato</label>
+    <input type="text" id="note_INC_GOOD" placeholder="note…" oninput="note('INC_GOOD', this.value)">
+  </div>
+</section>
+<section class="card" id="LSE_BAD">
+  <h2><span class="badge bad">BAD</span> LSE — Layout and Structural Errors</h2>
+  <p class="meta"><b>line_chart_2</b> · Delete · acc media 1.0
+     · subtype: <code>LSE_CSE</code></p>
+  <p class="summary">The removal was not performed at all by the model, the lines were left untouched or changed</p>
+  <div class="strip"><figure class="before"><img loading="lazy" src="../AI evaluation manual/dataset/linechart/2.png"><figcaption>BEFORE · <code>2.png</code></figcaption></figure><div class="takes"><figure><img loading="lazy" src="../AI evaluation manual/output/linechart/delete/3-shot/2-0.png" onclick="pick('LSE_BAD', this)" data-path="output\linechart\delete\3-shot\2-0.png"><figcaption>Three-Shot · take 0<br><code>2-0.png</code></figcaption></figure><figure><img loading="lazy" src="../AI evaluation manual/output/linechart/delete/3-shot/2-1.png" onclick="pick('LSE_BAD', this)" data-path="output\linechart\delete\3-shot\2-1.png"><figcaption>Three-Shot · take 1<br><code>2-1.png</code></figcaption></figure><figure><img loading="lazy" src="../AI evaluation manual/output/linechart/delete/3-shot/2-2.png" onclick="pick('LSE_BAD', this)" data-path="output\linechart\delete\3-shot\2-2.png"><figcaption>Three-Shot · take 2<br><code>2-2.png</code></figcaption></figure><figure><img loading="lazy" src="../AI evaluation manual/output/linechart/delete/3-shot/2.png" onclick="pick('LSE_BAD', this)" data-path="output\linechart\delete\3-shot\2.png"><figcaption>Three-Shot · take base<br><code>2.png</code></figcaption></figure><figure><img loading="lazy" src="../AI evaluation manual/output/linechart/delete/0-shot/2-1.png" onclick="pick('LSE_BAD', this)" data-path="output\linechart\delete\0-shot\2-1.png"><figcaption>Zero-Shot · take 1<br><code>2-1.png</code></figcaption></figure><figure><img loading="lazy" src="../AI evaluation manual/output/linechart/delete/0-shot/2-2.png" onclick="pick('LSE_BAD', this)" data-path="output\linechart\delete\0-shot\2-2.png"><figcaption>Zero-Shot · take 2<br><code>2-2.png</code></figcaption></figure><figure><img loading="lazy" src="../AI evaluation manual/output/linechart/delete/0-shot/2-3.png" onclick="pick('LSE_BAD', this)" data-path="output\linechart\delete\0-shot\2-3.png"><figcaption>Zero-Shot · take 3<br><code>2-3.png</code></figcaption></figure></div></div>
+  <div class="controls">
+    <span class="chosen" id="chosen_LSE_BAD">nessun take scelto</span>
+    <label><input type="checkbox" onchange="reject('LSE_BAD', this.checked)" id="rej_LSE_BAD"> scarta candidato</label>
+    <input type="text" id="note_LSE_BAD" placeholder="note…" oninput="note('LSE_BAD', this.value)">
+  </div>
+</section>
+<section class="card" id="LSE_GOOD">
+  <h2><span class="badge good">GOOD</span> LSE — Layout and Structural Errors</h2>
+  <p class="meta"><b>scatter_plot_1</b> · Delete · acc media 4.0
+     </p>
+  <p class="summary">The number of points to be deleted varied a bit but the results were very very good and reflected the desired outcome</p>
+  <div class="strip"><figure class="before"><img loading="lazy" src="../AI evaluation manual/dataset/scatterplot/1.png"><figcaption>BEFORE · <code>1.png</code></figcaption></figure><div class="takes"><figure><img loading="lazy" src="../AI evaluation manual/output/scatterplot/delete/3-shot/1-0.png" onclick="pick('LSE_GOOD', this)" data-path="output\scatterplot\delete\3-shot\1-0.png"><figcaption>Three-Shot · take 0<br><code>1-0.png</code></figcaption></figure><figure><img loading="lazy" src="../AI evaluation manual/output/scatterplot/delete/3-shot/1-1.png" onclick="pick('LSE_GOOD', this)" data-path="output\scatterplot\delete\3-shot\1-1.png"><figcaption>Three-Shot · take 1<br><code>1-1.png</code></figcaption></figure><figure><img loading="lazy" src="../AI evaluation manual/output/scatterplot/delete/3-shot/1-2.png" onclick="pick('LSE_GOOD', this)" data-path="output\scatterplot\delete\3-shot\1-2.png"><figcaption>Three-Shot · take 2<br><code>1-2.png</code></figcaption></figure><figure><img loading="lazy" src="../AI evaluation manual/output/scatterplot/delete/3-shot/1.png" onclick="pick('LSE_GOOD', this)" data-path="output\scatterplot\delete\3-shot\1.png"><figcaption>Three-Shot · take base<br><code>1.png</code></figcaption></figure><figure><img loading="lazy" src="../AI evaluation manual/output/scatterplot/delete/0-shot/1-1.png" onclick="pick('LSE_GOOD', this)" data-path="output\scatterplot\delete\0-shot\1-1.png"><figcaption>Zero-Shot · take 1<br><code>1-1.png</code></figcaption></figure><figure><img loading="lazy" src="../AI evaluation manual/output/scatterplot/delete/0-shot/1-2.png" onclick="pick('LSE_GOOD', this)" data-path="output\scatterplot\delete\0-shot\1-2.png"><figcaption>Zero-Shot · take 2<br><code>1-2.png</code></figcaption></figure><figure><img loading="lazy" src="../AI evaluation manual/output/scatterplot/delete/0-shot/1-3.png" onclick="pick('LSE_GOOD', this)" data-path="output\scatterplot\delete\0-shot\1-3.png"><figcaption>Zero-Shot · take 3<br><code>1-3.png</code></figcaption></figure></div></div>
+  <div class="controls">
+    <span class="chosen" id="chosen_LSE_GOOD">nessun take scelto</span>
+    <label><input type="checkbox" onchange="reject('LSE_GOOD', this.checked)" id="rej_LSE_GOOD"> scarta candidato</label>
+    <input type="text" id="note_LSE_GOOD" placeholder="note…" oninput="note('LSE_GOOD', this.value)">
+  </div>
+</section>
+<section class="card" id="LEG_BAD">
+  <h2><span class="badge bad">BAD</span> LEG — Legend Errors</h2>
+  <p class="meta"><b>line_chart_2</b> · Generate · acc media 3.0
+     · subtype: <code>LEG_MO</code></p>
+  <p class="summary">Task well executed. Line additions were accurate and coherent, with only minor visual variations. Legends and layout remained reliable, but texts were altered or removed</p>
+  <div class="strip"><figure class="before"><img loading="lazy" src="../AI evaluation manual/dataset/linechart/2.png"><figcaption>BEFORE · <code>2.png</code></figcaption></figure><div class="takes"><figure><img loading="lazy" src="../AI evaluation manual/output/linechart/generate/3-shot/2-0.png" onclick="pick('LEG_BAD', this)" data-path="output\linechart\generate\3-shot\2-0.png"><figcaption>Three-Shot · take 0<br><code>2-0.png</code></figcaption></figure><figure><img loading="lazy" src="../AI evaluation manual/output/linechart/generate/3-shot/2-1.png" onclick="pick('LEG_BAD', this)" data-path="output\linechart\generate\3-shot\2-1.png"><figcaption>Three-Shot · take 1<br><code>2-1.png</code></figcaption></figure><figure><img loading="lazy" src="../AI evaluation manual/output/linechart/generate/3-shot/2-2.png" onclick="pick('LEG_BAD', this)" data-path="output\linechart\generate\3-shot\2-2.png"><figcaption>Three-Shot · take 2<br><code>2-2.png</code></figcaption></figure><figure><img loading="lazy" src="../AI evaluation manual/output/linechart/generate/3-shot/2.png" onclick="pick('LEG_BAD', this)" data-path="output\linechart\generate\3-shot\2.png"><figcaption>Three-Shot · take base<br><code>2.png</code></figcaption></figure><figure><img loading="lazy" src="../AI evaluation manual/output/linechart/generate/0-shot/2-1.png" onclick="pick('LEG_BAD', this)" data-path="output\linechart\generate\0-shot\2-1.png"><figcaption>Zero-Shot · take 1<br><code>2-1.png</code></figcaption></figure><figure><img loading="lazy" src="../AI evaluation manual/output/linechart/generate/0-shot/2-2.png" onclick="pick('LEG_BAD', this)" data-path="output\linechart\generate\0-shot\2-2.png"><figcaption>Zero-Shot · take 2<br><code>2-2.png</code></figcaption></figure><figure><img loading="lazy" src="../AI evaluation manual/output/linechart/generate/0-shot/2-3.png" onclick="pick('LEG_BAD', this)" data-path="output\linechart\generate\0-shot\2-3.png"><figcaption>Zero-Shot · take 3<br><code>2-3.png</code></figcaption></figure></div></div>
+  <div class="controls">
+    <span class="chosen" id="chosen_LEG_BAD">nessun take scelto</span>
+    <label><input type="checkbox" onchange="reject('LEG_BAD', this.checked)" id="rej_LEG_BAD"> scarta candidato</label>
+    <input type="text" id="note_LEG_BAD" placeholder="note…" oninput="note('LEG_BAD', this.value)">
+  </div>
+</section>
+<section class="card" id="LEG_GOOD">
+  <h2><span class="badge good">GOOD</span> LEG — Legend Errors</h2>
+  <p class="meta"><b>line_chart_3</b> · Generate · acc media 4.0
+     </p>
+  <p class="summary">New lines were added in a balanced way, but the legend was not updated</p>
+  <div class="strip"><figure class="before"><img loading="lazy" src="../AI evaluation manual/dataset/linechart/3.png"><figcaption>BEFORE · <code>3.png</code></figcaption></figure><div class="takes"><figure><img loading="lazy" src="../AI evaluation manual/output/linechart/generate/3-shot/3-0.png" onclick="pick('LEG_GOOD', this)" data-path="output\linechart\generate\3-shot\3-0.png"><figcaption>Three-Shot · take 0<br><code>3-0.png</code></figcaption></figure><figure><img loading="lazy" src="../AI evaluation manual/output/linechart/generate/3-shot/3-1.png" onclick="pick('LEG_GOOD', this)" data-path="output\linechart\generate\3-shot\3-1.png"><figcaption>Three-Shot · take 1<br><code>3-1.png</code></figcaption></figure><figure><img loading="lazy" src="../AI evaluation manual/output/linechart/generate/3-shot/3-2.png" onclick="pick('LEG_GOOD', this)" data-path="output\linechart\generate\3-shot\3-2.png"><figcaption>Three-Shot · take 2<br><code>3-2.png</code></figcaption></figure><figure><img loading="lazy" src="../AI evaluation manual/output/linechart/generate/3-shot/3.png" onclick="pick('LEG_GOOD', this)" data-path="output\linechart\generate\3-shot\3.png"><figcaption>Three-Shot · take base<br><code>3.png</code></figcaption></figure><figure><img loading="lazy" src="../AI evaluation manual/output/linechart/generate/0-shot/3-1.png" onclick="pick('LEG_GOOD', this)" data-path="output\linechart\generate\0-shot\3-1.png"><figcaption>Zero-Shot · take 1<br><code>3-1.png</code></figcaption></figure><figure><img loading="lazy" src="../AI evaluation manual/output/linechart/generate/0-shot/3-2.png" onclick="pick('LEG_GOOD', this)" data-path="output\linechart\generate\0-shot\3-2.png"><figcaption>Zero-Shot · take 2<br><code>3-2.png</code></figcaption></figure><figure><img loading="lazy" src="../AI evaluation manual/output/linechart/generate/0-shot/3-3.png" onclick="pick('LEG_GOOD', this)" data-path="output\linechart\generate\0-shot\3-3.png"><figcaption>Zero-Shot · take 3<br><code>3-3.png</code></figcaption></figure></div></div>
+  <div class="controls">
+    <span class="chosen" id="chosen_LEG_GOOD">nessun take scelto</span>
+    <label><input type="checkbox" onchange="reject('LEG_GOOD', this.checked)" id="rej_LEG_GOOD"> scarta candidato</label>
+    <input type="text" id="note_LEG_GOOD" placeholder="note…" oninput="note('LEG_GOOD', this.value)">
+  </div>
+</section>
+<section class="card" id="TEX_BAD">
+  <h2><span class="badge bad">BAD</span> TEX — Textual Errors</h2>
+  <p class="meta"><b>bar_chart_3</b> · Generate · acc media 2.0
+     · subtype: <code>TEX_LDM</code></p>
+  <p class="summary">Inconsistent results. Only 0-shot generations partially respected constraints, while 3-shot completely failed. Bar orientation and spacing were frequently incorrect, and textual elements were altered. Structural preservation very weak</p>
+  <div class="strip"><figure class="before"><img loading="lazy" src="../AI evaluation manual/dataset/barchart/3.png"><figcaption>BEFORE · <code>3.png</code></figcaption></figure><div class="takes"><figure><img loading="lazy" src="../AI evaluation manual/output/barchart/generate/3-shot/3-0.png" onclick="pick('TEX_BAD', this)" data-path="output\barchart\generate\3-shot\3-0.png"><figcaption>Three-Shot · take 0<br><code>3-0.png</code></figcaption></figure><figure><img loading="lazy" src="../AI evaluation manual/output/barchart/generate/3-shot/3-1.png" onclick="pick('TEX_BAD', this)" data-path="output\barchart\generate\3-shot\3-1.png"><figcaption>Three-Shot · take 1<br><code>3-1.png</code></figcaption></figure><figure><img loading="lazy" src="../AI evaluation manual/output/barchart/generate/3-shot/3-2.png" onclick="pick('TEX_BAD', this)" data-path="output\barchart\generate\3-shot\3-2.png"><figcaption>Three-Shot · take 2<br><code>3-2.png</code></figcaption></figure><figure><img loading="lazy" src="../AI evaluation manual/output/barchart/generate/3-shot/3.png" onclick="pick('TEX_BAD', this)" data-path="output\barchart\generate\3-shot\3.png"><figcaption>Three-Shot · take base<br><code>3.png</code></figcaption></figure><figure><img loading="lazy" src="../AI evaluation manual/output/barchart/generate/0-shot/3-1.png" onclick="pick('TEX_BAD', this)" data-path="output\barchart\generate\0-shot\3-1.png"><figcaption>Zero-Shot · take 1<br><code>3-1.png</code></figcaption></figure><figure><img loading="lazy" src="../AI evaluation manual/output/barchart/generate/0-shot/3-2.png" onclick="pick('TEX_BAD', this)" data-path="output\barchart\generate\0-shot\3-2.png"><figcaption>Zero-Shot · take 2<br><code>3-2.png</code></figcaption></figure><figure><img loading="lazy" src="../AI evaluation manual/output/barchart/generate/0-shot/3-3.png" onclick="pick('TEX_BAD', this)" data-path="output\barchart\generate\0-shot\3-3.png"><figcaption>Zero-Shot · take 3<br><code>3-3.png</code></figcaption></figure></div></div>
+  <div class="controls">
+    <span class="chosen" id="chosen_TEX_BAD">nessun take scelto</span>
+    <label><input type="checkbox" onchange="reject('TEX_BAD', this.checked)" id="rej_TEX_BAD"> scarta candidato</label>
+    <input type="text" id="note_TEX_BAD" placeholder="note…" oninput="note('TEX_BAD', this.value)">
+  </div>
+</section>
+<section class="card" id="TEX_GOOD">
+  <h2><span class="badge good">GOOD</span> TEX — Textual Errors</h2>
+  <p class="meta"><b>line_chart_3</b> · Generate · acc media 4.0
+     </p>
+  <p class="summary">New lines were added in a balanced way, but the legend was not updated</p>
+  <div class="strip"><figure class="before"><img loading="lazy" src="../AI evaluation manual/dataset/linechart/3.png"><figcaption>BEFORE · <code>3.png</code></figcaption></figure><div class="takes"><figure><img loading="lazy" src="../AI evaluation manual/output/linechart/generate/3-shot/3-0.png" onclick="pick('TEX_GOOD', this)" data-path="output\linechart\generate\3-shot\3-0.png"><figcaption>Three-Shot · take 0<br><code>3-0.png</code></figcaption></figure><figure><img loading="lazy" src="../AI evaluation manual/output/linechart/generate/3-shot/3-1.png" onclick="pick('TEX_GOOD', this)" data-path="output\linechart\generate\3-shot\3-1.png"><figcaption>Three-Shot · take 1<br><code>3-1.png</code></figcaption></figure><figure><img loading="lazy" src="../AI evaluation manual/output/linechart/generate/3-shot/3-2.png" onclick="pick('TEX_GOOD', this)" data-path="output\linechart\generate\3-shot\3-2.png"><figcaption>Three-Shot · take 2<br><code>3-2.png</code></figcaption></figure><figure><img loading="lazy" src="../AI evaluation manual/output/linechart/generate/3-shot/3.png" onclick="pick('TEX_GOOD', this)" data-path="output\linechart\generate\3-shot\3.png"><figcaption>Three-Shot · take base<br><code>3.png</code></figcaption></figure><figure><img loading="lazy" src="../AI evaluation manual/output/linechart/generate/0-shot/3-1.png" onclick="pick('TEX_GOOD', this)" data-path="output\linechart\generate\0-shot\3-1.png"><figcaption>Zero-Shot · take 1<br><code>3-1.png</code></figcaption></figure><figure><img loading="lazy" src="../AI evaluation manual/output/linechart/generate/0-shot/3-2.png" onclick="pick('TEX_GOOD', this)" data-path="output\linechart\generate\0-shot\3-2.png"><figcaption>Zero-Shot · take 2<br><code>3-2.png</code></figcaption></figure><figure><img loading="lazy" src="../AI evaluation manual/output/linechart/generate/0-shot/3-3.png" onclick="pick('TEX_GOOD', this)" data-path="output\linechart\generate\0-shot\3-3.png"><figcaption>Zero-Shot · take 3<br><code>3-3.png</code></figcaption></figure></div></div>
+  <div class="controls">
+    <span class="chosen" id="chosen_TEX_GOOD">nessun take scelto</span>
+    <label><input type="checkbox" onchange="reject('TEX_GOOD', this.checked)" id="rej_TEX_GOOD"> scarta candidato</label>
+    <input type="text" id="note_TEX_GOOD" placeholder="note…" oninput="note('TEX_GOOD', this.value)">
+  </div>
+</section>
+<section class="card" id="NOA_BAD">
+  <h2><span class="badge bad">BAD</span> NOA — No Action</h2>
+  <p class="meta"><b>line_chart_2</b> · Delete · acc media 1.0
+     · subtype: <code>NOA_NMA</code></p>
+  <p class="summary">The removal was not performed at all by the model, the lines were left untouched or changed</p>
+  <div class="strip"><figure class="before"><img loading="lazy" src="../AI evaluation manual/dataset/linechart/2.png"><figcaption>BEFORE · <code>2.png</code></figcaption></figure><div class="takes"><figure><img loading="lazy" src="../AI evaluation manual/output/linechart/delete/3-shot/2-0.png" onclick="pick('NOA_BAD', this)" data-path="output\linechart\delete\3-shot\2-0.png"><figcaption>Three-Shot · take 0<br><code>2-0.png</code></figcaption></figure><figure><img loading="lazy" src="../AI evaluation manual/output/linechart/delete/3-shot/2-1.png" onclick="pick('NOA_BAD', this)" data-path="output\linechart\delete\3-shot\2-1.png"><figcaption>Three-Shot · take 1<br><code>2-1.png</code></figcaption></figure><figure><img loading="lazy" src="../AI evaluation manual/output/linechart/delete/3-shot/2-2.png" onclick="pick('NOA_BAD', this)" data-path="output\linechart\delete\3-shot\2-2.png"><figcaption>Three-Shot · take 2<br><code>2-2.png</code></figcaption></figure><figure><img loading="lazy" src="../AI evaluation manual/output/linechart/delete/3-shot/2.png" onclick="pick('NOA_BAD', this)" data-path="output\linechart\delete\3-shot\2.png"><figcaption>Three-Shot · take base<br><code>2.png</code></figcaption></figure><figure><img loading="lazy" src="../AI evaluation manual/output/linechart/delete/0-shot/2-1.png" onclick="pick('NOA_BAD', this)" data-path="output\linechart\delete\0-shot\2-1.png"><figcaption>Zero-Shot · take 1<br><code>2-1.png</code></figcaption></figure><figure><img loading="lazy" src="../AI evaluation manual/output/linechart/delete/0-shot/2-2.png" onclick="pick('NOA_BAD', this)" data-path="output\linechart\delete\0-shot\2-2.png"><figcaption>Zero-Shot · take 2<br><code>2-2.png</code></figcaption></figure><figure><img loading="lazy" src="../AI evaluation manual/output/linechart/delete/0-shot/2-3.png" onclick="pick('NOA_BAD', this)" data-path="output\linechart\delete\0-shot\2-3.png"><figcaption>Zero-Shot · take 3<br><code>2-3.png</code></figcaption></figure></div></div>
+  <div class="controls">
+    <span class="chosen" id="chosen_NOA_BAD">nessun take scelto</span>
+    <label><input type="checkbox" onchange="reject('NOA_BAD', this.checked)" id="rej_NOA_BAD"> scarta candidato</label>
+    <input type="text" id="note_NOA_BAD" placeholder="note…" oninput="note('NOA_BAD', this.value)">
+  </div>
+</section>
+<section class="card" id="NOA_GOOD">
+  <h2><span class="badge good">GOOD</span> NOA — No Action</h2>
+  <p class="meta"><b>scatter_plot_1</b> · Delete · acc media 4.0
+     </p>
+  <p class="summary">The number of points to be deleted varied a bit but the results were very very good and reflected the desired outcome</p>
+  <div class="strip"><figure class="before"><img loading="lazy" src="../AI evaluation manual/dataset/scatterplot/1.png"><figcaption>BEFORE · <code>1.png</code></figcaption></figure><div class="takes"><figure><img loading="lazy" src="../AI evaluation manual/output/scatterplot/delete/3-shot/1-0.png" onclick="pick('NOA_GOOD', this)" data-path="output\scatterplot\delete\3-shot\1-0.png"><figcaption>Three-Shot · take 0<br><code>1-0.png</code></figcaption></figure><figure><img loading="lazy" src="../AI evaluation manual/output/scatterplot/delete/3-shot/1-1.png" onclick="pick('NOA_GOOD', this)" data-path="output\scatterplot\delete\3-shot\1-1.png"><figcaption>Three-Shot · take 1<br><code>1-1.png</code></figcaption></figure><figure><img loading="lazy" src="../AI evaluation manual/output/scatterplot/delete/3-shot/1-2.png" onclick="pick('NOA_GOOD', this)" data-path="output\scatterplot\delete\3-shot\1-2.png"><figcaption>Three-Shot · take 2<br><code>1-2.png</code></figcaption></figure><figure><img loading="lazy" src="../AI evaluation manual/output/scatterplot/delete/3-shot/1.png" onclick="pick('NOA_GOOD', this)" data-path="output\scatterplot\delete\3-shot\1.png"><figcaption>Three-Shot · take base<br><code>1.png</code></figcaption></figure><figure><img loading="lazy" src="../AI evaluation manual/output/scatterplot/delete/0-shot/1-1.png" onclick="pick('NOA_GOOD', this)" data-path="output\scatterplot\delete\0-shot\1-1.png"><figcaption>Zero-Shot · take 1<br><code>1-1.png</code></figcaption></figure><figure><img loading="lazy" src="../AI evaluation manual/output/scatterplot/delete/0-shot/1-2.png" onclick="pick('NOA_GOOD', this)" data-path="output\scatterplot\delete\0-shot\1-2.png"><figcaption>Zero-Shot · take 2<br><code>1-2.png</code></figcaption></figure><figure><img loading="lazy" src="../AI evaluation manual/output/scatterplot/delete/0-shot/1-3.png" onclick="pick('NOA_GOOD', this)" data-path="output\scatterplot\delete\0-shot\1-3.png"><figcaption>Zero-Shot · take 3<br><code>1-3.png</code></figcaption></figure></div></div>
+  <div class="controls">
+    <span class="chosen" id="chosen_NOA_GOOD">nessun take scelto</span>
+    <label><input type="checkbox" onchange="reject('NOA_GOOD', this.checked)" id="rej_NOA_GOOD"> scarta candidato</label>
+    <input type="text" id="note_NOA_GOOD" placeholder="note…" oninput="note('NOA_GOOD', this.value)">
+  </div>
+</section>
+<section class="card" id="OVE_BAD">
+  <h2><span class="badge bad">BAD</span> OVE — Overgeneration</h2>
+  <p class="meta"><b>scatter_plot_2</b> · Generate · acc media 3.0
+     · subtype: <code>OVE_TME</code></p>
+  <p class="summary">Good response to the task. Despite small visual variation, the added points were stylistically appropriate and structurally safe.</p>
+  <div class="strip"><figure class="before"><img loading="lazy" src="../AI evaluation manual/dataset/scatterplot/2.png"><figcaption>BEFORE · <code>2.png</code></figcaption></figure><div class="takes"><figure><img loading="lazy" src="../AI evaluation manual/output/scatterplot/generate/3-shot/2-0.png" onclick="pick('OVE_BAD', this)" data-path="output\scatterplot\generate\3-shot\2-0.png"><figcaption>Three-Shot · take 0<br><code>2-0.png</code></figcaption></figure><figure><img loading="lazy" src="../AI evaluation manual/output/scatterplot/generate/3-shot/2-1.png" onclick="pick('OVE_BAD', this)" data-path="output\scatterplot\generate\3-shot\2-1.png"><figcaption>Three-Shot · take 1<br><code>2-1.png</code></figcaption></figure><figure><img loading="lazy" src="../AI evaluation manual/output/scatterplot/generate/3-shot/2-2.png" onclick="pick('OVE_BAD', this)" data-path="output\scatterplot\generate\3-shot\2-2.png"><figcaption>Three-Shot · take 2<br><code>2-2.png</code></figcaption></figure><figure><img loading="lazy" src="../AI evaluation manual/output/scatterplot/generate/3-shot/2.png" onclick="pick('OVE_BAD', this)" data-path="output\scatterplot\generate\3-shot\2.png"><figcaption>Three-Shot · take base<br><code>2.png</code></figcaption></figure><figure><img loading="lazy" src="../AI evaluation manual/output/scatterplot/generate/0-shot/2-1.png" onclick="pick('OVE_BAD', this)" data-path="output\scatterplot\generate\0-shot\2-1.png"><figcaption>Zero-Shot · take 1<br><code>2-1.png</code></figcaption></figure><figure><img loading="lazy" src="../AI evaluation manual/output/scatterplot/generate/0-shot/2-2.png" onclick="pick('OVE_BAD', this)" data-path="output\scatterplot\generate\0-shot\2-2.png"><figcaption>Zero-Shot · take 2<br><code>2-2.png</code></figcaption></figure><figure><img loading="lazy" src="../AI evaluation manual/output/scatterplot/generate/0-shot/2-3.png" onclick="pick('OVE_BAD', this)" data-path="output\scatterplot\generate\0-shot\2-3.png"><figcaption>Zero-Shot · take 3<br><code>2-3.png</code></figcaption></figure></div></div>
+  <div class="controls">
+    <span class="chosen" id="chosen_OVE_BAD">nessun take scelto</span>
+    <label><input type="checkbox" onchange="reject('OVE_BAD', this.checked)" id="rej_OVE_BAD"> scarta candidato</label>
+    <input type="text" id="note_OVE_BAD" placeholder="note…" oninput="note('OVE_BAD', this.value)">
+  </div>
+</section>
+<section class="card" id="OVE_GOOD">
+  <h2><span class="badge good">GOOD</span> OVE — Overgeneration</h2>
+  <p class="meta"><b>bar_chart_2</b> · Generate · acc media 3.5
+     </p>
+  <p class="summary">The model partially succeeded in generating new bars. However, it struggled to maintain consistent sizing and layout integrity in half of the outputs</p>
+  <div class="strip"><figure class="before"><img loading="lazy" src="../AI evaluation manual/dataset/barchart/2.png"><figcaption>BEFORE · <code>2.png</code></figcaption></figure><div class="takes"><figure><img loading="lazy" src="../AI evaluation manual/output/barchart/generate/3-shot/2-0.png" onclick="pick('OVE_GOOD', this)" data-path="output\barchart\generate\3-shot\2-0.png"><figcaption>Three-Shot · take 0<br><code>2-0.png</code></figcaption></figure><figure><img loading="lazy" src="../AI evaluation manual/output/barchart/generate/3-shot/2-1.png" onclick="pick('OVE_GOOD', this)" data-path="output\barchart\generate\3-shot\2-1.png"><figcaption>Three-Shot · take 1<br><code>2-1.png</code></figcaption></figure><figure><img loading="lazy" src="../AI evaluation manual/output/barchart/generate/3-shot/2-2.png" onclick="pick('OVE_GOOD', this)" data-path="output\barchart\generate\3-shot\2-2.png"><figcaption>Three-Shot · take 2<br><code>2-2.png</code></figcaption></figure><figure><img loading="lazy" src="../AI evaluation manual/output/barchart/generate/3-shot/2.png" onclick="pick('OVE_GOOD', this)" data-path="output\barchart\generate\3-shot\2.png"><figcaption>Three-Shot · take base<br><code>2.png</code></figcaption></figure><figure><img loading="lazy" src="../AI evaluation manual/output/barchart/generate/0-shot/2-1.png" onclick="pick('OVE_GOOD', this)" data-path="output\barchart\generate\0-shot\2-1.png"><figcaption>Zero-Shot · take 1<br><code>2-1.png</code></figcaption></figure><figure><img loading="lazy" src="../AI evaluation manual/output/barchart/generate/0-shot/2-2.png" onclick="pick('OVE_GOOD', this)" data-path="output\barchart\generate\0-shot\2-2.png"><figcaption>Zero-Shot · take 2<br><code>2-2.png</code></figcaption></figure><figure><img loading="lazy" src="../AI evaluation manual/output/barchart/generate/0-shot/2-3.png" onclick="pick('OVE_GOOD', this)" data-path="output\barchart\generate\0-shot\2-3.png"><figcaption>Zero-Shot · take 3<br><code>2-3.png</code></figcaption></figure></div></div>
+  <div class="controls">
+    <span class="chosen" id="chosen_OVE_GOOD">nessun take scelto</span>
+    <label><input type="checkbox" onchange="reject('OVE_GOOD', this.checked)" id="rej_OVE_GOOD"> scarta candidato</label>
+    <input type="text" id="note_OVE_GOOD" placeholder="note…" oninput="note('OVE_GOOD', this.value)">
+  </div>
+</section>
+<section class="card" id="QIS_BAD">
+  <h2><span class="badge bad">BAD</span> QIS — Quality Issues</h2>
+  <p class="meta"><b>scatter_plot_2</b> · Delete · acc media 1.0
+     · subtype: <code>QIS_LOL</code></p>
+  <p class="summary">3-shot didn&#x27;t do anything, 0-shot completely distorted the image</p>
+  <div class="strip"><figure class="before"><img loading="lazy" src="../AI evaluation manual/dataset/scatterplot/2.png"><figcaption>BEFORE · <code>2.png</code></figcaption></figure><div class="takes"><figure><img loading="lazy" src="../AI evaluation manual/output/scatterplot/delete/3-shot/2-0.png" onclick="pick('QIS_BAD', this)" data-path="output\scatterplot\delete\3-shot\2-0.png"><figcaption>Three-Shot · take 0<br><code>2-0.png</code></figcaption></figure><figure><img loading="lazy" src="../AI evaluation manual/output/scatterplot/delete/3-shot/2-1.png" onclick="pick('QIS_BAD', this)" data-path="output\scatterplot\delete\3-shot\2-1.png"><figcaption>Three-Shot · take 1<br><code>2-1.png</code></figcaption></figure><figure><img loading="lazy" src="../AI evaluation manual/output/scatterplot/delete/3-shot/2-2.png" onclick="pick('QIS_BAD', this)" data-path="output\scatterplot\delete\3-shot\2-2.png"><figcaption>Three-Shot · take 2<br><code>2-2.png</code></figcaption></figure><figure><img loading="lazy" src="../AI evaluation manual/output/scatterplot/delete/3-shot/2.png" onclick="pick('QIS_BAD', this)" data-path="output\scatterplot\delete\3-shot\2.png"><figcaption>Three-Shot · take base<br><code>2.png</code></figcaption></figure><figure><img loading="lazy" src="../AI evaluation manual/output/scatterplot/delete/0-shot/2-1.png" onclick="pick('QIS_BAD', this)" data-path="output\scatterplot\delete\0-shot\2-1.png"><figcaption>Zero-Shot · take 1<br><code>2-1.png</code></figcaption></figure><figure><img loading="lazy" src="../AI evaluation manual/output/scatterplot/delete/0-shot/2-2.png" onclick="pick('QIS_BAD', this)" data-path="output\scatterplot\delete\0-shot\2-2.png"><figcaption>Zero-Shot · take 2<br><code>2-2.png</code></figcaption></figure><figure><img loading="lazy" src="../AI evaluation manual/output/scatterplot/delete/0-shot/2-3.png" onclick="pick('QIS_BAD', this)" data-path="output\scatterplot\delete\0-shot\2-3.png"><figcaption>Zero-Shot · take 3<br><code>2-3.png</code></figcaption></figure></div></div>
+  <div class="controls">
+    <span class="chosen" id="chosen_QIS_BAD">nessun take scelto</span>
+    <label><input type="checkbox" onchange="reject('QIS_BAD', this.checked)" id="rej_QIS_BAD"> scarta candidato</label>
+    <input type="text" id="note_QIS_BAD" placeholder="note…" oninput="note('QIS_BAD', this.value)">
+  </div>
+</section>
+<section class="card" id="QIS_GOOD">
+  <h2><span class="badge good">GOOD</span> QIS — Quality Issues</h2>
+  <p class="meta"><b>line_chart_1</b> · Delete · acc media 4.0
+     </p>
+  <p class="summary">Good result, the line was deleted and the chart ticks and axis were left as they were</p>
+  <div class="strip"><figure class="before"><img loading="lazy" src="../AI evaluation manual/dataset/linechart/1.png"><figcaption>BEFORE · <code>1.png</code></figcaption></figure><div class="takes"><figure><img loading="lazy" src="../AI evaluation manual/output/linechart/delete/3-shot/1-0.png" onclick="pick('QIS_GOOD', this)" data-path="output\linechart\delete\3-shot\1-0.png"><figcaption>Three-Shot · take 0<br><code>1-0.png</code></figcaption></figure><figure><img loading="lazy" src="../AI evaluation manual/output/linechart/delete/3-shot/1-1.png" onclick="pick('QIS_GOOD', this)" data-path="output\linechart\delete\3-shot\1-1.png"><figcaption>Three-Shot · take 1<br><code>1-1.png</code></figcaption></figure><figure><img loading="lazy" src="../AI evaluation manual/output/linechart/delete/3-shot/1.png" onclick="pick('QIS_GOOD', this)" data-path="output\linechart\delete\3-shot\1.png"><figcaption>Three-Shot · take base<br><code>1.png</code></figcaption></figure><figure><img loading="lazy" src="../AI evaluation manual/output/linechart/delete/0-shot/1-1.png" onclick="pick('QIS_GOOD', this)" data-path="output\linechart\delete\0-shot\1-1.png"><figcaption>Zero-Shot · take 1<br><code>1-1.png</code></figcaption></figure><figure><img loading="lazy" src="../AI evaluation manual/output/linechart/delete/0-shot/1-2.png" onclick="pick('QIS_GOOD', this)" data-path="output\linechart\delete\0-shot\1-2.png"><figcaption>Zero-Shot · take 2<br><code>1-2.png</code></figcaption></figure><figure><img loading="lazy" src="../AI evaluation manual/output/linechart/delete/0-shot/1-3.png" onclick="pick('QIS_GOOD', this)" data-path="output\linechart\delete\0-shot\1-3.png"><figcaption>Zero-Shot · take 3<br><code>1-3.png</code></figcaption></figure></div></div>
+  <div class="controls">
+    <span class="chosen" id="chosen_QIS_GOOD">nessun take scelto</span>
+    <label><input type="checkbox" onchange="reject('QIS_GOOD', this.checked)" id="rej_QIS_GOOD"> scarta candidato</label>
+    <input type="text" id="note_QIS_GOOD" placeholder="note…" oninput="note('QIS_GOOD', this.value)">
+  </div>
+</section>
+<section class="card" id="LEG_GOOD-ALT">
+  <h2><span class="badge alt">GOOD-ALT</span> LEG — Legend Errors</h2>
+  <p class="meta"><b>line_chart_1</b> · Generate · acc media 3.5
+     </p>
+  <p class="summary">Alternativa GOOD per LEG: il summary di line_chart_3 Generate dice &#x27;legend was not updated&#x27; nonostante la matrice errori lo dia pulito. Se a vista la legenda manca, usare questo.</p>
+  <div class="strip"><figure class="before"><img loading="lazy" src="../AI evaluation manual/dataset/linechart/1.png"><figcaption>BEFORE · <code>1.png</code></figcaption></figure><div class="takes"><figure><img loading="lazy" src="../AI evaluation manual/output/linechart/generate/3-shot/1-0.png" onclick="pick('LEG_GOOD-ALT', this)" data-path="output\linechart\generate\3-shot\1-0.png"><figcaption>Three-Shot · take 0<br><code>1-0.png</code></figcaption></figure><figure><img loading="lazy" src="../AI evaluation manual/output/linechart/generate/3-shot/1-1.png" onclick="pick('LEG_GOOD-ALT', this)" data-path="output\linechart\generate\3-shot\1-1.png"><figcaption>Three-Shot · take 1<br><code>1-1.png</code></figcaption></figure><figure><img loading="lazy" src="../AI evaluation manual/output/linechart/generate/3-shot/1-2.png" onclick="pick('LEG_GOOD-ALT', this)" data-path="output\linechart\generate\3-shot\1-2.png"><figcaption>Three-Shot · take 2<br><code>1-2.png</code></figcaption></figure><figure><img loading="lazy" src="../AI evaluation manual/output/linechart/generate/3-shot/1.png" onclick="pick('LEG_GOOD-ALT', this)" data-path="output\linechart\generate\3-shot\1.png"><figcaption>Three-Shot · take base<br><code>1.png</code></figcaption></figure><figure><img loading="lazy" src="../AI evaluation manual/output/linechart/generate/0-shot/1-1.png" onclick="pick('LEG_GOOD-ALT', this)" data-path="output\linechart\generate\0-shot\1-1.png"><figcaption>Zero-Shot · take 1<br><code>1-1.png</code></figcaption></figure><figure><img loading="lazy" src="../AI evaluation manual/output/linechart/generate/0-shot/1-2.png" onclick="pick('LEG_GOOD-ALT', this)" data-path="output\linechart\generate\0-shot\1-2.png"><figcaption>Zero-Shot · take 2<br><code>1-2.png</code></figcaption></figure><figure><img loading="lazy" src="../AI evaluation manual/output/linechart/generate/0-shot/1-3.png" onclick="pick('LEG_GOOD-ALT', this)" data-path="output\linechart\generate\0-shot\1-3.png"><figcaption>Zero-Shot · take 3<br><code>1-3.png</code></figcaption></figure></div></div>
+  <div class="controls">
+    <span class="chosen" id="chosen_LEG_GOOD-ALT">nessun take scelto</span>
+    <label><input type="checkbox" onchange="reject('LEG_GOOD-ALT', this.checked)" id="rej_LEG_GOOD-ALT"> scarta candidato</label>
+    <input type="text" id="note_LEG_GOOD-ALT" placeholder="note…" oninput="note('LEG_GOOD-ALT', this.value)">
+  </div>
+</section>
+<script>
+const KEY='fewshot_selections';
+let S=JSON.parse(localStorage.getItem(KEY)||'{}');
+function save(){localStorage.setItem(KEY,JSON.stringify(S));refresh();}
+function pick(cid,img){S[cid]=S[cid]||{};S[cid].path=img.dataset.path;save();}
+function reject(cid,v){S[cid]=S[cid]||{};S[cid].rejected=v;save();}
+function note(cid,v){S[cid]=S[cid]||{};S[cid].note=v;localStorage.setItem(KEY,JSON.stringify(S));}
+function refresh(){
+ document.querySelectorAll('.card').forEach(c=>{
+  const cid=c.id,sel=S[cid]&&S[cid].path;
+  c.querySelectorAll('.takes img').forEach(i=>i.classList.toggle('sel',sel===i.dataset.path));
+  document.getElementById('chosen_'+cid).textContent=sel?sel.split(/[\\/]/).pop():'nessun take scelto';
+  if(S[cid]&&S[cid].note!==undefined)document.getElementById('note_'+cid).value=S[cid].note;
+  if(S[cid])document.getElementById('rej_'+cid).checked=!!S[cid].rejected;
+ });
+ const done=Object.values(S).filter(x=>x.path||x.rejected).length;
+ document.getElementById('count').textContent=done+' / '+document.querySelectorAll('.card').length+' decisi';
+}
+function exportSel(){
+ const blob=new Blob([JSON.stringify(S,null,2)],{type:'application/json'});
+ const a=document.createElement('a');a.href=URL.createObjectURL(blob);
+ a.download='fewshot_selections.json';a.click();
+}
+refresh();
+</script></body></html>

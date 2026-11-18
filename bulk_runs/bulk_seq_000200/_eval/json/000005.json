@@ -1,0 +1,35 @@
+{
+  "executed": null,
+  "confidence_tier": "FAIL_LIKELY",
+  "confirmed_regions": [
+    {
+      "bbox": [
+        0,
+        0,
+        1260,
+        930
+      ],
+      "label": "changed"
+    },
+    {
+      "bbox": [
+        600,
+        900,
+        750,
+        960
+      ],
+      "label": "changed"
+    }
+  ],
+  "problems": [
+    "FULL_REDRAW"
+  ],
+  "rationale": "change fraction 0.542 too large for a targeted edit",
+  "change_fraction": 0.5424820963541667,
+  "route": "human_review",
+  "source": "991.png",
+  "category": "GENERATE",
+  "chart": "bar",
+  "method": "zero",
+  "output_path": "bulk_runs\\bulk_seq_000200\\outputs\\zero\\GENERATE\\bar\\r00991_c11_991_zero.png"
+}

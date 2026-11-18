@@ -1,0 +1,164 @@
+{
+  "timestamp": "2026-03-20T01:52:31.243681",
+  "run_name": "bulk_seq_000200",
+  "mode": "queue",
+  "paused": false,
+  "process": {
+    "pid": 28364,
+    "hostname": "ZioTeo",
+    "started_at": "2026-03-19T12:36:59.549880",
+    "stop_requested_at": null
+  },
+  "workers": 10,
+  "elapsed_seconds": 47731.416,
+  "avg_seconds_per_final_output": 1.658,
+  "last_job_update_at": "2026-03-20T01:52:24",
+  "next_job": null,
+  "jobs": {
+    "total": 14400,
+    "pending": 0,
+    "running": 2,
+    "done": 14396,
+    "error": 2
+  },
+  "results": {
+    "zero_rows": 14400,
+    "three_rows": 14396,
+    "error_rows": 332,
+    "done_final_outputs": 28796,
+    "done_generated_images": 57588,
+    "target_total_final_outputs": 28800,
+    "target_total_generated_images": 57600,
+    "completion_ratio": 0.999861,
+    "detection_tokens_total": 368409594
+  },
+  "estimated_costs": {
+    "image_cost_usd": 2399.69196,
+    "detection_cost_usd": 55.261439,
+    "total_cost_usd": 2454.953399,
+    "remaining_budget_usd": 2545.046601,
+    "state_pair_cost_only_usd": 2399.52528
+  },
+  "latest_outputs": [
+    {
+      "method": "three",
+      "category": "GENERATE",
+      "chart_type": "scatter",
+      "round_index": 1199,
+      "cell_index": 9,
+      "output_relpath": "outputs/three/GENERATE/scatter/r01199_c09_53833_three.png",
+      "output_exists": true
+    },
+    {
+      "method": "three",
+      "category": "GENERATE",
+      "chart_type": "pie",
+      "round_index": 1199,
+      "cell_index": 8,
+      "output_relpath": "outputs/three/GENERATE/pie/r01199_c08_43458_three.png",
+      "output_exists": true
+    },
+    {
+      "method": "three",
+      "category": "EDIT",
+      "chart_type": "bar",
+      "round_index": 1199,
+      "cell_index": 7,
+      "output_relpath": "outputs/three/EDIT/bar/r01199_c07_1199_three.png",
+      "output_exists": true
+    },
+    {
+      "method": "three",
+      "category": "EDIT",
+      "chart_type": "line",
+      "round_index": 1199,
+      "cell_index": 6,
+      "output_relpath": "outputs/three/EDIT/line/r01199_c06_52262_three.png",
+      "output_exists": true
+    },
+    {
+      "method": "zero",
+      "category": "GENERATE",
+      "chart_type": "bar",
+      "round_index": 1199,
+      "cell_index": 11,
+      "output_relpath": "outputs/zero/GENERATE/bar/r01199_c11_1199_zero.png",
+      "output_exists": true
+    },
+    {
+      "method": "three",
+      "category": "EDIT",
+      "chart_type": "scatter",
+      "round_index": 1199,
+      "cell_index": 5,
+      "output_relpath": "outputs/three/EDIT/scatter/r01199_c05_53833_three.png",
+      "output_exists": true
+    },
+    {
+      "method": "three",
+      "category": "DELETE",
+      "chart_type": "bar",
+      "round_index": 1199,
+      "cell_index": 3,
+      "output_relpath": "outputs/three/DELETE/bar/r01199_c03_1199_three.png",
+      "output_exists": true
+    },
+    {
+      "method": "zero",
+      "category": "GENERATE",
+      "chart_type": "line",
+      "round_index": 1199,
+      "cell_index": 10,
+      "output_relpath": "outputs/zero/GENERATE/line/r01199_c10_52262_zero.png",
+      "output_exists": true
+    }
+  ],
+  "recent_errors": [
+    {
+      "created_at": "2026-03-20T01:02:39",
+      "round_index": 1172,
+      "cell_index": 0,
+      "category": "DELETE",
+      "chart_type": "pie",
+      "error": "No image_generation_call result returned by Responses API."
+    },
+    {
+      "created_at": "2026-03-20T01:01:55",
+      "round_index": 1172,
+      "cell_index": 0,
+      "category": "DELETE",
+      "chart_type": "pie",
+      "error": "No image_generation_call result returned by Responses API."
+    },
+    {
+      "created_at": "2026-03-20T01:01:10",
+      "round_index": 1172,
+      "cell_index": 0,
+      "category": "DELETE",
+      "chart_type": "pie",
+      "error": "No image_generation_call result returned by Responses API."
+    },
+    {
+      "created_at": "2026-03-20T01:00:24",
+      "round_index": 1172,
+      "cell_index": 0,
+      "category": "DELETE",
+      "chart_type": "pie",
+      "error": "No image_generation_call result returned by Responses API."
+    },
+    {
+      "created_at": "2026-03-20T00:59:37",
+      "round_index": 1172,
+      "cell_index": 0,
+      "category": "DELETE",
+      "chart_type": "pie",
+      "error": "No image_generation_call result returned by Responses API."
+    }
+  ],
+  "plan": {
+    "planned_full_rounds": 1200,
+    "target_images_per_group": 1200,
+    "planned_total_jobs": 14400,
+    "limit_reason": "target"
+  }
+}

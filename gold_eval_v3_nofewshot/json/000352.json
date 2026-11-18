@@ -1,0 +1,31 @@
+{
+  "families": {
+    "NOACT": false,
+    "OVERGEN": false,
+    "UNREQ": true,
+    "COLOR": true,
+    "LAYOUT": false,
+    "LGND": false,
+    "TEXT": false,
+    "QUALITY": false
+  },
+  "occurrences": [],
+  "accuracy": 2,
+  "executed": true,
+  "confidence_tier": "FAIL_LIKELY",
+  "rationale": "The requested point with id=57 was not removed; instead, new points were added and the color of existing points was altered, violating the request to only remove the specified point without modifying others.",
+  "confirmed_regions": [],
+  "problems": [
+    "UNREQ",
+    "COLOR"
+  ],
+  "data_integrity": 0,
+  "change_fraction": 0.07869140625,
+  "route": "human_review",
+  "pair_id": "gold_scatter_DELETE_zero_10",
+  "source": "40446.png",
+  "category": "DELETE",
+  "chart": "scatter",
+  "method": "zero",
+  "output_path": "bulk_runs\\bulk_seq_000200\\outputs\\zero\\DELETE\\scatter\\r00035_c01_40446_zero.png"
+}

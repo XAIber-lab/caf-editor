@@ -1,0 +1,26 @@
+{
+  "executed": true,
+  "accuracy": 4,
+  "families": {
+    "URE": false,
+    "INC": false,
+    "LSE": false,
+    "LEG": false,
+    "TEX": false,
+    "NOA": false,
+    "OVE": false,
+    "QIS": false
+  },
+  "confidence_tier": "PASS_CONFIRMED",
+  "confirmed_regions": [],
+  "rationale": "The chart now contains 5 new bars (total 10) added below the original ones, maintaining the same style, spacing, and alignment; no text or layout was altered.",
+  "problems": [],
+  "change_fraction": 0.35764729817708335,
+  "route": "auto_accept",
+  "pair_id": "gold_bar_GENERATE_zero_12",
+  "source": "825.png",
+  "category": "GENERATE",
+  "chart": "bar",
+  "method": "zero",
+  "output_path": "bulk_runs\\bulk_seq_000200\\outputs\\zero\\GENERATE\\bar\\r00825_c11_825_zero.png"
+}

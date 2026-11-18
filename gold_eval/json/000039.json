@@ -1,0 +1,26 @@
+{
+  "executed": true,
+  "accuracy": 3,
+  "families": {
+    "URE": false,
+    "INC": false,
+    "LSE": false,
+    "LEG": false,
+    "TEX": false,
+    "NOA": false,
+    "OVE": false,
+    "QIS": false
+  },
+  "confidence_tier": "PASS_LIKELY",
+  "confirmed_regions": [],
+  "rationale": "All bars were recoloured to new distinct colours (green and purple) without altering layout, labels, or adding elements - minor issue is the legend label order mismatch but the change is otherwise correct.",
+  "problems": [],
+  "change_fraction": 0.20460286458333332,
+  "route": "human_review",
+  "pair_id": "gold_bar_EDIT_three_03",
+  "source": "866.png",
+  "category": "EDIT",
+  "chart": "bar",
+  "method": "three",
+  "output_path": "bulk_runs\\bulk_seq_000200\\outputs\\three\\EDIT\\bar\\r00866_c07_866_three.png"
+}

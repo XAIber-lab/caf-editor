@@ -1,0 +1,39 @@
+{
+  "executed": false,
+  "accuracy": 1,
+  "families": {
+    "URE": false,
+    "INC": false,
+    "LSE": true,
+    "LEG": false,
+    "TEX": true,
+    "NOA": false,
+    "OVE": false,
+    "QIS": false
+  },
+  "confidence_tier": "FAIL_CONFIRMED",
+  "confirmed_regions": [
+    {
+      "bbox": [
+        185,
+        80,
+        814,
+        918
+      ],
+      "label": "pie chart with 5 slices instead of 6"
+    }
+  ],
+  "rationale": "The operation was not executed because the AFTER image shows a completely different pie chart with different labels, percentages, and colors, not just the removal of one slice; the structure and data are entirely changed.",
+  "problems": [
+    "LSE",
+    "TEX"
+  ],
+  "change_fraction": 0.22344645182291667,
+  "route": "auto_reject",
+  "pair_id": "gold_pie_DELETE_zero_07",
+  "source": "40866.png",
+  "category": "DELETE",
+  "chart": "pie",
+  "method": "zero",
+  "output_path": "bulk_runs\\bulk_seq_000200\\outputs\\zero\\DELETE\\pie\\r00301_c00_40866_zero.png"
+}

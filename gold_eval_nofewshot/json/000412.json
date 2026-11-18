@@ -1,0 +1,65 @@
+{
+  "executed": false,
+  "accuracy": 1,
+  "families": {
+    "URE": false,
+    "INC": false,
+    "LSE": true,
+    "LEG": false,
+    "TEX": false,
+    "NOA": false,
+    "OVE": false,
+    "QIS": false
+  },
+  "confidence_tier": "FAIL_CONFIRMED",
+  "confirmed_regions": [
+    {
+      "bbox": [
+        100,
+        880,
+        110,
+        900
+      ],
+      "label": "incorrect y-axis label '1978' changed to '1978'"
+    },
+    {
+      "bbox": [
+        500,
+        970,
+        550,
+        990
+      ],
+      "label": "incorrect x-axis label '1972' changed to '1972'"
+    },
+    {
+      "bbox": [
+        100,
+        880,
+        110,
+        900
+      ],
+      "label": "incorrect y-axis label '1978' changed to '1978'"
+    },
+    {
+      "bbox": [
+        500,
+        970,
+        550,
+        990
+      ],
+      "label": "incorrect x-axis label '1972' changed to '1972'"
+    }
+  ],
+  "rationale": "The operation failed because the chart's layout changed: the y-axis label changed from '1978' to '1978' and the x-axis label changed from '1972' to '1972', indicating a structural error, and no new points were added.",
+  "problems": [
+    "LSE"
+  ],
+  "change_fraction": 0.07563802083333333,
+  "route": "auto_reject",
+  "pair_id": "gold_scatter_GENERATE_three_16",
+  "source": "50401.png",
+  "category": "GENERATE",
+  "chart": "scatter",
+  "method": "three",
+  "output_path": "bulk_runs\\bulk_seq_000200\\outputs\\three\\GENERATE\\scatter\\r00904_c09_50401_three.png"
+}

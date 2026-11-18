@@ -1,0 +1,23 @@
+{% extends "base.html" %}
+{% block content %}
+<h1>{{ t("title_h1") }}</h1>
+{% if pilot %}<p class="help">{{ t("pilot_note") }}</p>{% endif %}
+
+<h3>{{ t("consent_what") }}</h3>
+<ol>
+  <li>{{ t("consent_s1") | safe }}</li>
+  <li>{{ t("consent_s2") | safe }}</li>
+  <li>{{ t("consent_s3") | safe }}</li>
+</ol>
+
+<div class="rulebox">{{ t("consent_rule") | safe }}</div>
+
+<p>{{ t("consent_time").format(n=n_pairs, mins=minutes) | safe }}</p>
+
+<h3>{{ t("consent_h") }}</h3>
+<p>{{ t("consent_text") }}</p>
+
+<form method="post">
+  <button type="submit">{{ t("consent_btn") }}</button>
+</form>
+{% endblock %}

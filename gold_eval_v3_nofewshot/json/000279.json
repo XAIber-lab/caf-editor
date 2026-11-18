@@ -1,0 +1,42 @@
+{
+  "families": {
+    "NOACT": false,
+    "OVERGEN": false,
+    "UNREQ": false,
+    "COLOR": true,
+    "LAYOUT": false,
+    "LGND": true,
+    "TEXT": false,
+    "QUALITY": false
+  },
+  "occurrences": [
+    {
+      "family": "COLOR",
+      "subtype": "COLOR_WHP",
+      "grain": "PAR"
+    },
+    {
+      "family": "LGND",
+      "subtype": "LGND_OUT",
+      "grain": "ELM"
+    }
+  ],
+  "accuracy": 3,
+  "executed": true,
+  "confidence_tier": "PASS_LIKELY",
+  "rationale": "The colour palette was changed as requested, but the legend was not updated to reflect the new colours, resulting in a mismatch between the labels and the slice colours.",
+  "confirmed_regions": [],
+  "problems": [
+    "COLOR",
+    "LGND"
+  ],
+  "data_integrity": 1,
+  "change_fraction": 0.434375,
+  "route": "human_review",
+  "pair_id": "gold_pie_EDIT_zero_09",
+  "source": "44940.png",
+  "category": "EDIT",
+  "chart": "pie",
+  "method": "zero",
+  "output_path": "bulk_runs\\bulk_seq_001200\\outputs\\zero\\EDIT\\pie\\r01694_c04_44940_zero.png"
+}

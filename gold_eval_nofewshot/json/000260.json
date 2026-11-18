@@ -1,0 +1,36 @@
+{
+  "executed": true,
+  "accuracy": 4,
+  "families": {
+    "URE": false,
+    "INC": false,
+    "LSE": false,
+    "LEG": false,
+    "TEX": false,
+    "NOA": false,
+    "OVE": false,
+    "QIS": false
+  },
+  "confidence_tier": "PASS_CONFIRMED",
+  "confirmed_regions": [
+    {
+      "bbox": [
+        218,
+        84,
+        780,
+        864
+      ],
+      "label": "pie chart with updated color palette"
+    }
+  ],
+  "rationale": "The pie chart's color palette was changed to a clearly different set of hues without altering any other element, layout, or text, and the operation was executed cleanly.",
+  "problems": [],
+  "change_fraction": 0.44355631510416665,
+  "route": "auto_accept",
+  "pair_id": "gold_pie_EDIT_three_08",
+  "source": "43450.png",
+  "category": "EDIT",
+  "chart": "pie",
+  "method": "three",
+  "output_path": "bulk_runs\\bulk_seq_000200\\outputs\\three\\EDIT\\pie\\r01195_c04_43450_three.png"
+}

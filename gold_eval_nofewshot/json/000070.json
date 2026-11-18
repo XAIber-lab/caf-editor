@@ -1,0 +1,39 @@
+{
+  "executed": false,
+  "accuracy": 1,
+  "families": {
+    "URE": false,
+    "INC": true,
+    "LSE": false,
+    "LEG": true,
+    "TEX": false,
+    "NOA": false,
+    "OVE": false,
+    "QIS": false
+  },
+  "confidence_tier": "FAIL_CONFIRMED",
+  "confirmed_regions": [
+    {
+      "bbox": [
+        175,
+        50,
+        978,
+        860
+      ],
+      "label": "legend changed from blue and green to red and orange"
+    }
+  ],
+  "rationale": "The operation requested was to change only the color of all bars, but the legend was also updated with new colors, and the bar colors were changed to red and orange instead of the original blue and green, which constitutes a wrong color application and an incorrect legend update.",
+  "problems": [
+    "INC",
+    "LEG"
+  ],
+  "change_fraction": 0.20633138020833333,
+  "route": "auto_reject",
+  "pair_id": "gold_bar_EDIT_zero_16",
+  "source": "8.png",
+  "category": "EDIT",
+  "chart": "bar",
+  "method": "zero",
+  "output_path": "bulk_runs\\bulk_seq_000200\\outputs\\zero\\EDIT\\bar\\r00008_c07_8_zero.png"
+}

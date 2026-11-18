@@ -1,0 +1,33 @@
+{
+  "families": {
+    "NOACT": false,
+    "OVERGEN": true,
+    "UNREQ": true,
+    "COLOR": true,
+    "LAYOUT": true,
+    "LGND": false,
+    "TEXT": false,
+    "QUALITY": false
+  },
+  "occurrences": [],
+  "accuracy": 1,
+  "executed": true,
+  "confidence_tier": "FAIL_CONFIRMED",
+  "rationale": "The operation failed because the chart was completely regenerated with incorrect colors, added points, changed axis labels, and altered plotted values, violating all constraints.",
+  "confirmed_regions": [],
+  "problems": [
+    "OVERGEN",
+    "UNREQ",
+    "COLOR",
+    "LAYOUT"
+  ],
+  "data_integrity": 0,
+  "change_fraction": 0.046597493489583336,
+  "route": "auto_reject",
+  "pair_id": "gold_scatter_GENERATE_three_01",
+  "source": "40256.png",
+  "category": "GENERATE",
+  "chart": "scatter",
+  "method": "three",
+  "output_path": "bulk_runs\\bulk_seq_000200\\outputs\\three\\GENERATE\\scatter\\r00019_c09_40256_three.png"
+}

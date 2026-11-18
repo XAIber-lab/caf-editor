@@ -1,0 +1,31 @@
+{
+  "executed": false,
+  "accuracy": 1,
+  "families": {
+    "URE": true,
+    "INC": false,
+    "LSE": true,
+    "LEG": true,
+    "TEX": true,
+    "NOA": false,
+    "OVE": false,
+    "QIS": false
+  },
+  "confidence_tier": "FAIL_CONFIRMED",
+  "confirmed_regions": [],
+  "rationale": "The chart was completely redrawn with new colours and missing labels, text, and legend - a massive structural change, not a simple addition.",
+  "problems": [
+    "URE",
+    "LSE",
+    "LEG",
+    "TEX"
+  ],
+  "change_fraction": 0.19150472005208333,
+  "route": "auto_reject",
+  "pair_id": "gold_pie_GENERATE_zero_17",
+  "source": "43706.png",
+  "category": "GENERATE",
+  "chart": "pie",
+  "method": "zero",
+  "output_path": "bulk_runs\\bulk_seq_001200\\outputs\\zero\\GENERATE\\pie\\r01280_c08_43706_zero.png"
+}

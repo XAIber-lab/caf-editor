@@ -1,0 +1,42 @@
+{
+  "executed": null,
+  "confidence_tier": "UNCERTAIN",
+  "confirmed_regions": [
+    {
+      "bbox": [
+        0,
+        0,
+        1280,
+        960
+      ],
+      "label": "changed"
+    },
+    {
+      "bbox": [
+        1140,
+        510,
+        1170,
+        540
+      ],
+      "label": "changed"
+    },
+    {
+      "bbox": [
+        1140,
+        270,
+        1170,
+        300
+      ],
+      "label": "changed"
+    }
+  ],
+  "problems": [],
+  "rationale": "localized change fraction 0.357",
+  "change_fraction": 0.35675048828125,
+  "route": "human_review",
+  "source": "786.png",
+  "category": "DELETE",
+  "chart": "bar",
+  "method": "three",
+  "output_path": "bulk_runs\\bulk_seq_000200\\outputs\\three\\DELETE\\bar\\r00786_c03_786_three.png"
+}

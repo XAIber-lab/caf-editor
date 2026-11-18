@@ -1,0 +1,52 @@
+{
+  "families": {
+    "NOACT": true,
+    "OVERGEN": false,
+    "UNREQ": false,
+    "COLOR": false,
+    "LAYOUT": true,
+    "LGND": false,
+    "TEXT": false,
+    "QUALITY": false
+  },
+  "occurrences": [
+    {
+      "family": "NOACT",
+      "subtype": "NOACT_IGN",
+      "grain": "PAR"
+    },
+    {
+      "family": "LAYOUT",
+      "subtype": "LAYOUT_VAL",
+      "grain": "PAR"
+    },
+    {
+      "family": "LAYOUT",
+      "subtype": "LAYOUT_MRM",
+      "grain": "PAR"
+    },
+    {
+      "family": "LAYOUT",
+      "subtype": "LAYOUT_GFR",
+      "grain": "PAR"
+    }
+  ],
+  "accuracy": 1,
+  "executed": false,
+  "confidence_tier": "FAIL_CONFIRMED",
+  "rationale": "Rather than adding points while preserving the scatter, the chart's existing point positions and count were substantially regenerated, with data marks and a y-axis tick removed.",
+  "confirmed_regions": [],
+  "problems": [
+    "NOACT",
+    "LAYOUT"
+  ],
+  "data_integrity": 1,
+  "change_fraction": 0.04119059244791667,
+  "route": "auto_reject",
+  "pair_id": "gold_scatter_GENERATE_zero_06",
+  "source": "53835.png",
+  "category": "GENERATE",
+  "chart": "scatter",
+  "method": "zero",
+  "output_path": "bulk_runs\\bulk_seq_001200\\outputs\\zero\\GENERATE\\scatter\\r01200_c09_53835_zero.png"
+}

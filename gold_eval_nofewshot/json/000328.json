@@ -1,0 +1,36 @@
+{
+  "executed": true,
+  "accuracy": 4,
+  "families": {
+    "URE": false,
+    "INC": false,
+    "LSE": false,
+    "LEG": false,
+    "TEX": false,
+    "NOA": false,
+    "OVE": false,
+    "QIS": false
+  },
+  "confidence_tier": "PASS_CONFIRMED",
+  "confirmed_regions": [
+    {
+      "bbox": [
+        144,
+        750,
+        160,
+        770
+      ],
+      "label": "point with id=18 removed"
+    }
+  ],
+  "rationale": "The AFTER image shows one fewer point than the BEFORE image, with all other visual elements unchanged, confirming the removal of a single point without introducing errors.",
+  "problems": [],
+  "change_fraction": 0.04686848958333333,
+  "route": "auto_accept",
+  "pair_id": "gold_scatter_DELETE_three_04",
+  "source": "48998.png",
+  "category": "DELETE",
+  "chart": "scatter",
+  "method": "three",
+  "output_path": "bulk_runs\\bulk_seq_000200\\outputs\\three\\DELETE\\scatter\\r00786_c01_48998_three.png"
+}

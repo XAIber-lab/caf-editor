@@ -1,0 +1,36 @@
+{
+  "executed": true,
+  "accuracy": 3,
+  "families": {
+    "URE": false,
+    "INC": false,
+    "LSE": false,
+    "LEG": false,
+    "TEX": false,
+    "NOA": false,
+    "OVE": false,
+    "QIS": false
+  },
+  "confidence_tier": "PASS_LIKELY",
+  "confirmed_regions": [
+    {
+      "bbox": [
+        120,
+        300,
+        300,
+        500
+      ],
+      "label": "new points added in the lower-left cluster"
+    }
+  ],
+  "rationale": "The operation added 5-7 new points in the lower-left cluster, matching the requested range of 3-10; the chart style is consistent, no other changes were made, and the total count is now visibly higher than 50.",
+  "problems": [],
+  "change_fraction": 0.02914794921875,
+  "route": "human_review",
+  "pair_id": "gold_scatter_GENERATE_zero_08",
+  "source": "47936.png",
+  "category": "GENERATE",
+  "chart": "scatter",
+  "method": "zero",
+  "output_path": "bulk_runs\\bulk_seq_000200\\outputs\\zero\\GENERATE\\scatter\\r00689_c09_47936_zero.png"
+}

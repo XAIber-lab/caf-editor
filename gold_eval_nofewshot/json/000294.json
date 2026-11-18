@@ -1,0 +1,40 @@
+{
+  "executed": true,
+  "accuracy": 2,
+  "families": {
+    "URE": false,
+    "INC": false,
+    "LSE": false,
+    "LEG": true,
+    "TEX": true,
+    "NOA": false,
+    "OVE": true,
+    "QIS": false
+  },
+  "confidence_tier": "FAIL_LIKELY",
+  "confirmed_regions": [
+    {
+      "bbox": [
+        170,
+        52,
+        828,
+        907
+      ],
+      "label": "pie chart with multiple slices"
+    }
+  ],
+  "rationale": "The operation was partially executed by adding new slices, but the legend and labels were removed, and too many slices were added, violating the constraints.",
+  "problems": [
+    "LEG",
+    "TEX",
+    "OVE"
+  ],
+  "change_fraction": 0.39088623046875,
+  "route": "human_review",
+  "pair_id": "gold_pie_GENERATE_three_06",
+  "source": "43557.png",
+  "category": "GENERATE",
+  "chart": "pie",
+  "method": "three",
+  "output_path": "bulk_runs\\bulk_seq_001200\\outputs\\three\\GENERATE\\pie\\r01235_c08_43557_three.png"
+}

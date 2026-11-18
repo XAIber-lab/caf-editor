@@ -1,0 +1,38 @@
+{
+  "executed": false,
+  "accuracy": 1,
+  "families": {
+    "URE": false,
+    "INC": false,
+    "LSE": true,
+    "LEG": false,
+    "TEX": false,
+    "NOA": false,
+    "OVE": false,
+    "QIS": false
+  },
+  "confidence_tier": "FAIL_CONFIRMED",
+  "confirmed_regions": [
+    {
+      "bbox": [
+        0,
+        0,
+        1000,
+        1000
+      ],
+      "label": "the entire chart has been altered, with bars removed and values changed"
+    }
+  ],
+  "rationale": "The operation was to remove the bar with id=2, but the AFTER image shows a completely different chart with different bars, values, and layout, indicating the operation was not executed correctly.",
+  "problems": [
+    "LSE"
+  ],
+  "change_fraction": 0.3628621419270833,
+  "route": "auto_reject",
+  "pair_id": "gold_bar_DELETE_zero_06",
+  "source": "1706.png",
+  "category": "DELETE",
+  "chart": "bar",
+  "method": "zero",
+  "output_path": "bulk_runs\\bulk_seq_001200\\outputs\\zero\\DELETE\\bar\\r01706_c03_1706_zero.png"
+}

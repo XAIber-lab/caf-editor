@@ -1,0 +1,42 @@
+{
+  "families": {
+    "NOACT": true,
+    "OVERGEN": true,
+    "UNREQ": false,
+    "COLOR": false,
+    "LAYOUT": false,
+    "LGND": false,
+    "TEXT": false,
+    "QUALITY": false
+  },
+  "occurrences": [
+    {
+      "family": "OVERGEN",
+      "subtype": "OVERGEN_TME",
+      "grain": "ELM"
+    },
+    {
+      "family": "NOACT",
+      "subtype": "NOACT_IGN",
+      "grain": "ELM"
+    }
+  ],
+  "accuracy": 2,
+  "executed": true,
+  "confidence_tier": "PASS_LIKELY",
+  "rationale": "The request was to add 2-5 bars, but the model added one new bar (1993.0) and changed the existing bars' values, which constitutes a major layout and value error, making the result almost bad.",
+  "confirmed_regions": [],
+  "problems": [
+    "NOACT",
+    "OVERGEN"
+  ],
+  "data_integrity": 0,
+  "change_fraction": 0.37604085286458333,
+  "route": "human_review",
+  "pair_id": "gold_bar_GENERATE_zero_06",
+  "source": "1673.png",
+  "category": "GENERATE",
+  "chart": "bar",
+  "method": "zero",
+  "output_path": "bulk_runs\\bulk_seq_001200\\outputs\\zero\\GENERATE\\bar\\r01673_c11_1673_zero.png"
+}

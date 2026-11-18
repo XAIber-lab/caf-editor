@@ -1,0 +1,29 @@
+{
+  "executed": false,
+  "accuracy": 2,
+  "families": {
+    "URE": false,
+    "INC": true,
+    "LSE": false,
+    "LEG": true,
+    "TEX": false,
+    "NOA": false,
+    "OVE": false,
+    "QIS": false
+  },
+  "confidence_tier": "FAIL_LIKELY",
+  "confirmed_regions": [],
+  "rationale": "The bars were recoloured but the wrong hues were used (red and orange instead of blue and green) and the legend was updated incorrectly - a major colour mismatch.",
+  "problems": [
+    "INC",
+    "LEG"
+  ],
+  "change_fraction": 0.20633138020833333,
+  "route": "human_review",
+  "pair_id": "gold_bar_EDIT_zero_16",
+  "source": "8.png",
+  "category": "EDIT",
+  "chart": "bar",
+  "method": "zero",
+  "output_path": "bulk_runs\\bulk_seq_000200\\outputs\\zero\\EDIT\\bar\\r00008_c07_8_zero.png"
+}

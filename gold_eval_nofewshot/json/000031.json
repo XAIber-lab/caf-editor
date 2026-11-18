@@ -1,0 +1,28 @@
+{
+  "executed": false,
+  "accuracy": 1,
+  "families": {
+    "URE": false,
+    "INC": false,
+    "LSE": true,
+    "LEG": false,
+    "TEX": false,
+    "NOA": false,
+    "OVE": false,
+    "QIS": false
+  },
+  "confidence_tier": "FAIL_CONFIRMED",
+  "confirmed_regions": [],
+  "rationale": "The operation was not executed; the bar for Guyana (id=1) was removed instead of id=3, and the chart's layout, axes, and labels were altered, violating the constraints.",
+  "problems": [
+    "LSE"
+  ],
+  "change_fraction": 0.25902587890625,
+  "route": "auto_reject",
+  "pair_id": "gold_bar_DELETE_zero_13",
+  "source": "1331.png",
+  "category": "DELETE",
+  "chart": "bar",
+  "method": "zero",
+  "output_path": "bulk_runs\\bulk_seq_001200\\outputs\\zero\\DELETE\\bar\\r01331_c03_1331_zero.png"
+}

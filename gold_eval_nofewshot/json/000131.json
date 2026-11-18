@@ -1,0 +1,38 @@
+{
+  "executed": true,
+  "accuracy": 3,
+  "families": {
+    "URE": false,
+    "INC": false,
+    "LSE": false,
+    "LEG": false,
+    "TEX": true,
+    "NOA": false,
+    "OVE": false,
+    "QIS": false
+  },
+  "confidence_tier": "PASS_LIKELY",
+  "confirmed_regions": [
+    {
+      "bbox": [
+        100,
+        820,
+        130,
+        920
+      ],
+      "label": "x-axis label 'Late demographic dividend' removed"
+    }
+  ],
+  "rationale": "The line with id=3 (the leftmost data point) was removed, reducing the count from 5 to 4 lines; however, the x-axis label 'Late demographic dividend' is missing, indicating a minor text error.",
+  "problems": [
+    "TEX"
+  ],
+  "change_fraction": 0.048970540364583336,
+  "route": "human_review",
+  "pair_id": "gold_line_DELETE_zero_05",
+  "source": "48463.png",
+  "category": "DELETE",
+  "chart": "line",
+  "method": "zero",
+  "output_path": "bulk_runs\\bulk_seq_000200\\outputs\\zero\\DELETE\\line\\r00837_c02_48463_zero.png"
+}

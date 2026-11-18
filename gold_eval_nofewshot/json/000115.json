@@ -1,0 +1,39 @@
+{
+  "executed": false,
+  "accuracy": 1,
+  "families": {
+    "URE": false,
+    "INC": false,
+    "LSE": true,
+    "LEG": true,
+    "TEX": false,
+    "NOA": false,
+    "OVE": false,
+    "QIS": false
+  },
+  "confidence_tier": "FAIL_CONFIRMED",
+  "confirmed_regions": [
+    {
+      "bbox": [
+        68,
+        30,
+        964,
+        924
+      ],
+      "label": "the chart area where the lines are plotted"
+    }
+  ],
+  "rationale": "The operation was not executed correctly because the line with id=3 was not removed; instead, the entire chart was altered, with the 1970 line missing and the legend updated incorrectly, indicating a major structural change rather than a simple deletion.",
+  "problems": [
+    "LSE",
+    "LEG"
+  ],
+  "change_fraction": 0.06763997395833334,
+  "route": "auto_reject",
+  "pair_id": "gold_line_DELETE_three_07",
+  "source": "51385.png",
+  "category": "DELETE",
+  "chart": "line",
+  "method": "three",
+  "output_path": "bulk_runs\\bulk_seq_000200\\outputs\\three\\DELETE\\line\\r01113_c02_51385_three.png"
+}

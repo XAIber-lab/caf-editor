@@ -1,0 +1,36 @@
+{
+  "executed": true,
+  "accuracy": 4,
+  "families": {
+    "URE": false,
+    "INC": false,
+    "LSE": false,
+    "LEG": false,
+    "TEX": false,
+    "NOA": false,
+    "OVE": false,
+    "QIS": false
+  },
+  "confidence_tier": "PASS_CONFIRMED",
+  "confirmed_regions": [
+    {
+      "bbox": [
+        138,
+        64,
+        980,
+        954
+      ],
+      "label": "added bars for new commodities"
+    }
+  ],
+  "rationale": "The operation added 6 new bars (for Rice, Bovine meat, Passenger vehicles, Sugar, Pharmaceutical, and Parts and accessories of office musical instrument) while preserving all existing elements, layout, and style, meeting the request exactly.",
+  "problems": [],
+  "change_fraction": 0.25212158203125,
+  "route": "auto_accept",
+  "pair_id": "gold_bar_GENERATE_three_00",
+  "source": "1476.png",
+  "category": "GENERATE",
+  "chart": "bar",
+  "method": "three",
+  "output_path": "bulk_runs\\bulk_seq_001200\\outputs\\three\\GENERATE\\bar\\r01476_c11_1476_three.png"
+}

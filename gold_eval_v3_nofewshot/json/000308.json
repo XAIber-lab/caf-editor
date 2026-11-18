@@ -1,0 +1,36 @@
+{
+  "families": {
+    "NOACT": true,
+    "OVERGEN": false,
+    "UNREQ": false,
+    "COLOR": false,
+    "LAYOUT": false,
+    "LGND": false,
+    "TEXT": false,
+    "QUALITY": false
+  },
+  "occurrences": [
+    {
+      "family": "NOACT",
+      "subtype": "NOACT_NMA",
+      "grain": "IMG"
+    }
+  ],
+  "accuracy": 1,
+  "executed": false,
+  "confidence_tier": "FAIL_CONFIRMED",
+  "rationale": "The requested change was not carried out; the chart in AFTER is a 3D version of the original pie chart without any new slices added, and the legend and text are missing.",
+  "confirmed_regions": [],
+  "problems": [
+    "NOACT"
+  ],
+  "data_integrity": 0,
+  "change_fraction": 0.16421549479166667,
+  "route": "auto_reject",
+  "pair_id": "gold_pie_GENERATE_zero_02",
+  "source": "42115.png",
+  "category": "GENERATE",
+  "chart": "pie",
+  "method": "zero",
+  "output_path": "bulk_runs\\bulk_seq_000200\\outputs\\zero\\GENERATE\\pie\\r00750_c08_42115_zero.png"
+}

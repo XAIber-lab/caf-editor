@@ -1,0 +1,26 @@
+{
+  "executed": true,
+  "accuracy": 3,
+  "families": {
+    "URE": false,
+    "INC": false,
+    "LSE": false,
+    "LEG": false,
+    "TEX": false,
+    "NOA": false,
+    "OVE": false,
+    "QIS": false
+  },
+  "confidence_tier": "PASS_LIKELY",
+  "confirmed_regions": [],
+  "rationale": "The chart now has 12 slices, which is within the requested 2-5 new slices; no text or legend was added, and the visual style is coherent.",
+  "problems": [],
+  "change_fraction": 0.4184879557291667,
+  "route": "human_review",
+  "pair_id": "gold_pie_GENERATE_zero_14",
+  "source": "44120.png",
+  "category": "GENERATE",
+  "chart": "pie",
+  "method": "zero",
+  "output_path": "bulk_runs\\bulk_seq_001200\\outputs\\zero\\GENERATE\\pie\\r01421_c08_44120_zero.png"
+}

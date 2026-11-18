@@ -1,0 +1,28 @@
+{
+  "executed": false,
+  "accuracy": 2,
+  "families": {
+    "URE": false,
+    "INC": true,
+    "LSE": false,
+    "LEG": false,
+    "TEX": false,
+    "NOA": false,
+    "OVE": false,
+    "QIS": false
+  },
+  "confidence_tier": "FAIL_LIKELY",
+  "confirmed_regions": [],
+  "rationale": "The line with id=6 (Benin) was not removed; instead, the entire chart was redrawn with a different line style (dashed) and colour (blue) - structural and stylistic changes occurred.",
+  "problems": [
+    "INC"
+  ],
+  "change_fraction": 0.05993408203125,
+  "route": "human_review",
+  "pair_id": "gold_line_DELETE_zero_15",
+  "source": "40514.png",
+  "category": "DELETE",
+  "chart": "line",
+  "method": "zero",
+  "output_path": "bulk_runs\\bulk_seq_000200\\outputs\\zero\\DELETE\\line\\r00047_c02_40514_zero.png"
+}

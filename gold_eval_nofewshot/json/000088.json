@@ -1,0 +1,36 @@
+{
+  "executed": true,
+  "accuracy": 4,
+  "families": {
+    "URE": false,
+    "INC": false,
+    "LSE": false,
+    "LEG": false,
+    "TEX": false,
+    "NOA": false,
+    "OVE": false,
+    "QIS": false
+  },
+  "confidence_tier": "PASS_CONFIRMED",
+  "confirmed_regions": [
+    {
+      "bbox": [
+        40,
+        50,
+        980,
+        900
+      ],
+      "label": "added bars for new years"
+    }
+  ],
+  "rationale": "The operation added 6 new bars (for years 1991-92, 1996-97, 2001-06, 2006-09, 2018-03, 2011-14, 2017-18) within the requested range of 2-5, maintaining correct spacing, alignment, colors, and labels, with no unintended changes.",
+  "problems": [],
+  "change_fraction": 0.4252880859375,
+  "route": "auto_accept",
+  "pair_id": "gold_bar_GENERATE_three_16",
+  "source": "823.png",
+  "category": "GENERATE",
+  "chart": "bar",
+  "method": "three",
+  "output_path": "bulk_runs\\bulk_seq_000200\\outputs\\three\\GENERATE\\bar\\r00823_c11_823_three.png"
+}

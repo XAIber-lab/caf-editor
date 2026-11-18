@@ -1,0 +1,43 @@
+{
+  "executed": false,
+  "accuracy": 1,
+  "families": {
+    "URE": true,
+    "INC": true,
+    "LSE": true,
+    "LEG": true,
+    "TEX": true,
+    "NOA": false,
+    "OVE": true,
+    "QIS": false
+  },
+  "confidence_tier": "FAIL_CONFIRMED",
+  "confirmed_regions": [
+    {
+      "bbox": [
+        40,
+        40,
+        950,
+        850
+      ],
+      "label": "the chart area shows different lines and labels"
+    }
+  ],
+  "rationale": "The AFTER image shows a completely different chart with incorrect labels, missing lines, and altered data; no line was simply removed, and multiple elements were incorrectly added or changed.",
+  "problems": [
+    "URE",
+    "INC",
+    "LSE",
+    "LEG",
+    "TEX",
+    "OVE"
+  ],
+  "change_fraction": 0.06583984375,
+  "route": "auto_reject",
+  "pair_id": "gold_line_DELETE_zero_07",
+  "source": "50084.png",
+  "category": "DELETE",
+  "chart": "line",
+  "method": "zero",
+  "output_path": "bulk_runs\\bulk_seq_000200\\outputs\\zero\\DELETE\\line\\r00988_c02_50084_zero.png"
+}

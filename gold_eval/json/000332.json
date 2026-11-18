@@ -1,0 +1,26 @@
+{
+  "executed": false,
+  "accuracy": 1,
+  "families": {
+    "URE": false,
+    "INC": false,
+    "LSE": false,
+    "LEG": false,
+    "TEX": false,
+    "NOA": false,
+    "OVE": false,
+    "QIS": false
+  },
+  "confidence_tier": "FAIL_CONFIRMED",
+  "confirmed_regions": [],
+  "rationale": "The chart shows a different set of points with different positions and a different number of points; the requested deletion was not applied and the chart was altered in a way that does not match the request.",
+  "problems": [],
+  "change_fraction": 0.0338232421875,
+  "route": "auto_reject",
+  "pair_id": "gold_scatter_DELETE_three_08",
+  "source": "46699.png",
+  "category": "DELETE",
+  "chart": "scatter",
+  "method": "three",
+  "output_path": "bulk_runs\\bulk_seq_000200\\outputs\\three\\DELETE\\scatter\\r00571_c01_46699_three.png"
+}

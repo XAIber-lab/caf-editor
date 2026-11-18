@@ -1,0 +1,63 @@
+{
+  "executed": true,
+  "accuracy": 3,
+  "families": {
+    "URE": false,
+    "INC": false,
+    "LSE": false,
+    "LEG": false,
+    "TEX": false,
+    "NOA": false,
+    "OVE": false,
+    "QIS": false
+  },
+  "confidence_tier": "PASS_CONFIRMED",
+  "confirmed_regions": [
+    {
+      "bbox": [
+        199,
+        800,
+        248,
+        820
+      ],
+      "label": "bar for Serbia in 1991"
+    },
+    {
+      "bbox": [
+        248,
+        800,
+        298,
+        820
+      ],
+      "label": "bar for Belize in 1991"
+    },
+    {
+      "bbox": [
+        498,
+        800,
+        548,
+        820
+      ],
+      "label": "bar for Serbia in 2008"
+    },
+    {
+      "bbox": [
+        548,
+        800,
+        598,
+        820
+      ],
+      "label": "bar for Belize in 2008"
+    }
+  ],
+  "rationale": "The bar for Belize in 1991 (assigned id=2) was removed, leaving three bars; no other changes were made.",
+  "problems": [],
+  "change_fraction": 0.10321695963541666,
+  "route": "auto_accept",
+  "pair_id": "gold_bar_DELETE_zero_04",
+  "source": "1069.png",
+  "category": "DELETE",
+  "chart": "bar",
+  "method": "zero",
+  "output_path": "bulk_runs\\bulk_seq_000200\\outputs\\zero\\DELETE\\bar\\r01069_c03_1069_zero.png"
+}

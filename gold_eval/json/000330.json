@@ -1,0 +1,26 @@
+{
+  "executed": false,
+  "accuracy": 1,
+  "families": {
+    "URE": false,
+    "INC": false,
+    "LSE": false,
+    "LEG": false,
+    "TEX": false,
+    "NOA": false,
+    "OVE": false,
+    "QIS": false
+  },
+  "confidence_tier": "FAIL_CONFIRMED",
+  "confirmed_regions": [],
+  "rationale": "The point at (3.0, 3.0) was removed, but the chart's title and axis labels are corrupted and unreadable - textual elements changed, violating the constraints.",
+  "problems": [],
+  "change_fraction": 0.038543294270833334,
+  "route": "auto_reject",
+  "pair_id": "gold_scatter_DELETE_three_06",
+  "source": "53226.png",
+  "category": "DELETE",
+  "chart": "scatter",
+  "method": "three",
+  "output_path": "bulk_runs\\bulk_seq_000200\\outputs\\three\\DELETE\\scatter\\r01155_c01_53226_three.png"
+}

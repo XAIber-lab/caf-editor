@@ -1,0 +1,38 @@
+{
+  "executed": true,
+  "accuracy": 3,
+  "families": {
+    "URE": false,
+    "INC": false,
+    "LSE": false,
+    "LEG": false,
+    "TEX": true,
+    "NOA": false,
+    "OVE": false,
+    "QIS": false
+  },
+  "confidence_tier": "PASS_LIKELY",
+  "confirmed_regions": [
+    {
+      "bbox": [
+        188,
+        75,
+        814,
+        924
+      ],
+      "label": "pie chart with one slice removed"
+    }
+  ],
+  "rationale": "The operation to remove the slice with id=2 was executed by removing the 'Woven fabric of silk, nes' slice; however, the remaining slices' labels and percentages were incorrectly updated, and the text for the remaining slices was corrupted.",
+  "problems": [
+    "TEX"
+  ],
+  "change_fraction": 0.17249104817708333,
+  "route": "human_review",
+  "pair_id": "gold_pie_DELETE_zero_00",
+  "source": "41805.png",
+  "category": "DELETE",
+  "chart": "pie",
+  "method": "zero",
+  "output_path": "bulk_runs\\bulk_seq_000200\\outputs\\zero\\DELETE\\pie\\r00642_c00_41805_zero.png"
+}

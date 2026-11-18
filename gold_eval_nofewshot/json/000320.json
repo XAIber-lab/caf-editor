@@ -1,0 +1,36 @@
+{
+  "executed": true,
+  "accuracy": 3,
+  "families": {
+    "URE": false,
+    "INC": false,
+    "LSE": false,
+    "LEG": false,
+    "TEX": false,
+    "NOA": false,
+    "OVE": false,
+    "QIS": false
+  },
+  "confidence_tier": "PASS_LIKELY",
+  "confirmed_regions": [
+    {
+      "bbox": [
+        148,
+        31,
+        850,
+        943
+      ],
+      "label": "pie chart with 12 slices"
+    }
+  ],
+  "rationale": "The operation added 4 new slices, increasing the total from 8 to 12, which is within the requested range of 2-5 additions; the new slices are visually consistent with the existing style, and no other changes were introduced.",
+  "problems": [],
+  "change_fraction": 0.4184879557291667,
+  "route": "human_review",
+  "pair_id": "gold_pie_GENERATE_zero_14",
+  "source": "44120.png",
+  "category": "GENERATE",
+  "chart": "pie",
+  "method": "zero",
+  "output_path": "bulk_runs\\bulk_seq_001200\\outputs\\zero\\GENERATE\\pie\\r01421_c08_44120_zero.png"
+}

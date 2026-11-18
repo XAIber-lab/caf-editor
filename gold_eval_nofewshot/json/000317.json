@@ -1,0 +1,36 @@
+{
+  "executed": true,
+  "accuracy": 3,
+  "families": {
+    "URE": false,
+    "INC": false,
+    "LSE": false,
+    "LEG": false,
+    "TEX": false,
+    "NOA": false,
+    "OVE": false,
+    "QIS": false
+  },
+  "confidence_tier": "PASS_CONFIRMED",
+  "confirmed_regions": [
+    {
+      "bbox": [
+        204,
+        115,
+        794,
+        924
+      ],
+      "label": "pie chart with added slices"
+    }
+  ],
+  "rationale": "The operation added 3 new slices (2008.0, 2013.0, 2006.0) to the pie chart, increasing the total from 8 to 11, which is within the requested range of 2-5 new slices; the chart maintains visual coherence, color, and layout without introducing errors.",
+  "problems": [],
+  "change_fraction": 0.29040120442708334,
+  "route": "auto_accept",
+  "pair_id": "gold_pie_GENERATE_zero_11",
+  "source": "40821.png",
+  "category": "GENERATE",
+  "chart": "pie",
+  "method": "zero",
+  "output_path": "bulk_runs\\bulk_seq_000200\\outputs\\zero\\GENERATE\\pie\\r00284_c08_40821_zero.png"
+}

@@ -1,0 +1,36 @@
+{
+  "executed": true,
+  "accuracy": 4,
+  "families": {
+    "URE": false,
+    "INC": false,
+    "LSE": false,
+    "LEG": false,
+    "TEX": false,
+    "NOA": false,
+    "OVE": false,
+    "QIS": false
+  },
+  "confidence_tier": "PASS_CONFIRMED",
+  "confirmed_regions": [
+    {
+      "bbox": [
+        10,
+        10,
+        985,
+        985
+      ],
+      "label": "entire chart with recoloured lines and points"
+    }
+  ],
+  "rationale": "All three lines and their points were recoloured to a clearly different palette (blue, green, and purple) without altering geometry, layout, or any other element, fully satisfying the request.",
+  "problems": [],
+  "change_fraction": 0.11021484375,
+  "route": "auto_accept",
+  "pair_id": "gold_line_EDIT_zero_17",
+  "source": "48303.png",
+  "category": "EDIT",
+  "chart": "line",
+  "method": "zero",
+  "output_path": "bulk_runs\\bulk_seq_000200\\outputs\\zero\\EDIT\\line\\r00817_c06_48303_zero.png"
+}

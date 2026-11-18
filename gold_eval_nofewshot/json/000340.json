@@ -1,0 +1,28 @@
+{
+  "executed": false,
+  "accuracy": 1,
+  "families": {
+    "URE": false,
+    "INC": false,
+    "LSE": false,
+    "LEG": false,
+    "TEX": false,
+    "NOA": true,
+    "OVE": false,
+    "QIS": false
+  },
+  "confidence_tier": "FAIL_CONFIRMED",
+  "confirmed_regions": [],
+  "rationale": "The operation was not executed because the AFTER image shows no change from the BEFORE image; the point with id=75 was not removed, and the total point count remains unchanged.",
+  "problems": [
+    "NOA"
+  ],
+  "change_fraction": 0.06396565755208333,
+  "route": "auto_reject",
+  "pair_id": "gold_scatter_DELETE_three_16",
+  "source": "52157.png",
+  "category": "DELETE",
+  "chart": "scatter",
+  "method": "three",
+  "output_path": "bulk_runs\\bulk_seq_000200\\outputs\\three\\DELETE\\scatter\\r01077_c01_52157_three.png"
+}
