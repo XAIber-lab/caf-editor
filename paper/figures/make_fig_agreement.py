@@ -94,6 +94,7 @@ def main():
         ok = r["adequacy"]["adequate"]
         print(f"  {r['judge']:11} QWK {q:.2f} [{lo:.2f}, {hi:.2f}]  "
               f"degradation {num(r['adequacy']['degradation']):.2f}  "
+              f"smd {num(r['adequacy']['smd']):.2f}  "
               f"adequate {'yes' if ok else 'no'}{'  <- chosen' if r['judge'] == chosen else ''}")
     ax1.set_yticks(range(len(rows)))
     ax1.set_yticklabels([LABELS.get(r["judge"], r["judge"]) for r in rows], color=INK)

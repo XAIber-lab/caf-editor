@@ -94,6 +94,7 @@ def run(name, extra, crowd, out_root, judges, prefer, quiet, boot):
                     "qwk_ci_high": (r["accuracy"].get("qwk_ci") or [None, None])[1],
                     "tetto_umano_loo": r["adequacy"].get("loo_human"),
                     "degradazione": r["adequacy"].get("degradation"),
+                    "smd": r["adequacy"].get("smd"),
                     "adeguato": r["adequacy"].get("adequate")})
     return row, cmd
 

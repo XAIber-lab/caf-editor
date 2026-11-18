@@ -28,7 +28,8 @@ Cosa calcola (per ogni judge)
 Regole fissate prima dei dati (docs/PIANO_ANALISI_CROWD.md, 18 nov 2026)
   --min-k auto, --check-rule largo, --cutoff, scelta del judge col QWK più alto e,
   fra i pari (IC bootstrap appaiato dello scarto che contiene 0), il primo di --prefer;
-  adeguatezza = QWK >= 0,70 e scarto dal tetto umano LOO <= 0,10. Famiglie con meno
+  adeguatezza = QWK >= 0,70, scarto dal tetto umano LOO <= 0,10 e |SMD| <= 0,15
+  (bias sistematico del judge). Famiglie con meno
   di 10 positivi umani o segnate dal judge in più del 95% (o meno del 5%) dei casi:
   solo descrittive. PABAK accanto a ogni kappa.
 
@@ -68,7 +69,8 @@ OUTCOME_T = 3
 # cambiano lì, con una riga nella tabella delle deviazioni.
 AUTO_FULL_K, AUTO_FULL_PAIRS = 5, 48      # k >= 5 se almeno 48 coppie (scaglione 1)
 AUTO_FLOOR_K, AUTO_MIN_PAIRS = 3, 24      # altrimenti k >= 3; sotto 24 coppie: insufficiente
-QWK_MIN, MAX_DEGRADATION = 0.70, 0.10     # adeguatezza (Williamson et al. 2012)
+QWK_MIN, MAX_DEGRADATION, MAX_SMD = 0.70, 0.10, 0.15   # adeguatezza, tre criteri
+                                          # di Williamson, Xi, Breyer 2012
 CONSTANT_PREV = 0.95                      # famiglia segnata dal judge > 95% o < 5%: costante
 MIN_HUMAN_POS = 10                        # sotto 10 positivi umani: famiglia descrittiva
 
@@ -391,14 +393,29 @@ def analyse_judge(name, gold, cons, jdf, B, seed):
     res["loo"] = loo_matched(gold, c, jdf)
     lh = res["loo"]["human_vs_rest_acc"].get("qwk", float("nan"))
     lj = res["loo"]["judge_vs_rest_acc"].get("qwk", float("nan"))
+    sm = smd(h_acc, m_acc)
     res["adequacy"] = {
         "qwk": res["accuracy"].get("qwk"), "qwk_min": QWK_MIN,
         "loo_human": lh, "loo_judge": lj, "degradation": lh - lj,
-        "max_degradation": MAX_DEGRADATION,
+        "max_degradation": MAX_DEGRADATION, "smd": sm, "max_smd": MAX_SMD,
         "adequate": bool(np.isfinite(res["accuracy"].get("qwk", np.nan))
                          and res["accuracy"]["qwk"] >= QWK_MIN
-                         and np.isfinite(lh - lj) and lh - lj <= MAX_DEGRADATION)}
+                         and np.isfinite(lh - lj) and lh - lj <= MAX_DEGRADATION
+                         and np.isfinite(sm) and abs(sm) <= MAX_SMD)}
     return res
+
+
+def smd(h, m):
+    """Differenza media standardizzata judge meno umani: scarto fra le medie
+    diviso la deviazione standard aggregata. Cattura il bias sistematico di
+    scala che il QWK non vede (un judge che non usa mai il 4)."""
+    h, m = np.asarray(h, float), np.asarray(m, float)
+    if len(h) < 2:
+        return float("nan")
+    sd = np.sqrt((h.var(ddof=1) + m.var(ddof=1)) / 2)
+    if not np.isfinite(sd) or sd == 0:
+        return float("nan")
+    return float((m.mean() - h.mean()) / sd)
 
 
 def select_config(cons, judges, results, prefer, B, seed):
@@ -423,7 +440,8 @@ def select_config(cons, judges, results, prefer, B, seed):
                      "diff_vs_best": q[best] - q[n], "diff_ci_low": lo, "diff_ci_high": hi,
                      "tie_with_best": bool(n == best or (np.isfinite(lo) and lo <= 0)),
                      "adequate": adequacy[n]["adequate"],
-                     "degradation": adequacy[n]["degradation"]})
+                     "degradation": adequacy[n]["degradation"],
+                     "smd": adequacy[n]["smd"]})
     sel = pd.DataFrame(rows)
     ties = set(sel.loc[sel["tie_with_best"], "judge"])
     order = [p for p in prefer if p in ties] + sorted(ties - set(prefer))
@@ -520,6 +538,8 @@ def write_tex(out, meta, ir, results):
     L.append(row("Outcome $\\geq 3$ ($\\kappa$)", ir["alpha_outcome_nominal"],
                  results[0]["loo"]["human_vs_rest_outcome"].get("kappa"),
                  [fmt(r["outcome"].get("kappa")) for r in results]))
+    L.append(row("SMD (judge vs humans)", None, None,
+                 [fmt(r["adequacy"].get("smd")) for r in results]))
     L.append("\\midrule")
     for f in FAMILIES:
         L.append(row(f"\\texttt{{{f}}} ($\\kappa$)", ir[f"alpha_{f}"],
@@ -629,6 +649,7 @@ def main():
               f"esatto {fmt(acc.get('exact'))}, adiacente {fmt(acc.get('adjacent'))}, "
               f"MAE {fmt(acc.get('mae'))} | LOO judge {fmt(loo['judge_vs_rest_acc'].get('qwk'))}"
               f" vs umano {fmt(loo['human_vs_rest_acc'].get('qwk'))}"
+              f" | SMD: {fmt(r['adequacy']['smd'])}"
               f" | adeguato: {'sì' if r['adequacy']['adequate'] else 'no'}")
     print(f"judge scelto (piano §5): {chosen}")
     print(f"uscite in {a.out}")
