@@ -192,6 +192,13 @@ nel testo.
 
 ## 12. Il giorno della chiusura
 
+**In un comando: `python chiudi.py`.** Scarica l'export (prende il token dal `.env`
+e lo traduce in `PA_API_TOKEN`), lancia l'analisi primaria e le sensibilita', la
+figura, le macro dei numeri del paper e l'audit delle fonti, poi stampa il verdetto
+sui tre criteri e dice se parte il labeling dei 42k. `python chiudi.py --dry-run`
+prova la catena su dati sintetici senza toccare `paper/`. I passi sotto restano
+scritti perche' vanno capiti, non perche' vadano lanciati a mano.
+
 0. 26 nov, 9:00: si conta chi ha finito il blocco base (`/admin/status`, sola lettura). Se
    sono meno di 20 la raccolta resta aperta fino al 27 alle 23:59 (una sola volta, §2) e i
    passi sotto slittano al 28; altrimenti si procede subito.
@@ -209,6 +216,10 @@ varianti girano e la figura si genera. Sui dati veri, con `--quiet`: le 40 coppi
 si agganciano a tutti e cinque i candidati, nessuna mancante; oggi l'analisi si ferma, come
 deve, perché nessuna coppia ha 3 giudizi.
 3. `python paper/figures/make_fig_agreement.py`.
+3bis. `python numeri_paper.py --chiusura analisi/agreement/primaria`: scrive le macro di
+   `paper/numbers.tex` (i numeri della crowd e dell'accordo) e la loro riga in
+   `docs/NUMERI_DEL_PAPER.md`. Nel testo si scrivono le macro, non i numeri a mano, e i
+   dati sintetici non entrano mai in `paper/`.
 4. Se la configurazione scelta è adeguata (o se l'autore decide così al §6), labeling dei 42k:
    judge locale con `judge_v3_batch.ps1 -Include42k`; configurazione API solo con preventivo
    e ok sulla spesa.
