@@ -1,24 +1,75 @@
 {
-  "executed": null,
-  "confidence_tier": "UNCERTAIN",
-  "confirmed_regions": [],
-  "problems": [],
-  "rationale": "judge error: HTTPConnectionPool(host='192.168.33.21', port=8000): Max retries exceeded with url: /v1/chat/completions (Caused by ConnectTimeoutError(<HTTPConnection(host='192.168.33.21', port=8000) at 0x2064473cb50>, 'Connection to 192.168.33.21 timed out. (connect timeout=180)'))",
   "families": {
     "NOACT": false,
-    "OVERGEN": false,
-    "UNREQ": false,
+    "OVERGEN": true,
+    "UNREQ": true,
     "COLOR": false,
-    "LAYOUT": false,
+    "LAYOUT": true,
     "LGND": false,
-    "TEXT": false,
+    "TEXT": true,
     "QUALITY": false
   },
-  "occurrences": [],
-  "data_integrity": 0,
-  "accuracy": null,
+  "occurrences": [
+    {
+      "family": "OVERGEN",
+      "subtype": "OVERGEN_TME",
+      "grain": "ELM"
+    },
+    {
+      "family": "UNREQ",
+      "subtype": "UNREQ_NCE",
+      "grain": "ELM"
+    },
+    {
+      "family": "UNREQ",
+      "subtype": "UNREQ_NTA",
+      "grain": "ELM"
+    },
+    {
+      "family": "LAYOUT",
+      "subtype": "LAYOUT_SCH",
+      "grain": "ELM"
+    },
+    {
+      "family": "LAYOUT",
+      "subtype": "LAYOUT_VAL",
+      "grain": "ELM"
+    },
+    {
+      "family": "LAYOUT",
+      "subtype": "LAYOUT_MRM",
+      "grain": "ELM"
+    },
+    {
+      "family": "LAYOUT",
+      "subtype": "LAYOUT_GFR",
+      "grain": "ELM"
+    },
+    {
+      "family": "TEXT",
+      "subtype": "TEXT_COR",
+      "grain": "ELM"
+    },
+    {
+      "family": "TEXT",
+      "subtype": "TEXT_VAL",
+      "grain": "ELM"
+    }
+  ],
+  "accuracy": 1,
+  "executed": false,
+  "confidence_tier": "FAIL_CONFIRMED",
+  "rationale": "The chart was completely replaced with a different one: new bars, new categories, new years, new title, new legend, new axis labels - all elements changed, not just additions.",
+  "confirmed_regions": [],
+  "problems": [
+    "OVERGEN",
+    "UNREQ",
+    "LAYOUT",
+    "TEXT"
+  ],
+  "data_integrity": 1,
   "change_fraction": 0.5463850911458333,
-  "route": "human_review",
+  "route": "auto_reject",
   "pair_id": "gold_bar_GENERATE_three_08",
   "source": "575.png",
   "category": "GENERATE",

@@ -1,22 +1,36 @@
 {
-  "executed": null,
-  "confidence_tier": "UNCERTAIN",
-  "confirmed_regions": [],
-  "problems": [],
-  "rationale": "judge error: HTTPConnectionPool(host='192.168.33.21', port=8000): Max retries exceeded with url: /v1/chat/completions (Caused by ConnectTimeoutError(<HTTPConnection(host='192.168.33.21', port=8000) at 0x2064473cc50>, 'Connection to 192.168.33.21 timed out. (connect timeout=180)'))",
   "families": {
     "NOACT": false,
     "OVERGEN": false,
     "UNREQ": false,
-    "COLOR": false,
+    "COLOR": true,
     "LAYOUT": false,
-    "LGND": false,
+    "LGND": true,
     "TEXT": false,
     "QUALITY": false
   },
-  "occurrences": [],
-  "data_integrity": 0,
-  "accuracy": null,
+  "occurrences": [
+    {
+      "family": "COLOR",
+      "subtype": "COLOR_WHP",
+      "grain": "ELM"
+    },
+    {
+      "family": "LGND",
+      "subtype": "LGND_OUT",
+      "grain": "ELM"
+    }
+  ],
+  "accuracy": 2,
+  "executed": true,
+  "confidence_tier": "PASS_LIKELY",
+  "rationale": "The bars were recoloured (green to red, red to green) and the legend updated to match, but the requested change was not to swap colours; the new colours are not clearly different from the original ones, and the legend entries are swapped.",
+  "confirmed_regions": [],
+  "problems": [
+    "COLOR",
+    "LGND"
+  ],
+  "data_integrity": 1,
   "change_fraction": 0.16104166666666667,
   "route": "human_review",
   "pair_id": "gold_bar_EDIT_zero_06",

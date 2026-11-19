@@ -1,0 +1,53 @@
+{
+  "families": {
+    "NOACT": false,
+    "OVERGEN": false,
+    "UNREQ": false,
+    "COLOR": true,
+    "LAYOUT": false,
+    "LGND": true,
+    "TEXT": true,
+    "QUALITY": false
+  },
+  "occurrences": [
+    {
+      "family": "COLOR",
+      "subtype": "COLOR_WHP",
+      "grain": "ELM"
+    },
+    {
+      "family": "LGND",
+      "subtype": "LGND_OUT",
+      "grain": "ELM"
+    },
+    {
+      "family": "TEXT",
+      "subtype": "TEXT_COR",
+      "grain": "ELM"
+    },
+    {
+      "family": "TEXT",
+      "subtype": "TEXT_VAL",
+      "grain": "ELM"
+    }
+  ],
+  "accuracy": 2,
+  "executed": true,
+  "confidence_tier": "PASS_LIKELY",
+  "rationale": "The colour palette was changed as requested, but the legend and title text are corrupted and no longer match the chart, indicating a major side effect.",
+  "confirmed_regions": [],
+  "problems": [
+    "COLOR",
+    "LGND",
+    "TEXT"
+  ],
+  "data_integrity": 1,
+  "change_fraction": 0.46205322265625,
+  "route": "human_review",
+  "pair_id": "gold_pie_EDIT_three_05",
+  "source": "41387.png",
+  "category": "EDIT",
+  "chart": "pie",
+  "method": "three",
+  "output_path": "bulk_runs\\bulk_seq_000200\\outputs\\three\\EDIT\\pie\\r00495_c04_41387_three.png"
+}

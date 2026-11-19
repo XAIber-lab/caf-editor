@@ -1,0 +1,28 @@
+{
+  "families": {
+    "NOACT": false,
+    "OVERGEN": false,
+    "UNREQ": false,
+    "COLOR": false,
+    "LAYOUT": false,
+    "LGND": false,
+    "TEXT": false,
+    "QUALITY": false
+  },
+  "occurrences": [],
+  "accuracy": 4,
+  "executed": true,
+  "confidence_tier": "PASS_CONFIRMED",
+  "rationale": "The line for 2014 was removed, leaving only the 2017 line; the chart is otherwise unchanged with correct labels, axes, and legend.",
+  "confirmed_regions": [],
+  "problems": [],
+  "data_integrity": 0,
+  "change_fraction": 0.05700439453125,
+  "route": "auto_accept",
+  "pair_id": "gold_line_DELETE_zero_08",
+  "source": "48841.png",
+  "category": "DELETE",
+  "chart": "line",
+  "method": "zero",
+  "output_path": "bulk_runs\\bulk_seq_000200\\outputs\\zero\\DELETE\\line\\r00876_c02_48841_zero.png"
+}

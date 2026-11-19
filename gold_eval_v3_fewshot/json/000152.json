@@ -1,0 +1,53 @@
+{
+  "families": {
+    "NOACT": false,
+    "OVERGEN": false,
+    "UNREQ": false,
+    "COLOR": true,
+    "LAYOUT": true,
+    "LGND": false,
+    "TEXT": true,
+    "QUALITY": false
+  },
+  "occurrences": [
+    {
+      "family": "COLOR",
+      "subtype": "COLOR_WHP",
+      "grain": "ELM"
+    },
+    {
+      "family": "LAYOUT",
+      "subtype": "LAYOUT_VAL",
+      "grain": "ELM"
+    },
+    {
+      "family": "TEXT",
+      "subtype": "TEXT_COR",
+      "grain": "ELM"
+    },
+    {
+      "family": "TEXT",
+      "subtype": "TEXT_VAL",
+      "grain": "ELM"
+    }
+  ],
+  "accuracy": 1,
+  "executed": false,
+  "confidence_tier": "FAIL_CONFIRMED",
+  "rationale": "The chart was completely recoloured and the x-axis labels were replaced with garbled text; the plotted values are different and the layout is distorted - the requested change was not made and the result is corrupted.",
+  "confirmed_regions": [],
+  "problems": [
+    "COLOR",
+    "LAYOUT",
+    "TEXT"
+  ],
+  "data_integrity": 1,
+  "change_fraction": 0.05398030598958333,
+  "route": "auto_reject",
+  "pair_id": "gold_line_EDIT_three_08",
+  "source": "40092.png",
+  "category": "EDIT",
+  "chart": "line",
+  "method": "three",
+  "output_path": "bulk_runs\\bulk_seq_000200\\outputs\\three\\EDIT\\line\\r00005_c06_40092_three.png"
+}

@@ -1,0 +1,28 @@
+{
+  "families": {
+    "NOACT": false,
+    "OVERGEN": false,
+    "UNREQ": false,
+    "COLOR": false,
+    "LAYOUT": false,
+    "LGND": false,
+    "TEXT": false,
+    "QUALITY": false
+  },
+  "occurrences": [],
+  "accuracy": 4,
+  "executed": true,
+  "confidence_tier": "PASS_CONFIRMED",
+  "rationale": "The requested addition of new points was carried out correctly: multiple new pink triangle points appear in the plot, matching the existing style and distribution. Axes, labels, and gridlines are preserved; no unwanted elements were added.",
+  "confirmed_regions": [],
+  "problems": [],
+  "data_integrity": 0,
+  "change_fraction": 0.0453076171875,
+  "route": "auto_accept",
+  "pair_id": "gold_scatter_GENERATE_three_08",
+  "source": "47107.png",
+  "category": "GENERATE",
+  "chart": "scatter",
+  "method": "three",
+  "output_path": "bulk_runs\\bulk_seq_000200\\outputs\\three\\GENERATE\\scatter\\r00616_c09_47107_three.png"
+}

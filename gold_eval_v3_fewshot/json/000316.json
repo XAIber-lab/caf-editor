@@ -1,0 +1,41 @@
+{
+  "families": {
+    "NOACT": false,
+    "OVERGEN": false,
+    "UNREQ": false,
+    "COLOR": false,
+    "LAYOUT": false,
+    "LGND": false,
+    "TEXT": true,
+    "QUALITY": false
+  },
+  "occurrences": [
+    {
+      "family": "TEXT",
+      "subtype": "TEXT_COR",
+      "grain": "ELM"
+    },
+    {
+      "family": "TEXT",
+      "subtype": "TEXT_VAL",
+      "grain": "ELM"
+    }
+  ],
+  "accuracy": 2,
+  "executed": true,
+  "confidence_tier": "PASS_LIKELY",
+  "rationale": "The requested number of new slices was added, but the chart text is corrupted: 'Hides(Raw)' became 'A1 FOOD ARTICLES', 'Tanning Materials' became 'Reice', and 'f. OTHER FOOD ARTICLES' became 'f. OTHER FOOD ARTICLES' with a different value - text changed, so the edit is almost bad.",
+  "confirmed_regions": [],
+  "problems": [
+    "TEXT"
+  ],
+  "data_integrity": 1,
+  "change_fraction": 0.242880859375,
+  "route": "human_review",
+  "pair_id": "gold_pie_GENERATE_zero_10",
+  "source": "40069.png",
+  "category": "GENERATE",
+  "chart": "pie",
+  "method": "zero",
+  "output_path": "bulk_runs\\bulk_seq_000200\\outputs\\zero\\GENERATE\\pie\\r00023_c08_40069_zero.png"
+}

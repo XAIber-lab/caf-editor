@@ -1,0 +1,48 @@
+{
+  "families": {
+    "NOACT": false,
+    "OVERGEN": false,
+    "UNREQ": true,
+    "COLOR": false,
+    "LAYOUT": true,
+    "LGND": false,
+    "TEXT": true,
+    "QUALITY": false
+  },
+  "occurrences": [
+    {
+      "family": "UNREQ",
+      "subtype": "UNREQ_NCE",
+      "grain": "ELM"
+    },
+    {
+      "family": "TEXT",
+      "subtype": "TEXT_COR",
+      "grain": "ELM"
+    },
+    {
+      "family": "LAYOUT",
+      "subtype": "LAYOUT_SCH",
+      "grain": "ELM"
+    }
+  ],
+  "accuracy": 1,
+  "executed": false,
+  "confidence_tier": "FAIL_CONFIRMED",
+  "rationale": "The chart was completely redrawn with new colours, labels, and values; the original slice was not removed and the operation was not carried out.",
+  "confirmed_regions": [],
+  "problems": [
+    "UNREQ",
+    "LAYOUT",
+    "TEXT"
+  ],
+  "data_integrity": 1,
+  "change_fraction": 0.22344645182291667,
+  "route": "auto_reject",
+  "pair_id": "gold_pie_DELETE_zero_07",
+  "source": "40866.png",
+  "category": "DELETE",
+  "chart": "pie",
+  "method": "zero",
+  "output_path": "bulk_runs\\bulk_seq_000200\\outputs\\zero\\DELETE\\pie\\r00301_c00_40866_zero.png"
+}

@@ -1,0 +1,28 @@
+{
+  "families": {
+    "NOACT": false,
+    "OVERGEN": false,
+    "UNREQ": false,
+    "COLOR": false,
+    "LAYOUT": false,
+    "LGND": false,
+    "TEXT": false,
+    "QUALITY": false
+  },
+  "occurrences": [],
+  "accuracy": 4,
+  "executed": true,
+  "confidence_tier": "PASS_CONFIRMED",
+  "rationale": "The line and points are recoloured to green, a clearly different palette; all other elements (axes, labels, grid, title) are unchanged and geometry is preserved.",
+  "confirmed_regions": [],
+  "problems": [],
+  "data_integrity": 0,
+  "change_fraction": 0.04935953776041667,
+  "route": "auto_accept",
+  "pair_id": "gold_line_EDIT_zero_02",
+  "source": "43636.png",
+  "category": "EDIT",
+  "chart": "line",
+  "method": "zero",
+  "output_path": "bulk_runs\\bulk_seq_000200\\outputs\\zero\\EDIT\\line\\r00337_c06_43636_zero.png"
+}

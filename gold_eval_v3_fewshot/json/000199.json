@@ -1,0 +1,87 @@
+{
+  "families": {
+    "NOACT": false,
+    "OVERGEN": true,
+    "UNREQ": true,
+    "COLOR": true,
+    "LAYOUT": true,
+    "LGND": true,
+    "TEXT": true,
+    "QUALITY": true
+  },
+  "occurrences": [
+    {
+      "family": "OVERGEN",
+      "subtype": "OVERGEN_TME",
+      "grain": "ELM"
+    },
+    {
+      "family": "UNREQ",
+      "subtype": "UNREQ_NCE",
+      "grain": "ELM"
+    },
+    {
+      "family": "UNREQ",
+      "subtype": "UNREQ_NTA",
+      "grain": "ELM"
+    },
+    {
+      "family": "COLOR",
+      "subtype": "COLOR_WHP",
+      "grain": "ELM"
+    },
+    {
+      "family": "LAYOUT",
+      "subtype": "LAYOUT_SCH",
+      "grain": "ELM"
+    },
+    {
+      "family": "LAYOUT",
+      "subtype": "LAYOUT_VAL",
+      "grain": "ELM"
+    },
+    {
+      "family": "LAYOUT",
+      "subtype": "LAYOUT_GFR",
+      "grain": "ELM"
+    },
+    {
+      "family": "LGND",
+      "subtype": "LGND_OUT",
+      "grain": "ELM"
+    },
+    {
+      "family": "TEXT",
+      "subtype": "TEXT_COR",
+      "grain": "ELM"
+    },
+    {
+      "family": "QUALITY",
+      "subtype": "QUALITY_LOL",
+      "grain": "IMG"
+    }
+  ],
+  "accuracy": 1,
+  "executed": false,
+  "confidence_tier": "FAIL_CONFIRMED",
+  "rationale": "The request was to add 1-3 new lines, but the output shows a completely different chart with a new line, different colours, a new legend, and garbled text; the operation was not carried out correctly.",
+  "confirmed_regions": [],
+  "problems": [
+    "OVERGEN",
+    "UNREQ",
+    "COLOR",
+    "LAYOUT",
+    "LGND",
+    "TEXT",
+    "QUALITY"
+  ],
+  "data_integrity": 1,
+  "change_fraction": 0.08779459635416667,
+  "route": "auto_reject",
+  "pair_id": "gold_line_GENERATE_zero_01",
+  "source": "50872.png",
+  "category": "GENERATE",
+  "chart": "line",
+  "method": "zero",
+  "output_path": "bulk_runs\\bulk_seq_000200\\outputs\\zero\\GENERATE\\line\\r01064_c10_50872_zero.png"
+}

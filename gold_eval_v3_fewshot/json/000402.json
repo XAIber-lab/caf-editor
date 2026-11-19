@@ -1,0 +1,36 @@
+{
+  "families": {
+    "NOACT": false,
+    "OVERGEN": false,
+    "UNREQ": false,
+    "COLOR": false,
+    "LAYOUT": false,
+    "LGND": false,
+    "TEXT": true,
+    "QUALITY": false
+  },
+  "occurrences": [
+    {
+      "family": "TEXT",
+      "subtype": "TEXT_COR",
+      "grain": "ELM"
+    }
+  ],
+  "accuracy": 2,
+  "executed": true,
+  "confidence_tier": "PASS_LIKELY",
+  "rationale": "The requested addition of points was carried out, but the x-axis labels are corrupted (e.g. '1579', '1949') and the title contains garbled text ('foto+tal'), so the edit is flawed.",
+  "confirmed_regions": [],
+  "problems": [
+    "TEXT"
+  ],
+  "data_integrity": 0,
+  "change_fraction": 0.06702473958333334,
+  "route": "human_review",
+  "pair_id": "gold_scatter_GENERATE_three_06",
+  "source": "47890.png",
+  "category": "GENERATE",
+  "chart": "scatter",
+  "method": "three",
+  "output_path": "bulk_runs\\bulk_seq_000200\\outputs\\three\\GENERATE\\scatter\\r00683_c09_47890_three.png"
+}

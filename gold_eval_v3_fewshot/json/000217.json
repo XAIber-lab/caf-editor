@@ -1,0 +1,28 @@
+{
+  "families": {
+    "NOACT": false,
+    "OVERGEN": false,
+    "UNREQ": false,
+    "COLOR": false,
+    "LAYOUT": false,
+    "LGND": false,
+    "TEXT": false,
+    "QUALITY": false
+  },
+  "occurrences": [],
+  "accuracy": 4,
+  "executed": true,
+  "confidence_tier": "PASS_CONFIRMED",
+  "rationale": "The slice labeled 'Black' was removed, leaving three slices; the remaining slices are proportionally enlarged and their labels and colours are preserved; no other elements were altered.",
+  "confirmed_regions": [],
+  "problems": [],
+  "data_integrity": 0,
+  "change_fraction": 0.45458821614583333,
+  "route": "auto_accept",
+  "pair_id": "gold_pie_DELETE_three_01",
+  "source": "41246.png",
+  "category": "DELETE",
+  "chart": "pie",
+  "method": "three",
+  "output_path": "bulk_runs\\bulk_seq_000200\\outputs\\three\\DELETE\\pie\\r00444_c00_41246_three.png"
+}

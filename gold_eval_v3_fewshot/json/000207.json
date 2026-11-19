@@ -1,0 +1,36 @@
+{
+  "families": {
+    "NOACT": false,
+    "OVERGEN": false,
+    "UNREQ": true,
+    "COLOR": false,
+    "LAYOUT": false,
+    "LGND": false,
+    "TEXT": false,
+    "QUALITY": false
+  },
+  "occurrences": [
+    {
+      "family": "UNREQ",
+      "subtype": "UNREQ_NCE",
+      "grain": "ELM"
+    }
+  ],
+  "accuracy": 2,
+  "executed": true,
+  "confidence_tier": "PASS_LIKELY",
+  "rationale": "The requested change was made (new lines added), but the legend was not updated and the chart title is now garbled - minor issues, but the main operation is present.",
+  "confirmed_regions": [],
+  "problems": [
+    "UNREQ"
+  ],
+  "data_integrity": 1,
+  "change_fraction": 0.0570458984375,
+  "route": "human_review",
+  "pair_id": "gold_line_GENERATE_zero_09",
+  "source": "55506.png",
+  "category": "GENERATE",
+  "chart": "line",
+  "method": "zero",
+  "output_path": "bulk_runs\\bulk_seq_001200\\outputs\\zero\\GENERATE\\line\\r01525_c10_55506_zero.png"
+}

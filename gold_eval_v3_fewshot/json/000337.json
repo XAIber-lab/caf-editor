@@ -1,0 +1,28 @@
+{
+  "families": {
+    "NOACT": false,
+    "OVERGEN": false,
+    "UNREQ": false,
+    "COLOR": false,
+    "LAYOUT": false,
+    "LGND": false,
+    "TEXT": false,
+    "QUALITY": false
+  },
+  "occurrences": [],
+  "accuracy": 4,
+  "executed": true,
+  "confidence_tier": "PASS_CONFIRMED",
+  "rationale": "The requested point removal was executed correctly: one point is missing from the plot, and all other elements (axes, labels, points, layout) are preserved exactly as in the input.",
+  "confirmed_regions": [],
+  "problems": [],
+  "data_integrity": 0,
+  "change_fraction": 0.04790608723958333,
+  "route": "auto_accept",
+  "pair_id": "gold_scatter_DELETE_three_13",
+  "source": "56348.png",
+  "category": "DELETE",
+  "chart": "scatter",
+  "method": "three",
+  "output_path": "bulk_runs\\bulk_seq_001200\\outputs\\three\\DELETE\\scatter\\r01384_c01_56348_three.png"
+}

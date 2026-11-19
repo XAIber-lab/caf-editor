@@ -1,0 +1,53 @@
+{
+  "families": {
+    "NOACT": false,
+    "OVERGEN": false,
+    "UNREQ": true,
+    "COLOR": false,
+    "LAYOUT": false,
+    "LGND": true,
+    "TEXT": true,
+    "QUALITY": false
+  },
+  "occurrences": [
+    {
+      "family": "UNREQ",
+      "subtype": "UNREQ_NCE",
+      "grain": "ELM"
+    },
+    {
+      "family": "LGND",
+      "subtype": "LGND_OUT",
+      "grain": "ELM"
+    },
+    {
+      "family": "TEXT",
+      "subtype": "TEXT_COR",
+      "grain": "ELM"
+    },
+    {
+      "family": "TEXT",
+      "subtype": "TEXT_VAL",
+      "grain": "ELM"
+    }
+  ],
+  "accuracy": 2,
+  "executed": true,
+  "confidence_tier": "FAIL_LIKELY",
+  "rationale": "The chart was altered: new bars were added but the legend and text were corrupted (e.g. 'Central African Republic' became 'Central African', 'Pakistan' became 'Cakistan', '1972.0' became '2017.0') - the requested change was made but with major errors.",
+  "confirmed_regions": [],
+  "problems": [
+    "UNREQ",
+    "LGND",
+    "TEXT"
+  ],
+  "data_integrity": 1,
+  "change_fraction": 0.19909749348958333,
+  "route": "human_review",
+  "pair_id": "gold_bar_GENERATE_zero_08",
+  "source": "724.png",
+  "category": "GENERATE",
+  "chart": "bar",
+  "method": "zero",
+  "output_path": "bulk_runs\\bulk_seq_000200\\outputs\\zero\\GENERATE\\bar\\r00724_c11_724_zero.png"
+}

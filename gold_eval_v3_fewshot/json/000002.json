@@ -1,24 +1,60 @@
 {
-  "executed": null,
-  "confidence_tier": "UNCERTAIN",
-  "confirmed_regions": [],
-  "problems": [],
-  "rationale": "judge error: ('Connection aborted.', ConnectionResetError(10054, 'An existing connection was forcibly closed by the remote host', None, 10054, None))",
   "families": {
     "NOACT": false,
     "OVERGEN": false,
-    "UNREQ": false,
+    "UNREQ": true,
     "COLOR": false,
-    "LAYOUT": false,
+    "LAYOUT": true,
     "LGND": false,
-    "TEXT": false,
-    "QUALITY": false
+    "TEXT": true,
+    "QUALITY": true
   },
-  "occurrences": [],
-  "data_integrity": 0,
-  "accuracy": null,
+  "occurrences": [
+    {
+      "family": "UNREQ",
+      "subtype": "UNREQ_NCE",
+      "grain": "ELM"
+    },
+    {
+      "family": "LAYOUT",
+      "subtype": "LAYOUT_SIZ",
+      "grain": "IMG"
+    },
+    {
+      "family": "LAYOUT",
+      "subtype": "LAYOUT_VAL",
+      "grain": "ELM"
+    },
+    {
+      "family": "TEXT",
+      "subtype": "TEXT_COR",
+      "grain": "ELM"
+    },
+    {
+      "family": "TEXT",
+      "subtype": "TEXT_VAL",
+      "grain": "ELM"
+    },
+    {
+      "family": "QUALITY",
+      "subtype": "QUALITY_LOL",
+      "grain": "IMG"
+    }
+  ],
+  "accuracy": 1,
+  "executed": false,
+  "confidence_tier": "FAIL_CONFIRMED",
+  "rationale": "The chart was completely redrawn with different data, labels, and layout: the requested deletion was not performed and the image is fundamentally altered.",
+  "confirmed_regions": [],
+  "problems": [
+    "UNREQ",
+    "LAYOUT",
+    "TEXT",
+    "QUALITY"
+  ],
+  "data_integrity": 1,
   "change_fraction": 0.37499837239583333,
-  "route": "human_review",
+  "route": "auto_reject",
   "pair_id": "gold_bar_DELETE_three_02",
   "source": "1554.png",
   "category": "DELETE",

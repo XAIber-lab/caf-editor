@@ -1,0 +1,36 @@
+{
+  "families": {
+    "NOACT": false,
+    "OVERGEN": false,
+    "UNREQ": false,
+    "COLOR": true,
+    "LAYOUT": false,
+    "LGND": false,
+    "TEXT": false,
+    "QUALITY": false
+  },
+  "occurrences": [
+    {
+      "family": "COLOR",
+      "subtype": "COLOR_WHP",
+      "grain": "ELM"
+    }
+  ],
+  "accuracy": 2,
+  "executed": true,
+  "confidence_tier": "PASS_LIKELY",
+  "rationale": "The points were recoloured, but the new colours are not clearly different from the original purple; the change is not visible enough to meet the request's requirement.",
+  "confirmed_regions": [],
+  "problems": [
+    "COLOR"
+  ],
+  "data_integrity": 0,
+  "change_fraction": 0.05318115234375,
+  "route": "human_review",
+  "pair_id": "gold_scatter_EDIT_zero_08",
+  "source": "51986.png",
+  "category": "EDIT",
+  "chart": "scatter",
+  "method": "zero",
+  "output_path": "bulk_runs\\bulk_seq_000200\\outputs\\zero\\EDIT\\scatter\\r01060_c05_51986_zero.png"
+}

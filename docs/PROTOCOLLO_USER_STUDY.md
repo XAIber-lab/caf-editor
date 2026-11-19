@@ -153,13 +153,13 @@ deviazione standard.
 
 ## 7. Analisi
 
-Un comando, `python studio_gui_summary.py --form <csv> --logs <cartella>`:
+Un comando, `python studio_gui_summary.py --form <csv> --logs <cartella>` (scritto il 19 nov, `--selftest` 12/12 su un progetto finto):
 
 1. unisce le risposte del form e gli `events.jsonl` sul codice partecipante;
 2. per ogni task e condizione: iterazioni fino all'accettazione (mediana e intervallo), tempo,
    avvisi Avoid alzati e seguiti, fix applicati;
 3. previsione contro conclusione del Task 2, nella forma *"X su N prevedevano male"*;
-4. SUS per partecipante e mediana;
+4. SUS per partecipante, coi singoli punteggi e il loro intervallo, senza mediana;
 5. una tabella `.tex` per il paper e un CSV per ogni numero citato.
 
 Statistica: **nessun test d'ipotesi, e nessuna media**. Con quattro partecipanti una media o

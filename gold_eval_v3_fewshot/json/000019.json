@@ -1,22 +1,42 @@
 {
-  "executed": null,
-  "confidence_tier": "UNCERTAIN",
-  "confirmed_regions": [],
-  "problems": [],
-  "rationale": "judge error: HTTPConnectionPool(host='192.168.33.21', port=8000): Max retries exceeded with url: /v1/chat/completions (Caused by ConnectTimeoutError(<HTTPConnection(host='192.168.33.21', port=8000) at 0x20642fc7d50>, 'Connection to 192.168.33.21 timed out. (connect timeout=180)'))",
   "families": {
     "NOACT": false,
     "OVERGEN": false,
-    "UNREQ": false,
+    "UNREQ": true,
     "COLOR": false,
     "LAYOUT": false,
-    "LGND": false,
-    "TEXT": false,
+    "LGND": true,
+    "TEXT": true,
     "QUALITY": false
   },
-  "occurrences": [],
-  "data_integrity": 0,
-  "accuracy": null,
+  "occurrences": [
+    {
+      "family": "UNREQ",
+      "subtype": "UNREQ_NCE",
+      "grain": "ELM"
+    },
+    {
+      "family": "LGND",
+      "subtype": "LGND_OUT",
+      "grain": "ELM"
+    },
+    {
+      "family": "TEXT",
+      "subtype": "TEXT_COR",
+      "grain": "ELM"
+    }
+  ],
+  "accuracy": 2,
+  "executed": true,
+  "confidence_tier": "PASS_LIKELY",
+  "rationale": "The bar with id=2 (Propylene, 2011-2012 VAL) was removed, but the legend still shows it and the title text is corrupted.",
+  "confirmed_regions": [],
+  "problems": [
+    "UNREQ",
+    "LGND",
+    "TEXT"
+  ],
+  "data_integrity": 1,
   "change_fraction": 0.17917561848958333,
   "route": "human_review",
   "pair_id": "gold_bar_DELETE_zero_01",

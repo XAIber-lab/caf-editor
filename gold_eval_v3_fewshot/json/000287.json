@@ -1,0 +1,36 @@
+{
+  "families": {
+    "NOACT": false,
+    "OVERGEN": false,
+    "UNREQ": false,
+    "COLOR": true,
+    "LAYOUT": false,
+    "LGND": false,
+    "TEXT": false,
+    "QUALITY": false
+  },
+  "occurrences": [
+    {
+      "family": "COLOR",
+      "subtype": "COLOR_WHP",
+      "grain": "ELM"
+    }
+  ],
+  "accuracy": 3,
+  "executed": true,
+  "confidence_tier": "PASS_LIKELY",
+  "rationale": "The palette was changed to a clearly different one (e.g., purple to orange, blue to green, red to pink), satisfying the request. No new elements were added, no layout changed, and the legend is unchanged. Minor differences in text values (e.g., 8.9% vs 8.06%) are likely due to rounding and do not affect the overall correctness of the colour change.",
+  "confirmed_regions": [],
+  "problems": [
+    "COLOR"
+  ],
+  "data_integrity": 0,
+  "change_fraction": 0.45632242838541665,
+  "route": "human_review",
+  "pair_id": "gold_pie_EDIT_zero_17",
+  "source": "44304.png",
+  "category": "EDIT",
+  "chart": "pie",
+  "method": "zero",
+  "output_path": "bulk_runs\\bulk_seq_001200\\outputs\\zero\\EDIT\\pie\\r01479_c04_44304_zero.png"
+}

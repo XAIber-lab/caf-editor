@@ -1,0 +1,36 @@
+{
+  "families": {
+    "NOACT": false,
+    "OVERGEN": false,
+    "UNREQ": false,
+    "COLOR": false,
+    "LAYOUT": false,
+    "LGND": false,
+    "TEXT": true,
+    "QUALITY": false
+  },
+  "occurrences": [
+    {
+      "family": "TEXT",
+      "subtype": "TEXT_COR",
+      "grain": "ELM"
+    }
+  ],
+  "accuracy": 2,
+  "executed": true,
+  "confidence_tier": "PASS_LIKELY",
+  "rationale": "The line was removed as requested, but the x-axis labels are corrupted (e.g. 'Late demopgrahic dividend' instead of 'Late demographic dividend') - the change was made but with major text corruption.",
+  "confirmed_regions": [],
+  "problems": [
+    "TEXT"
+  ],
+  "data_integrity": 0,
+  "change_fraction": 0.048970540364583336,
+  "route": "human_review",
+  "pair_id": "gold_line_DELETE_zero_05",
+  "source": "48463.png",
+  "category": "DELETE",
+  "chart": "line",
+  "method": "zero",
+  "output_path": "bulk_runs\\bulk_seq_000200\\outputs\\zero\\DELETE\\line\\r00837_c02_48463_zero.png"
+}

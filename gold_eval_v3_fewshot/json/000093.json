@@ -1,0 +1,42 @@
+{
+  "families": {
+    "NOACT": false,
+    "OVERGEN": false,
+    "UNREQ": true,
+    "COLOR": false,
+    "LAYOUT": false,
+    "LGND": false,
+    "TEXT": true,
+    "QUALITY": false
+  },
+  "occurrences": [
+    {
+      "family": "UNREQ",
+      "subtype": "UNREQ_NCE",
+      "grain": "ELM"
+    },
+    {
+      "family": "TEXT",
+      "subtype": "TEXT_COR",
+      "grain": "ELM"
+    }
+  ],
+  "accuracy": 1,
+  "executed": true,
+  "confidence_tier": "FAIL_CONFIRMED",
+  "rationale": "The chart was regenerated with new bars, but the title and legend text are corrupted (garbled characters) and the legend order is wrong - the requested change was made but with severe text corruption.",
+  "confirmed_regions": [],
+  "problems": [
+    "UNREQ",
+    "TEXT"
+  ],
+  "data_integrity": 1,
+  "change_fraction": 0.5301155598958334,
+  "route": "auto_reject",
+  "pair_id": "gold_bar_GENERATE_zero_03",
+  "source": "998.png",
+  "category": "GENERATE",
+  "chart": "bar",
+  "method": "zero",
+  "output_path": "bulk_runs\\bulk_seq_000200\\outputs\\zero\\GENERATE\\bar\\r00998_c11_998_zero.png"
+}

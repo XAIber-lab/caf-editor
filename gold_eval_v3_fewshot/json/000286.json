@@ -1,0 +1,36 @@
+{
+  "families": {
+    "NOACT": false,
+    "OVERGEN": false,
+    "UNREQ": false,
+    "COLOR": true,
+    "LAYOUT": false,
+    "LGND": false,
+    "TEXT": false,
+    "QUALITY": false
+  },
+  "occurrences": [
+    {
+      "family": "COLOR",
+      "subtype": "COLOR_WHP",
+      "grain": "ELM"
+    }
+  ],
+  "accuracy": 3,
+  "executed": true,
+  "confidence_tier": "PASS_LIKELY",
+  "rationale": "The colour palette was changed as requested, but the new hues are different from the original ones, and the chart's overall colour scheme is altered, indicating a wrong hue application.",
+  "confirmed_regions": [],
+  "problems": [
+    "COLOR"
+  ],
+  "data_integrity": 0,
+  "change_fraction": 0.4459309895833333,
+  "route": "human_review",
+  "pair_id": "gold_pie_EDIT_zero_16",
+  "source": "40167.png",
+  "category": "EDIT",
+  "chart": "pie",
+  "method": "zero",
+  "output_path": "bulk_runs\\bulk_seq_000200\\outputs\\zero\\EDIT\\pie\\r00057_c04_40167_zero.png"
+}

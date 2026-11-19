@@ -1,24 +1,71 @@
 {
-  "executed": null,
-  "confidence_tier": "UNCERTAIN",
-  "confirmed_regions": [],
-  "problems": [],
-  "rationale": "judge error: ('Connection aborted.', ConnectionResetError(10054, 'An existing connection was forcibly closed by the remote host', None, 10054, None))",
   "families": {
     "NOACT": false,
-    "OVERGEN": false,
-    "UNREQ": false,
+    "OVERGEN": true,
+    "UNREQ": true,
     "COLOR": false,
-    "LAYOUT": false,
-    "LGND": false,
-    "TEXT": false,
+    "LAYOUT": true,
+    "LGND": true,
+    "TEXT": true,
     "QUALITY": false
   },
-  "occurrences": [],
-  "data_integrity": 0,
-  "accuracy": null,
+  "occurrences": [
+    {
+      "family": "OVERGEN",
+      "subtype": "OVERGEN_TME",
+      "grain": "ELM"
+    },
+    {
+      "family": "UNREQ",
+      "subtype": "UNREQ_NCE",
+      "grain": "ELM"
+    },
+    {
+      "family": "UNREQ",
+      "subtype": "UNREQ_NTA",
+      "grain": "ELM"
+    },
+    {
+      "family": "LAYOUT",
+      "subtype": "LAYOUT_MRM",
+      "grain": "ELM"
+    },
+    {
+      "family": "LAYOUT",
+      "subtype": "LAYOUT_GFR",
+      "grain": "ELM"
+    },
+    {
+      "family": "LGND",
+      "subtype": "LGND_OUT",
+      "grain": "ELM"
+    },
+    {
+      "family": "TEXT",
+      "subtype": "TEXT_COR",
+      "grain": "ELM"
+    },
+    {
+      "family": "TEXT",
+      "subtype": "TEXT_VAL",
+      "grain": "ELM"
+    }
+  ],
+  "accuracy": 1,
+  "executed": false,
+  "confidence_tier": "FAIL_CONFIRMED",
+  "rationale": "The chart was completely redrawn with new bars, a new legend, and garbled text; the requested deletion was not performed and the image is fundamentally altered.",
+  "confirmed_regions": [],
+  "problems": [
+    "OVERGEN",
+    "UNREQ",
+    "LAYOUT",
+    "LGND",
+    "TEXT"
+  ],
+  "data_integrity": 1,
   "change_fraction": 0.47363932291666666,
-  "route": "human_review",
+  "route": "auto_reject",
   "pair_id": "gold_bar_DELETE_three_06",
   "source": "1610.png",
   "category": "DELETE",

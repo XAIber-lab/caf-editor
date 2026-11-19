@@ -14,9 +14,9 @@ chiusura della crowd; *senza fonte* = da sistemare prima della submission.
 
 | riga | numeri | afferma | fonte | stato |
 |---|---|---|---|---|
-| 60 | 22 | We present CAF (Control, Avoid, Fix), a framework of 22 identifier-coded rules | build_recap.py -> bulk_runs/_recap/recap_outputs.csv | fisso |
-| 66 | 42,190 | and four chart encodings: a manually graded study and a corpus of 42,190 | build_recap.py -> bulk_runs/_recap/recap_outputs.csv | fisso |
-| 69 | 29 | coded with a taxonomy of eight error families and 29 subtypes. | crowd_app/taxonomy.py | fisso |
+| 62 | 22 | We present CAF (Control, Avoid, Fix), a framework of 22 identifier-coded rules | build_recap.py -> bulk_runs/_recap/recap_outputs.csv | fisso |
+| 68 | 42,190 | and four chart encodings: a manually graded study and a corpus of 42,190 | build_recap.py -> bulk_runs/_recap/recap_outputs.csv | fisso |
+| 71 | 29 | coded with a taxonomy of eight error families and 29 subtypes. | crowd_app/taxonomy.py | fisso |
 
 ## 01_introduction.tex
 
@@ -107,7 +107,7 @@ chiusura della crowd; *senza fonte* = da sistemare prima della submission.
 | 125 | 30.6, 44, 144 | least stable operation, with 30.6\% of its pairs changing outcome (44 of 144), | evaluate_outputs.py --gold -> gold_eval/ vs gold_eval_nofewshot/ (commit c01f88b, prompt v | fisso |
 | 126 | 13.2, 14.6 | against 13.2\% for \textsc{edit} and 14.6\% for \textsc{delete}.} | evaluate_outputs.py --gold -> gold_eval/ vs gold_eval_nofewshot/ (commit c01f88b, prompt v | fisso |
 | 150 | 42,190 | The validated judge then labels all 42,190 pairs with a cost-efficient cascade: | docs/EVALUATION.md (pipeline); docs/CHARTER.md §5 (cascata) | fisso |
-| 168 | 216, 18 | participants, on the 216 zero-shot pairs of the gold set (18 per combination of | docs/PROTOCOLLO_ABLATION_CAF.md (2026-11-16, DA APPROVARE); python audit_avoid.py; docs/AU | fisso |
+| 168 | 216, 18 | participants, on the 216 zero-shot pairs of the gold set (18 per combination of | python ablation_caf.py -> analisi/ablation/control_prompts.csv | fisso |
 
 ## 07_discussion.tex
 

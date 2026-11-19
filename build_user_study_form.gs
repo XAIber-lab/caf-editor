@@ -222,23 +222,26 @@ function buildCafStudyForm() {
   //     si confrontano voce per voce. Il Task 2 apre con una PREVISIONE, che e' il baseline:
   //     cosa la persona conclude senza lo strumento, contro cosa conclude con.
   function sessionTasks(label) {
+    // I titoli portano l'etichetta della sessione: nell'export del form le colonne
+    // di Session 1 e Session 2 si distinguono per nome, non per posizione.
+    function p(t) { return label + ' - ' + t; }
     f.addPageBreakItem().setTitle(label + ' - Task 1 - A simple change')
       .setHelpText(
         '1) Click one element on the left to target it.\n'
         + '2) Ask to change the color of that element, naming the color you want.\n'
         + '3) Look at the variants, accept one, or ask again until you are satisfied.'
       );
-    text('How many requests did you send before accepting one?', 'A number.');
-    choice('Did the accepted result match what you asked?', YESNO3);
-    choice('Did anything change that you had not asked to change?',
+    text(p('How many requests did you send before accepting one?'), 'A number.');
+    choice(p('Did the accepted result match what you asked?'), YESNO3);
+    choice(p('Did anything change that you had not asked to change?'),
       ['No', 'Yes, something small', 'Yes, something that mattered', 'I could not tell']);
-    choice('I followed the steps in order: target first, then the request.', ADHERENCE);
-    agree('Getting to a result I could accept took an acceptable number of tries.');
-    observations();
+    choice(p('I followed the steps in order: target first, then the request.'), ADHERENCE);
+    agree(p('Getting to a result I could accept took an acceptable number of tries.'));
+    f.addParagraphTextItem().setTitle(p(OBS)).setRequired(false);
 
     f.addPageBreakItem().setTitle(label + ' - Before Task 2')
       .setHelpText('Answer before you touch the tool again, and do not come back to change it.');
-    choice('Which of these three changes do you expect the model to do worst?',
+    choice(p('Which of these three changes do you expect the model to do worst?'),
       ['Adding new elements', 'Changing colors', 'Removing an element',
         'They are all about the same']);
 
@@ -249,15 +252,15 @@ function buildCafStudyForm() {
         + '3) Look at the variants. Accept one only if the element is gone and the rest is '
         + 'unchanged, otherwise ask again, up to five times.'
       );
-    choice('Did the element disappear?',
+    choice(p('Did the element disappear?'),
       ['Yes, and nothing else changed', 'Yes, but something else changed too',
         'Partly', 'No']);
-    text('How many requests did you send on this task?', 'A number.');
-    choice('Now that you have tried, which change do you think the model does worst?',
+    text(p('How many requests did you send on this task?'), 'A number.');
+    choice(p('Now that you have tried, which change do you think the model does worst?'),
       ['Adding new elements', 'Changing colors', 'Removing an element',
         'They are all about the same']);
-    choice('I asked to remove one single element, named explicitly.', ADHERENCE);
-    agree('I could tell from the result whether the tool had done what I asked.');
-    observations();
+    choice(p('I asked to remove one single element, named explicitly.'), ADHERENCE);
+    agree(p('I could tell from the result whether the tool had done what I asked.'));
+    f.addParagraphTextItem().setTitle(p(OBS)).setRequired(false);
   }
 }

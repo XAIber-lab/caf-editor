@@ -1,9 +1,4 @@
 {
-  "executed": null,
-  "confidence_tier": "UNCERTAIN",
-  "confirmed_regions": [],
-  "problems": [],
-  "rationale": "judge error: HTTPConnectionPool(host='192.168.33.21', port=8000): Max retries exceeded with url: /v1/chat/completions (Caused by ConnectTimeoutError(<HTTPConnection(host='192.168.33.21', port=8000) at 0x20647995b50>, 'Connection to 192.168.33.21 timed out. (connect timeout=180)'))",
   "families": {
     "NOACT": false,
     "OVERGEN": false,
@@ -15,10 +10,15 @@
     "QUALITY": false
   },
   "occurrences": [],
+  "accuracy": 4,
+  "executed": true,
+  "confidence_tier": "PASS_CONFIRMED",
+  "rationale": "The bar for 'Universities' was removed, leaving the other bars and the chart layout unchanged; no text or colour was altered.",
+  "confirmed_regions": [],
+  "problems": [],
   "data_integrity": 0,
-  "accuracy": null,
   "change_fraction": 0.27135579427083334,
-  "route": "human_review",
+  "route": "auto_accept",
   "pair_id": "gold_bar_DELETE_zero_11",
   "source": "1717.png",
   "category": "DELETE",

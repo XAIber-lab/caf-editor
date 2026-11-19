@@ -1,24 +1,55 @@
 {
-  "executed": null,
-  "confidence_tier": "UNCERTAIN",
-  "confirmed_regions": [],
-  "problems": [],
-  "rationale": "judge error: HTTPConnectionPool(host='192.168.33.21', port=8000): Max retries exceeded with url: /v1/chat/completions (Caused by ConnectTimeoutError(<HTTPConnection(host='192.168.33.21', port=8000) at 0x20647995f50>, 'Connection to 192.168.33.21 timed out. (connect timeout=180)'))",
   "families": {
     "NOACT": false,
     "OVERGEN": false,
-    "UNREQ": false,
-    "COLOR": false,
+    "UNREQ": true,
+    "COLOR": true,
     "LAYOUT": false,
-    "LGND": false,
-    "TEXT": false,
+    "LGND": true,
+    "TEXT": true,
     "QUALITY": false
   },
-  "occurrences": [],
-  "data_integrity": 0,
-  "accuracy": null,
+  "occurrences": [
+    {
+      "family": "UNREQ",
+      "subtype": "UNREQ_NCE",
+      "grain": "ELM"
+    },
+    {
+      "family": "COLOR",
+      "subtype": "COLOR_WHP",
+      "grain": "ELM"
+    },
+    {
+      "family": "LGND",
+      "subtype": "LGND_OUT",
+      "grain": "ELM"
+    },
+    {
+      "family": "TEXT",
+      "subtype": "TEXT_COR",
+      "grain": "ELM"
+    },
+    {
+      "family": "TEXT",
+      "subtype": "TEXT_VAL",
+      "grain": "ELM"
+    }
+  ],
+  "accuracy": 1,
+  "executed": false,
+  "confidence_tier": "FAIL_CONFIRMED",
+  "rationale": "The bars were recoloured but the wrong hues were used (green and purple instead of the original blue and brown), the legend was updated incorrectly, and the title text is garbled - multiple critical failures.",
+  "confirmed_regions": [],
+  "problems": [
+    "UNREQ",
+    "COLOR",
+    "LGND",
+    "TEXT"
+  ],
+  "data_integrity": 1,
   "change_fraction": 0.365068359375,
-  "route": "human_review",
+  "route": "auto_reject",
   "pair_id": "gold_bar_EDIT_zero_11",
   "source": "1754.png",
   "category": "EDIT",

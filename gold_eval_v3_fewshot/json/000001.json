@@ -1,24 +1,60 @@
 {
-  "executed": null,
-  "confidence_tier": "UNCERTAIN",
-  "confirmed_regions": [],
-  "problems": [],
-  "rationale": "judge error: ('Connection aborted.', ConnectionResetError(10054, 'An existing connection was forcibly closed by the remote host', None, 10054, None))",
   "families": {
     "NOACT": false,
     "OVERGEN": false,
-    "UNREQ": false,
+    "UNREQ": true,
     "COLOR": false,
-    "LAYOUT": false,
-    "LGND": false,
-    "TEXT": false,
+    "LAYOUT": true,
+    "LGND": true,
+    "TEXT": true,
     "QUALITY": false
   },
-  "occurrences": [],
-  "data_integrity": 0,
-  "accuracy": null,
+  "occurrences": [
+    {
+      "family": "UNREQ",
+      "subtype": "UNREQ_NCE",
+      "grain": "ELM"
+    },
+    {
+      "family": "LAYOUT",
+      "subtype": "LAYOUT_MRM",
+      "grain": "ELM"
+    },
+    {
+      "family": "LAYOUT",
+      "subtype": "LAYOUT_GFR",
+      "grain": "PAR"
+    },
+    {
+      "family": "LGND",
+      "subtype": "LGND_OUT",
+      "grain": "ELM"
+    },
+    {
+      "family": "TEXT",
+      "subtype": "TEXT_COR",
+      "grain": "ELM"
+    },
+    {
+      "family": "TEXT",
+      "subtype": "TEXT_VAL",
+      "grain": "ELM"
+    }
+  ],
+  "accuracy": 1,
+  "executed": false,
+  "confidence_tier": "FAIL_CONFIRMED",
+  "rationale": "The bar with id=1 was not removed; instead, the chart was completely redrawn with a different title, garbled text, a different legend, and only one bar remaining - a severe overgeneration and layout change.",
+  "confirmed_regions": [],
+  "problems": [
+    "UNREQ",
+    "LAYOUT",
+    "LGND",
+    "TEXT"
+  ],
+  "data_integrity": 1,
   "change_fraction": 0.32989013671875,
-  "route": "human_review",
+  "route": "auto_reject",
   "pair_id": "gold_bar_DELETE_three_01",
   "source": "563.png",
   "category": "DELETE",

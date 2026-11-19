@@ -1,0 +1,36 @@
+{
+  "families": {
+    "NOACT": false,
+    "OVERGEN": false,
+    "UNREQ": false,
+    "COLOR": false,
+    "LAYOUT": false,
+    "LGND": false,
+    "TEXT": true,
+    "QUALITY": false
+  },
+  "occurrences": [
+    {
+      "family": "TEXT",
+      "subtype": "TEXT_VAL",
+      "grain": "ELM"
+    }
+  ],
+  "accuracy": 3,
+  "executed": true,
+  "confidence_tier": "PASS_LIKELY",
+  "rationale": "The requested number of new points was added and style is coherent, but the title text changed from 'Commitments, private creditors (COM, current US$) 2' to 'Departments, private creditors (COM, current US$) 2' - a minor text alteration.",
+  "confirmed_regions": [],
+  "problems": [
+    "TEXT"
+  ],
+  "data_integrity": 1,
+  "change_fraction": 0.0336083984375,
+  "route": "human_review",
+  "pair_id": "gold_scatter_GENERATE_zero_04",
+  "source": "58006.png",
+  "category": "GENERATE",
+  "chart": "scatter",
+  "method": "zero",
+  "output_path": "bulk_runs\\bulk_seq_001200\\outputs\\zero\\GENERATE\\scatter\\r01523_c09_58006_zero.png"
+}

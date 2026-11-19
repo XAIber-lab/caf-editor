@@ -8,5 +8,7 @@
   "source": "gold_manifest.csv",
   "sample": 0,
   "seed": 42,
-  "temperature": 0
+  "temperature": 0,
+  "reasoning_effort": null,
+  "image_detail": null
 }

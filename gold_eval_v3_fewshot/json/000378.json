@@ -1,0 +1,42 @@
+{
+  "families": {
+    "NOACT": false,
+    "OVERGEN": false,
+    "UNREQ": true,
+    "COLOR": true,
+    "LAYOUT": false,
+    "LGND": false,
+    "TEXT": false,
+    "QUALITY": false
+  },
+  "occurrences": [
+    {
+      "family": "UNREQ",
+      "subtype": "UNREQ_NCE",
+      "grain": "ELM"
+    },
+    {
+      "family": "COLOR",
+      "subtype": "COLOR_WHP",
+      "grain": "ELM"
+    }
+  ],
+  "accuracy": 2,
+  "executed": true,
+  "confidence_tier": "PASS_LIKELY",
+  "rationale": "The points were recoloured, but the request was to change only the colour of all points, not to add new ones or change their shape; the new colours are not clearly different from the original, and new points were added, violating the request.",
+  "confirmed_regions": [],
+  "problems": [
+    "UNREQ",
+    "COLOR"
+  ],
+  "data_integrity": 1,
+  "change_fraction": 0.050107421875,
+  "route": "human_review",
+  "pair_id": "gold_scatter_EDIT_zero_00",
+  "source": "55129.png",
+  "category": "EDIT",
+  "chart": "scatter",
+  "method": "zero",
+  "output_path": "bulk_runs\\bulk_seq_001200\\outputs\\zero\\EDIT\\scatter\\r01298_c05_55129_zero.png"
+}

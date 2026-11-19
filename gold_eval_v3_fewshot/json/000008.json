@@ -1,22 +1,30 @@
 {
-  "executed": null,
-  "confidence_tier": "UNCERTAIN",
-  "confirmed_regions": [],
-  "problems": [],
-  "rationale": "judge error: HTTPConnectionPool(host='192.168.33.21', port=8000): Max retries exceeded with url: /v1/chat/completions (Caused by ConnectTimeoutError(<HTTPConnection(host='192.168.33.21', port=8000) at 0x20642fc7d50>, 'Connection to 192.168.33.21 timed out. (connect timeout=180)'))",
   "families": {
     "NOACT": false,
     "OVERGEN": false,
     "UNREQ": false,
     "COLOR": false,
     "LAYOUT": false,
-    "LGND": false,
+    "LGND": true,
     "TEXT": false,
     "QUALITY": false
   },
-  "occurrences": [],
+  "occurrences": [
+    {
+      "family": "LGND",
+      "subtype": "LGND_MIS",
+      "grain": "ELM"
+    }
+  ],
+  "accuracy": 2,
+  "executed": true,
+  "confidence_tier": "PASS_LIKELY",
+  "rationale": "The bar for 2008-09 was removed, leaving only the 2002-03 bar, which matches the request. However, the legend is missing the 'Current fallows' entry, so the legend is not updated correctly.",
+  "confirmed_regions": [],
+  "problems": [
+    "LGND"
+  ],
   "data_integrity": 0,
-  "accuracy": null,
   "change_fraction": 0.32225423177083334,
   "route": "human_review",
   "pair_id": "gold_bar_DELETE_three_08",
