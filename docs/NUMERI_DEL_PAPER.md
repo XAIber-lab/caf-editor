@@ -5,7 +5,7 @@ contiene numeri, con la fonte dichiarata nel `.tex` col commento `% source:`.
 Serve a due cose: sapere che cosa si rompe quando arrivano i dati della crowd, e
 passare il controllo finale (nessun numero senza fonte).
 
-Frasi con numeri: **73**. Senza fonte dichiarata: **0**.
+Frasi con numeri: **81**. Senza fonte dichiarata: **0**.
 
 Stato: *fisso* = il numero non cambia piu'; *alla chiusura* = si rigenera dopo la
 chiusura della crowd; *senza fonte* = da sistemare prima della submission.
@@ -99,15 +99,18 @@ chiusura della crowd; *senza fonte* = da sistemare prima della submission.
 | 100 | 16 | 16 exemplars derived from the expert annotations of the preliminary study, | docs/BOX_GUIDE.md; fewshot_pack/fewshot_examples.json; gold_eval_v3_nofewshot/judge_config | fisso |
 | 103 | 30, 4 | (Qwen3-VL-30B-A3B-Instruct, AWQ 4-bit quantization) served with vLLM on a | docs/BOX_GUIDE.md; fewshot_pack/fewshot_examples.json; gold_eval_v3_nofewshot/judge_config | fisso |
 | 104 | 5090, 32, 0 | single RTX 5090 GPU (32 GB), temperature 0, frozen checkpoint. | docs/BOX_GUIDE.md; fewshot_pack/fewshot_examples.json; gold_eval_v3_nofewshot/judge_config | fisso |
-| 119 | 432 | few-shot, were run on all 432 gold pairs.} The two configurations agree on the | evaluate_outputs.py --gold -> gold_eval/ vs gold_eval_nofewshot/ (commit c01f88b, prompt v | fisso |
-| 121 | 80.6, 348, 432 | PASS/FAIL outcome for 80.6\% of the gold pairs (348 of 432) and on the exact | evaluate_outputs.py --gold -> gold_eval/ vs gold_eval_nofewshot/ (commit c01f88b, prompt v | fisso |
-| 122 | 58.6, 75 | confidence tier for 58.6\%. \rev{With exemplars the judge is stricter: 75 of | evaluate_outputs.py --gold -> gold_eval/ vs gold_eval_nofewshot/ (commit c01f88b, prompt v | fisso |
-| 123 | 84 | the 84 changed outcomes move toward FAIL or UNCERTAIN, and the share of pairs | evaluate_outputs.py --gold -> gold_eval/ vs gold_eval_nofewshot/ (commit c01f88b, prompt v | fisso |
-| 124 | 26.4, 35.2 | routed to human review grows from 26.4\% to 35.2\%. \textsc{generate} is the | evaluate_outputs.py --gold -> gold_eval/ vs gold_eval_nofewshot/ (commit c01f88b, prompt v | fisso |
-| 125 | 30.6, 44, 144 | least stable operation, with 30.6\% of its pairs changing outcome (44 of 144), | evaluate_outputs.py --gold -> gold_eval/ vs gold_eval_nofewshot/ (commit c01f88b, prompt v | fisso |
-| 126 | 13.2, 14.6 | against 13.2\% for \textsc{edit} and 14.6\% for \textsc{delete}.} | evaluate_outputs.py --gold -> gold_eval/ vs gold_eval_nofewshot/ (commit c01f88b, prompt v | fisso |
-| 150 | 42,190 | The validated judge then labels all 42,190 pairs with a cost-efficient cascade: | docs/EVALUATION.md (pipeline); docs/CHARTER.md §5 (cascata) | fisso |
-| 168 | 216, 18 | participants, on the 216 zero-shot pairs of the gold set (18 per combination of | python ablation_caf.py -> analisi/ablation/control_prompts.csv | fisso |
+| 114 | 432 | six configurations graded all 432 gold pairs, the self-hosted judge in both | python confronto_giudici.py -> analisi/confronto_giudici_19nov/{summary.json,per_giudice.c | fisso |
+| 117 | 0.42, 0.62, 96.5 | between 0.42 and 0.62 with each other and agree on the binary outcome for 96.5 | python confronto_giudici.py -> analisi/confronto_giudici_19nov/{summary.json,per_giudice.c | fisso |
+| 118 | 98.1 | to 98.1\% of the pairs. The self-hosted judge stands apart from that group, at | python confronto_giudici.py -> analisi/confronto_giudici_19nov/{summary.json,per_giudice.c | fisso |
+| 119 | 0.13, 0.24, 0.06, 0.10 | 0.13 to 0.24 against the commercial runs zero-shot and at 0.06 to 0.10 with | python confronto_giudici.py -> analisi/confronto_giudici_19nov/{summary.json,per_giudice.c | fisso |
+| 120 | 0.44 | exemplars, while its own two regimes reach 0.44. Over all six configurations | python confronto_giudici.py -> analisi/confronto_giudici_19nov/{summary.json,per_giudice.c | fisso |
+| 121 | 0.33, 0.06 | Krippendorff's alpha is 0.33 on the ordinal scale and 0.06 on the binary | python confronto_giudici.py -> analisi/confronto_giudici_19nov/{summary.json,per_giudice.c | fisso |
+| 123 | 4, 51, 132, 3, 32 | scale: Accuracy 4 grows from 51 pairs to 132 while Accuracy 3 falls from 32 to | python confronto_giudici.py -> analisi/confronto_giudici_19nov/{summary.json,per_giudice.c | fisso |
+| 124 | 11 | 11.} | python confronto_giudici.py -> analisi/confronto_giudici_19nov/{summary.json,per_giudice.c | fisso |
+| 149 | 42,190 | The validated judge then labels all 42,190 pairs with a cost-efficient cascade: | docs/EVALUATION.md (pipeline); docs/CHARTER.md §5 (cascata) | fisso |
+| 167 | 216, 18 | participants, on the 216 zero-shot pairs of the gold set (18 per combination of | python ablation_caf.py -> analisi/ablation/control_prompts.csv | fisso |
+| 185 | 216 | \rev{Both arms that need no judge have been generated: 216 items for Control | python ablation_run.py -> analisi/ablation/{control,drift}_results.csv; docs/registro_run. | fisso |
+| 186 | 36 | and 36 for the drift control, with the serving configuration of the corpus and | python ablation_run.py -> analisi/ablation/{control,drift}_results.csv; docs/registro_run. | fisso |
 
 ## 07_discussion.tex
 
@@ -117,4 +120,9 @@ chiusura della crowd; *senza fonte* = da sistemare prima della submission.
 | 38 | 80.6 | configurations of the same model agree on PASS/FAIL for 80.6\% of gold | gold_eval/ vs gold_eval_nofewshot/ (evaluate_outputs.py --gold, prompt v2) | fisso |
 | 46 | 4 | Third, hardware constraints shaped the judge: the 4-bit AWQ | docs/BOX_GUIDE.md; docs/DIARIO.md 2026-07-14 (scelta AWQ vs FP8) | fisso |
 | 48 | 30, 32 | 30B judge model was dictated by the 32 GB VRAM budget of a single consumer GPU, | docs/BOX_GUIDE.md; docs/DIARIO.md 2026-07-14 (scelta AWQ vs FP8) | fisso |
+| 72 | 69, 41 | count of the source chart; a manual recheck of 69 pool pairs found 41 where | docs/COVARIATE_CORPUS.md; analisi/covariate_pairs.csv; pool_conteggi_n.csv | fisso |
+| 80 | 36 | months later. A drift control regenerates 36 pairs at the bare request on the | docs/PROTOCOLLO_ABLATION_CAF.md section 6; analisi/ablation/drift_results.csv | fisso |
+| 85 | 16 | \rev{Ninth, the judge is not deterministic: 16 calls on one pair with identical | tenuta_judge.py; docs/DIARIO.md 2026-11-14 | fisso |
+| 86 | 15 | settings returned 15 executions and one non-execution. Self-consistency is | tenuta_judge.py; docs/DIARIO.md 2026-11-14 | fisso |
+| 94 | 216 | 216 ablation items does.} | docs/AUDIT_CAF.md; python audit_avoid.py; analisi/ablation/control_prompts.csv | fisso |
 
