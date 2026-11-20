@@ -26,8 +26,9 @@ from crowd_app import taxonomy as tx                               # noqa: E402
 
 SRC = os.path.join(ROOT, "fewshot_pack", "fewshot_examples.json")
 OUT = os.path.join(HERE, "taxonomy_examples.pdf")
-THUMB = (380, 270)                 # box of each image, pixels
-GAP = 14                           # white gap between BEFORE and AFTER
+THUMB = (900, 640)                 # box of each image, pixels (20 nov: era 380x270,
+                                   # troppo pochi pixel per il testo dentro i chart)
+GAP = 24                           # white gap between BEFORE and AFTER
 INK, MUTED, RULE = "#1f2328", "#5b6470", "#c9ced6"
 US = {"Colour": "Color", "colour": "color"}     # the paper is in US English
 
@@ -56,7 +57,7 @@ def main():
     plt.rcParams.update({"font.family": "serif",
                          "font.serif": ["Times New Roman", "Nimbus Roman", "DejaVu Serif"],
                          "font.size": 8, "pdf.fonttype": 42})
-    fig, axes = plt.subplots(2, 4, figsize=(7.0, 1.92))
+    fig, axes = plt.subplots(2, 4, figsize=(7.0, 2.10))
     for ax, code in zip(axes.flat, tx.FAMILY_CODES):
         e = bad[code]
         name = names[code]
@@ -80,7 +81,7 @@ def main():
         print(f"   shows   : {e['expected'].get('rationale', '')[:150]}")
         print(f"   chosen  : {e['_provenance'][:70]}")
     fig.subplots_adjust(left=0.004, right=0.996, top=0.91, bottom=0.075, wspace=0.05, hspace=0.62)
-    fig.savefig(OUT, dpi=300)
+    fig.savefig(OUT, dpi=600)
     print(f"written {OUT} ({os.path.getsize(OUT) // 1024} KB)")
 
 

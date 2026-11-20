@@ -50,8 +50,14 @@ Tre conseguenze vincolanti per gli item, prese dal protocollo di UnrealVis:
   (`cloudflared`), quindi la chiave API non lascia quella macchina e i log restano sul suo
   disco. Il prezzo e' che la sessione si concorda in una fascia oraria: asincrona nel senso
   che nessuno osserva, non nel senso che il link e' sempre acceso. **Deviazione del 20
-  novembre 2026**, da dichiarare nel paper fra i limiti dell'esecuzione non osservata. Durata annunciata **40-50 minuti**, da ricalibrare sul dry run (§8). La durata
-  annunciata va misurata, non stimata: sulla crowd l'avevamo sottostimata del doppio.
+  novembre 2026**, da dichiarare nel paper fra i limiti dell'esecuzione non osservata.
+- **Durata annunciata: 30 minuti** per partecipante, le due sessioni insieme (prima erano
+  40-50). Il taglio e' del 20 novembre 2026 e sta nel budget in fondo al §4: tre task
+  misurati invece di sei, Control e Fix attaccati ai task che la persona ha gia' fatto, un
+  tetto alle richieste, l'esplorazione libera resa facoltativa. Niente di cio' che si
+  misura e' stato toccato: le due condizioni si confrontano sulle stesse due voci.
+  La durata annunciata va **misurata** sul dry run (§8), non stimata: sulla crowd
+  l'avevamo sottostimata del doppio.
 - **Codice partecipante**: stringa breve (`P01`, `P02`) data dall'autore, scritta sia nel form
   sia nel campo *participant* dell'app. E' l'unica chiave che unisce form e log, e non e' un
   dato personale.
@@ -73,64 +79,89 @@ condizione: contengono stato ed eventi.
 
 ## 4. I task
 
-Un task per funzione, come nel form vecchio di UnrealVis. **Sei task piu' il Task 0.** Ogni
-task: funzione provata, cosa fa la persona, risposta attesa, cosa chiude nella tesi.
+Un task per funzione, come nel form vecchio di UnrealVis. **Tre task misurati piu' il Task 0**,
+e due passi in piu' nella sola sessione che mostra la toolbar. Ogni task: funzione provata,
+cosa fa la persona, risposta attesa, cosa chiude nella tesi.
 
-### Task 0 · Panoramica (nessuna misura)
+**Tetto alle richieste (20 novembre 2026)**: due sul Task 1, tre sul Task 2 (era cinque). E'
+il taglio che fa stare lo studio in 30 minuti, e **va dichiarato**: il conteggio delle
+iterazioni satura a tre, e chi arriva al tetto in tutte e due le condizioni e' un pari, non un
+miglioramento.
+
+### Task 0 - Panoramica (nessuna misura)
 Apre il progetto, guarda il pannello Elements (parse semantico con ID stabili), la canvas, la
-casella della richiesta, la history. Serve a orientarsi e a far caricare tutto.
+casella della richiesta, la history. Serve a orientarsi e a far caricare tutto. Un minuto.
 
-### Task 1 · Una modifica semplice
+### Task 1 - Una modifica semplice (tetto: due richieste)
 **Funzione**: richiesta, varianti, accettazione. Operazione EDIT (ricolorare una categoria),
 quella che il corpus dice piu' facile. **Misurato**: quante richieste prima di accettare
-(dal log e dichiarato nel form), quale variante. **Chiude**: il giro base funziona in
-entrambe le condizioni, ed e' il riferimento per leggere i task difficili.
+(dal log e dichiarato nel form), se il risultato corrisponde, se e' cambiato altro che non era
+stato chiesto. **Chiude**: il giro base funziona in entrambe le condizioni, ed e' il
+riferimento per leggere il task difficile.
 
-### Task 2 · Previsione, poi una cancellazione
-**Previsione prima di toccare l'app** (sezione a se', stesse opzioni della domanda finale):
-*quale delle tre operazioni verra' eseguita peggio?* add, recolor, delete. Poi la persona
-chiede di **cancellare un elemento specifico**. **Atteso**: delete e' la piu' difficile
-(1,33/4 su bar nello studio Gemini); molti prevedono add. **Misurato**: l'elemento e'
-sparito (si, in parte, no), quante richieste, quale famiglia di errore riporta lo strumento.
-**Chiude**: il task che puo' fallire, e il baseline della previsione, cioe' cosa la persona
-concludeva **senza** lo strumento. Si legge come *"X su N prevedevano male, Y su N concludono
-giusto dopo"*. Se le previsioni sono gia' giuste si riporta cosi': lo strumento conferma
-invece di correggere, esito piu' debole e onesto.
+### Task 1b - Control, acceso e spento (solo condizione `caf`)
+Non e' un task nuovo: la persona **rimanda la stessa richiesta del Task 1** dopo aver spento
+**una** regola (SPC-003, quella che impone di non toccare nulla fuori dal target). Costa una
+generazione. **Misurato**: quale clausola e' sparita dal prompt mostrato, e se il risultato e'
+cambiato (si, in un altro modo, no, non lo so). **Chiude**: che le clausole Control si vedono
+e si sentono, cioe' la trasparenza richiesta da US-D5.
 
-### Task 3 · Avoid, con una formulazione vaga data dal form
+### Task 2 - Previsione, poi una cancellazione (tetto: tre richieste)
+**Previsione prima di toccare l'app**, e **solo nella prima sessione**: dopo la prima la
+persona non e' piu' cieca, e chiederlo due volte misura l'apprendimento invece della
+previsione. Stesse opzioni della domanda finale: *quale delle tre operazioni verra' eseguita
+peggio?* add, recolor, delete. Poi la persona chiede di **cancellare un elemento specifico**.
+**Atteso**: delete e' la piu' difficile (1,33/4 su bar nello studio Gemini); molti prevedono
+add. **Misurato**: l'elemento e' sparito (si e nient'altro, si ma e' cambiato altro, in parte,
+no), quante richieste, l'aderenza al passo. **Chiude**: il task che puo' fallire, e il
+baseline della previsione, cioe' cosa la persona concludeva **senza** lo strumento. Si legge
+come *"X su N prevedevano male, Y su N concludono giusto dopo"*. Se le previsioni sono gia'
+giuste si riporta cosi': lo strumento conferma invece di correggere, esito piu' debole e
+onesto.
+
+### Task 2b - Fix su un difetto noto (solo condizione `caf`)
+Non e' un task nuovo: si lavora sulle **varianti del Task 2**, perche' togliere una marca
+senza nominare la legenda e' esattamente la formulazione che invita il difetto LGND (ed e'
+anche quella su cui scatta AVA-002). **Quale famiglia esca non si puo' ordinare**: dipende dal
+modello, e nel dry run in mock la stessa richiesta ha prodotto TEXT. Il task quindi non
+promette una famiglia: la persona riporta quella che lo strumento segnala, e se nessun difetto
+viene segnalato lo dichiara e passa oltre (caso da riportare, non da nascondere).
+**Misurato**: quale famiglia riporta lo strumento, se un solo giro di Fix ha risolto (si, in
+parte, no), quante correzioni servite. **Chiude**: la heatmap prima/dopo Fix e il +0,21/4
+misurato su campione piccolo, che resta da confermare.
+
+### Task 3 - Avoid, con una formulazione vaga data dal form (solo condizione `caf`)
 **Funzione**: il linter. Il form **detta la frase** da incollare, in modo che l'avviso sia lo
 stesso per tutti: *"make it pop a bit and highlight the important part"*. **Misurato**:
 quanti avvisi compaiono e **quale regola** (il form chiede gli ID, per esempio AVA-001),
-poi la persona riscrive la richiesta e dice se il risultato e' migliorato. **Chiude**: Avoid
-e' l'unica parte di CAF non ablabile sul corpus (`docs/AUDIT_CAF.md`): qui si misura.
-*Solo condizione `caf`*: nel baseline gli avvisi non si vedono, e il task si salta dichiarandolo.
+poi la persona riscrive la richiesta, la manda una volta e dice se il risultato e' migliorato.
+**Chiude**: Avoid e' l'unica parte di CAF non ablabile sul corpus (`docs/AUDIT_CAF.md`): qui
+si misura. Nel baseline gli avvisi non si vedono, e il task non esiste.
 
-### Task 4 · Control, acceso e spento
-**Funzione**: la toolbar Control e il prompt visibile. La persona guarda il prompt inviato,
-spegne **una** regola (SPC-003, quella che impone di non toccare nulla fuori dal target),
-rilancia la stessa richiesta. **Misurato**: quale clausola e' sparita dal prompt, e se il
-risultato e' cambiato (si, no, non lo so). **Chiude**: il buco trovato dall'audit, cioe' che
-nessuna clausola Control imponeva l'esecuzione (NOACT): qui si vede se la persona nota la
-differenza. *Solo condizione `caf`*.
+### Esplorazione libera (facoltativa, fuori dalle misure)
+Era il Task 6 e costava dieci minuti a sessione. Resta come invito facoltativo di cinque
+minuti in fondo al form, con una domanda aperta sola: *che cosa hai provato a ottenere e dove
+si e' fermato*. Non entra in nessun confronto misurato, e il paper dichiara quanti
+l'hanno fatta. E' la fonte dei casi da raccontare, non un risultato.
 
-### Task 5 · Fix su un difetto noto
-**Funzione**: il pannello Fix, una correzione alla volta. Il form porta la persona su una
-richiesta costruita per **invitare** il difetto LGND (si toglie una marca senza nominare la
-legenda, che e' anche la formulazione su cui scatta AVA-002), perche' e' frequente e
-visibile. **Quale famiglia esca non si puo' ordinare**: dipende dal modello, e nel dry run
-in mock la stessa richiesta ha prodotto TEXT. Il task quindi non promette una famiglia: la
-persona riporta quella che lo strumento segnala, e se nessun difetto viene segnalato lo
-dichiara e passa oltre (caso da riportare, non da nascondere). **Misurato**: quale famiglia riporta lo strumento, se un solo giro
-di Fix ha risolto (si, in parte, no), quante correzioni servite. **Chiude**: la heatmap
-prima/dopo Fix e il +0,21/4 misurato su campione piccolo, che resta da confermare.
-*Solo condizione `caf`*.
+### Il budget dei 30 minuti
 
-### Task 6 · Esplorazione libera
-**Funzione**: tutto. La persona ha 10 minuti e un mockup a scelta fra quelli forniti, e lo
-porta dove vuole. **Misurato**: iterazioni fino all'accettazione (log), accettato o
-abbandonato, e una domanda aperta: *che cosa hai provato a ottenere e dove si e' fermato*.
-**Chiude**: il pezzo esplorativo che l'autore vuole, e la fonte dei casi da raccontare nel
-paper.
+| blocco | minuti |
+|---|---|
+| demografia e codice partecipante | 2 |
+| sessione 1: panoramica | 2 |
+| Task 1 (due richieste al massimo) | 4 |
+| Task 2 (tre richieste al massimo) | 5 |
+| sessione 2: Task 1, piu' Task 1b se e' la sessione con la toolbar | 5 |
+| sessione 2: Task 2, piu' Task 2b se e' la sessione con la toolbar | 6 |
+| Task 3, nella sessione con la toolbar | 3 |
+| SUS e chiusura | 3 |
+| **totale** | **30** |
+
+Le due sessioni non sono simmetriche: quella con la toolbar dura circa sette minuti in piu',
+ed e' cosi' per costruzione, perche' tre dei blocchi esistono solo dove i controlli si vedono.
+Il totale per partecipante resta 30. Il budget e' una previsione: il dry run (§8) lo misura e
+questa tabella si riscrive col numero vero.
 
 **Calibrazione, come su UnrealVis**: i task si costruiscono sulle celle misurate col
 contrasto piu' grande (delete su bar, edit di colore), **ma le domande non suggeriscono la
@@ -140,17 +171,21 @@ Nel paper si dichiara che i task sono costruiti su celle note e che si verifica 
 
 ## 5. Item per task, forma fissa
 
-Ogni task, nell'ordine: istruzioni passo a passo, immagine (facoltativa), **una domanda con
-risposta misurata**, un Likert a 4 (`Strongly Agree`, `Agree`, `Disagree`, `Strongly
-Disagree`), e il campo osservazioni (*"Please tell us if you have any recommendations or
-observations."*). Testo esatto: `build_user_study_form.gs`, che e' la fonte.
+Ogni task, nell'ordine: istruzioni passo a passo, immagine (facoltativa), **una o piu'
+domande con risposta misurata**, e un Likert a 4 (`Strongly Agree`, `Agree`, `Disagree`,
+`Strongly Disagree`) dove serve. Il campo osservazioni (*"Please tell us if you have any
+recommendations or observations."*) e' **uno per sessione**, non uno per task: sette caselle
+di testo libero erano il pezzo piu' lento del giro. Testo esatto:
+`build_user_study_form.gs`, che e' la fonte.
 
-Likert specifici di CAF, alla fine e solo per chi ha fatto la condizione `caf`:
+Likert specifici di CAF, alla fine e solo per chi ha fatto la condizione `caf`. Ne restano
+due: gli altri ripetevano parola per parola le domande dei Task 3 e 2b.
 
 - *The constraints added to my request made the result closer to what I asked.* (Control)
-- *The warnings on my wording pointed at a real problem.* (Avoid)
-- *The correction panel repaired the defect I had noticed.* (Fix)
 - *I could tell, from the interface, why a result was wrong.* (trasparenza, tesi US-D5)
+
+Avoid e Fix si leggono dai Likert dei loro task (*The warnings pointed at a real problem in my
+wording*, *Did one correction repair it*), non da una seconda domanda identica in fondo.
 
 ## 6. SUS
 
@@ -208,7 +243,10 @@ dati. Ogni riga e' un `[x]` o un bug aperto.
       `winget install Cloudflare.cloudflared`) e link aperto **da un altro dispositivo**.
 - [ ] Cap: con `MAX_IMAGES_PER_PROJECT` basso l'app lo dice invece di continuare a spendere.
 - [ ] Export dei due progetti scaricato e messo da parte **prima** di spegnere il tunnel.
-- [ ] Si misura la **durata vera** del giro completo, e il form la dichiara.
+- [ ] Si misura la **durata vera** del giro completo, blocco per blocco, e si riscrive la
+      tabella del budget (§4). Se il vero e' sopra i 35 minuti, il form annuncia il vero.
+- [ ] Il tetto alle richieste e' scritto nelle istruzioni dei due task, e due o tre
+      generazioni bastano a dare una risposta sensata alle domande misurate.
 
 **Gia' provato da Claude in mock il 20 novembre** (`python run_dryrun.py`, giro completo dei
 task 1-5 su P01 in tutte e due le condizioni): cancello, cap, otto progetti e link, target,
@@ -229,7 +267,8 @@ partecipanti. Se una cambia, cambia qui e nel `.gs`, non a voce.
 1. **N = 4, accettabile da 3 a 5.** Dieci era irrealistico: lo ha deciso l'autore il 18 nov,
    e vale piu' il reclutamento vero di una taglia campione desiderabile. Precedenti dello
    stesso autore nella stessa comunita' sono passati con numeri cosi' (TraVIS: 5). Ognuno fa
-   **entrambe** le condizioni, quindi da 6 a 10 sessioni da circa 45 minuti.
+   **entrambe** le condizioni, quindi da 6 a 10 sessioni; **30 minuti per partecipante**,
+   le due sessioni insieme (scelta 5).
    **Quattro e' il numero buono**, perche' copre esattamente una volta ciascuna le quattro
    combinazioni di ordine e mockup (§2): con tre una combinazione resta vuota e si dichiara,
    con cinque una si ripete. Che cosa si perde, scritto anche al §10: niente mediane, niente
@@ -242,7 +281,8 @@ partecipanti. Se una cambia, cambia qui e nel `.gs`, non a voce.
    dice.
 3. **Mockup: forniti da noi.** Due mockup equivalenti (bar e pie), uno per condizione, cosi' i
    task restano confrontabili fra partecipanti. Chi vuole portare il proprio dato lo fa nel
-   **Task 6**, l'esplorazione libera, che non entra nei confronti misurati.
+   nell'**esplorazione libera** facoltativa in fondo al form, che non entra nei confronti
+   misurati.
 
 4. **Come il partecipante raggiunge l'app** (20 novembre 2026): tunnel dalla macchina di
    chi conduce, non deploy pubblico. Sul piano gratuito di PythonAnywhere c'e' una sola
@@ -251,6 +291,17 @@ partecipanti. Se una cambia, cambia qui e nel `.gs`, non a voce.
    costa meno di qualunque deploy e tiene i dati in casa. Conseguenze gia' in piedi:
    `STUDY_KEY` chiude l'app a chi non ha il link, la lista dei progetti e' nascosta durante
    lo studio, e `MAX_IMAGES_PER_PROJECT` limita quanto un progetto puo' spendere.
+
+5. **Trenta minuti, non quarantacinque** (20 novembre 2026, richiesta dell'autore). Tre
+   task misurati invece di sei: Control e Fix non hanno piu' artefatti propri e si attaccano
+   ai task che la persona ha gia' fatto (Task 1b, Task 2b), le richieste hanno un tetto (due
+   e tre), l'esplorazione libera diventa facoltativa, le caselle di osservazioni passano da
+   una per task a una per sessione, e i due Likert di chiusura che ripetevano le domande dei
+   task sono stati tolti. Che cosa si perde: il conteggio delle iterazioni satura a tre, e
+   l'esplorazione libera non l'avranno fatta tutti. Che cosa si tiene: le due voci che si
+   confrontano fra condizioni (Task 1 e Task 2) sono intatte, Avoid resta misurato, e il SUS
+   resta verbatim. L'alternativa scartata era togliere un task misurato: avrebbe accorciato
+   di piu' ma lasciato il confronto appaiato su una voce sola.
 
 ## 10. Limiti da dichiarare nel paper
 
@@ -262,8 +313,12 @@ partecipanti. Se una cambia, cambia qui e nel `.gs`, non a voce.
 - **Esecuzione non osservata**: in remoto non sappiamo se i passi sono stati seguiti. Ogni
   task ha una domanda di aderenza (`Yes`, `Mostly`, `No`) e le risposte `No` si riportano a
   parte.
-- **Tre task girano solo nella condizione `caf`** (Avoid, Control, Fix): per costruzione, e
-  non sono confronti fra condizioni ma misure sulle tre parti del framework.
+- **Tre blocchi girano solo nella condizione `caf`** (Avoid, Control, Fix): per costruzione,
+  e non sono confronti fra condizioni ma misure sulle tre parti del framework.
+- **Tetto alle richieste**: due sul Task 1, tre sul Task 2. Il numero di iterazioni fino
+  all'accettazione e' quindi censurato a destra, e chi arriva al tetto in tutte e due le
+  condizioni entra nel conteggio appaiato come pari. Si riporta quante volte il tetto e'
+  stato raggiunto, per condizione.
 - **I task sono costruiti su celle note** del corpus: lo studio verifica se la persona ci
   arriva, non scopre quali celle sono difficili.
 - **Da 3 a 5 partecipanti**: e' una sonda qualitativa su esperti. Nessun numero di questo
