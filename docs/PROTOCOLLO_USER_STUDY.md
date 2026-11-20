@@ -44,8 +44,13 @@ Tre conseguenze vincolanti per gli item, prese dal protocollo di UnrealVis:
   una resta vuota e si dichiara quale. L'incrocio serve a non confondere la condizione col
   mockup: se il bar fosse sempre il baseline, "CAF ha fatto meglio" potrebbe voler dire "il pie
   era piu' facile".
-- **Remoto, asincrono**: la persona apre l'app, esegue i task leggendo il form e risponde man
-  mano. Durata annunciata **40-50 minuti**, da ricalibrare sul dry run (§8). La durata
+- **Remoto, su appuntamento**: la persona apre l'app, esegue i task leggendo il form e
+  risponde man mano, senza nessuno che guarda. L'app non sta su un server pubblico: gira
+  sulla macchina di chi conduce lo studio e il partecipante la raggiunge con un tunnel
+  (`cloudflared`), quindi la chiave API non lascia quella macchina e i log restano sul suo
+  disco. Il prezzo e' che la sessione si concorda in una fascia oraria: asincrona nel senso
+  che nessuno osserva, non nel senso che il link e' sempre acceso. **Deviazione del 20
+  novembre 2026**, da dichiarare nel paper fra i limiti dell'esecuzione non osservata. Durata annunciata **40-50 minuti**, da ricalibrare sul dry run (§8). La durata
   annunciata va misurata, non stimata: sulla crowd l'avevamo sottostimata del doppio.
 - **Codice partecipante**: stringa breve (`P01`, `P02`) data dall'autore, scritta sia nel form
   sia nel campo *participant* dell'app. E' l'unica chiave che unisce form e log, e non e' un
@@ -110,8 +115,12 @@ differenza. *Solo condizione `caf`*.
 
 ### Task 5 · Fix su un difetto noto
 **Funzione**: il pannello Fix, una correzione alla volta. Il form porta la persona su una
-variante che ha un difetto della famiglia **LGND** (legenda non aggiornata), scelta perche'
-e' frequente e visibile. **Misurato**: quale famiglia riporta lo strumento, se un solo giro
+richiesta costruita per **invitare** il difetto LGND (si toglie una marca senza nominare la
+legenda, che e' anche la formulazione su cui scatta AVA-002), perche' e' frequente e
+visibile. **Quale famiglia esca non si puo' ordinare**: dipende dal modello, e nel dry run
+in mock la stessa richiesta ha prodotto TEXT. Il task quindi non promette una famiglia: la
+persona riporta quella che lo strumento segnala, e se nessun difetto viene segnalato lo
+dichiara e passa oltre (caso da riportare, non da nascondere). **Misurato**: quale famiglia riporta lo strumento, se un solo giro
 di Fix ha risolto (si, in parte, no), quante correzioni servite. **Chiude**: la heatmap
 prima/dopo Fix e il +0,21/4 misurato su campione piccolo, che resta da confermare.
 *Solo condizione `caf`*.
@@ -191,7 +200,26 @@ dati. Ogni riga e' un `[x]` o un bug aperto.
 - [ ] Il task 3 produce davvero gli avvisi attesi con la frase dettata dal form.
 - [ ] Spegnere SPC-003 cambia il prompt mostrato, e il cambiamento si vede nel log.
 - [ ] L'export zip contiene `events.jsonl` e lo stato.
+- [ ] `STUDY_KEY` impostata in `.env`: l'app risponde 403 senza `?k=`, e il link del
+      partecipante entra ed e' ancora dentro alla pagina dopo.
+- [ ] `python prepara_studio.py --dry-run` mostra le quattro combinazioni; poi la versione
+      vera crea gli otto progetti e scrive `data/studio_assegnazioni.csv`.
+- [ ] Tunnel acceso (`cloudflared tunnel --url http://localhost:5000`, da installare con
+      `winget install Cloudflare.cloudflared`) e link aperto **da un altro dispositivo**.
+- [ ] Cap: con `MAX_IMAGES_PER_PROJECT` basso l'app lo dice invece di continuare a spendere.
+- [ ] Export dei due progetti scaricato e messo da parte **prima** di spegnere il tunnel.
 - [ ] Si misura la **durata vera** del giro completo, e il form la dichiara.
+
+**Gia' provato da Claude in mock il 20 novembre** (`python run_dryrun.py`, giro completo dei
+task 1-5 su P01 in tutte e due le condizioni): cancello, cap, otto progetti e link, target,
+richiesta, varianti, accettazione, avvisi AVA-001 e AVA-002, prompt visibile con 12 clausole
+(CAP-005 compresa), spegnimento di SPC-003 che toglie la clausola dal prompt, pannello Fix con
+una correzione alla volta, export zip e catena log -> `studio_gui_summary.py`. Due difetti
+trovati e corretti: nel baseline il testo di esempio della casella suggeriva una richiesta in
+stile CAF (colore in HEX e legenda nominata), e il baseline mostrava l'etichetta "closest to
+original", che e' VVC-002. Restano da provare **solo col modello vero**: tempi veri, qualita'
+del parse semantico degli Elements (in mock e' sempre un bar chart) e quali famiglie di difetto
+compaiono davvero.
 
 ## 9. Scelte del 18 novembre 2026
 
@@ -215,6 +243,14 @@ partecipanti. Se una cambia, cambia qui e nel `.gs`, non a voce.
 3. **Mockup: forniti da noi.** Due mockup equivalenti (bar e pie), uno per condizione, cosi' i
    task restano confrontabili fra partecipanti. Chi vuole portare il proprio dato lo fa nel
    **Task 6**, l'esplorazione libera, che non entra nei confronti misurati.
+
+4. **Come il partecipante raggiunge l'app** (20 novembre 2026): tunnel dalla macchina di
+   chi conduce, non deploy pubblico. Sul piano gratuito di PythonAnywhere c'e' una sola
+   webapp e la tiene la crowd fino al 27 novembre, e un host di terzi vorrebbe la chiave API
+   sopra e un disco che sopravvive ai riavvii per i log. Con quattro partecipanti il tunnel
+   costa meno di qualunque deploy e tiene i dati in casa. Conseguenze gia' in piedi:
+   `STUDY_KEY` chiude l'app a chi non ha il link, la lista dei progetti e' nascosta durante
+   lo studio, e `MAX_IMAGES_PER_PROJECT` limita quanto un progetto puo' spendere.
 
 ## 10. Limiti da dichiarare nel paper
 

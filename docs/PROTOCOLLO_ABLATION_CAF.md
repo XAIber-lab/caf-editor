@@ -31,12 +31,16 @@ celle (4 encoding x 3 operazioni), gli stessi BEFORE e le stesse richieste già 
 validazione del judge. Nessun materiale nuovo, così l'ablation è confrontabile col corpus e
 con l'human-eval di Gemini.
 
-## 3. I tre bracci
+## 3. I bracci
+
+Tre il 16 novembre, quattro dal 20 novembre: il braccio esecuzione del §11 e'
+entrato dopo la decisione sull'audit.
 
 | braccio | prompt | generazioni nuove |
 |---|---|---|
 | **baseline** | la richiesta nuda del corpus | **nessuna**: sono gli AFTER già nel gold |
 | **Control** | richiesta + clausole Control (§4) | 216 |
+| **esecuzione (Control+CAP-005)** | richiesta + clausole Control + CAP-005 (§11) | 216 |
 | **CAF (Control+Fix)** | riusa l'output di Control, poi correzioni (§5) | circa 240 |
 
 Il braccio **Control+Avoid è stato eliminato**: sui prompt del corpus Avoid non ha niente
@@ -142,3 +146,53 @@ I giudizi del baseline esistono già: li produce la griglia P0, gratis per l'abl
       esiste già in `caf/fix.py::pixel_signals`).
 - [ ] Adattatore `families` fra judge v3 e `fix.detect`.
 - [ ] Ok dell'autore e del prof sui 38 $ e su questo disegno a tre bracci.
+
+## 11. Braccio esecuzione: CAP-005, deciso il 20 novembre 2026
+
+**Perche'.** L'audit (`docs/AUDIT_CAF.md` §4) ha trovato una sola famiglia senza nessuna
+prevenzione Control: NOACT, cioe' il modello che restituisce il mockup intatto. La tesi la
+mappa su CAP-001, che vieta il cambiamento in piu' senza imporre quello richiesto, e tutte
+le clausole del gruppo CAP preservano qualcosa. NOACT e' anche la famiglia piu' frequente
+nel nostro materiale (119 coppie su 432, judge locale sul gold, non ancora validato). Le
+due vie erano: correggere la mappatura, o aggiungere la clausola e dichiararla. L'autore ha
+scelto la seconda il 20 novembre, con la condizione di misurarla.
+
+**La clausola.** `CAP-005 Execution Mandate`, in `caf_engine/rules.py`, senza parametri,
+quindi applicabile a qualunque richiesta:
+
+> The requested change must be present in the output: returning the input image unchanged
+> is not an acceptable output.
+
+E' l'unica regola del catalogo che non viene dalla tesi. Il catalogo passa da 22 a 23
+regole (12 Control, 6 Avoid, 5 Fix); `python -m caf_engine.selftest` lo verifica.
+
+**Disegno.** Gli stessi 216 item zero-shot, gli stessi BEFORE, le stesse richieste. Il
+braccio esecuzione aggiunge CAP-005 e **differisce dal braccio Control per quella sola
+clausola**: verificato su tutti e 216 i prompt. Il braccio Control generato il 19 novembre
+resta il controllo, ed e' rigenerabile byte per byte (`python ablation_caf.py --arm control`
+riproduce `control_prompts.csv` identico, SHA-256 confrontato il 20 nov), perche' la
+clausola si esclude per id e non per posizione.
+
+**Misure, fissate prima di vedere i punteggi.**
+
+1. **Primaria**: tasso di esecuzione (assenza di NOACT) nel braccio esecuzione contro il
+   braccio Control, sulle 216 coppie, col giudice scelto dalla crowd.
+2. **Stratificazione obbligatoria**: in **140 richieste su 216** il generatore ha aggiunto
+   da se' una frase di salvaguardia che autorizza a non toccare niente se il bersaglio non
+   si identifica (70 DELETE e 70 GENERATE; in EDIT non e' mai comparsa). La clausola la
+   contraddice, quindi i due gruppi si riportano separati: 140 con salvaguardia e 76 senza,
+   di cui 72 EDIT.
+3. **Secondarie**: Accuracy media per braccio con intervallo bootstrap, e tasso per famiglia
+   (se cresce UNREQ, la clausola compra esecuzione pagando in modifiche non richieste: e' la
+   controipotesi del §1 al rovescio e si riporta).
+4. **Potenza**: con 216 item per braccio e un tasso di NOACT di partenza intorno al 27 per
+   cento, il confronto vede una differenza di circa 12 punti percentuali con potenza 0,8 a
+   alfa 0,05. Differenze piu' piccole si riportano come descrittive, senza test.
+
+**Costo.** 216 generazioni x 0,0645 $ = **13,93 $**, stessa configurazione di servizio del
+corpus. Registrato in `docs/registro_run.csv` da `ablation_run.py`.
+
+**Limiti da dichiarare.** La clausola e' misurata solo zero-shot e solo su questo materiale;
+il tasso di NOACT di partenza viene da un giudice non ancora validato, quindi la soglia di
+potenza e' indicativa; e in 140 item su 216 il confronto misura la clausola **contro** la
+salvaguardia del generatore, non su richieste neutre.

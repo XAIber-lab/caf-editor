@@ -1,7 +1,8 @@
 """Controlli del motore CAF: python -m caf_engine.selftest
 
 Verifica quello che deve restare vero perche' GUI e ablation misurino la stessa cosa:
-la tassonomia coincide con `crowd_app`, il catalogo ha le 22 regole dell'audit, ogni
+la tassonomia coincide con `crowd_app`, il catalogo ha le 23 regole (le 22 della tesi
+piu' CAP-005, aggiunta il 20 nov 2026 dall'audit), ogni
 famiglia ha una correzione, Control aggiunge le clausole attese e Avoid alza l'avviso
 sulla frase che il form dello studio utente detta ai partecipanti.
 
@@ -43,10 +44,12 @@ def main() -> int:
         print("  --  crowd_app non importabile: confronto saltato")
 
     print("\ncatalogo delle regole")
-    check("22 regole", len(rules.ALL) == 22, str(len(rules.ALL)))
-    check("11 Control, 6 Avoid, 5 Fix",
-          (len(rules.CONTROL), len(rules.AVOID), len(rules.FIX)) == (11, 6, 5),
+    check("23 regole", len(rules.ALL) == 23, str(len(rules.ALL)))
+    check("12 Control, 6 Avoid, 5 Fix",
+          (len(rules.CONTROL), len(rules.AVOID), len(rules.FIX)) == (12, 6, 5),
           f"{len(rules.CONTROL)}, {len(rules.AVOID)}, {len(rules.FIX)}")
+    check("CAP-005 e' la clausola di esecuzione, assente dalla tesi",
+          rules.ALL.get("CAP-005", {}).get("name") == "Execution Mandate")
     check("ogni Control ha una clausola",
           all(r.get("clause") for r in rules.CONTROL))
     check("id unici", len(rules.ALL) == len(rules.CONTROL) + len(rules.AVOID)
@@ -57,6 +60,15 @@ def main() -> int:
           all(FIX_MAP.get(c) for c in taxonomy.CODES),
           ", ".join(c for c in taxonomy.CODES if not FIX_MAP.get(c)))
     check("NOACT ha la sua correzione", bool(FIX_MAP.get("NOACT")))
+    check("NOACT ha anche una prevenzione (CAP-005)",
+          "CAP-005" in rules.DEFAULT_CONTROL)
+    senza = [c for c in taxonomy.CODES
+             if not rules.PREVENT.get(c, {}).get("control")]
+    check("ogni famiglia ha una prevenzione Control", not senza, ", ".join(senza))
+    ignoti = [r for c in rules.PREVENT.values()
+              for r in c["control"] + c["avoid"] if r not in rules.ALL]
+    check("le regole citate nella prevenzione esistono", not ignoti,
+          ", ".join(ignoti))
 
     print("\ncontrol")
     plain = control.build("make the first bar red", rules=[])

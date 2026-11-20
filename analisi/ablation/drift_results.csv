@@ -1,0 +1,493 @@
+pair_id,arm,chart_type,category,target_id,clauses,prompt,out_path,seconds,error
+gold_bar_DELETE_zero_00,drift,bar,DELETE,1,,"Remove the bar with id=1.
+The chart contains 2 bars.
+
+IMPORTANT: The id=1 may not be explicitly labeled in the image.
+If the chart does not show bar IDs, assign IDs 1..N to the bars in any consistent way and remove the bar you assigned id=1.
+If you cannot reliably identify id=1, remove any single bar (exactly one).
+If the current image already appears to contain fewer than 2 bars, do not remove any additional bar.
+
+Do not shift spacing or layout.
+
+Do not modify remaining bars.
+
+Do not change axes or labels.
+
+Preserve resolution.",analisi\ablation\drift\bar\DELETE\gold_bar_DELETE_zero_00.png,18.87,
+gold_bar_DELETE_zero_01,drift,bar,DELETE,2,,"Remove the bar with id=2.
+The chart contains 3 bars.
+
+IMPORTANT: The id=2 may not be explicitly labeled in the image.
+If the chart does not show bar IDs, assign IDs 1..N to the bars in any consistent way and remove the bar you assigned id=2.
+If you cannot reliably identify id=2, remove any single bar (exactly one).
+If the current image already appears to contain fewer than 3 bars, do not remove any additional bar.
+
+Do not shift spacing or layout.
+
+Do not modify remaining bars.
+
+Do not change axes or labels.
+
+Preserve resolution.",analisi\ablation\drift\bar\DELETE\gold_bar_DELETE_zero_01.png,16.3,
+gold_bar_DELETE_zero_02,drift,bar,DELETE,2,,"Remove the bar with id=2.
+The chart contains 3 bars.
+
+IMPORTANT: The id=2 may not be explicitly labeled in the image.
+If the chart does not show bar IDs, assign IDs 1..N to the bars in any consistent way and remove the bar you assigned id=2.
+If you cannot reliably identify id=2, remove any single bar (exactly one).
+If the current image already appears to contain fewer than 3 bars, do not remove any additional bar.
+
+Do not shift spacing or layout.
+
+Do not modify remaining bars.
+
+Do not change axes or labels.
+
+Preserve resolution.",analisi\ablation\drift\bar\DELETE\gold_bar_DELETE_zero_02.png,14.65,
+gold_bar_EDIT_zero_00,drift,bar,EDIT,1,,"Change only the colour of all bars.
+
+Choose colours that are clearly different so the change is visible.
+
+IMPORTANT fallback: If you cannot recolour every bar, recolour as many as possible (at least one) without changing geometry.
+
+Do not modify spacing, size, or alignment.
+
+Do not change axes or labels.
+
+Do not add or remove bars.",analisi\ablation\drift\bar\EDIT\gold_bar_EDIT_zero_00.png,16.82,
+gold_bar_EDIT_zero_01,drift,bar,EDIT,2,,"Change only the colour of all bars.
+
+Choose colours that are clearly different so the change is visible.
+
+IMPORTANT fallback: If you cannot recolour every bar, recolour as many as possible (at least one) without changing geometry.
+
+Do not modify spacing, size, or alignment.
+
+Do not change axes or labels.
+
+Do not add or remove bars.",analisi\ablation\drift\bar\EDIT\gold_bar_EDIT_zero_01.png,18.58,
+gold_bar_EDIT_zero_02,drift,bar,EDIT,2,,"Change only the colour of all bars.
+
+Choose colours that are clearly different so the change is visible.
+
+IMPORTANT fallback: If you cannot recolour every bar, recolour as many as possible (at least one) without changing geometry.
+
+Do not modify spacing, size, or alignment.
+
+Do not change axes or labels.
+
+Do not add or remove bars.",analisi\ablation\drift\bar\EDIT\gold_bar_EDIT_zero_02.png,17.47,
+gold_bar_GENERATE_zero_00,drift,bar,GENERATE,1,,"The chart contains 2 bars.
+
+Add between 2 and 5 new bars.
+
+IMPORTANT: 2 is an estimate from the original image.
+If the current image already appears to contain more than 2 bars, do not add any more bars; instead, only refine the newly added bars to match the existing style.
+If adding 2-5 bars would clutter the chart, add fewer (at least 1, at most 5).
+
+Maintain spacing and alignment.
+
+Do not remove existing bars.
+
+Do not modify axes or text.
+
+Preserve resolution.",analisi\ablation\drift\bar\GENERATE\gold_bar_GENERATE_zero_00.png,17.41,
+gold_bar_GENERATE_zero_01,drift,bar,GENERATE,1,,"The chart contains 2 bars.
+
+Add between 2 and 5 new bars.
+
+IMPORTANT: 2 is an estimate from the original image.
+If the current image already appears to contain more than 2 bars, do not add any more bars; instead, only refine the newly added bars to match the existing style.
+If adding 2-5 bars would clutter the chart, add fewer (at least 1, at most 5).
+
+Maintain spacing and alignment.
+
+Do not remove existing bars.
+
+Do not modify axes or text.
+
+Preserve resolution.",analisi\ablation\drift\bar\GENERATE\gold_bar_GENERATE_zero_01.png,43.62,
+gold_bar_GENERATE_zero_02,drift,bar,GENERATE,1,,"The chart contains 3 bars.
+
+Add between 2 and 5 new bars.
+
+IMPORTANT: 3 is an estimate from the original image.
+If the current image already appears to contain more than 3 bars, do not add any more bars; instead, only refine the newly added bars to match the existing style.
+If adding 2-5 bars would clutter the chart, add fewer (at least 1, at most 5).
+
+Maintain spacing and alignment.
+
+Do not remove existing bars.
+
+Do not modify axes or text.
+
+Preserve resolution.",analisi\ablation\drift\bar\GENERATE\gold_bar_GENERATE_zero_02.png,17.57,
+gold_line_DELETE_zero_00,drift,line,DELETE,1,,"Remove the line with id=1.
+The chart contains 2 lines.
+
+IMPORTANT: The id=1 may not be explicitly labeled in the image.
+If the chart does not show line IDs, assign IDs 1..N to the lines in any consistent way and remove the line you assigned id=1.
+If you cannot reliably identify id=1, remove any single line (exactly one).
+If the current image already appears to contain fewer than 2 lines, do not remove any additional line.
+
+If no lines remain, leave the chart empty.
+
+Do not modify remaining lines.
+
+Do not modify axes, grid, legend, or labels.
+
+Preserve resolution.",analisi\ablation\drift\line\DELETE\gold_line_DELETE_zero_00.png,14.15,
+gold_line_DELETE_zero_01,drift,line,DELETE,1,,"Remove the line with id=1.
+The chart contains 3 lines.
+
+IMPORTANT: The id=1 may not be explicitly labeled in the image.
+If the chart does not show line IDs, assign IDs 1..N to the lines in any consistent way and remove the line you assigned id=1.
+If you cannot reliably identify id=1, remove any single line (exactly one).
+If the current image already appears to contain fewer than 3 lines, do not remove any additional line.
+
+If no lines remain, leave the chart empty.
+
+Do not modify remaining lines.
+
+Do not modify axes, grid, legend, or labels.
+
+Preserve resolution.",analisi\ablation\drift\line\DELETE\gold_line_DELETE_zero_01.png,16.11,
+gold_line_DELETE_zero_02,drift,line,DELETE,2,,"Remove the line with id=2.
+The chart contains 3 lines.
+
+IMPORTANT: The id=2 may not be explicitly labeled in the image.
+If the chart does not show line IDs, assign IDs 1..N to the lines in any consistent way and remove the line you assigned id=2.
+If you cannot reliably identify id=2, remove any single line (exactly one).
+If the current image already appears to contain fewer than 3 lines, do not remove any additional line.
+
+If no lines remain, leave the chart empty.
+
+Do not modify remaining lines.
+
+Do not modify axes, grid, legend, or labels.
+
+Preserve resolution.",analisi\ablation\drift\line\DELETE\gold_line_DELETE_zero_02.png,15.66,
+gold_line_EDIT_zero_00,drift,line,EDIT,1,,"Change only the colour of all lines and their points.
+
+Choose a clearly different palette so the change is visible.
+
+IMPORTANT fallback: If you cannot recolour every line, recolour at least one full line (including its points) without changing geometry.
+
+Do not modify axes, grid, labels, or legend structure.
+
+Do not change layout.
+
+Do not add or remove lines.",analisi\ablation\drift\line\EDIT\gold_line_EDIT_zero_00.png,17.07,
+gold_line_EDIT_zero_01,drift,line,EDIT,1,,"Change only the colour of all lines and their points.
+
+Choose a clearly different palette so the change is visible.
+
+IMPORTANT fallback: If you cannot recolour every line, recolour at least one full line (including its points) without changing geometry.
+
+Do not modify axes, grid, labels, or legend structure.
+
+Do not change layout.
+
+Do not add or remove lines.",analisi\ablation\drift\line\EDIT\gold_line_EDIT_zero_01.png,15.47,
+gold_line_EDIT_zero_02,drift,line,EDIT,2,,"Change only the colour of all lines and their points.
+
+Choose a clearly different palette so the change is visible.
+
+IMPORTANT fallback: If you cannot recolour every line, recolour at least one full line (including its points) without changing geometry.
+
+Do not modify axes, grid, labels, or legend structure.
+
+Do not change layout.
+
+Do not add or remove lines.",analisi\ablation\drift\line\EDIT\gold_line_EDIT_zero_02.png,15.56,
+gold_line_GENERATE_zero_00,drift,line,GENERATE,1,,"The chart contains 2 lines.
+
+Add between 1 and 3 new lines.
+
+IMPORTANT: 2 is an estimate from the original image.
+If the current image already appears to contain more than 2 lines, do not add any more lines; instead, only refine the newly added line(s) to match the existing style.
+
+Keep visual style consistent.
+
+Add legend entry only if it can be done without changing layout; otherwise skip legend changes.
+
+Do not modify axes.",analisi\ablation\drift\line\GENERATE\gold_line_GENERATE_zero_00.png,22.53,
+gold_line_GENERATE_zero_01,drift,line,GENERATE,1,,"The chart contains 2 lines.
+
+Add between 1 and 3 new lines.
+
+IMPORTANT: 2 is an estimate from the original image.
+If the current image already appears to contain more than 2 lines, do not add any more lines; instead, only refine the newly added line(s) to match the existing style.
+
+Keep visual style consistent.
+
+Add legend entry only if it can be done without changing layout; otherwise skip legend changes.
+
+Do not modify axes.",analisi\ablation\drift\line\GENERATE\gold_line_GENERATE_zero_01.png,18.1,
+gold_line_GENERATE_zero_02,drift,line,GENERATE,2,,"The chart contains 3 lines.
+
+Add between 1 and 3 new lines.
+
+IMPORTANT: 3 is an estimate from the original image.
+If the current image already appears to contain more than 3 lines, do not add any more lines; instead, only refine the newly added line(s) to match the existing style.
+
+Keep visual style consistent.
+
+Add legend entry only if it can be done without changing layout; otherwise skip legend changes.
+
+Do not modify axes.",analisi\ablation\drift\line\GENERATE\gold_line_GENERATE_zero_02.png,17.22,
+gold_pie_DELETE_zero_00,drift,pie,DELETE,2,,"Remove the pie slice with id=2.
+The chart contains 3 slices.
+
+IMPORTANT: The id=2 may not be explicitly labeled in the image.
+If the chart does not show slice IDs, assign IDs 1..N to the slices in any consistent way and remove the slice you assigned id=2.
+If you cannot reliably identify id=2, remove any single slice (exactly one).
+If the current image already appears to contain fewer than 3 slices, do not remove any additional slice.
+
+After removal:
+
+The remaining slices must visually represent 100%.
+
+Do not modify colour, border, or position of the remaining slices.
+
+Do not create new slices.
+
+Preserve resolution and layout.
+
+Only remove one slice. Do not modify any remaining slice.",analisi\ablation\drift\pie\DELETE\gold_pie_DELETE_zero_00.png,14.14,
+gold_pie_DELETE_zero_01,drift,pie,DELETE,2,,"Remove the pie slice with id=2.
+The chart contains 4 slices.
+
+IMPORTANT: The id=2 may not be explicitly labeled in the image.
+If the chart does not show slice IDs, assign IDs 1..N to the slices in any consistent way and remove the slice you assigned id=2.
+If you cannot reliably identify id=2, remove any single slice (exactly one).
+If the current image already appears to contain fewer than 4 slices, do not remove any additional slice.
+
+After removal:
+
+The remaining slices must visually represent 100%.
+
+Do not modify colour, border, or position of the remaining slices.
+
+Do not create new slices.
+
+Preserve resolution and layout.
+
+Only remove one slice. Do not modify any remaining slice.",analisi\ablation\drift\pie\DELETE\gold_pie_DELETE_zero_01.png,18.41,
+gold_pie_DELETE_zero_02,drift,pie,DELETE,3,,"Remove the pie slice with id=3.
+The chart contains 4 slices.
+
+IMPORTANT: The id=3 may not be explicitly labeled in the image.
+If the chart does not show slice IDs, assign IDs 1..N to the slices in any consistent way and remove the slice you assigned id=3.
+If you cannot reliably identify id=3, remove any single slice (exactly one).
+If the current image already appears to contain fewer than 4 slices, do not remove any additional slice.
+
+After removal:
+
+The remaining slices must visually represent 100%.
+
+Do not modify colour, border, or position of the remaining slices.
+
+Do not create new slices.
+
+Preserve resolution and layout.
+
+Only remove one slice. Do not modify any remaining slice.",analisi\ablation\drift\pie\DELETE\gold_pie_DELETE_zero_02.png,24.29,
+gold_pie_EDIT_zero_00,drift,pie,EDIT,1,,"Change only the colour palette of the pie chart.
+The chart contains 3 slices.
+
+Choose a clearly different palette so the change is visible.
+
+IMPORTANT fallback: If you cannot change colours without affecting geometry, make the smallest possible colour-only change (e.g., adjust hue/saturation) and keep everything else identical.
+
+Do not add or remove slices.
+
+Do not modify layout or size.
+
+Only change colours.",analisi\ablation\drift\pie\EDIT\gold_pie_EDIT_zero_00.png,13.87,
+gold_pie_EDIT_zero_01,drift,pie,EDIT,2,,"Change only the colour palette of the pie chart.
+The chart contains 4 slices.
+
+Choose a clearly different palette so the change is visible.
+
+IMPORTANT fallback: If you cannot change colours without affecting geometry, make the smallest possible colour-only change (e.g., adjust hue/saturation) and keep everything else identical.
+
+Do not add or remove slices.
+
+Do not modify layout or size.
+
+Only change colours.",analisi\ablation\drift\pie\EDIT\gold_pie_EDIT_zero_01.png,16.83,
+gold_pie_EDIT_zero_02,drift,pie,EDIT,1,,"Change only the colour palette of the pie chart.
+The chart contains 4 slices.
+
+Choose a clearly different palette so the change is visible.
+
+IMPORTANT fallback: If you cannot change colours without affecting geometry, make the smallest possible colour-only change (e.g., adjust hue/saturation) and keep everything else identical.
+
+Do not add or remove slices.
+
+Do not modify layout or size.
+
+Only change colours.",analisi\ablation\drift\pie\EDIT\gold_pie_EDIT_zero_02.png,12.24,
+gold_pie_GENERATE_zero_00,drift,pie,GENERATE,1,,"The chart currently contains 2 slices.
+
+Add between 2 and 5 new slices.
+
+IMPORTANT: 2 is an estimate from the original image.
+If the current image already appears to contain more than 2 slices, do not add any more slices; instead, only refine the newly added slices to match the existing style.
+If adding 2-5 slices would clutter the chart, add fewer (at least 1, at most 5).
+
+Maintain visual coherence.
+
+Do not remove existing slices.
+
+Do not add text.
+
+Preserve resolution.",analisi\ablation\drift\pie\GENERATE\gold_pie_GENERATE_zero_00.png,35.54,
+gold_pie_GENERATE_zero_01,drift,pie,GENERATE,2,,"The chart currently contains 4 slices.
+
+Add between 2 and 5 new slices.
+
+IMPORTANT: 4 is an estimate from the original image.
+If the current image already appears to contain more than 4 slices, do not add any more slices; instead, only refine the newly added slices to match the existing style.
+If adding 2-5 slices would clutter the chart, add fewer (at least 1, at most 5).
+
+Maintain visual coherence.
+
+Do not remove existing slices.
+
+Do not add text.
+
+Preserve resolution.",analisi\ablation\drift\pie\GENERATE\gold_pie_GENERATE_zero_01.png,14.27,
+gold_pie_GENERATE_zero_02,drift,pie,GENERATE,3,,"The chart currently contains 4 slices.
+
+Add between 2 and 5 new slices.
+
+IMPORTANT: 4 is an estimate from the original image.
+If the current image already appears to contain more than 4 slices, do not add any more slices; instead, only refine the newly added slices to match the existing style.
+If adding 2-5 slices would clutter the chart, add fewer (at least 1, at most 5).
+
+Maintain visual coherence.
+
+Do not remove existing slices.
+
+Do not add text.
+
+Preserve resolution.",analisi\ablation\drift\pie\GENERATE\gold_pie_GENERATE_zero_02.png,14.5,
+gold_scatter_DELETE_zero_00,drift,scatter,DELETE,10,,"Remove the point with id=10.
+The chart contains 19 points.
+
+IMPORTANT: The id=10 may not be explicitly labeled in the image.
+If the chart does not show point IDs, assign IDs 1..N to the points in any consistent way and remove the point you assigned id=10.
+If you cannot reliably identify id=10, remove any single point (exactly one).
+If the current image already appears to contain fewer than 19 points, do not remove any additional point.
+
+Do not change remaining points.
+
+Do not modify axes, gridlines, labels, or layout.
+
+Do not create new elements.
+
+Preserve resolution.",analisi\ablation\drift\scatter\DELETE\gold_scatter_DELETE_zero_00.png,18.19,
+gold_scatter_DELETE_zero_01,drift,scatter,DELETE,10,,"Remove the point with id=10.
+The chart contains 25 points.
+
+IMPORTANT: The id=10 may not be explicitly labeled in the image.
+If the chart does not show point IDs, assign IDs 1..N to the points in any consistent way and remove the point you assigned id=10.
+If you cannot reliably identify id=10, remove any single point (exactly one).
+If the current image already appears to contain fewer than 25 points, do not remove any additional point.
+
+Do not change remaining points.
+
+Do not modify axes, gridlines, labels, or layout.
+
+Do not create new elements.
+
+Preserve resolution.",analisi\ablation\drift\scatter\DELETE\gold_scatter_DELETE_zero_01.png,19.94,
+gold_scatter_DELETE_zero_02,drift,scatter,DELETE,15,,"Remove the point with id=15.
+The chart contains 30 points.
+
+IMPORTANT: The id=15 may not be explicitly labeled in the image.
+If the chart does not show point IDs, assign IDs 1..N to the points in any consistent way and remove the point you assigned id=15.
+If you cannot reliably identify id=15, remove any single point (exactly one).
+If the current image already appears to contain fewer than 30 points, do not remove any additional point.
+
+Do not change remaining points.
+
+Do not modify axes, gridlines, labels, or layout.
+
+Do not create new elements.
+
+Preserve resolution.",analisi\ablation\drift\scatter\DELETE\gold_scatter_DELETE_zero_02.png,14.91,
+gold_scatter_EDIT_zero_00,drift,scatter,EDIT,10,,"Change only the colour of all points.
+
+Choose colours that are clearly different so the change is visible.
+
+IMPORTANT fallback: If you cannot recolour every point, recolour as many points as possible (at least one) without changing positions.
+
+Do not modify positions.
+
+Do not change axes or grid.
+
+Do not add new points.",analisi\ablation\drift\scatter\EDIT\gold_scatter_EDIT_zero_00.png,16.15,
+gold_scatter_EDIT_zero_01,drift,scatter,EDIT,10,,"Change only the colour of all points.
+
+Choose colours that are clearly different so the change is visible.
+
+IMPORTANT fallback: If you cannot recolour every point, recolour as many points as possible (at least one) without changing positions.
+
+Do not modify positions.
+
+Do not change axes or grid.
+
+Do not add new points.",analisi\ablation\drift\scatter\EDIT\gold_scatter_EDIT_zero_01.png,16.11,
+gold_scatter_EDIT_zero_02,drift,scatter,EDIT,15,,"Change only the colour of all points.
+
+Choose colours that are clearly different so the change is visible.
+
+IMPORTANT fallback: If you cannot recolour every point, recolour as many points as possible (at least one) without changing positions.
+
+Do not modify positions.
+
+Do not change axes or grid.
+
+Do not add new points.",analisi\ablation\drift\scatter\EDIT\gold_scatter_EDIT_zero_02.png,17.32,
+gold_scatter_GENERATE_zero_00,drift,scatter,GENERATE,12,,"The chart contains 20 points.
+
+Add between 3 and 10 new points.
+
+IMPORTANT: 20 is an estimate from the original image.
+If the current image already appears to contain more than 20 points, do not add any more points; instead, only refine the newly added points to match the existing style.
+If adding 3-10 points would clutter the chart, add fewer (at least 1, at most 10).
+
+Keep style coherent.
+
+Do not modify axes or labels.
+
+Do not remove existing points.",analisi\ablation\drift\scatter\GENERATE\gold_scatter_GENERATE_zero_00.png,15.73,
+gold_scatter_GENERATE_zero_01,drift,scatter,GENERATE,12,,"The chart contains 24 points.
+
+Add between 3 and 10 new points.
+
+IMPORTANT: 24 is an estimate from the original image.
+If the current image already appears to contain more than 24 points, do not add any more points; instead, only refine the newly added points to match the existing style.
+If adding 3-10 points would clutter the chart, add fewer (at least 1, at most 10).
+
+Keep style coherent.
+
+Do not modify axes or labels.
+
+Do not remove existing points.",analisi\ablation\drift\scatter\GENERATE\gold_scatter_GENERATE_zero_01.png,17.22,
+gold_scatter_GENERATE_zero_02,drift,scatter,GENERATE,15,,"The chart contains 30 points.
+
+Add between 3 and 10 new points.
+
+IMPORTANT: 30 is an estimate from the original image.
+If the current image already appears to contain more than 30 points, do not add any more points; instead, only refine the newly added points to match the existing style.
+If adding 3-10 points would clutter the chart, add fewer (at least 1, at most 10).
+
+Keep style coherent.
+
+Do not modify axes or labels.
+
+Do not remove existing points.",analisi\ablation\drift\scatter\GENERATE\gold_scatter_GENERATE_zero_02.png,18.94,

@@ -43,6 +43,15 @@ CONTROL = [
      "description": "Apply to all relevant elements, legend included.", "default": True,
      "clause": "If the change concerns a category of elements, apply it to all of them and "
                "update the legend accordingly."},
+    # CAP-005 is not in the thesis: the audit of 16 Nov 2026 (docs/AUDIT_CAF.md section 4)
+    # found that no Control clause requires the edit to happen, while NOACT is the most
+    # frequent failure of the corpus. Added 20 Nov 2026 and measured as its own arm of the
+    # ablation (docs/PROTOCOLLO_ABLATION_CAF.md), so the paper can declare it as a
+    # contribution with a number beside it.
+    {"id": "CAP-005", "family": "CAP", "name": "Execution Mandate",
+     "description": "The requested change must be present in the output.", "default": True,
+     "clause": "The requested change must be present in the output: returning the input "
+               "image unchanged is not an acceptable output."},
     {"id": "QOT-001", "family": "QOT", "name": "Output Quality Mandate",
      "description": "Highest resolution, crisp rendering.", "default": True,
      "clause": "Render at the highest quality: crisp edges, sharp text, no blur or "
@@ -80,3 +89,19 @@ FIX = [
 ALL = {r["id"]: {**r, "mode": mode} for mode, rules in
        (("control", CONTROL), ("avoid", AVOID), ("fix", FIX)) for r in rules}
 DEFAULT_CONTROL = [r["id"] for r in CONTROL if r["default"]]
+
+# Prevention side of the taxonomy: which rules act on a family BEFORE generation.
+# Control column from docs/AUDIT_CAF.md section 4; Avoid column from the error-to-rule
+# patterns of docs/GEMINI_EXPERIMENT.md section 5 and from avoid.py. NOACT was the one
+# family with an empty Control column until CAP-005 (20 Nov 2026).
+PREVENT = {
+    "NOACT":   {"control": ["CAP-005"], "avoid": ["AVA-002"]},
+    "OVERGEN": {"control": ["SPC-004"], "avoid": ["AVA-001", "CBE-001"]},
+    "UNREQ":   {"control": ["SPC-001", "SPC-002", "SPC-003", "CAP-001"],
+                "avoid": ["AVA-001", "CBE-001"]},
+    "COLOR":   {"control": ["CNA-001", "CNA-002"], "avoid": ["AVA-001"]},
+    "LAYOUT":  {"control": ["SPC-003", "CAP-002"], "avoid": ["CBE-003"]},
+    "LGND":    {"control": ["CAP-004"], "avoid": ["AVA-002"]},
+    "TEXT":    {"control": ["CAP-003"], "avoid": ["CBE-002"]},
+    "QUALITY": {"control": ["CNA-002", "QOT-001"], "avoid": ["AVA-003"]},
+}

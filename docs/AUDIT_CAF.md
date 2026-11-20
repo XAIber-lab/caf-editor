@@ -99,6 +99,16 @@ Secondo effetto, meno visibile: le clausole conservative e NOACT tirano in direz
 opposte. Più si insiste sul preservare, più si invita il modello a non toccare niente.
 L'ablation deve poter misurare questo, non assumerlo.
 
+**Chiuso il 20 novembre 2026.** L'autore ha scelto di aggiungere la clausola invece di
+cambiare la mappatura: `CAP-005 Execution Mandate` entra in `caf_engine/rules.py` ("the
+requested change must be present in the output: returning the input image unchanged is not
+an acceptable output"), il catalogo passa a 23 regole (12 Control) e la clausola si misura
+in un braccio suo dell'ablation, che differisce dal braccio Control del 19 novembre per
+quella sola clausola (`docs/PROTOCOLLO_ABLATION_CAF.md` §11, 13,93 $). La mappatura
+famiglia -> prevenzione vive adesso nel codice (`rules.PREVENT`): il selftest fallisce se una
+famiglia resta senza prevenzione Control, e la tabella per i supplementari si genera con
+`python paper/tables/make_tab_caf.py`.
+
 ## 5. Conseguenze per l'ablation (blocco P2 di `docs/PIANO_CREDITI_API.md`)
 
 1. **Le tre clausole parametriche si possono riempire dal `gold_manifest.csv`**, che ha

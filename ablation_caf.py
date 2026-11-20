@@ -1,7 +1,12 @@
-"""Braccio Control dell'ablation: costruisce i prompt col motore CAF, senza spendere.
+"""Prompt dei bracci Control dell'ablation, costruiti col motore CAF senza spendere.
 
-  python ablation_caf.py                  # dry run: scrive i prompt e il preventivo
+  python ablation_caf.py --arm control    # le clausole della tesi, 11 regole
+  python ablation_caf.py --arm exec       # le stesse piu' CAP-005 (esecuzione)
   python ablation_caf.py --out <cartella>
+
+I due bracci differiscono per una sola clausola, CAP-005, che manca alla tesi e che
+l'audit del 16 nov ha indicato come il buco su NOACT: il braccio `control`, generato
+il 19 nov, fa da controllo del braccio `exec`.
 
 Materiale e disegno: `docs/PROTOCOLLO_ABLATION_CAF.md`. I prompt del braccio Control
 nascono da `caf_engine.control`, lo stesso modulo che usa la GUI: cosi' quello che
@@ -27,6 +32,7 @@ from collections import Counter
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 
 from caf_engine import control  # noqa: E402
+from caf_engine.rules import DEFAULT_CONTROL  # noqa: E402
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 MANIFEST = os.path.join(ROOT, "gold_manifest.csv")
@@ -52,6 +58,7 @@ def element_of(row):
 
 def main() -> int:
     ap = argparse.ArgumentParser()
+    ap.add_argument("--arm", choices=["control", "exec"], default="control")
     ap.add_argument("--out", default=OUT_DEFAULT)
     ap.add_argument("--manifest", default=MANIFEST)
     a = ap.parse_args()
@@ -63,7 +70,12 @@ def main() -> int:
         return int(bool(print("nessun item con method=zero nel manifest")))
 
     os.makedirs(a.out, exist_ok=True)
-    path = os.path.join(a.out, "control_prompts.csv")
+    # Il braccio `control` resta quello generato il 19 nov: le 11 regole della tesi,
+    # senza CAP-005. Togliere la clausola per id, non per posizione, tiene il CSV
+    # rigenerabile byte per byte anche se il catalogo cresce di nuovo.
+    regole = (DEFAULT_CONTROL if a.arm == "exec"
+              else [r for r in DEFAULT_CONTROL if r != "CAP-005"])
+    path = os.path.join(a.out, f"{a.arm}_prompts.csv")
     clause_counts, cells = Counter(), Counter()
     with open(path, "w", encoding="utf-8", newline="") as fh:
         w = csv.writer(fh)
@@ -72,7 +84,7 @@ def main() -> int:
         for r in rows:
             elements, targets = element_of(r)
             out = control.build(r.get("prompt_text", ""), targets=targets,
-                                elements=elements)
+                                elements=elements, rules=regole)
             ids = [c["rule"] for c in out["clauses"]]
             clause_counts.update(ids)
             cells[(r.get("chart_type"), r.get("category"))] += 1
@@ -90,7 +102,7 @@ def main() -> int:
               + ("  (sottoinsieme, solo dove la richiesta nomina un colore)"
                  if rid == "CNA-001" else ""))
     print(f"\nprompt scritti in {os.path.relpath(path, ROOT)}")
-    print(f"preventivo del solo braccio Control: {len(rows)} generazioni x "
+    print(f"preventivo del braccio {a.arm}: {len(rows)} generazioni x "
           f"{COST_PER_IMAGE:.4f} $ = {len(rows) * COST_PER_IMAGE:.2f} $")
     print("nessuna chiamata API fatta. La generazione parte solo col si' dell'autore,\n"
           "e il braccio Fix aspetta la validazione del judge (piano 13, decisione 4).")

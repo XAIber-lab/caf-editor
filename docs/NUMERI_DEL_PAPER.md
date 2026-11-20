@@ -5,7 +5,7 @@ contiene numeri, con la fonte dichiarata nel `.tex` col commento `% source:`.
 Serve a due cose: sapere che cosa si rompe quando arrivano i dati della crowd, e
 passare il controllo finale (nessun numero senza fonte).
 
-Frasi con numeri: **81**. Senza fonte dichiarata: **0**.
+Frasi con numeri: **95**. Senza fonte dichiarata: **0**.
 
 Stato: *fisso* = il numero non cambia piu'; *alla chiusura* = si rigenera dopo la
 chiusura della crowd; *senza fonte* = da sistemare prima della submission.
@@ -14,7 +14,7 @@ chiusura della crowd; *senza fonte* = da sistemare prima della submission.
 
 | riga | numeri | afferma | fonte | stato |
 |---|---|---|---|---|
-| 62 | 22 | We present CAF (Control, Avoid, Fix), a framework of 22 identifier-coded rules | build_recap.py -> bulk_runs/_recap/recap_outputs.csv | fisso |
+| 62 | 23 | We present CAF (Control, Avoid, Fix), a framework of 23 identifier-coded rules | build_recap.py -> bulk_runs/_recap/recap_outputs.csv | fisso |
 | 68 | 42,190 | and four chart encodings: a manually graded study and a corpus of 42,190 | build_recap.py -> bulk_runs/_recap/recap_outputs.csv | fisso |
 | 71 | 29 | coded with a taxonomy of eight error families and 29 subtypes. | crowd_app/taxonomy.py | fisso |
 
@@ -62,23 +62,35 @@ chiusura della crowd; *senza fonte* = da sistemare prima della submission.
 
 | riga | numeri | afferma | fonte | stato |
 |---|---|---|---|---|
-| 29 | 11 | \caption{The CAF rule catalog: 11 Control, six Avoid, and five Fix rules, with | paper/tables/make_tab_caf.py <- gui_worktree/cafstudio/caf/rules.py, fix.py | fisso |
-| 39 | 001 | (specificity and precision of target), such as SPC-001, addressing the target | gui_worktree/cafstudio/caf/control.py, rules.py; paper/tables/make_tab_caf.py ("parameteri | fisso |
-| 41 | 001 | precision), such as CNA-001, specifying exact attribute values, for example | gui_worktree/cafstudio/caf/control.py, rules.py; paper/tables/make_tab_caf.py ("parameteri | fisso |
-| 43 | 001 | CAP-001, an explicit limitation clause stating that only the requested change | gui_worktree/cafstudio/caf/control.py, rules.py; paper/tables/make_tab_caf.py ("parameteri | fisso |
-| 44 | 001 | may be applied; and \textbf{QOT} (output quality), such as QOT-001, mandating | gui_worktree/cafstudio/caf/control.py, rules.py; paper/tables/make_tab_caf.py ("parameteri | fisso |
-| 62 | 001 | as ``focus on'' or ``improve'' (AVA-001), actions left implicit, such as a | gui_worktree/cafstudio/caf/avoid.py (liste e funzione lint); docs/TESI_MARTINO.md §1, Tabe | fisso |
-| 63 | 002 | legend update that the model will not infer (AVA-002), and generic aesthetic | gui_worktree/cafstudio/caf/avoid.py (liste e funzione lint); docs/TESI_MARTINO.md §1, Tabe | fisso |
-| 64 | 003 | keywords such as ``minimal'' or ``detailed'' (AVA-003). \textbf{CBE} | gui_worktree/cafstudio/caf/avoid.py (liste e funzione lint); docs/TESI_MARTINO.md §1, Tabe | fisso |
-| 66 | 001 | as ``like the other one'' (CBE-001), wording that implicitly invites the | gui_worktree/cafstudio/caf/avoid.py (liste e funzione lint); docs/TESI_MARTINO.md §1, Tabe | fisso |
-| 67 | 002, 003 | removal of text (CBE-002), and over-simplification keywords (CBE-003). In the | gui_worktree/cafstudio/caf/avoid.py (liste e funzione lint); docs/TESI_MARTINO.md §1, Tabe | fisso |
-| 81 | 001 | comparison), such as VVC-001, normalizes the canvas and compares element sizes | docs/GEMINI_EXPERIMENT.md §5 (FIX); docs/CHARTER.md §6 | fisso |
-| 83 | 001 | verification), such as TCV-001, compares the output text (axes, labels, legend) | docs/GEMINI_EXPERIMENT.md §5 (FIX); docs/CHARTER.md §6 | fisso |
-| 85 | 001 | as RAC-001, re-adds or repairs damaged elements, for example a lost legend, in | docs/GEMINI_EXPERIMENT.md §5 (FIX); docs/CHARTER.md §6 | fisso |
-| 114 | 001 | correction, the normalization of the canvas to its original size (VVC-001), | gui_worktree/cafstudio/caf/fix.py (FIX_MAP, proposals); make_tab_caf.py ("8 families, 9 co | fisso |
-| 120 | 001, 001 | wrong hue (family ) maps to SPC-001 plus CNA-001 on the | docs/GEMINI_EXPERIMENT.md §5 (pattern errore -> regola: INC_WHP -> SPC-001+CNA-001 / AVA-0 | fisso |
-| 121 | 001 | Control side and AVA-001 on the Avoid side. | docs/GEMINI_EXPERIMENT.md §5 (pattern errore -> regola: INC_WHP -> SPC-001+CNA-001 / AVA-0 | fisso |
-| 147 | 1, 4 | (Accuracy 1--4 plus family labels); if the result is below the acceptance | docs/CHARTER.md §6 (flusso e direttive del meeting 2026-07-10) | fisso |
+| 14 | 22 | visualization mockups reliable enough for iterative design. \rev{Of these, 22 | caf_engine/rules.py (23 regole: 12 Control, 6 Avoid, 5 Fix); python -m caf_engine.selftest | fisso |
+| 35 | 005 | the way each rule acts in the platform. \rev{CAP-005 is the clause introduced | paper/tables/make_tab_caf.py <- caf_engine/rules.py, fix.py | fisso |
+| 45 | 001 | (specificity and precision of target), such as SPC-001, addressing the target | gui_worktree/cafstudio/caf/control.py, rules.py; paper/tables/make_tab_caf.py ("parameteri | fisso |
+| 47 | 001 | precision), such as CNA-001, specifying exact attribute values, for example | gui_worktree/cafstudio/caf/control.py, rules.py; paper/tables/make_tab_caf.py ("parameteri | fisso |
+| 49 | 001 | CAP-001, an explicit limitation clause stating that only the requested change | gui_worktree/cafstudio/caf/control.py, rules.py; paper/tables/make_tab_caf.py ("parameteri | fisso |
+| 50 | 001 | may be applied; and \textbf{QOT} (output quality), such as QOT-001, mandating | gui_worktree/cafstudio/caf/control.py, rules.py; paper/tables/make_tab_caf.py ("parameteri | fisso |
+| 68 | 001 | as ``focus on'' or ``improve'' (AVA-001), actions left implicit, such as a | gui_worktree/cafstudio/caf/avoid.py (liste e funzione lint); docs/TESI_MARTINO.md §1, Tabe | fisso |
+| 69 | 002 | legend update that the model will not infer (AVA-002), and generic aesthetic | gui_worktree/cafstudio/caf/avoid.py (liste e funzione lint); docs/TESI_MARTINO.md §1, Tabe | fisso |
+| 70 | 003 | keywords such as ``minimal'' or ``detailed'' (AVA-003). \textbf{CBE} | gui_worktree/cafstudio/caf/avoid.py (liste e funzione lint); docs/TESI_MARTINO.md §1, Tabe | fisso |
+| 72 | 001 | as ``like the other one'' (CBE-001), wording that implicitly invites the | gui_worktree/cafstudio/caf/avoid.py (liste e funzione lint); docs/TESI_MARTINO.md §1, Tabe | fisso |
+| 73 | 002, 003 | removal of text (CBE-002), and over-simplification keywords (CBE-003). In the | gui_worktree/cafstudio/caf/avoid.py (liste e funzione lint); docs/TESI_MARTINO.md §1, Tabe | fisso |
+| 87 | 001 | comparison), such as VVC-001, normalizes the canvas and compares element sizes | docs/GEMINI_EXPERIMENT.md §5 (FIX); docs/CHARTER.md §6 | fisso |
+| 89 | 001 | verification), such as TCV-001, compares the output text (axes, labels, legend) | docs/GEMINI_EXPERIMENT.md §5 (FIX); docs/CHARTER.md §6 | fisso |
+| 91 | 001 | as RAC-001, re-adds or repairs damaged elements, for example a lost legend, in | docs/GEMINI_EXPERIMENT.md §5 (FIX); docs/CHARTER.md §6 | fisso |
+| 120 | 001 | correction, the normalization of the canvas to its original size (VVC-001), | gui_worktree/cafstudio/caf/fix.py (FIX_MAP, proposals); make_tab_caf.py ("8 families, 9 co | fisso |
+| 126 | 001, 001 | wrong hue (family ) maps to SPC-001 plus CNA-001 on the | docs/GEMINI_EXPERIMENT.md §5 (pattern errore -> regola: INC_WHP -> SPC-001+CNA-001 / AVA-0 | fisso |
+| 127 | 001 | Control side and AVA-001 on the Avoid side. | docs/GEMINI_EXPERIMENT.md §5 (pattern errore -> regola: INC_WHP -> SPC-001+CNA-001 / AVA-0 | fisso |
+| 133 | 001 | study maps that family to CAP-001, which forbids changes beyond the requested | docs/AUDIT_CAF.md §4 (colonna "prevenuta da (Control)" vuota per NOACT) | fisso |
+| 136 | 119, 432 | model to touch nothing, and the self-hosted judge marks 119 of the 432 gold | docs/AUDIT_CAF.md §4 (colonna "prevenuta da (Control)" vuota per NOACT) | fisso |
+| 140 | 005 | \rev{We therefore add one Control clause, CAP-005 Execution Mandate: the | caf_engine/rules.py (CAP-005, 20 nov 2026); docs/PROTOCOLLO_ABLATION_CAF.md §10 | fisso |
+| 163 | 1, 4 | (Accuracy 1--4 plus family labels); if the result is below the acceptance | docs/CHARTER.md §6 (flusso e direttive del meeting 2026-07-10) | fisso |
+
+## 05_gui.tex
+
+| riga | numeri | afferma | fonte | stato |
+|---|---|---|---|---|
+| 117 | 11 | the region and the color, and Control turns it into a bounded prompt of 11 | analisi/workflow_figura/session.json (3 avvisi AVA-001, 11 clausole, 4/4 e 4/4 sul ricolor | fisso |
+| 118 | 4, 4 | clauses (C). Two variants come back, both scored 4 of 4 with no family | analisi/workflow_figura/session.json (3 avvisi AVA-001, 11 clausole, 4/4 e 4/4 sul ricolor | fisso |
+| 121 | 3, 4, 001 | are scored 3 of 4 and carry a layout flag (E). One correction, RAC-001, | analisi/workflow_figura/session.json (3 avvisi AVA-001, 11 clausole, 4/4 e 4/4 sul ricolor | fisso |
 
 ## 06_evaluation.tex
 
@@ -108,9 +120,16 @@ chiusura della crowd; *senza fonte* = da sistemare prima della submission.
 | 123 | 4, 51, 132, 3, 32 | scale: Accuracy 4 grows from 51 pairs to 132 while Accuracy 3 falls from 32 to | python confronto_giudici.py -> analisi/confronto_giudici_19nov/{summary.json,per_giudice.c | fisso |
 | 124 | 11 | 11.} | python confronto_giudici.py -> analisi/confronto_giudici_19nov/{summary.json,per_giudice.c | fisso |
 | 149 | 42,190 | The validated judge then labels all 42,190 pairs with a cost-efficient cascade: | docs/EVALUATION.md (pipeline); docs/CHARTER.md §5 (cascata) | fisso |
-| 167 | 216, 18 | participants, on the 216 zero-shot pairs of the gold set (18 per combination of | python ablation_caf.py -> analisi/ablation/control_prompts.csv | fisso |
-| 185 | 216 | \rev{Both arms that need no judge have been generated: 216 items for Control | python ablation_run.py -> analisi/ablation/{control,drift}_results.csv; docs/registro_run. | fisso |
-| 186 | 36 | and 36 for the drift control, with the serving configuration of the corpus and | python ablation_run.py -> analisi/ablation/{control,drift}_results.csv; docs/registro_run. | fisso |
+| 167 | 216, 18 | participants, on the 216 zero-shot pairs of the gold set (18 per combination of | python ablation_caf.py --arm control exec -> analisi/ablation/{control,exec}_prompts.csv | fisso |
+| 172 | 005 | manifest. The execution arm adds CAP-005 and differs from the Control arm by | python ablation_caf.py --arm control exec -> analisi/ablation/{control,exec}_prompts.csv | fisso |
+| 186 | 005 | precision of color attributes stays unmeasured on this material. CAP-005 | python ablation_caf.py --arm control exec -> analisi/ablation/{control,exec}_prompts.csv | fisso |
+| 187 | 216 | enters all 216 items of the execution arm.} | python ablation_caf.py --arm control exec -> analisi/ablation/{control,exec}_prompts.csv | fisso |
+| 190 | 140, 216 | 140 of the 216 requests the generator added a safeguard sentence that | analisi/ablation/exec_prompts.csv (140 base_request con la clausola di salvaguardia, 70 DE | fisso |
+| 192 | 005 | identified, and CAP-005 forbids that outcome. The two groups are | analisi/ablation/exec_prompts.csv (140 base_request con la clausola di salvaguardia, 70 DE | fisso |
+| 193 | 140 | reported apart: the 140 requests where the clause contradicts the safeguard, | analisi/ablation/exec_prompts.csv (140 base_request con la clausola di salvaguardia, 70 DE | fisso |
+| 194 | 76, 72 | and the 76 where it stands alone, 72 of them edit requests, since the | analisi/ablation/exec_prompts.csv (140 base_request con la clausola di salvaguardia, 70 DE | fisso |
+| 197 | 216 | \rev{The three arms that need no judge have been generated: 216 items for | python ablation_run.py -> analisi/ablation/{control,exec,drift}_results.csv; docs/registro | fisso |
+| 198 | 216, 36 | Control, 216 for the execution arm and 36 for the drift control, with the | python ablation_run.py -> analisi/ablation/{control,exec,drift}_results.csv; docs/registro | fisso |
 
 ## 07_discussion.tex
 
