@@ -1,20 +1,21 @@
 {
   "configurazioni": [
     "box_zero",
+    "box_few",
     "luna_zero",
     "luna_few",
     "terra_zero",
     "terra_few"
   ],
   "coppie_comuni": 432,
-  "alpha_accuracy_ordinal_fra_giudici": 0.402,
-  "alpha_outcome_nominal_fra_giudici": 0.049,
-  "alpha_NOACT_fra_giudici": 0.477,
-  "alpha_OVERGEN_fra_giudici": 0.587,
-  "alpha_UNREQ_fra_giudici": 0.407,
-  "alpha_COLOR_fra_giudici": 0.305,
-  "alpha_LAYOUT_fra_giudici": -0.088,
-  "alpha_LGND_fra_giudici": 0.716,
-  "alpha_TEXT_fra_giudici": -0.012,
-  "alpha_QUALITY_fra_giudici": 0.272
+  "alpha_accuracy_ordinal_fra_giudici": 0.327,
+  "alpha_outcome_nominal_fra_giudici": 0.063,
+  "alpha_NOACT_fra_giudici": 0.364,
+  "alpha_OVERGEN_fra_giudici": 0.562,
+  "alpha_UNREQ_fra_giudici": 0.323,
+  "alpha_COLOR_fra_giudici": 0.239,
+  "alpha_LAYOUT_fra_giudici": -0.024,
+  "alpha_LGND_fra_giudici": 0.694,
+  "alpha_TEXT_fra_giudici": 0.049,
+  "alpha_QUALITY_fra_giudici": 0.208
 }

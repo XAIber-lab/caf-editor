@@ -44,7 +44,10 @@ SKIP_SPAN = re.compile(r"\\(ccite|cite|ref|autoref|Cref|cref|label|includegraphi
 # numeri che non sono claim: anni, e rimandi interni (issue 1, Sec. 2, Fig. 3)
 SKIP_NUMBER = re.compile(r"(?:19|20)\d\d(?:\s*[-–]\s*(?:19|20)?\d\d)?"
                          r"|(?:issue|issues|Sec\.?|Section|Fig\.?|Figure|Tab\.?|Table|"
-                         r"item|step|stage|phase|point|R)\s*~?\s*\d+")
+                         r"item|step|stage|phase|point|R)\s*~?\s*\d+"
+                         # richiami ai sottolabel di una figura, es. "Zone (1)": sono
+                         # etichette, non misure, e pretendere una fonte spinge a inventarla
+                         r"|\(\d\)")
 COMMENT = re.compile(r"(?<!\\)%")
 # numeri che arrivano solo alla chiusura: la riga va rigenerata
 PENDING = re.compile(r"crowd(?!_app)|agreement|accordo|analisi_chiusura|analisi_agreement|"

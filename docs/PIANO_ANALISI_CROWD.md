@@ -241,3 +241,23 @@ calcolo di accordo (§0) e tutte verificabili negli script, dove vivono come cos
 | data | cosa cambia | perché | i dati erano già stati visti? |
 |---|---|---|---|
 | 2026-11-18 | la chiusura passa da "25 nov con una proroga condizionata al 27" a **27 nov fissa** | scelta dell'autore poche ore dopo il congelamento: una data sola è più semplice da comunicare ai rater e da difendere di una regola condizionata, e il 27 è comunque il muro oltre il quale il labeling dei 42k non starebbe in piedi | no: nessun accordo judge-umani era stato calcolato (§0), e il cambiamento riguarda solo il calendario della raccolta |
+| 2026-11-22 | i 42.550 del corpus si etichettano con una configurazione **locale** del judge **prima** della chiusura, e non dopo | il run costa zero in denaro (judge sul box, nessuna chiamata a pagamento) e 19 ore, che dopo il 27 novembre starebbero sul percorso critico. Non introduce una scelta nuova: il piano preferisce gia' il judge locale a parita' (decisione 6) e lo impone nel ramo in cui nessuna configurazione e' adeguata (decisione 4) | no, e non li vedra': nessun aggregato del corpus viene calcolato o letto prima che l'accordo sia chiuso |
+
+**Le tre condizioni della pre-etichettatura del 22 novembre.** La regola dell'autore era
+"mai labeling di massa prima della validazione", e il motivo non e' il costo: e' che una
+configurazione gia' girata attira la scelta a se'. Le condizioni che la neutralizzano, scritte
+prima che il run parta:
+
+1. **Il pre-run non e' un argomento.** La configurazione resta scelta dalla regola del §5, il
+   QWK piu' alto contro il consenso della crowd, con le parita' rotte come dice la decisione 6.
+   Che un braccio sia gia' etichettato non entra nel confronto.
+2. **Nessun aggregato prima dell'accordo.** Il run si lancia con `--no-annotate` e non si
+   riassume: nessuna media, nessun tasso, nessuna tabella sui 42k finche' l'accordo non e'
+   chiuso. I verdetti stanno su disco e si contano dopo.
+3. **Se vince un'altra configurazione, il pre-run si butta.** Non si riporta, non si cita come
+   sensibilita' e non si usa per "confermare" niente. Se vince quella pre-girata, il run si
+   riusa com'e', con `fingerprint` e `commit` dalla riga di `docs/registro_run.csv`.
+
+Le due configurazioni locali costano zero entrambe e 19 ore ciascuna: se il calendario lo
+permette si pre-etichettano tutte e due, cosi' la condizione 3 scatta solo se vince una delle
+quattro a pagamento.
