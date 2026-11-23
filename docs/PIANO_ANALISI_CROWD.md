@@ -261,3 +261,12 @@ prima che il run parta:
 Le due configurazioni locali costano zero entrambe e 19 ore ciascuna: se il calendario lo
 permette si pre-etichettano tutte e due, cosi' la condizione 3 scatta solo se vince una delle
 quattro a pagamento.
+
+**Quale delle due locali, e perche' lo decide il calendario e non i dati.** Si pre-etichetta
+la **zero-shot**. Non e' una preferenza: il few-shot manda 16 immagini di esempio a ogni
+chiamata e sul gold ha girato a **4,9 s per coppia** (432 coppie in 35 minuti), che sui 42.550
+vuol dire circa **58 ore** e non sta prima del 27; la zero-shot gira a 1,6 s per coppia,
+cioe' **18,9 ore**. Il comando e' `judge_v3_batch.ps1 -Include42k`, che per i due blocchi del
+corpus non passa `--fewshot`. Se la configurazione scelta dall'accordo risultasse la
+few-shot, vale la condizione 3: il pre-run si butta e si rietichetta con quella, dichiarando
+il tempo che costa.

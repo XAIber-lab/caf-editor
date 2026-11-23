@@ -81,6 +81,32 @@ DEMOGRAPHICS = [
 
 # Stringhe di interfaccia. Le voci con markup HTML vanno rese con |safe nei template.
 UI = {
+    "page_title": {"it": "Valutazione di grafici", "en": "Chart Edit Rating"},
+    # Segnalazione di un rater (17 nov 2026): in IT la pagina sembrava "tradotta
+    # a metà". Le parti in inglese sono lo strumento (vedi docstring): lo si
+    # dice al rater, invece di tradurle. In EN la nota è vuota e non si mostra.
+    "consent_lang": {
+        "it": "Le domande del questionario e le richieste date all'AI sono in "
+              "inglese <strong>di proposito</strong>: sono lo stesso testo usato "
+              "dal valutatore automatico, così le tue risposte si confrontano con "
+              "le sue parola per parola. Sotto ogni domanda trovi la spiegazione "
+              "in italiano.",
+        "en": ""},
+    "instrument_note": {
+        "it": "Domande, voci da spuntare e scala da 1 a 4 sono in inglese di "
+              "proposito (stesso testo del valutatore automatico): sotto ogni riga "
+              "c'è la spiegazione in italiano.",
+        "en": ""},
+    # Tipo di grafico nella riga "su un grafico ...": il codice resta nel DB.
+    "chart_bar": {"it": "a barre", "en": "bar"},
+    "chart_line": {"it": "a linee", "en": "line"},
+    "chart_pie": {"it": "a torta", "en": "pie"},
+    "chart_scatter": {"it": "a dispersione (scatter)", "en": "scatter"},
+    # Glossa italiana accanto all'etichetta EN della grana (in EN vuota). Prima
+    # stava solo nel tooltip, invisibile da telefono.
+    "grain_IMG": {"it": "tutta l'immagine", "en": ""},
+    "grain_ELM": {"it": "un solo elemento", "en": ""},
+    "grain_PAR": {"it": "alcuni componenti", "en": ""},
     "title_h1": {
         "it": "Valutazione di modifiche automatiche a grafici",
         "en": "Rating automatic edits to charts"},
@@ -195,7 +221,7 @@ UI = {
     "cat_GENERATE": {"it": "(aggiungere elementi)", "en": "(add elements)"},
     "cat_EDIT": {"it": "(modificare un elemento)", "en": "(edit one element)"},
     "cat_DELETE": {"it": "(rimuovere un elemento)", "en": "(remove one element)"},
-    "on_chart": {"it": "su un grafico di tipo <strong>{chart}</strong>",
+    "on_chart": {"it": "su un grafico <strong>{chart}</strong>",
                  "en": "on a <strong>{chart}</strong> chart"},
 
     "families_legend": {"it": "8 domande Sì/No sui possibili problemi",

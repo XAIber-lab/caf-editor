@@ -9,6 +9,8 @@ e' caricato, le immagini del corpus sono montate, lo spazio su disco basta, lo s
 resume dice quanto resta, e il judge risponde su una singola coppia.
 
 Non lancia niente e non spende niente: stampa un elenco e un codice di uscita.
+Lo stato di resume legge un JSON per coppia: con una run in corso sullo stesso
+disco ci mette qualche minuto.
 """
 from __future__ import annotations
 
@@ -27,6 +29,42 @@ MANIFEST = os.path.join(ROOT, "gold_manifest.csv")
 # una riga di judge scrive un json per coppia: spazio stimato con margine
 BYTES_PER_PAIR = 6 * 1024
 PAIRS = 42550
+# i due blocchi che judge_v3_batch.ps1 -Include42k etichetta, nell'ordine
+RUNS_42K = ("bulk_seq_000200", "bulk_seq_001200")
+SEC_PER_PAIR = 1.6
+
+
+def stato_resume(bulk_root):
+    """Verdetti sul disco blocco per blocco, dove il judge li scrive davvero.
+
+    Un JSON che contiene "judge error" non e' un verdetto: evaluate_outputs lo
+    rifa' con --resume, quindi qui conta fra quelli da rifare e non fra i fatti.
+    """
+    from evaluate_outputs import iter_rows  # unica fonte sulle righe di una run
+
+    stato = []
+    for run in RUNS_42K:
+        try:
+            pairs = sum(1 for _ in iter_rows(run))
+        except OSError:
+            pairs = 0
+        good = err = 0
+        d = os.path.join(bulk_root, run, "_eval_v3", "json")
+        if os.path.isdir(d):
+            for name in os.listdir(d):
+                if not name.endswith(".json"):
+                    continue
+                try:
+                    with open(os.path.join(d, name), encoding="utf-8") as f:
+                        txt = f.read()
+                except OSError:
+                    continue
+                if "judge error" in txt:
+                    err += 1
+                else:
+                    good += 1
+        stato.append({"run": run, "pairs": pairs, "good": good, "err": err})
+    return stato
 
 
 def ok(name, good, detail=""):
@@ -85,17 +123,25 @@ def main() -> int:
     free = shutil.disk_usage(ROOT).free
     checks.append(ok("spazio su disco", free > need * 2,
                      f"servono circa {need / 2**30:.1f} GiB, liberi {free / 2**30:.1f} GiB"))
-    done = 0
-    json_dir = os.path.join(a.out_dir, "json")
-    if os.path.isdir(json_dir):
-        done = sum(1 for n in os.listdir(json_dir) if n.endswith(".json"))
-    report = os.path.join(a.out_dir, "eval_report.csv")
-    print(f"  --  stato di resume: {done} coppie gia' fatte, ne restano {PAIRS - done}"
-          + (f", report in {os.path.relpath(report, ROOT)}"
-             if os.path.exists(report) else ""))
-    hours = (PAIRS - done) * 1.6 / 3600
-    print(f"  --  stima: circa {hours:.1f} ore a 1,6 s per coppia "
-          "(il 5 nov la misura era questa)")
+    stato = stato_resume(a.images)
+    tot_pairs = sum(s["pairs"] for s in stato)
+    tot_good = sum(s["good"] for s in stato)
+    tot_err = sum(s["err"] for s in stato)
+    for s in stato:
+        resta = s["pairs"] - s["good"]
+        print(f"  --  {s['run']}: {s['good']} verdetti buoni su {s['pairs']}, "
+              f"{s['err']} da rifare (judge error), ne restano {resta}")
+    resta = tot_pairs - tot_good
+    print(f"  --  stato di resume: {tot_good} coppie fatte su {tot_pairs}, "
+          f"ne restano {resta} ({tot_err} delle quali hanno un JSON da riscrivere)")
+    fuori = PAIRS - tot_pairs
+    if fuori:
+        print(f"  --  nota: il corpus e' {PAIRS} coppie, questi due blocchi ne contengono "
+              f"{tot_pairs}; le altre {fuori} stanno in bulk_5_per_group e "
+              "bulk_10_per_group, che questi step non toccano")
+    hours = resta * SEC_PER_PAIR / 3600
+    print(f"  --  stima: circa {hours:.1f} ore a {SEC_PER_PAIR} s per coppia "
+          "(misura del 22-23 nov con 24 worker)")
 
     print("\nprova su una coppia")
     if models:

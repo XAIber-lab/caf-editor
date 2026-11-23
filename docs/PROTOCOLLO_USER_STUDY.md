@@ -248,6 +248,18 @@ dati. Ogni riga e' un `[x]` o un bug aperto.
 - [ ] Il tetto alle richieste e' scritto nelle istruzioni dei due task, e due o tre
       generazioni bastano a dare una risposta sensata alle domande misurate.
 
+**Dry run col modello vero, 22 novembre** (`python dryrun_reale.py` nel branch GUI, su un
+progetto a parte e con tetto di 4 generazioni, 0,13 $): **7 controlli su 7**. Numeri veri da
+mettere nel budget della sez. 4: parse del mockup **8,1 s** e 11 Elements sul campione bar,
+**generazione 20,4 s**, **fix 18,9 s**. Con i tetti di 2 e 3 richieste l'attesa totale del
+modello resta sotto i tre minuti, quindi i 30 minuti annunciati tengono. Avoid alza
+`AVA-001` (due volte) e `AVA-003` sulla richiesta vaga e niente su quella precisa. Il
+controllo ha dato **accuracy 3 di 4 con famiglia LGND**: il modello ha ricolorato la barra e
+ha lasciato la voce di legenda del vecchio colore, con l'evidenza scritta dal VLM. E' il giro
+CAF completo su un caso vero, e vale come esempio per il paper. `events.jsonl` 9 righe
+(`project_created, parsed, lint, lint, generate, checked, generated, fix, checked`).
+Ancora da provare con una persona vera: il giro completo cronometrato blocco per blocco.
+
 **Gia' provato da Claude in mock il 20 novembre** (`python run_dryrun.py`, giro completo dei
 task 1-5 su P01 in tutte e due le condizioni): cancello, cap, otto progetti e link, target,
 richiesta, varianti, accettazione, avvisi AVA-001 e AVA-002, prompt visibile con 12 clausole

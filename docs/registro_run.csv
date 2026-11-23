@@ -20,3 +20,15 @@ quando,blocco,script,backend,modello,shot,prompt_version,n_item,chiamate,tok_in,
 2026-11-20 12:25,figura workflow,make_fig_workflow.py --delete-step,openai,gpt-image-1.5,zero,,3,3,,,,0.1935,,analisi\workflow_figura\session.json,,317bde3+modifiche,seconda iterazione della figura: cancellazione piu' un fix
 2026-11-20 12:40,figura workflow,make_fig_workflow.py --delete-step,openai,gpt-image-1.5,zero,,3,3,,,,0.1935,,analisi\workflow_figura\session.json,,317bde3+modifiche,"figura del workflow, sessione vera della piattaforma"
 2026-11-20 12:50,P2 ablation,ablation_run.py --arm exec,openai,gpt-image-1.5,zero,,216,216,,,,13.932,3674.7,analisi\ablation\exec_results.csv,,317bde3+modifiche,"braccio exec, quality medium, 1024x1024, errori 0"
+2026-11-22 13:16,,evaluate_outputs.py,vllm,judge,few-shot,v3,432,0,0,0,0,0.0,3,gold_eval_v3_fewshot,f7f7b5fcc48e,3f84aec,
+2026-11-22 23:18,,evaluate_outputs.py,vllm,judge,zero-shot,v3,28798,0,0,0,0,0.0,36145,bulk_runs\bulk_seq_000200\_eval_v3,f7f7b5fcc48e,c750644+modifiche, | 11906 judge errors
+2026-11-23 10:58,,evaluate_outputs.py,vllm,judge,few-shot,v3,432,0,0,0,0,0.0,1,gold_eval_v3_fewshot,f7f7b5fcc48e,9c15608+modifiche,
+2026-11-23 16:21,,evaluate_outputs.py,vllm,judge,zero-shot,v3,28798,0,0,0,0,0.0,19372,bulk_runs\bulk_seq_000200\_eval_v3,f7f7b5fcc48e,3b0645f+modifiche, | 140 judge errors
+2026-11-23 16:27,,evaluate_outputs.py,vllm,judge,zero-shot,v3,28798,0,0,0,0,0.0,413,bulk_runs\bulk_seq_000200\_eval_v3,f7f7b5fcc48e,3b0645f+modifiche, | 18 judge errors
+2026-11-23 18:52,,evaluate_outputs.py,vllm,judge,few-shot,v3,432,0,0,0,0,0.0,0,gold_eval_v3_fewshot,f7f7b5fcc48e,3b0645f+modifiche,
+2026-11-23 18:56,,evaluate_outputs.py,vllm,judge,zero-shot,v3,28798,0,0,0,0,0.0,184,bulk_runs\bulk_seq_000200\_eval_v3,f7f7b5fcc48e,3b0645f+modifiche, | 7 judge errors
+2026-11-23 18:59,,evaluate_outputs.py,vllm,judge,zero-shot,v3,28798,0,0,0,0,0.0,183,bulk_runs\bulk_seq_000200\_eval_v3,f7f7b5fcc48e,3b0645f+modifiche, | 4 judge errors
+2026-11-23 22:27,,evaluate_outputs.py,vllm,judge,zero-shot,v3,13392,0,0,0,0,0.0,12530,bulk_runs\bulk_seq_001200\_eval_v3,f7f7b5fcc48e,3b0645f+modifiche, | 104 judge errors
+2026-11-23 22:33,,evaluate_outputs.py,vllm,judge,zero-shot,v3,13392,0,0,0,0,0.0,319,bulk_runs\bulk_seq_001200\_eval_v3,f7f7b5fcc48e,3b0645f+modifiche, | 9 judge errors
+2026-11-23 22:36,,evaluate_outputs.py,vllm,judge,zero-shot,v3,28798,0,0,0,0,0.0,182,bulk_runs\bulk_seq_000200\_eval_v3,f7f7b5fcc48e,3b0645f+modifiche, | 4 judge errors
+2026-11-23 22:39,,evaluate_outputs.py,vllm,judge,zero-shot,v3,13392,0,0,0,0,0.0,181,bulk_runs\bulk_seq_001200\_eval_v3,f7f7b5fcc48e,3b0645f+modifiche, | 3 judge errors

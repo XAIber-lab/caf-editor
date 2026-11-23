@@ -8,7 +8,8 @@
   {% for g in grains if g[0] in codes %}
   <label class="gb" title="{{ g[2][lang] }}">
     <input type="radio" name="grain_{{ code }}" value="{{ g[0] }}"
-      {%- if st.grain.get(code) == g[0] %} checked{% endif %}> {{ g[1] }}</label>
+      {%- if st.grain.get(code) == g[0] %} checked{% endif %}> {{ g[1] }}
+      {%- if t("grain_" ~ g[0]) %} <span class="help">({{ t("grain_" ~ g[0]) }})</span>{% endif %}</label>
   {% endfor %}
 </div>
 {% endmacro %}
@@ -53,7 +54,7 @@
 
 <h3>{{ t("request_heading") }}</h3>
 <p><strong>{{ item['category'] }}</strong> {{ t("cat_" + item['category']) }}
-{{ t("on_chart").format(chart=item['chart_type']) | safe }}</p>
+{{ t("on_chart").format(chart=t("chart_" ~ item['chart_type'])) | safe }}</p>
 <div class="request">{{ item['prompt_text'] }}</div>
 <div class="rulebox">{{ t("request_rule") | safe }}
 {%- if item['category'] in ('DELETE', 'GENERATE') %} {{ t("request_rule_count") | safe }}{% endif %}
@@ -69,6 +70,7 @@
 
   <fieldset>
     <legend>{{ t("families_legend") }}</legend>
+    {% if t("instrument_note") %}<p class="help">{{ t("instrument_note") }}</p>{% endif %}
     <div class="rulebox">{{ t("families_rule") | safe }}</div>
 
     {% for fam in families %}

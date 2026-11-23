@@ -11,6 +11,7 @@
 </ol>
 
 <div class="rulebox">{{ t("consent_rule") | safe }}</div>
+{% if t("consent_lang") %}<p class="help">{{ t("consent_lang") | safe }}</p>{% endif %}
 
 <p>{{ t("consent_time").format(n=n_pairs, mins=minutes) | safe }}</p>
 
