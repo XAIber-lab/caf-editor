@@ -453,6 +453,22 @@ def annotate(before, after, verdict, diff_boxes, out_path):
     canvas.save(out_path)
 
 # ---------------------------------------------------------------- main ---------
+PATH_COLS = ("original_image_path", "output_path", "source_image_path", "prompt_path")
+
+
+def riancora_path(p):
+    """Un path scritto da una run vecchia punta a dove stava il progetto allora.
+    Se non esiste, si riancora sul segmento bulk_runs/ sotto la radice attuale."""
+    if not p or os.path.exists(p):
+        return p
+    q = p.replace("\\", "/")
+    i = q.lower().rfind("/bulk_runs/")
+    if i < 0:
+        return p
+    cand = os.path.join(ROOT, q[i + 1:].replace("/", os.sep))
+    return cand if os.path.exists(cand) else p
+
+
 def iter_rows(run):
     for method, f in (("zero", "zero_results.csv"), ("three", "three_results.csv")):
         p = os.path.join(BULK, run, f)
@@ -461,6 +477,9 @@ def iter_rows(run):
         with open(p, encoding="utf-8") as fh:
             for r in csv.DictReader(fh):
                 if r.get("status") == "ok":
+                    for c in PATH_COLS:
+                        if r.get(c):
+                            r[c] = riancora_path(r[c])
                     yield r
 
 def iter_gold_rows(gold_path):

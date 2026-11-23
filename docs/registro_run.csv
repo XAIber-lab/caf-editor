@@ -32,3 +32,8 @@ quando,blocco,script,backend,modello,shot,prompt_version,n_item,chiamate,tok_in,
 2026-11-23 22:33,,evaluate_outputs.py,vllm,judge,zero-shot,v3,13392,0,0,0,0,0.0,319,bulk_runs\bulk_seq_001200\_eval_v3,f7f7b5fcc48e,3b0645f+modifiche, | 9 judge errors
 2026-11-23 22:36,,evaluate_outputs.py,vllm,judge,zero-shot,v3,28798,0,0,0,0,0.0,182,bulk_runs\bulk_seq_000200\_eval_v3,f7f7b5fcc48e,3b0645f+modifiche, | 4 judge errors
 2026-11-23 22:39,,evaluate_outputs.py,vllm,judge,zero-shot,v3,13392,0,0,0,0,0.0,181,bulk_runs\bulk_seq_001200\_eval_v3,f7f7b5fcc48e,3b0645f+modifiche, | 3 judge errors
+2026-11-23 23:39,,evaluate_outputs.py,vllm,judge,zero-shot,v3,120,0,0,0,0,0.0,0,bulk_runs\bulk_5_per_group\_eval_v3,f7f7b5fcc48e,684a8cc+modifiche,
+2026-11-23 23:45,,evaluate_outputs.py,vllm,judge,zero-shot,v3,240,0,0,0,0,0.0,373,bulk_runs\bulk_10_per_group\_eval_v3,f7f7b5fcc48e,684a8cc+modifiche, | 1 judge errors
+2026-11-23 23:45,,evaluate_outputs.py,vllm,judge,zero-shot,v3,240,0,0,0,0,0.0,9,bulk_runs\bulk_10_per_group\_eval_v3,f7f7b5fcc48e,684a8cc+modifiche,
+2026-11-23 23:50,,evaluate_outputs.py,vllm,judge,zero-shot,v3,120,0,0,0,0,0.0,194,bulk_runs\bulk_5_per_group\_eval_v3,f7f7b5fcc48e,684a8cc+modifiche,
+2026-11-23 23:50,,evaluate_outputs.py,vllm,judge,zero-shot,v3,120,0,0,0,0,0.0,0,bulk_runs\bulk_5_per_group\_eval_v3,f7f7b5fcc48e,684a8cc+modifiche,
