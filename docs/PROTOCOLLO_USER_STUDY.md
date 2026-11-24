@@ -333,7 +333,64 @@ partecipanti. Se una cambia, cambia qui e nel `.gs`, non a voce.
   stato raggiunto, per condizione.
 - **I task sono costruiti su celle note** del corpus: lo studio verifica se la persona ci
   arriva, non scopre quali celle sono difficili.
+- **Minuti per sessione**: si contano dal primo gesto della persona all'ultimo, pause
+  comprese, e non sono tempo sul task. P01 ha tenuto aperte le due sessioni insieme (la
+  seconda cade dentro l'intervallo della prima), quindi per lui i due numeri non si sommano
+  e il paper lo dice. Dalla versione 2 il briefing chiede di chiudere una sessione prima di
+  aprire l'altra.
+- **Lo strumento cambia dopo il primo partecipante** (sezione 11): P01 ha usato la versione
+  1 del questionario e dell'applicazione, gli altri la versione 2. La tabella per
+  partecipante porta la colonna della versione, e le poche voci toccate si leggono sapendolo.
 - **Da 3 a 5 partecipanti**: e' una sonda qualitativa su esperti. Nessun numero di questo
   studio si generalizza, e nessuno si riporta come media: si riportano i partecipanti, uno per
   uno, e il conteggio di quanti sono andati in una direzione. Con tre persone una delle quattro
   combinazioni di ordine e mockup resta vuota, e il paper dice quale.
+
+## 11. Revisione dello strumento del 24 novembre 2026 (versione 2)
+
+Dopo P01, unico partecipante della versione 1, lo strumento cambia in cinque punti. Tre sul
+questionario, due sull'applicazione. Il motivo di ognuno viene da quella sessione, non da
+un'idea a tavolino.
+
+**Questionario** (`build_user_study_form.gs`, atteso `ITEMS: 78`):
+
+1. **Schermate guidate.** Sei immagini dell'applicazione con riquadri rossi numerati sulle
+   parti che il task nomina: la panoramica delle tre zone, i quattro passi di un task, gli
+   avvisi di Avoid, le regole di Control col prompt, il pannello Fix. Le fa
+   `python form_screenshots.py` guidando un browser sull'app in mock sulla sessione della
+   Figura 4, quindi si rifanno dopo ogni modifica dell'interfaccia e non sono disegni.
+   Stanno in `docs/form_shots/`, si caricano su Drive in una cartella e il nome della
+   cartella va in `SHOT_FOLDER`. Con `SHOT_FOLDER` vuoto il modulo si costruisce senza.
+2. **Una casella libera per task**, facoltativa. Annulla in parte il taglio del 20 novembre
+   (una casella per sessione): il dato piu' utile di P01 e' arrivato proprio da li', ed era
+   una cosa che il questionario non chiedeva. Costo stimato: due o tre minuti su trenta,
+   solo per chi scrive.
+3. **Task 3 spezzato in due pagine.** Gli avvisi di Avoid spariscono appena la richiesta
+   cambia: chiedere *quanti erano* dopo la riscrittura significa chiedere un ricordo. Ora
+   la prima pagina si risponde con gli avvisi a schermo e la richiesta ancora da inviare, e
+   solo la seconda chiede di riscrivere. La risposta di P01 su quel conteggio resta valida
+   come ricordo, non come lettura.
+
+**Applicazione** (`gui_worktree/`):
+
+4. **Il pannello Elements segue il mockup.** P01: *"the program deleted the requested element
+   but didn't reflect the change on the Elements section"*. Alla versione accettata il
+   server riparsa il mockup e riconcilia gli id (`service.reconcile_elements`): un elemento
+   ricolorato resta lo stesso id e si marca `changed`, uno nuovo prende un id nuovo, uno
+   sparito resta in lista barrato e si marca `removed`. Costa una chiamata VLM per ogni
+   accettazione (`VLM_MODEL`, decimi di centesimo), si spegne con `ELEMENTS_RESYNC=0` ed e'
+   gia' spenta in mock, dove il parse e' simulato. Vale per tutte e due le condizioni, quindi
+   non tocca il confronto appaiato dentro il partecipante.
+5. **La condizione non e' piu' scritta in testa alla pagina.** Il titolo mostrava
+   `CAF` o `baseline`: chi aveva un codice partecipante leggeva quale sessione stesse
+   facendo. Ora la targhetta compare solo quando il progetto non ha un codice, cioe' nelle
+   demo dell'autore. P01 l'ha vista, e il paper lo dice.
+
+**Che cosa succede a P01.** La versione 1 e la versione 2 sono due strumenti, e le risposte
+non si sommano. Il modulo nuovo si genera da zero (`FORM_ID` vuoto): il vecchio resta
+congelato col suo CSV gia' esportato in `studio_gui_log/form_risposte.csv`, e la sessione di
+P01 resta intera nei suoi log. Rigenerare sul modulo di P01 cancellerebbe le sue risposte
+dal CSV di Forms, perche' lo script per prima cosa svuota il modulo e Forms non tiene le
+risposte di una domanda cancellata. Nella tabella per partecipante P01 porta la colonna
+`strumento = v1`, e le tre domande toccate dalla revisione (conteggio degli avvisi, caselle
+libere, pannello Elements) si leggono sapendolo.

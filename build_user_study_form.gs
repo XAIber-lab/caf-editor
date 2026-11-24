@@ -29,21 +29,33 @@
  *      chiusura che ripetevano quelli dei task sono stati tolti.
  * L'esplorazione libera (il vecchio Task 6) resta come passo facoltativo fuori dalle misure.
  *
- * Atteso in Log esecuzione: ITEMS: 67, cioe' 51 domande piu' 16 interruzioni di pagina
- * (getItems() le conta). Se il totale non torna, contare le domande.
+ * REVISIONE DEL 24 NOVEMBRE 2026, dopo il primo partecipante. Tre cose, tutte sue:
+ *   1. ogni task mostra una schermata dell'applicazione con i riquadri rossi sulle parti
+ *      che nomina. Le immagini le fa `python form_screenshots.py` e stanno in
+ *      docs/form_shots: si carica quella cartella su Drive e si mette il suo nome in
+ *      SHOT_FOLDER. Con SHOT_FOLDER vuoto il modulo si costruisce lo stesso, senza;
+ *   2. ogni task ha la sua casella libera, facoltativa: il dato piu' utile del primo
+ *      partecipante e' arrivato da li' (il pannello Elements che non seguiva il mockup);
+ *   3. il Task 3 e' spezzato in due pagine. Le domande sugli avvisi si rispondono mentre
+ *      gli avvisi sono a schermo: chi riscriveva la richiesta prima di contarli non li
+ *      aveva piu' davanti.
+ *
+ * Atteso in Log esecuzione: ITEMS: 78, cioe' 55 domande piu' 6 immagini piu' 17
+ * interruzioni di pagina (getItems() le conta). Se il totale non torna, contare le domande.
  */
 function buildCafStudyForm() {
   var FORM_ID = '';   // vuoto = crea un modulo nuovo
   var APP_URL = 'http://127.0.0.1:5000';   // da sostituire con l'indirizzo del tunnel
   var CONTACT = 'il recapito dell autore';  // da sostituire prima di invitare
+  var SHOT_FOLDER = 'caf_form_shots';  // cartella di Drive con docs/form_shots, '' = niente
 
-  var f = FORM_ID ? FormApp.openById(FORM_ID) : FormApp.create('CAF Studio Evaluation');
+  var f = FORM_ID ? FormApp.openById(FORM_ID) : FormApp.create('CAFE Evaluation');
   if (!FORM_ID) { Logger.log('FORM CREATO: ' + f.getEditUrl()); }
 
   var old = f.getItems();
   for (var i = old.length - 1; i >= 0; i--) { f.deleteItem(old[i]); }
 
-  f.setTitle('CAF Studio Evaluation');
+  f.setTitle('CAFE Evaluation');
   f.setDescription(
     'You will run two short hands-on sessions with a tool that edits data visualization '
     + 'mockups from a natural language request, answering the questions of each task as you '
@@ -88,6 +100,26 @@ function buildCafStudyForm() {
   function observations(title) {
     f.addParagraphTextItem().setTitle(title || OBS).setRequired(false);
   }
+  // Una casella libera per task: costa poco a chi non ha niente da dire, e chi ha visto
+  // qualcosa di strano lo scrive dov'e' successo invece che a fine sessione.
+  function note(label) {
+    f.addParagraphTextItem().setTitle(label + ' - Anything to report about this task?')
+      .setHelpText('Optional. Anything odd, surprising or broken, in your own words.')
+      .setRequired(false);
+  }
+  // Le schermate dell'applicazione, con i riquadri rossi sulle parti che il task nomina.
+  var shots = null;
+  function image(name, caption) {
+    if (!SHOT_FOLDER) { return; }
+    if (shots === null) {
+      var folders = DriveApp.getFoldersByName(SHOT_FOLDER);
+      if (!folders.hasNext()) { throw new Error('cartella non trovata su Drive: ' + SHOT_FOLDER); }
+      shots = folders.next();
+    }
+    var files = shots.getFilesByName(name);
+    if (!files.hasNext()) { throw new Error('immagine non trovata: ' + name); }
+    f.addImageItem().setTitle(caption).setImage(files.next().getBlob()).setWidth(740);
+  }
 
   // --- Demografia. L'esperienza con i modelli generativi di immagini non e' curiosita':
   //     chi li usa ogni giorno ha aspettative diverse su che cosa sia un errore.
@@ -126,6 +158,7 @@ function buildCafStudyForm() {
       + 'buttons to accept one.\n\n'
       + 'Look around for a minute before the first task. Nothing to report here.'
     );
+  image('zones.png', 'The three zones, as you see them when the session opens.');
 
   sessionTasks('Session 1', true);
 
@@ -152,19 +185,28 @@ function buildCafStudyForm() {
 
   // Task 3: Avoid. La frase e' dettata, cosi' l'avviso e' lo stesso per tutti. Una
   // generazione sola, ed e' l'unico posto in cui Avoid si misura (sul corpus non e' ablabile).
-  f.addPageBreakItem().setTitle('Task 3 - Wording warnings')
+  // Due pagine, non una: gli avvisi spariscono appena la richiesta cambia, e il primo
+  // partecipante ha dovuto contarli a memoria. Si contano mentre sono a schermo.
+  f.addPageBreakItem().setTitle('Task 3 - What the tool says about your wording')
     .setHelpText(
       'In the session with the toolbar:\n'
-      + '1) Type this request exactly, without sending it yet:\n'
+      + '1) Type this request exactly, WITHOUT sending it:\n'
       + '   make it pop a bit and highlight the important part\n'
-      + '2) Read what the tool says about your wording.\n'
-      + '3) Rewrite the request in your own words, following what it suggests, and send it once.'
+      + '2) Leave it in the box and answer the questions below while the warnings are still '
+      + 'on screen. Do not rewrite anything yet.'
     );
-  text('How many warnings appeared on the first wording?', 'A number, for example 2.');
+  image('avoid.png', 'The warnings appear under the request box while you type.');
+  text('How many warnings appeared on the first wording?',
+    'A number, for example 2. Count them on screen now.');
   text('Which codes did the warnings carry?',
     'Copy them as shown, for example AVA-001, CBE-002. Write none if there were no codes.');
   agree('The warnings pointed at a real problem in my wording.');
+
+  f.addPageBreakItem().setTitle('Task 3 - After rewriting')
+    .setHelpText('3) Now rewrite the request in your own words, following what the tool '
+      + 'suggests, and send it once.');
   choice('After rewriting, was the result closer to what you wanted?', YESNO3);
+  note('Task 3');
 
   // Task 1b: Control. Si riusa la richiesta del Task 1, una regola spenta, un invio.
   f.addPageBreakItem().setTitle('Task 1b - The constraints on the request')
@@ -176,11 +218,13 @@ function buildCafStudyForm() {
       + '2) Switch off the constraint tagged SPC-003 and look at the prompt again.\n'
       + '3) Send the request once with SPC-003 off.'
     );
+  image('control.png', 'The rules on the left, and the prompt they build under the request.');
   text('What did the prompt lose when you switched SPC-003 off?',
     'One line, in your own words.');
   choice('With that constraint off, did the result change?',
     ['Yes, parts I had not asked about changed too', 'Yes, in another way', 'No',
       'I could not tell']);
+  note('Task 1b');
 
   // Task 2b: Fix. Si riusa la variante del Task 2, che e' l'operazione che invita il difetto.
   // Quale famiglia esca non si puo' ordinare: il task non la promette.
@@ -192,6 +236,7 @@ function buildCafStudyForm() {
       + 'If the tool reports no problem at all, say so in the first question and skip the rest '
       + 'of this page.'
     );
+  image('fix.png', 'The problems found in a variant, each with the correction offered.');
   text('Which problem did the tool report?',
     'Copy the name or the code as shown, for example LGND. Write none if there was no problem.');
   choice('Did one correction repair it?', YESNO3, null, false);
@@ -248,10 +293,12 @@ function buildCafStudyForm() {
         + '3) Look at the variants and accept one. You may send the request twice at most: if '
         + 'the second one is still not right, accept the closest and say so.'
       );
+    image('request.png', 'The four steps of a task, in the order you do them.');
     text(p('How many requests did you send before accepting one?'), 'A number, 1 or 2.');
     choice(p('Did the accepted result match what you asked?'), YESNO3);
     choice(p('Did anything change that you had not asked to change?'),
       ['No', 'Yes, something small', 'Yes, something that mattered', 'I could not tell']);
+    note(label + ' - Task 1');
 
     if (withPrediction) {
       f.addPageBreakItem().setTitle(label + ' - Before Task 2')
