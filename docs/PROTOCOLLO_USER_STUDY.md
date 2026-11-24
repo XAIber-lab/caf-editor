@@ -354,9 +354,11 @@ un'idea a tavolino.
 
 **Questionario** (`build_user_study_form.gs`, atteso `ITEMS: 78`):
 
-1. **Schermate guidate.** Sei immagini dell'applicazione con riquadri rossi numerati sulle
+1. **Schermate guidate.** Cinque immagini dell'applicazione con riquadri rossi numerati sulle
    parti che il task nomina: la panoramica delle tre zone, i quattro passi di un task, gli
-   avvisi di Avoid, le regole di Control col prompt, il pannello Fix. Le fa
+   avvisi di Avoid, le regole di Control col prompt, il pannello Fix. Sono sei gli item
+   immagine del modulo, perche' i quattro passi tornano nel Task 1 di ognuna delle due
+   sessioni. Le fa
    `python form_screenshots.py` guidando un browser sull'app in mock sulla sessione della
    Figura 4, quindi si rifanno dopo ogni modifica dell'interfaccia e non sono disegni.
    Stanno in `docs/form_shots/`, si caricano su Drive in una cartella e il nome della
@@ -385,6 +387,16 @@ un'idea a tavolino.
    `CAF` o `baseline`: chi aveva un codice partecipante leggeva quale sessione stesse
    facendo. Ora la targhetta compare solo quando il progetto non ha un codice, cioe' nelle
    demo dell'autore. P01 l'ha vista, e il paper lo dice.
+
+**Il modulo v2, in produzione dal 24 novembre 2026.**
+<https://docs.google.com/forms/d/e/1FAIpQLScLBVHPKMNBFW5IXLVLytjw4g0yKXzQzxqvdHScyfzqoiE-Zw/viewform>
+Diciotto pagine a video (diciassette sezioni piu' la pagina di intestazione), le sei
+immagini al loro posto, zero risposte. I link delle sessioni non stanno nella descrizione:
+`prepara_studio.py` ne crea uno per partecipante e per sessione, quindi due partecipanti
+nella stessa seduta fanno quattro indirizzi diversi e un modulo solo non li puo' portare
+tutti. Le due righe `Session N link:` restano vuote e i link si consegnano in presenza,
+sullo schermo del portatile. Il modulo non si riesegue dopo la prima risposta: il
+generatore per prima cosa svuota, e Forms non tiene le risposte di una domanda cancellata.
 
 **Che cosa succede a P01.** La versione 1 e la versione 2 sono due strumenti, e le risposte
 non si sommano. Il modulo nuovo si genera da zero (`FORM_ID` vuoto): il vecchio resta

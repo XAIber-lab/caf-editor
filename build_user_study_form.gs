@@ -40,12 +40,20 @@
  *      gli avvisi sono a schermo: chi riscriveva la richiesta prima di contarli non li
  *      aveva piu' davanti.
  *
+ * MODULO v2 IN PRODUZIONE (24 novembre 2026):
+ *   https://docs.google.com/forms/d/e/1FAIpQLScLBVHPKMNBFW5IXLVLytjw4g0yKXzQzxqvdHScyfzqoiE-Zw/viewform
+ *   18 pagine a video; CONTACT vale nella copia su Apps Script, non qui. I link delle
+ *   sessioni NON stanno nella descrizione: con due partecipanti nella stessa seduta sono
+ *   quattro indirizzi diversi (prepara_studio.py ne fa uno per partecipante e sessione),
+ *   quindi le due righe "Session N link:" restano vuote e i link si consegnano a voce o
+ *   sullo schermo. Non rieseguire su questo FORM_ID dopo la prima risposta: lo
+ *   svuotamento porta via anche le risposte delle domande cancellate.
+ *
  * Atteso in Log esecuzione: ITEMS: 78, cioe' 55 domande piu' 6 immagini piu' 17
  * interruzioni di pagina (getItems() le conta). Se il totale non torna, contare le domande.
  */
 function buildCafStudyForm() {
   var FORM_ID = '';   // vuoto = crea un modulo nuovo
-  var APP_URL = 'http://127.0.0.1:5000';   // da sostituire con l'indirizzo del tunnel
   var CONTACT = 'il recapito dell autore';  // da sostituire prima di invitare
   var SHOT_FOLDER = 'caf_form_shots';  // cartella di Drive con docs/form_shots, '' = niente
 
@@ -62,7 +70,8 @@ function buildCafStudyForm() {
     + 'go. About 30 minutes in total.\n\n'
     + 'We sent you two links, Session 1 and Session 2, and a participant code. Use them in that '
     + 'order: the two sessions differ, and the order matters for the analysis.\n\n'
-    + 'Tool: ' + APP_URL + '\n\n'
+    + 'Session 1 link:\n'
+    + 'Session 2 link:\n\n'
     + 'Some questions ask for something you read on screen, such as how many requests you made or '
     + 'which code a warning carries. Please report it exactly as shown, even if it surprises you: '
     + 'those readings are the data.\n\n'
