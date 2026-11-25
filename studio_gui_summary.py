@@ -221,16 +221,23 @@ def tabella_tex(righe, sus, path):
     out = [r"% generato da studio_gui_summary.py, non modificare a mano",
            r"\begin{table}[tb]", r"\centering",
            r"\caption{One row per participant. Each participant is their own control; "
-           r"with this many participants we report every row and no average.}",
+           r"with this many participants we report every row and no average. Accepted "
+           r"accuracy is the score of the variant the participant accepted, on the 0 to 4 "
+           r"rubric. Iterations and minutes run higher in the CAF arm partly by design, "
+           r"because three of the six tasks exist only where the controls are visible, so "
+           r"the arms are compared on the accepted outcome.}",
            r"\label{tab:study}",
-           r"\begin{tabular}{lrrrrrr}", r"\toprule",
-           r"& \multicolumn{2}{c}{iterations} & \multicolumn{2}{c}{minutes} "
-           r"& \multicolumn{2}{c}{} \\",
-           r"participant & base & CAF & base & CAF & warnings & SUS \\", r"\midrule"]
+           r"\begin{tabular}{lrrrrrrrr}", r"\toprule",
+           r"& \multicolumn{2}{c}{accepted accuracy} & \multicolumn{2}{c}{iterations} "
+           r"& \multicolumn{2}{c}{minutes} & \multicolumn{2}{c}{} \\",
+           r"\cmidrule(lr){2-3} \cmidrule(lr){4-5} \cmidrule(lr){6-7}",
+           r"participant & base & CAF & base & CAF & base & CAF & warnings & SUS \\",
+           r"\midrule"]
     for p in sorted(per):
         b, c = per[p].get("baseline", {}), per[p].get("caf", {})
         out.append(" & ".join([
             p.replace("_", r"\_"),
+            str(b.get("accuracy_accettata", "")), str(c.get("accuracy_accettata", "")),
             str(b.get("iterazioni_al_primo_si", "")), str(c.get("iterazioni_al_primo_si", "")),
             str(b.get("minuti", "")), str(c.get("minuti", "")),
             f'{c.get("avvisi_seguiti", 0)}/{c.get("avvisi_alzati", 0)}',
