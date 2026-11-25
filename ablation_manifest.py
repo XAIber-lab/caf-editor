@@ -52,8 +52,8 @@ ARMS = {"baseline": (None, None),
         "caf": ("caf_results.csv", "caf_prompts.csv")}
 
 
-def load_gold():
-    g = pd.read_csv(os.path.join(ROOT, "gold_manifest.csv"), dtype=str)
+def load_gold(path=None):
+    g = pd.read_csv(path or os.path.join(ROOT, "gold_manifest.csv"), dtype=str)
     return g.drop_duplicates("pair_id", keep="last").set_index("pair_id")
 
 
@@ -68,20 +68,23 @@ def one_per_pair(df):
     return df.drop(columns="_bad").set_index("pair_id")
 
 
-def build(arm, gold):
+def build(arm, gold, abl=None):
+    abl = abl or ABL
     res_name, pr_name = ARMS[arm]
     if arm == "baseline":
-        ref = one_per_pair(pd.read_csv(os.path.join(ABL, "control_results.csv"), dtype=str))
+        nome = ("exec_results.csv" if os.path.exists(os.path.join(abl, "exec_results.csv"))
+                else "control_results.csv")
+        ref = one_per_pair(pd.read_csv(os.path.join(abl, nome), dtype=str))
         ids = list(ref.index)
         rows = gold.loc[ids].reset_index()
         rows["arm"] = "baseline"
         rows["clauses"] = ""
         rows["arm_prompt"] = rows["prompt_text"]
     else:
-        res = one_per_pair(pd.read_csv(os.path.join(ABL, res_name), dtype=str))
+        res = one_per_pair(pd.read_csv(os.path.join(abl, res_name), dtype=str))
         ids = list(res.index)
         missing = [i for i in ids if i not in gold.index]
-        assert not missing, f"{len(missing)} pair_id fuori dal gold: {missing[:5]}"
+        assert not missing, f"{len(missing)} pair_id fuori dal manifest: {missing[:5]}"
         rows = gold.loc[ids].reset_index()
         rows["after_path"] = [res.loc[i, "out_path"] for i in ids]
         rows["arm"] = arm
@@ -89,7 +92,7 @@ def build(arm, gold):
                            for i in ids]
         rows["arm_prompt"] = [res.loc[i, "prompt"] for i in ids]
         if pr_name:
-            pr = pd.read_csv(os.path.join(ABL, pr_name), dtype=str)
+            pr = pd.read_csv(os.path.join(abl, pr_name), dtype=str)
             pr = pr.drop_duplicates("pair_id", keep="last").set_index("pair_id")
             base = pr["base_request"].reindex(ids).fillna("")
             same = (base.values == rows["prompt_text"].fillna("").values)
@@ -102,7 +105,7 @@ def build(arm, gold):
     for c in COLS:
         if c not in rows.columns:
             rows[c] = ""
-    out = os.path.join(ABL, f"manifest_{arm}.csv")
+    out = os.path.join(abl, f"manifest_{arm}.csv")
     rows[COLS].to_csv(out, index=False, encoding="utf-8", lineterminator="\n")
     miss = [p for p in rows["after_path"] if not os.path.exists(os.path.join(ROOT, p))]
     print(f"{arm:<9} {len(rows):>4} coppie, {int(rows['clausola_salvaguardia'].sum()):>3} "
@@ -117,16 +120,21 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--arm", choices=sorted(ARMS))
     ap.add_argument("--all", action="store_true", help="tutti i bracci generati")
+    ap.add_argument("--manifest", default="",
+                    help="gold_manifest.csv (default) oppure corpus_manifest.csv")
+    ap.add_argument("--dir", default="",
+                    help="cartella dei bracci, default analisi/ablation")
     args = ap.parse_args()
-    gold = load_gold()
+    abl = args.dir or ABL
+    gold = load_gold(args.manifest or None)
     if args.all or not args.arm:
         done = [a for a in ("baseline", "control", "exec", "drift", "caf")
-                if a == "baseline" or os.path.exists(os.path.join(ABL, ARMS[a][0]))]
+                if a == "baseline" or os.path.exists(os.path.join(abl, ARMS[a][0]))]
         print(f"bracci presenti: {', '.join(done)}")
         for a in done:
-            build(a, gold)
+            build(a, gold, abl)
     else:
-        build(args.arm, gold)
+        build(args.arm, gold, abl)
 
 
 if __name__ == "__main__":

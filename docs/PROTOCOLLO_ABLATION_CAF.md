@@ -196,3 +196,86 @@ corpus. Registrato in `docs/registro_run.csv` da `ablation_run.py`.
 il tasso di NOACT di partenza viene da un giudice non ancora validato, quindi la soglia di
 potenza e' indicativa; e in 140 item su 216 il confronto misura la clausola **contro** la
 salvaguardia del generatore, non su richieste neutre.
+
+
+## 12. Dal gold al corpus: il braccio CAF su tutte le coppie zero-shot (25 nov 2026)
+
+Chiesto dal prof il 25 novembre: il giro di CAF va fatto sul corpus, non sui 216 item del
+gold, e il risultato e' una coppia di heatmap, senza CAF e con CAF, nella forma della figura
+dello studio preliminare. I crediti OpenAI scadono a febbraio, quindi il vincolo non e' il
+prezzo: la regola e' spendere dove la spesa compra un claim del paper.
+
+### 12.1 Materiale
+
+Il manifest del corpus lo scrive `corpus_manifest.py`, nella stessa forma di
+`gold_manifest.csv`, dalle due run sequenziali che il charter fissa come insieme di analisi
+dal 10 luglio 2026. Verificato il 25 novembre: **42.190 coppie, 24 celle, da 1.755 a 1.759
+per cella, ratio 1,00**, zero BEFORE mancanti sul disco. Il solo zero-shot: **21.100 coppie,
+12 celle, 1.758 e 1.759 per cella**.
+
+Due proprieta' del manifest contano per l'analisi.
+
+**Chiave di join.** Nei verdetti del corpus la colonna `pair_id` e' vuota e l'unica chiave
+stabile e' il nome del PNG, che porta round, cella, immagine sorgente e regime. Il manifest
+usa `<run_name>__<stem>`, unico anche fra le due run, e tiene `baseline_output` per appaiare
+ogni coppia del braccio CAF al suo AFTER gia' giudicato. Il confronto e' quindi **appaiato
+coppia per coppia**, non fra due medie di celle.
+
+**Ordine interlacciato.** Le righe escono una per cella a giro, mescolate dentro la cella con
+seme 20261125. Una run fermata a meta' lascia un prefisso bilanciato, quindi la heatmap resta
+leggibile su una run interrotta e l'n raggiunto si dichiara.
+
+### 12.2 Bracci e regimi
+
+| braccio | materiale | immagini | costo |
+|---|---|---|---|
+| baseline | gli AFTER del corpus, gia' giudicati | 0 | 0 |
+| CAF (Control + CAP-005) | 21.100 coppie zero-shot | 21.100 | 1.361 $ |
+| loop Fix, tre giri al massimo sulle coppie sotto soglia | circa 19.580 | circa 1.263 $ |
+| | **totale** | **circa 40.680** | **circa 2.624 $** |
+
+Le clausole entrano **tutte insieme in un prompt solo**, come chiede il prof: 11 su 12 su
+tutti i 21.100 item. CNA-001 non entra mai, come sul gold, perche' nessuna richiesta del
+corpus nomina un colore, e la precisione sugli attributi di colore resta non misurata su
+questo materiale.
+
+**Il three-shot resta baseline.** Rigenerarlo sotto CAF vuole tre passaggi per coppia, cioe'
+63.270 immagini e 4.082 $ per la sola seconda meta', e il corpus ha gia' misurato che il
+three-shot non migliora lo zero-shot. La caratterizzazione resta su 24 celle, il confronto
+CAF su 12, e la cosa si dichiara nei limiti.
+
+### 12.3 Condizioni di arresto, fissate prima della run
+
+`ablation_run.py` prende `--budget`, `--stop-at` e `--max-error-rate`, le legge prima di ogni
+richiesta nuova e scrive nel registro quale ha fermato la run. Nessuna delle tre dipende da
+quello che la run misura, quindi fermarsi non seleziona il risultato. Il resume era gia' nello
+script: un item con il PNG scritto e non vuoto viene saltato, quindi la run riparte con lo
+stesso comando dopo una caduta di rete o di VPN.
+
+### 12.4 Ritmo, che e' il vincolo vero
+
+Misurato in sequenza sui bracci del 19 e 20 novembre: 17,5 s per immagine, 3,4 al minuto, cioe'
+199 ore su 40.680 immagini. Il tetto lo decide l'API, non il codice, e si legge dal primo lotto
+reale a 12 paralleli. A 12 immagini al minuto la run vale 56 ore, a 20 ne vale 34, a 40 ne vale
+17. Il giudizio sul box costa zero, vale 18 ore a 1,6 s per coppia e si accavalla alla
+generazione. Sotto le 12 al minuto la run non chiude entro il 2 dicembre e si riporta il
+prefisso bilanciato.
+
+### 12.5 Giudice del loop Fix
+
+Il loop Fix ha un giudice dentro, e la configurazione validata arriva con la chiusura della
+crowd del 27 novembre. Il routing dei fix si fa quindi con il giudice locale sul box, che e'
+gia' li' e non costa, e i risultati finali si rigiudicano con la configurazione vincente, che
+e' gratis. Nel paper si dichiara cosi': il fix e' stato scelto da un giudice, l'esito e'
+misurato dal giudice validato.
+
+### 12.6 Catena di comandi
+
+    python corpus_manifest.py --method zero
+    python ablation_caf.py --arm exec --manifest corpus_manifest.csv --method zero \
+        --out analisi/ablation_corpus
+    python ablation_run.py --arm exec --manifest corpus_manifest.csv --method zero \
+        --out analisi/ablation_corpus --workers 12 --budget 1400 --limit 48
+
+Il `--limit 48` del primo lotto serve a leggere il ritmo a 12 paralleli, costa 3,10 $ e le
+immagini restano nel braccio. Tolto il limite, la run prosegue da dove e' arrivata.

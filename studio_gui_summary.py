@@ -77,7 +77,10 @@ def avoid_lint(richiesta):
 
 
 # Eventi che non sono gesti della persona: il progetto si prepara ore prima della sessione.
-PREPARAZIONE = {"project_created", "parsed", "study_prepared"}
+# Eventi che non sono gesti del partecipante: la preparazione dello studio e
+# l'esportazione dei log, che l'autore scarica a seduta chiusa. Tenendo dentro
+# l'export, la sessione baseline di P02 risultava di 131,8 minuti invece di 5,1.
+PREPARAZIONE = {"project_created", "parsed", "study_prepared", "export"}
 
 
 def misure_progetto(eventi):
@@ -97,7 +100,8 @@ def misure_progetto(eventi):
         "accuracy_accettata": "",
     }
     # Dal primo gesto della persona all'ultimo. Contando dalla creazione del progetto,
-    # la sessione di P01 risultava di 308 minuti invece dei 55 che e' durata.
+    # la sessione di P01 risultava di 308 minuti invece dei 55 che e' durata; contando
+    # l'export, la baseline di P02 ne risultava 131,8 invece di 5,1.
     tempi = [e["t"] for e in eventi
              if isinstance(e.get("t"), (int, float)) and e.get("type") not in PREPARAZIONE]
     if tempi:

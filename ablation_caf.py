@@ -61,13 +61,15 @@ def main() -> int:
     ap.add_argument("--arm", choices=["control", "exec"], default="control")
     ap.add_argument("--out", default=OUT_DEFAULT)
     ap.add_argument("--manifest", default=MANIFEST)
+    ap.add_argument("--method", choices=["zero", "three", "all"], default="zero")
     a = ap.parse_args()
 
+    csv.field_size_limit(10 ** 9)
     with open(a.manifest, encoding="utf-8", newline="") as fh:
         rows = [r for r in csv.DictReader(fh)
-                if (r.get("method") or "").lower() == "zero"]
+                if a.method == "all" or (r.get("method") or "").lower() == a.method]
     if not rows:
-        return int(bool(print("nessun item con method=zero nel manifest")))
+        return int(bool(print(f"nessun item con method={a.method} nel manifest")))
 
     os.makedirs(a.out, exist_ok=True)
     # Il braccio `control` resta quello generato il 19 nov: le 11 regole della tesi,
@@ -92,7 +94,7 @@ def main() -> int:
                         r.get("target_id"), len(ids), " ".join(ids),
                         out["base"], out["prompt"]])
 
-    print(f"item zero-shot: {len(rows)}  celle: {len(cells)}")
+    print(f"item ({a.method}): {len(rows)}  celle: {len(cells)}")
     sizes = sorted(set(cells.values()))
     print(f"item per cella: {sizes if len(sizes) > 1 else sizes[0]}"
           + ("  (bilanciate)" if len(sizes) == 1 else "  (NON bilanciate)"))

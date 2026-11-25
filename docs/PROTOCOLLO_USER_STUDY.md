@@ -398,6 +398,16 @@ tutti. Le due righe `Session N link:` restano vuote e i link si consegnano in pr
 sullo schermo del portatile. Il modulo non si riesegue dopo la prima risposta: il
 generatore per prima cosa svuota, e Forms non tiene le risposte di una domanda cancellata.
 
+**Dove girano le sessioni di P02 e P03 (25 novembre).** Sul portatile dell'autore, un
+partecipante per volta, con l'autore presente in stanza. La rete del dipartimento non e'
+accessibile a tutti e nessun tunnel pubblico regge su quella Wi-Fi (`cloudflared` ha la
+porta 7844 bloccata, il dominio gratuito di localhost.run ruota da solo), quindi l'indirizzo
+e' `http://127.0.0.1:5000`. Vale per tutte e due le condizioni dello stesso partecipante,
+quindi non tocca il confronto appaiato; cambia il contesto rispetto a P01, che ha lavorato
+da solo sul proprio dispositivo, e si riporta cosi'. Con `STUDY_KEY` impostata la lista dei
+progetti e' vuota, quindi dal browser condiviso nessuno vede le sessioni di chi lo ha
+preceduto.
+
 **Che cosa succede a P01.** La versione 1 e la versione 2 sono due strumenti, e le risposte
 non si sommano. Il modulo nuovo si genera da zero (`FORM_ID` vuoto): il vecchio resta
 congelato col suo CSV gia' esportato in `studio_gui_log/form_risposte.csv`, e la sessione di
