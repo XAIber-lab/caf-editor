@@ -26,10 +26,14 @@ differenze che il protocollo dichiara:
 La misura primaria di CAP-005 e' la quota di esecuzione, non l'Accuracy: la clausola
 dice di non restituire l'immagine intatta.
 
-Lo strato che conta. In 140 delle 216 richieste il generatore aveva aggiunto da se'
+Lo strato che conta. In 209 delle 216 richieste il generatore aveva aggiunto da se'
 la clausola di salvaguardia che autorizza a non toccare niente, e CAP-005 la
-contraddice; le 76 senza (72 EDIT) sono il confronto pulito. La stratificazione e'
-stata fissata prima di qualunque punteggio e viene dai manifest, non da qui.
+contraddice; le 7 senza non bastano per un confronto. La clausola ha due forme,
+"IMPORTANT:" nelle DELETE e GENERATE e "IMPORTANT fallback:" nelle EDIT, e la prima
+da sola leggeva ogni EDIT come priva di salvaguardia (PROTOCOLLO sez. 14): lo strato
+si legge dalla colonna forma_salvaguardia dei manifest, non dalla sola presenza. La
+stratificazione e' stata fissata prima di qualunque punteggio e viene dai manifest,
+non da qui.
 
 Niente di questo script sa quale configurazione di giudice ha vinto. Configurazione,
 soglia binaria e politica di fiducia sono parametri, non costanti: `--outcome-t` e'

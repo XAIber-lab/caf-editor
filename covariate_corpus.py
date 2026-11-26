@@ -5,7 +5,9 @@
 Per ogni riga delle run estrae tre cose dal campo `prompt_text`, senza inventarne
 nessuna:
 
-  clausola_attiva  il prompt contiene la clausola di salvaguardia ("IMPORTANT: ...")
+  clausola_attiva  il prompt contiene la clausola di salvaguardia, in una delle due
+                   forme: "IMPORTANT: ..." (DELETE, GENERATE) o "IMPORTANT fallback: ..."
+                   (EDIT)
   versione_prompt  etichetta assegnata all'impronta del template (il testo con id e N
                    sostituiti da segnaposto): le versioni si scoprono dai dati, non si
                    dichiarano a priori
@@ -32,7 +34,9 @@ OUT_CSV = os.path.join(ROOT, "docs", "covariate_corpus.csv")
 OUT_MD = os.path.join(ROOT, "docs", "COVARIATE_CORPUS.md")
 OUT_PAIRS = os.path.join(ROOT, "analisi", "covariate_pairs.csv")
 
-CLAUSE = re.compile(r"^IMPORTANT:", re.MULTILINE)
+# Due forme: "IMPORTANT:" in DELETE e GENERATE, "IMPORTANT fallback:" in EDIT.
+# La prima da sola legge ogni EDIT come priva di salvaguardia, e non e' vero.
+CLAUSE = re.compile(r"^IMPORTANT(?: fallback)?:", re.MULTILINE)
 COUNT = re.compile(r"[Tt]he chart (?:currently )?contains (\d+)\s+"
                    r"(slices|points|lines|bars)")
 DIGITS = re.compile(r"\d+")

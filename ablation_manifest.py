@@ -40,10 +40,15 @@ import pandas as pd
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 ABL = os.path.join(ROOT, "analisi", "ablation")
-CLAUSE = re.compile(r"^IMPORTANT:", re.MULTILINE)   # same pattern as covariate_corpus.py
+# The generator wrote the safeguard in two shapes: "IMPORTANT:" in delete and generate
+# requests, "IMPORTANT fallback:" in edit requests. Matching only the first one reads
+# every edit request as having no safeguard, which it does have.
+CLAUSE = re.compile(r"^IMPORTANT(?: fallback)?:", re.MULTILINE)
+CLAUSE_FALLBACK = re.compile(r"^IMPORTANT fallback:", re.MULTILINE)
 COLS = ["pair_id", "chart_type", "category", "method", "run_name", "source_image_name",
         "total_elements", "target_id", "before_path", "after_path", "prompt_text",
-        "arm", "clauses", "n_clauses", "clausola_salvaguardia", "arm_prompt"]
+        "arm", "clauses", "n_clauses", "clausola_salvaguardia", "forma_salvaguardia",
+        "arm_prompt"]
 # arm -> (results file, prompts file or None for the arm that has no clauses)
 ARMS = {"baseline": (None, None),
         "control": ("control_results.csv", "control_prompts.csv"),
@@ -100,8 +105,11 @@ def build(arm, gold, abl=None):
                                 f"{int((~same).sum())} item: il giudice vedrebbe testi diversi")
 
     rows["n_clauses"] = [len(c.split()) if c else 0 for c in rows["clauses"]]
-    rows["clausola_salvaguardia"] = (rows["prompt_text"].fillna("")
-                                     .str.contains(CLAUSE, regex=True).astype(int))
+    testo = rows["prompt_text"].fillna("")
+    rows["clausola_salvaguardia"] = testo.str.contains(CLAUSE, regex=True).astype(int)
+    rows["forma_salvaguardia"] = [
+        "fallback" if CLAUSE_FALLBACK.search(x) else ("important" if CLAUSE.search(x) else "")
+        for x in testo]
     for c in COLS:
         if c not in rows.columns:
             rows[c] = ""

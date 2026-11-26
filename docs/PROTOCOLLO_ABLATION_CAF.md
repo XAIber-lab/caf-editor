@@ -279,3 +279,184 @@ misurato dal giudice validato.
 
 Il `--limit 48` del primo lotto serve a leggere il ritmo a 12 paralleli, costa 3,10 $ e le
 immagini restano nel braccio. Tolto il limite, la run prosegue da dove e' arrivata.
+
+
+## 13. Sotto-braccio CNA-001: richieste che nominano un colore (25 nov 2026)
+
+Preparato il 25 novembre, **da lanciare solo se la catena principale e' in piedi il 28**.
+Non e' sul percorso critico: chiude un buco dichiarato, non ne apre uno nuovo.
+
+### 13.1 Perche'
+
+CNA-001 (Attribute Precision) trasforma il nome di un colore nel suo HEX esatto e si attiva
+solo se la richiesta nomina un colore. Le EDIT del corpus chiedono di cambiare la palette
+lasciando la scelta al modello ("Choose colours that are clearly different"), quindi sui
+21.100 item del braccio principale **CNA-001 non entra mai** e la precisione sugli attributi
+di colore resta non misurata.
+
+Il buco vale la pena di chiuderlo perche' COLOR non e' una famiglia marginale. Sul corpus
+zero-shot, distribuzione del giudice prima dell'agreement: **COLOR e' la seconda famiglia,
+35,4% delle coppie**, dietro LAYOUT (54,1%) e davanti a UNREQ (33,0%), e sulle sole EDIT
+arriva al **61,3%**. La mappa di prevenzione (`caf_engine.rules.PREVENT`) assegna a COLOR due
+regole Control, CNA-001 e CNA-002: il braccio principale ne misura una, CNA-002, che entra su
+tutti i 21.100 item, quindi la famiglia resta coperta ma a meta'.
+
+### 13.2 Disegno
+
+Due bracci sullo stesso materiale e sulla stessa richiesta, che differiscono per **una
+clausola sola**, come il braccio esecuzione isola CAP-005:
+
+| braccio | clausole | generazioni |
+|---|---|---|
+| `control` | le 11 che entrano anche nel braccio principale, senza CNA-001 | 300 |
+| `exec` | le stesse piu' CNA-001 | 300 |
+
+Niente braccio a richiesta nuda: il confronto nudo contro Control sta gia' nel braccio
+principale. La differenza fra questi due e' l'effetto di CNA-001 e di nient'altro.
+
+**Materiale.** 300 coppie EDIT zero-shot, 75 per encoding, estratte con seme 20261126 da
+`corpus_manifest.csv`.
+
+**Richiesta riscritta.** Dalla richiesta del corpus si nomina il colore nella prima riga e si
+toglie la frase che lasciava la scelta al modello; le righe "Do not ..." restano parola per
+parola. Il colore viene da una tavolozza di sei nomi che il motore riconosce (magenta, teal,
+gold, navy, brown, violet), assegnati a giro dentro ogni encoding, quindi ogni encoding li
+vede tutti. Esempio: `Change only the colour of all bars to magenta.`
+
+**Verificato il 25 novembre, a secco.** 300 item, 75 per encoding, colori 52/52/52/48/48/48.
+Nel braccio `exec` CNA-001 entra su **300 su 300**; nel braccio `control` non entra mai.
+Confrontando i 300 prompt a coppie, la differenza ha **una sola forma**: una riga aggiunta,
+`- Use these exact colors: <nome> = <HEX>.`, e niente tolto. La richiesta di base e' identica
+fra i due bracci e coincide con il `prompt_text` del manifest, che e' quello che vede il
+giudice.
+
+**Costo:** 600 generazioni, **38,70 $**, circa 15 minuti al ritmo misurato di 40-50 immagini
+al minuto.
+
+### 13.3 Limite da dichiarare
+
+La richiesta riscritta e' uno stimolo nuovo, quindi il tasso di errore COLOR di questi bracci
+**non si confronta con quello del corpus**. Qui si misura l'effetto marginale di CNA-001 su
+richieste che nominano un colore, non il colore del corpus. La riscrittura toglie anche una
+formulazione vaga che Avoid segnalerebbe (AVA-001, "clearly different"), quindi il contrasto
+non e' solo CNA-001 contro niente ma CNA-001 contro una richiesta gia' piu' precisa: e' un
+confronto conservativo, che semmai sottostima l'effetto.
+
+### 13.4 Comandi
+
+    python ablation_colore.py
+    python ablation_run.py --arm control --manifest analisi/ablation_colore/colore_manifest.csv \
+        --method zero --out analisi/ablation_colore --workers 12 --budget 25
+    python ablation_run.py --arm exec --manifest analisi/ablation_colore/colore_manifest.csv \
+        --method zero --out analisi/ablation_colore --workers 12 --budget 25
+    python ablation_manifest.py --arm control --manifest analisi/ablation_colore/colore_manifest.csv --dir analisi/ablation_colore
+    python ablation_manifest.py --arm exec --manifest analisi/ablation_colore/colore_manifest.csv --dir analisi/ablation_colore
+
+Poi i due bracci si giudicano come gli altri e si leggono con `analisi_ablation.py`. Nessuno
+script e' stato modificato per questo sotto-braccio: i nomi `control` ed `exec` in una
+cartella diversa bastano.
+
+
+## 14. La clausola di salvaguardia ha due forme, e la prima sola non basta (26 nov 2026)
+
+Scoperto il 26 novembre controllando la semantica del braccio sul corpus, prima che i bracci
+venissero letti.
+
+**Il fatto.** Il generatore ha scritto la clausola di salvaguardia in due forme:
+`IMPORTANT:` nelle richieste DELETE e GENERATE, `IMPORTANT fallback:` nelle EDIT. La variabile
+di stratificazione usava la regex `^IMPORTANT:`, che prende le prime due e **manca ogni EDIT**.
+
+**Quanto cambia.** Sui 216 item zero-shot del gold:
+
+| lettura | con salvaguardia | senza |
+|---|---|---|
+| solo `^IMPORTANT:` (fino al 25 nov) | 140 | 76, di cui 72 EDIT |
+| le due forme (dal 26 nov) | **209** (140 `important` + 69 `fallback`) | **7** (3 EDIT, 2 DELETE, 2 GENERATE) |
+
+Sul corpus zero-shot la copertura e' la stessa: 6.782 su 7.036 DELETE e 6.780 su 7.032
+GENERATE in forma `IMPORTANT:`, 6.780 su 7.032 EDIT in forma `IMPORTANT fallback:`.
+
+**Che cosa ne consegue.** Lo strato che il protocollo chiamava il confronto pulito per
+CAP-005, 76 item di cui 72 EDIT, **non e' pulito**: 69 di quei 76 portano la salvaguardia
+nella formulazione delle EDIT. Lo strato davvero senza salvaguardia conta 7 item, troppo pochi
+per reggere qualcosa. La conclusione si capovolge in meglio per la motivazione di CAP-005: il
+generatore ha autorizzato l'inazione **quasi sempre**, su 209 richieste su 216, che e'
+esattamente la storia di NOACT. Il confronto fra i due strati diventa un confronto fra due
+formulazioni della salvaguardia, non fra presenza e assenza.
+
+**Cosa e' stato corretto.** `ablation_manifest.py` e `covariate_corpus.py` leggono ora
+`^IMPORTANT(?: fallback)?:`, e il manifest dei bracci porta una colonna nuova,
+`forma_salvaguardia`, con `important`, `fallback` o vuoto: la stratificazione si puo' leggere
+per presenza o per forma senza rietichettare niente.
+
+**Cosa resta da correggere.** La frase in `paper/sections/06_evaluation.tex` che riporta
+140 e 76 (riga 178 e seguenti) e il commento `% source:` sotto di essa. Il numero giusto e'
+209 contro 7, e la lettura cambia. Voce T26 in `paper/TODO_PAPER.md`.
+
+**Niente di tutto questo tocca le immagini.** La regex serviva solo a etichettare in fase di
+analisi: i prompt mandati al modello non la usano, quindi il braccio in corso resta valido e
+non va rigenerato.
+
+
+## 15. Il pannello senza CAF non si giudica, si ritaglia (26 nov 2026)
+
+Costruito il 26 novembre con `baseline_corpus.py`, a costo zero.
+
+**Il fatto.** Le due heatmap confrontano le stesse 21.100 coppie zero-shot con e senza le
+clausole. Il pannello con CAF nasce giudicando le immagini del braccio; il pannello senza
+CAF **esiste gia'**: sono i verdetti del labeling del corpus, 42.183 JSON usabili scritti dal
+giudice v3 sul box. `baseline_corpus.py` li ritaglia sulle coppie del braccio e li scrive
+nella forma di `eval_report.csv`, quella che `analisi_ablation.py` legge. Nessuna chiamata,
+nessuna GPU, nessun credito.
+
+**Chiave e copertura.** La chiave e' `<nome run>__<stem del PNG>`, la stessa di
+`corpus_manifest.py`, perche' i verdetti del corpus hanno `pair_id` vuoto; il nome della run
+viene dalla cartella in cui il verdetto sta, lo stem dal suo `output_path`, quindi la chiave
+non dipende da dove e' montato il disco. Copertura: **21.099 su 21.100**. La coppia che manca,
+`bulk_seq_000200__r00102_c06_41224_zero`, e' una delle 7 che il giudice non chiude: va
+scartata anche dal pannello con CAF, perche' l'appaiamento e' per item e un item senza gemello
+non si sottrae.
+
+**Condizione di confrontabilita', vincolante.** Il corpus e' stato etichettato con
+`fewshot: null`, temperatura 0, seme 42, template `f7f7b5fcc48e`. Il braccio con CAF va
+giudicato **senza `--fewshot`**: un giudice con esempi nel prompt e' un altro strumento di
+misura, e due pannelli misurati con strumenti diversi non si sottraggono. Lo script scrive la
+configurazione ereditata in `eval_baseline/judge_config.json` e, quando
+`eval_exec/judge_config.json` esiste, confronta le due chiave per chiave e dichiara i pannelli
+non confrontabili se divergono. Le colonne sono controllate contro un report vero
+(`gold_eval_v3_fewshot/eval_report.csv`): 18 su 18.
+
+**Il pannello, per cella.** Accuracy media sulla scala 1-4, quota di esecuzione, quota di
+`auto_reject`:
+
+| cella | n | Accuracy | esecuzione | auto_reject |
+|---|---|---|---|---|
+| DELETE/bar | 1.759 | 1,48 | 60,1% | 56,2% |
+| DELETE/line | 1.759 | 1,59 | 58,8% | 52,6% |
+| DELETE/pie | 1.759 | 1,53 | 79,7% | 51,8% |
+| DELETE/scatter | 1.759 | 2,15 | 86,5% | 20,0% |
+| EDIT/bar | 1.758 | 1,52 | 45,4% | 64,7% |
+| EDIT/line | 1.757 | 1,74 | 47,1% | 67,7% |
+| EDIT/pie | 1.758 | 2,44 | 97,3% | 12,0% |
+| EDIT/scatter | 1.758 | 3,36 | 94,9% | 15,1% |
+| GENERATE/bar | 1.758 | 1,41 | 94,9% | 67,9% |
+| GENERATE/line | 1.758 | 1,21 | 99,2% | 83,4% |
+| GENERATE/pie | 1.758 | 1,59 | 92,0% | 53,6% |
+| GENERATE/scatter | 1.758 | 2,77 | 93,5% | 12,3% |
+
+Famiglie, quota di coppie con almeno un'occorrenza: LAYOUT 54,1%, COLOR 35,4%, UNREQ 33,0%,
+LGND 32,5%, OVERGEN 29,7%, TEXT 24,7%, NOACT 13,0%, QUALITY 2,8%. Sono gli stessi marginali
+misurati sul corpus intero il 25 novembre, che e' il controllo di coerenza piu' semplice che
+il ritaglio potesse passare.
+
+**Asimmetria fra i regimi, e perche' conta.** Sugli stessi 42.183 verdetti, separati per
+regime: zero-shot Accuracy **1,900** e `auto_reject` 46,5%, three-shot Accuracy **1,560** e
+`auto_reject` 69,6%. Il braccio CAF gira sulla meta' con l'Accuracy piu' alta, cioe' quella
+con **meno spazio di miglioramento**: il confronto delle due heatmap e' conservativo per
+costruzione. Questo rafforza anche il risultato ereditato "three-shot non aiuta": qui, su
+`gpt-image-1.5` e col giudice v3, three-shot sta 0,34 punti sotto.
+
+**Che cosa non e'.** Nessuno di questi numeri e' una misura finche' l'accordo col giudizio
+umano non e' stabilito. Sono il pannello di partenza, non un risultato: entrano nel paper
+dopo la chiusura della crowd, e con la configurazione di giudice che l'agreement promuove.
+Rigiudicare non costa niente.
