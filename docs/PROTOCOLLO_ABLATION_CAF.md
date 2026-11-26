@@ -586,6 +586,17 @@ niente da correggere, e includerle diluirebbe l'effetto con zeri. Il confronto r
 appaiato **dentro** quelle coppie e non si estende alle altre. Campione: 150 per cella, seme
 20261127.
 
+**Il campione si puo' prendere da un prefisso del giudizio, e resta un campione.**
+`corpus_manifest.py` intercala le celle un giro per volta e mescola dentro ogni cella col
+seme 20261125, fissato il 25 novembre prima che esistesse un verdetto; `evaluate_outputs.py`
+lavora nell'ordine del manifest. Verificato il 26 novembre su un giudizio in corso: 1.025
+verdetti, **85 o 86 per cella**, e 1.025 su 1.025 appartenenti al prefisso del manifest.
+Quindi un prefisso e' un campione casuale stratificato e il braccio Fix non deve aspettare la
+fine delle 21.100: `ablation_fix.py` controlla da se' che le celle siano bilanciate (scarto
+non oltre 2) e procede, dichiarandolo; se sono sbilanciate si ferma, perche' allora il
+report non e' un prefisso del manifest ma qualcosa d'altro, per esempio una run ripresa o
+due report uniti.
+
 ### 17.3 Ipotesi, dichiarate prima
 
 - **H5.** Sulle coppie selezionate, l'Accuracy dopo il Fix e' maggiore di quella del braccio
@@ -642,3 +653,108 @@ giudicate per prime:
 Sul gold, se serve una prova a 11,67 $ prima di impegnare il corpus, bastano
 `--eval analisi/ablation/eval_exec --arm-results analisi/ablation/exec_results.csv
 --manifest analisi/ablation/manifest_exec.csv --out analisi/ablation_fix_gold --per-cell 18`.
+
+
+## 18. Il corpus risponde: effetti che cambiano segno, senza una legge che li predica (26 nov 2026)
+
+Primo pezzo di corpus giudicato: **4.154 coppie appaiate pulite su 21.100**, 346 per cella,
+prefisso stratificato del manifest (sez. 17.2). Non sono i numeri finali del paper: la run
+completa stringe gli intervalli di circa 2,2 volte. Sono abbastanza per fissare i segni.
+
+Il giudizio si e' interrotto perche' la VPN e' caduta: dalla coppia 4.155 in poi il report
+porta 2.900 e piu' righe con `judge error: Read timed out`, tier UNCERTAIN e campi vuoti.
+Quelle righe **non sono giudizi** e `--resume` le ri-giudica. Installata una guardia in
+`evaluate_outputs.py`: `--max-errori-consecutivi` (40 per difetto) ferma la run quando il
+server cade, invece di masticare il manifest per ore. La diagnosi si fa sui tier: se i tier
+veri restano congelati mentre UNCERTAIN cresce uno a uno con le coppie, il server e' morto.
+
+### 18.1 Quello che misura il corpus
+
+Accuracy, CAF meno baseline, appaiata per item (intervalli al 95%):
+
+| operazione | n | differenza |
+|---|---|---|
+| GENERATE | 1.376 | **+0,122 +/- 0,061** |
+| DELETE | 1.389 | -0,045 +/- 0,043 |
+| EDIT | 1.389 | **-0,341 +/- 0,068** |
+| tutte | 4.154 | -0,089 +/- 0,034 |
+
+Per cella, con l'Accuracy del baseline accanto:
+
+| cella | baseline | CAF | differenza |
+|---|---|---|---|
+| GENERATE/line | 1,221 | 1,419 | +0,198 +/- 0,087 |
+| GENERATE/pie | 1,609 | 1,802 | +0,192 +/- 0,118 |
+| GENERATE/bar | 1,399 | 1,564 | +0,165 +/- 0,108 |
+| EDIT/bar | 1,550 | 1,695 | +0,144 +/- 0,111 |
+| EDIT/pie | 2,461 | 2,587 | +0,126 +/- 0,080 |
+| DELETE/bar | 1,448 | 1,454 | +0,006 +/- 0,075 |
+| DELETE/line | 1,591 | 1,562 | -0,029 +/- 0,094 |
+| GENERATE/scatter | 2,802 | 2,739 | -0,063 +/- 0,158 |
+| DELETE/scatter | 2,126 | 2,060 | -0,066 +/- 0,092 |
+| DELETE/pie | 1,573 | 1,481 | -0,092 +/- 0,079 |
+| EDIT/line | 1,683 | 1,584 | -0,099 +/- 0,146 |
+| **EDIT/scatter** | **3,447** | **1,917** | **-1,530 +/- 0,116** |
+
+Esecuzione e esito, in punti percentuali: su EDIT le clausole alzano l'esecuzione di
+**+8,3 +/- 2,5** e abbassano l'esito positivo di **-22,3 +/- 2,7**. Il modello agisce di piu'
+e sbaglia di piu': e' CAP-005 che funziona come scritto e danneggia come non previsto.
+
+### 18.2 Il modo di fallire che si capisce
+
+EDIT/scatter e' una richiesta sola, *Change only the colour of all points*, su 349 chart
+diversi. Il baseline la risolve meglio di qualunque altra cella del corpus (3,447 su 4).
+Con le clausole la famiglia COLOR passa dal **16% al 99%** degli output e l'Accuracy crolla
+a 1,917. Le motivazioni del giudice dicono cosa accade: *the requested change to only
+recolour the points was not carried out; instead, the chart was fundamentally altered with
+incorrect axis labels, distorted point positions, added points*.
+
+Lettura: le clausole di preservazione spingono il modello a **risintetizzare** il chart
+invece di modificarlo, e la risintesi viola esattamente le proprieta' che le clausole
+chiedevano di preservare. E' il meccanismo da nominare nel paper, ed e' il piu' grande
+effetto singolo dell'esperimento.
+
+### 18.3 Due leggi cercate e scartate, dichiarate
+
+Nessuna delle due predice quali celle guadagnano. Si scrivono perche' un reviewer le
+proverebbe, e perche' tacerle significherebbe presentare come scoperta la prima che regge.
+
+**(a) "Le clausole aiutano dove il modello e' scarso."** Fra le 12 medie di cella, r fra
+Accuracy del baseline e guadagno = **-0,759** (t = -3,69), pareggio a 1,74 su 4. Regge alla
+regressione verso la media: stimando la difficolta' su una meta' degli item e misurando la
+differenza sull'altra, r = -0,746 su 200 ripetizioni, intervallo [-0,802, -0,670]. **Non**
+regge all'esclusione di una cella: senza EDIT/scatter, r = -0,346 (t = -1,11), e in
+split-half -0,291 [-0,567, -0,008]. Su 12 celle e' un punto di leva, non una legge.
+
+**(b) "Il danno scala col numero di marche da ridisegnare."** Suggerita dall'ordine delle
+quattro richieste di EDIT: 4 barre +0,144, 8 fette +0,126, 8 linee -0,099, 100 punti -1,530.
+Cade **dentro** le celle, dove non c'e' confondimento: nei quattro prompt di GENERATE il
+numero di elementi e' dichiarato, e con N da 6 a 300 su scatter tutte le pendenze contengono
+lo zero (scatter +0,00113 +/- 0,00301 per marca, r = +0,040). L'ordine su quattro punti era
+un caso.
+
+### 18.4 Che ne viene della contribuzione 2
+
+Non "il CAF migliora i punteggi". Questo:
+
+Il controllo a livello di prompt, cioe' la meta' Control piu' Avoid del framework, ha effetti
+che **cambiano segno** nello spazio di disegno, e il segno **non e' predicibile** ne'
+dall'operazione, ne' dalla complessita' dell'encoding, ne' dalla bravura del modello su quel
+compito. Quindi un insieme di clausole non si consegna come prefisso uniforme: va validato
+cella per cella, e la mappa su 21.100 coppie **e'** quella validazione. Piu' un modo di
+fallire nominato e spiegato (sez. 18.2).
+
+Questo rafforza la tesi del progetto invece di indebolirla: se non si puo' prevedere dove le
+clausole danneggiano, serve il giudice nel ciclo. E' il braccio Fix (sez. 17) a rispondere, e
+la sua cella piu' popolata e' proprio EDIT/scatter, 99 item su 1.060.
+
+### 18.5 Conto con la preregistrazione (`docs/PREREGISTRAZIONE_GATE.md`)
+
+- **H4 replica.** Segno positivo su GENERATE, negativo su EDIT: confermato con intervalli
+  cinque volte piu' stretti di quelli dei 216 item.
+- **La parte DELETE del gate e' smentita.** La regola preregistrata metteva le clausole su
+  DELETE e GENERATE; sul corpus DELETE da' -0,045 +/- 0,043, cioe' un filo negativo. Il gate
+  diventa "clausole su GENERATE". Non e' un ritaglio di celle a posteriori: e' l'esito di un
+  test dichiarato prima, e si riporta come tale.
+- **H1 e H2 vanno ricalcolati** sulla run completa, non su questo prefisso.
+- Le stime dei 216 item su DELETE (+0,208 +/- 0,201) erano rumore: il corpus le azzera.

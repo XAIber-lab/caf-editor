@@ -516,6 +516,10 @@ def main():
                     help="richieste parallele al judge (vLLM le mette in batch; 16-32 sul box)")
     ap.add_argument("--no-annotate", action="store_true",
                     help="niente PNG affiancati (consigliato per i 42k)")
+    ap.add_argument("--max-errori-consecutivi", type=int, default=40,
+                    dest="max_errori_consecutivi",
+                    help="si ferma dopo tanti judge error di fila: server caduto, "
+                         "quello che segue non sarebbe un verdetto")
     ap.add_argument("--resume", action="store_true",
                     help="riusa i JSON già scritti in --out-dir (run lunghe, es. 42k)")
     ap.add_argument("--fewshot", help="path a fewshot_examples.json (pack di Emilio)")
@@ -656,6 +660,8 @@ def main():
 
     from concurrent.futures import ThreadPoolExecutor
     errors = 0
+    consecutivi = 0
+    interrotto = False
     t_start = time.time()
     with open(report_path, "w", newline="", encoding="utf-8") as rep, \
             ThreadPoolExecutor(max_workers=max(1, args.workers)) as pool:
@@ -665,12 +671,25 @@ def main():
                 continue
             w.writerow(out)
             counts[verdict["confidence_tier"]] += 1; routes[verdict["route"]] += 1
-            errors += "judge error" in verdict.get("rationale", "")
+            fallita = "judge error" in verdict.get("rationale", "")
+            errors += fallita
+            consecutivi = consecutivi + 1 if fallita else 0
             if done % 25 == 0:
                 rep.flush()
                 print(f"  {done}/{len(rows)}  tiers={dict(counts)}  judge errors={errors}")
+            if consecutivi >= args.max_errori_consecutivi:
+                rep.flush()
+                print(f"\nFERMO dopo {consecutivi} errori di fila alla coppia {done}: "
+                      "il server non risponde piu'. Niente di quello che segue \n"
+                      "sarebbe un verdetto. Rimetti in piedi il judge e ripeti lo \n"
+                      "stesso comando con --resume: ri-giudica solo le fallite.")
+                interrotto = True
+                break
     if errors:
         print(f"\n{errors} judge errors: rerun with --resume to retry only those pairs")
+    if interrotto:
+        print("ATTENZIONE: report incompleto, interrotto dalla guardia. "
+              "Non analizzarlo come se fosse finito.")
 
     print("\n=== tiers ===");  [print(f"  {t:15} {counts.get(t,0)}") for t in TIERS]
     print("=== routes ==="); [print(f"  {k:13} {v}") for k, v in routes.items()]

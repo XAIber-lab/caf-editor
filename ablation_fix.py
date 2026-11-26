@@ -141,14 +141,32 @@ def main() -> int:
     print(f"braccio CAF: {len(report)} verdetti, {len(risultati)} generazioni, "
           f"{len(manifest)} righe di manifest")
 
-    # Il giudice scrive eval_report.csv mentre lavora: leggerlo a meta' selezionerebbe
-    # in silenzio solo dalle coppie giudicate per prime, che non sono un campione.
-    if len(report) < len(manifest) and not a.parziale:
-        print(f"\nFERMO: il braccio CAF e' giudicato a meta', {len(report)} verdetti su "
-              f"{len(manifest)}.\nLa selezione pescherebbe solo fra le coppie giudicate "
-              f"per prime. Aspetta la fine,\noppure passa --parziale se lo vuoi "
-              f"davvero e dichiaralo.")
-        return 1
+    # Il giudice scrive eval_report.csv mentre lavora, e lo scrive nell'ordine del
+    # manifest. Quell'ordine non e' arbitrario: `corpus_manifest.py` intercala le celle
+    # un giro per volta e mescola dentro ogni cella col seme 20261125, fissato prima che
+    # esistesse un dato. Quindi un prefisso del report **e' gia' un campione casuale
+    # stratificato**, e si puo' usare senza aspettare la fine; quello che non si puo'
+    # fare e' usarlo quando le celle sono sbilanciate, perche' allora il prefisso non e'
+    # un prefisso del manifest ma qualcosa d'altro (una run ripresa, un report unito).
+    if len(report) < len(manifest):
+        per_cella = Counter((r["category"], r["chart_type"]) for r in report.values())
+        squilibrio = max(per_cella.values()) - min(per_cella.values()) if per_cella else 0
+        bilanciato = len(per_cella) == 12 and squilibrio <= 2
+        print(f"\nbraccio CAF giudicato a meta': {len(report)} verdetti su "
+              f"{len(manifest)}, {len(per_cella)} celle, da "
+              f"{min(per_cella.values()) if per_cella else 0} a "
+              f"{max(per_cella.values()) if per_cella else 0} per cella")
+        if bilanciato:
+            print("  le celle sono bilanciate: il prefisso del manifest e' un campione\n"
+                  "  casuale stratificato (intercalato per cella, mescolato dentro la cella\n"
+                  "  col seme 20261125), quindi si procede. Da dichiarare nel protocollo.")
+        elif a.parziale:
+            print("  celle SBILANCIATE, procedo solo perche' hai passato --parziale:\n"
+                  "  questa selezione non e' un campione e va dichiarata come tale.")
+        else:
+            print("  FERMO: celle sbilanciate, la selezione non sarebbe un campione.\n"
+                  "  Aspetta la fine, oppure passa --parziale e dichiaralo.")
+            return 1
 
     rotte = Counter(r["route"] for r in report.values())
     print(f"route del braccio CAF: {dict(rotte)}")
