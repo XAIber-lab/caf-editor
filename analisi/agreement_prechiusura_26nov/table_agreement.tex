@@ -1,0 +1,21 @@
+% source: python analisi_agreement.py --crowd risultati_crowd/2026-11-26_chiusura/export.csv --judge locale_zero=gold_eval_v3_nofewshot/eval_report.csv --judge locale_few=gold_eval_v3_fewshot/eval_report.csv --judge luna_zero=gold_eval_v3_openai_luna_zero/eval_report.csv --judge luna_few=gold_eval_v3_openai_luna_few/eval_report.csv --judge terra_zero=gold_eval_v3_openai_terra_zero/eval_report.csv --judge terra_few=gold_eval_v3_openai_terra_few/eval_report.csv --prefer locale_zero,locale_few,luna_zero,luna_few,terra_zero,terra_few --out analisi/agreement_prechiusura_26nov
+% 41 pairs with >= 5 judgments, 21 raters
+% crowd export sha256: eac1ca93b2a930a1f574dffac53d3bea285825502b366caf1a446e9c9cc07a50, cutoff (UTC): None, check rule: largo, chosen judge: locale_zero
+\begin{tabular}{lrrrrrrrr}
+\toprule
+Target & $\alpha$ humans & Human (LOO) & Judge locale_zero & Judge locale_few & Judge luna_zero & Judge luna_few & Judge terra_zero & Judge terra_few \\
+\midrule
+Accuracy 1--4 (QWK) & 0.37 & 0.51 & 0.05 [-0.11, 0.23] & -0.04 [-0.27, 0.17] & 0.13 [0.03, 0.24] & 0.10 [-0.02, 0.23] & 0.14 [0.01, 0.28] & 0.13 [-0.02, 0.27] \\
+Outcome $\geq 3$ ($\kappa$) & 0.34 & 0.48 & 0.15 & 0.04 & 0.00 & 0.00 & 0.00 & 0.00 \\
+SMD (judge vs humans) & -- & -- & -0.73 & -0.35 & -1.86 & -1.82 & -1.64 & -1.61 \\
+\midrule
+\texttt{NOACT} ($\kappa$) & 0.25 & 0.50 & -0.11 & 0.00 & 0.63 & 0.55 & 0.55 & 0.63 \\
+\texttt{OVERGEN} ($\kappa$) & 0.01 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 \\
+\texttt{UNREQ} ($\kappa$) & 0.26 & 0.29 & 0.22 & 0.09 & 0.03 & 0.14 & 0.17 & 0.13 \\
+\texttt{COLOR} ($\kappa$) & 0.50 & 0.63 & -0.03 & -0.14 & 0.26 & 0.19 & 0.26 & 0.43 \\
+\texttt{LAYOUT} ($\kappa$) & 0.13 & 0.29 & -0.08 & 0.09 & 0.03 & 0.00 & 0.00 & 0.03 \\
+\texttt{LGND} ($\kappa$) & 0.47 & 0.61 & 0.10 & 0.23 & 0.53 & 0.57 & 0.61 & 0.57 \\
+\texttt{TEXT} ($\kappa$) & 0.12 & -0.08 & 0.05 & -0.04 & 0.22 & 0.11 & -0.04 & 0.00 \\
+\texttt{QUALITY} ($\kappa$) & -- & -- & -- & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 \\
+\bottomrule
+\end{tabular}

@@ -1,0 +1,2900 @@
+{
+  "meta": {
+    "rows_in_file": 267,
+    "cutoff_utc": null,
+    "judgments_gold_all": 247,
+    "judgments_used": 235,
+    "raters_used": 21,
+    "n_raters_failed_check": 1,
+    "n_raters_speeder": 0,
+    "judgments_excluded": {
+      "failed_check": 12,
+      "no_check": 0,
+      "speeder": 0
+    },
+    "check_rule": "largo",
+    "pilot_included": false,
+    "failed_check_dropped": true,
+    "require_check": false,
+    "min_median_seconds": 0.0,
+    "min_k_rule": "manual",
+    "insufficient": false,
+    "crowd_sha256": "eac1ca93b2a930a1f574dffac53d3bea285825502b366caf1a446e9c9cc07a50",
+    "pairs": 41,
+    "min_k": 5,
+    "k_distribution": {
+      "5": 39,
+      "6": 2
+    },
+    "bootstrap": 2000,
+    "seed": 42,
+    "simulated": false,
+    "outcome_threshold": 3,
+    "command": "python analisi_agreement.py --crowd risultati_crowd/2026-11-26_chiusura/export.csv --judge locale_zero=gold_eval_v3_nofewshot/eval_report.csv --judge locale_few=gold_eval_v3_fewshot/eval_report.csv --judge luna_zero=gold_eval_v3_openai_luna_zero/eval_report.csv --judge luna_few=gold_eval_v3_openai_luna_few/eval_report.csv --judge terra_zero=gold_eval_v3_openai_terra_zero/eval_report.csv --judge terra_few=gold_eval_v3_openai_terra_few/eval_report.csv --prefer locale_zero,locale_few,luna_zero,luna_few,terra_zero,terra_few --out analisi/agreement_prechiusura_26nov",
+    "chosen_judge": "locale_zero"
+  },
+  "inter_rater": {
+    "alpha_accuracy_ordinal": 0.3689681318060011,
+    "alpha_outcome_nominal": 0.3440133254948069,
+    "alpha_NOACT": 0.24589285714285714,
+    "alpha_OVERGEN": 0.0088823094004441,
+    "alpha_UNREQ": 0.2616487455197133,
+    "alpha_COLOR": 0.49522175937270274,
+    "alpha_LAYOUT": 0.13496476861550166,
+    "alpha_LGND": 0.4744032921810699,
+    "alpha_TEXT": 0.11991552956465223,
+    "alpha_QUALITY": null
+  },
+  "judges": [
+    {
+      "judge": "locale_zero",
+      "pairs_with_judge": 41,
+      "pairs_missing_judge": 0,
+      "accuracy": {
+        "n": 41,
+        "qwk": 0.050877639277537634,
+        "exact": 0.21951219512195122,
+        "adjacent": 0.5609756097560976,
+        "mae": 1.2439024390243902,
+        "qwk_ci": [
+          -0.11354708732175733,
+          0.22933372252353731
+        ]
+      },
+      "outcome": {
+        "n": 41,
+        "prevalence": 0.6585365853658537,
+        "prevalence_judge": 0.2682926829268293,
+        "agreement": 0.5121951219512195,
+        "kappa": 0.14937759336099599,
+        "pabak": 0.024390243902439046,
+        "precision": 0.8181818181818182,
+        "recall": 0.3333333333333333,
+        "f1": 0.47368421052631576,
+        "kappa_ci": [
+          -0.06266592085806792,
+          0.3719912472647702
+        ]
+      },
+      "families": {
+        "NOACT": {
+          "n": 41,
+          "prevalence": 0.07317073170731707,
+          "prevalence_judge": 0.14634146341463414,
+          "agreement": 0.7804878048780488,
+          "kappa": -0.10810810810810811,
+          "pabak": 0.5609756097560976,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ties_excluded": 0,
+          "kappa_ci": [
+            -0.1870824053452116,
+            0.0
+          ],
+          "human_positives": 3,
+          "judge_constant": false,
+          "descriptive_only": true
+        },
+        "OVERGEN": {
+          "n": 41,
+          "prevalence": 0.0,
+          "prevalence_judge": 0.17073170731707318,
+          "agreement": 0.8292682926829268,
+          "kappa": 0.0,
+          "pabak": 0.6585365853658536,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0,
+          "ties_excluded": 0,
+          "kappa_ci": [
+            0.0,
+            0.0
+          ],
+          "human_positives": 0,
+          "judge_constant": false,
+          "descriptive_only": true
+        },
+        "UNREQ": {
+          "n": 41,
+          "prevalence": 0.07317073170731707,
+          "prevalence_judge": 0.24390243902439024,
+          "agreement": 0.7804878048780488,
+          "kappa": 0.21987315010570818,
+          "pabak": 0.5609756097560976,
+          "precision": 0.2,
+          "recall": 0.6666666666666666,
+          "f1": 0.3076923076923077,
+          "ties_excluded": 0,
+          "kappa_ci": [
+            -0.08217505314279522,
+            0.5475110981733495
+          ],
+          "human_positives": 3,
+          "judge_constant": false,
+          "descriptive_only": true
+        },
+        "COLOR": {
+          "n": 41,
+          "prevalence": 0.2682926829268293,
+          "prevalence_judge": 0.3902439024390244,
+          "agreement": 0.5365853658536586,
+          "kappa": -0.03178807947019879,
+          "pabak": 0.07317073170731714,
+          "precision": 0.25,
+          "recall": 0.36363636363636365,
+          "f1": 0.2962962962962963,
+          "ties_excluded": 0,
+          "kappa_ci": [
+            -0.3128677405170696,
+            0.25662482566248257
+          ],
+          "human_positives": 11,
+          "judge_constant": false,
+          "descriptive_only": false
+        },
+        "LAYOUT": {
+          "n": 41,
+          "prevalence": 0.34146341463414637,
+          "prevalence_judge": 0.4878048780487805,
+          "agreement": 0.4634146341463415,
+          "kappa": -0.08153477218225436,
+          "pabak": -0.07317073170731703,
+          "precision": 0.3,
+          "recall": 0.42857142857142855,
+          "f1": 0.35294117647058826,
+          "ties_excluded": 0,
+          "kappa_ci": [
+            -0.36992840095465396,
+            0.20446482316286116
+          ],
+          "human_positives": 14,
+          "judge_constant": false,
+          "descriptive_only": false
+        },
+        "LGND": {
+          "n": 41,
+          "prevalence": 0.17073170731707318,
+          "prevalence_judge": 0.1951219512195122,
+          "agreement": 0.7317073170731707,
+          "kappa": 0.1033797216699801,
+          "pabak": 0.46341463414634143,
+          "precision": 0.25,
+          "recall": 0.2857142857142857,
+          "f1": 0.26666666666666666,
+          "ties_excluded": 0,
+          "kappa_ci": [
+            -0.2008368200836821,
+            0.4460389080355518
+          ],
+          "human_positives": 7,
+          "judge_constant": false,
+          "descriptive_only": true
+        },
+        "TEXT": {
+          "n": 40,
+          "prevalence": 0.925,
+          "prevalence_judge": 0.25,
+          "agreement": 0.325,
+          "kappa": 0.052631578947368474,
+          "pabak": -0.35,
+          "precision": 1.0,
+          "recall": 0.2702702702702703,
+          "f1": 0.425531914893617,
+          "ties_excluded": 1,
+          "kappa_ci": [
+            0.0,
+            0.13215704355227645
+          ],
+          "human_positives": 37,
+          "judge_constant": false,
+          "descriptive_only": false
+        },
+        "QUALITY": {
+          "n": 41,
+          "prevalence": 0.0,
+          "prevalence_judge": 0.0,
+          "agreement": 1.0,
+          "kappa": null,
+          "pabak": 1.0,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "ties_excluded": 0,
+          "kappa_ci": [
+            null,
+            null
+          ],
+          "human_positives": 0,
+          "judge_constant": true,
+          "descriptive_only": true
+        }
+      },
+      "by_cell": {
+        "category=DELETE": {
+          "n": 12,
+          "qwk": -0.03125,
+          "exact": 0.16666666666666666,
+          "adjacent": 0.5,
+          "mae": 1.4166666666666667
+        },
+        "category=EDIT": {
+          "n": 15,
+          "qwk": 0.15217391304347816,
+          "exact": 0.26666666666666666,
+          "adjacent": 0.6666666666666666,
+          "mae": 1.0666666666666667
+        },
+        "category=GENERATE": {
+          "n": 14,
+          "qwk": -0.041860465116279055,
+          "exact": 0.21428571428571427,
+          "adjacent": 0.5,
+          "mae": 1.2857142857142858
+        },
+        "chart_type=bar": {
+          "n": 9,
+          "qwk": 0.25,
+          "exact": 0.2222222222222222,
+          "adjacent": 0.6666666666666666,
+          "mae": 1.1111111111111112
+        },
+        "chart_type=line": {
+          "n": 10,
+          "qwk": 0.019607843137254832,
+          "exact": 0.1,
+          "adjacent": 0.3,
+          "mae": 1.6
+        },
+        "chart_type=pie": {
+          "n": 11,
+          "qwk": -0.037735849056603765,
+          "exact": 0.45454545454545453,
+          "adjacent": 0.7272727272727273,
+          "mae": 0.9090909090909091
+        },
+        "chart_type=scatter": {
+          "n": 11,
+          "qwk": 0.028268551236749095,
+          "exact": 0.09090909090909091,
+          "adjacent": 0.5454545454545454,
+          "mae": 1.3636363636363635
+        },
+        "method=three": {
+          "n": 21,
+          "qwk": 0.012903225806451424,
+          "exact": 0.23809523809523808,
+          "adjacent": 0.5238095238095238,
+          "mae": 1.2857142857142858
+        },
+        "method=zero": {
+          "n": 20,
+          "qwk": 0.15433403805496826,
+          "exact": 0.2,
+          "adjacent": 0.6,
+          "mae": 1.2
+        }
+      },
+      "loo": {
+        "human_vs_rest_acc": {
+          "n": 207,
+          "qwk": 0.507798695490936,
+          "exact": 0.6473429951690821,
+          "adjacent": 0.9420289855072463,
+          "mae": 0.4106280193236715
+        },
+        "judge_vs_rest_acc": {
+          "n": 207,
+          "qwk": 0.08280134397312056,
+          "exact": 0.19806763285024154,
+          "adjacent": 0.6038647342995169,
+          "mae": 1.2077294685990339
+        },
+        "human_vs_rest_outcome": {
+          "n": 207,
+          "prevalence": 0.5893719806763285,
+          "prevalence_judge": 0.6086956521739131,
+          "agreement": 0.748792270531401,
+          "kappa": 0.4772727272727273,
+          "pabak": 0.4975845410628019,
+          "precision": 0.7777777777777778,
+          "recall": 0.8032786885245902,
+          "f1": 0.7903225806451613
+        },
+        "judge_vs_rest_outcome": {
+          "n": 207,
+          "prevalence": 0.5893719806763285,
+          "prevalence_judge": 0.27053140096618356,
+          "agreement": 0.5555555555555556,
+          "kappa": 0.17850056077991538,
+          "pabak": 0.11111111111111116,
+          "precision": 0.7678571428571429,
+          "recall": 0.3524590163934426,
+          "f1": 0.48314606741573035
+        },
+        "human_vs_rest_NOACT": {
+          "n": 204,
+          "prevalence": 0.07352941176470588,
+          "prevalence_judge": 0.1568627450980392,
+          "agreement": 0.8970588235294118,
+          "kappa": 0.5034770514603617,
+          "pabak": 0.7941176470588236,
+          "precision": 0.40625,
+          "recall": 0.8666666666666667,
+          "f1": 0.5531914893617021
+        },
+        "judge_vs_rest_NOACT": {
+          "n": 204,
+          "prevalence": 0.07352941176470588,
+          "prevalence_judge": 0.15196078431372548,
+          "agreement": 0.7745098039215687,
+          "kappa": -0.11000709723207969,
+          "pabak": 0.5490196078431373,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "human_vs_rest_OVERGEN": {
+          "n": 201,
+          "prevalence": 0.0,
+          "prevalence_judge": 0.06965174129353234,
+          "agreement": 0.9303482587064676,
+          "kappa": 0.0,
+          "pabak": 0.8606965174129353,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "judge_vs_rest_OVERGEN": {
+          "n": 201,
+          "prevalence": 0.0,
+          "prevalence_judge": 0.16417910447761194,
+          "agreement": 0.835820895522388,
+          "kappa": 0.0,
+          "pabak": 0.6716417910447761,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "human_vs_rest_UNREQ": {
+          "n": 195,
+          "prevalence": 0.046153846153846156,
+          "prevalence_judge": 0.07692307692307693,
+          "agreement": 0.9179487179487179,
+          "kappa": 0.2925170068027211,
+          "pabak": 0.8358974358974358,
+          "precision": 0.26666666666666666,
+          "recall": 0.4444444444444444,
+          "f1": 0.3333333333333333
+        },
+        "judge_vs_rest_UNREQ": {
+          "n": 195,
+          "prevalence": 0.046153846153846156,
+          "prevalence_judge": 0.23076923076923078,
+          "agreement": 0.7948717948717948,
+          "kappa": 0.19753086419753074,
+          "pabak": 0.5897435897435896,
+          "precision": 0.15555555555555556,
+          "recall": 0.7777777777777778,
+          "f1": 0.25925925925925924
+        },
+        "human_vs_rest_COLOR": {
+          "n": 183,
+          "prevalence": 0.23497267759562843,
+          "prevalence_judge": 0.22404371584699453,
+          "agreement": 0.8688524590163934,
+          "kappa": 0.6292419382069897,
+          "pabak": 0.7377049180327868,
+          "precision": 0.7317073170731707,
+          "recall": 0.6976744186046512,
+          "f1": 0.7142857142857143
+        },
+        "judge_vs_rest_COLOR": {
+          "n": 183,
+          "prevalence": 0.23497267759562843,
+          "prevalence_judge": 0.3825136612021858,
+          "agreement": 0.5355191256830601,
+          "kappa": -0.06112285967664932,
+          "pabak": 0.0710382513661203,
+          "precision": 0.2,
+          "recall": 0.32558139534883723,
+          "f1": 0.24778761061946902
+        },
+        "human_vs_rest_LAYOUT": {
+          "n": 156,
+          "prevalence": 0.3141025641025641,
+          "prevalence_judge": 0.4358974358974359,
+          "agreement": 0.6602564102564102,
+          "kappa": 0.2865032792544011,
+          "pabak": 0.3205128205128205,
+          "precision": 0.47058823529411764,
+          "recall": 0.6530612244897959,
+          "f1": 0.5470085470085471
+        },
+        "judge_vs_rest_LAYOUT": {
+          "n": 156,
+          "prevalence": 0.3141025641025641,
+          "prevalence_judge": 0.532051282051282,
+          "agreement": 0.4230769230769231,
+          "kappa": -0.1269866752287685,
+          "pabak": -0.15384615384615385,
+          "precision": 0.25301204819277107,
+          "recall": 0.42857142857142855,
+          "f1": 0.3181818181818182
+        },
+        "human_vs_rest_LGND": {
+          "n": 189,
+          "prevalence": 0.15343915343915343,
+          "prevalence_judge": 0.20634920634920634,
+          "agreement": 0.8835978835978836,
+          "kappa": 0.6073654390934844,
+          "pabak": 0.7671957671957672,
+          "precision": 0.5897435897435898,
+          "recall": 0.7931034482758621,
+          "f1": 0.6764705882352942
+        },
+        "judge_vs_rest_LGND": {
+          "n": 189,
+          "prevalence": 0.15343915343915343,
+          "prevalence_judge": 0.18518518518518517,
+          "agreement": 0.7354497354497355,
+          "kappa": 0.061196105702364445,
+          "pabak": 0.47089947089947093,
+          "precision": 0.2,
+          "recall": 0.2413793103448276,
+          "f1": 0.21875
+        },
+        "human_vs_rest_TEXT": {
+          "n": 174,
+          "prevalence": 0.9482758620689655,
+          "prevalence_judge": 0.8448275862068966,
+          "agreement": 0.7931034482758621,
+          "kappa": -0.0841121495327104,
+          "pabak": 0.5862068965517242,
+          "precision": 0.9387755102040817,
+          "recall": 0.8363636363636363,
+          "f1": 0.8846153846153846
+        },
+        "judge_vs_rest_TEXT": {
+          "n": 174,
+          "prevalence": 0.9482758620689655,
+          "prevalence_judge": 0.25862068965517243,
+          "agreement": 0.3103448275862069,
+          "kappa": 0.03734439834024905,
+          "pabak": -0.3793103448275862,
+          "precision": 1.0,
+          "recall": 0.2727272727272727,
+          "f1": 0.42857142857142855
+        },
+        "human_vs_rest_QUALITY": {
+          "n": 207,
+          "prevalence": 0.0,
+          "prevalence_judge": 0.0,
+          "agreement": 1.0,
+          "kappa": null,
+          "pabak": 1.0,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "judge_vs_rest_QUALITY": {
+          "n": 207,
+          "prevalence": 0.0,
+          "prevalence_judge": 0.0,
+          "agreement": 1.0,
+          "kappa": null,
+          "pabak": 1.0,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        }
+      },
+      "adequacy": {
+        "qwk": 0.050877639277537634,
+        "qwk_min": 0.7,
+        "loo_human": 0.507798695490936,
+        "loo_judge": 0.08280134397312056,
+        "degradation": 0.4249973515178155,
+        "max_degradation": 0.1,
+        "smd": -0.7287386828501919,
+        "max_smd": 0.15,
+        "adequate": false
+      }
+    },
+    {
+      "judge": "locale_few",
+      "pairs_with_judge": 41,
+      "pairs_missing_judge": 0,
+      "accuracy": {
+        "n": 41,
+        "qwk": -0.044250064316953885,
+        "exact": 0.14634146341463414,
+        "adjacent": 0.5609756097560976,
+        "mae": 1.3414634146341464,
+        "qwk_ci": [
+          -0.2693547936579751,
+          0.16916153525178823
+        ]
+      },
+      "outcome": {
+        "n": 41,
+        "prevalence": 0.6585365853658537,
+        "prevalence_judge": 0.3902439024390244,
+        "agreement": 0.4878048780487805,
+        "kappa": 0.04226918798665191,
+        "pabak": -0.024390243902439046,
+        "precision": 0.6875,
+        "recall": 0.4074074074074074,
+        "f1": 0.5116279069767442,
+        "kappa_ci": [
+          -0.2286812838342884,
+          0.3009064221366357
+        ]
+      },
+      "families": {
+        "NOACT": {
+          "n": 41,
+          "prevalence": 0.07317073170731707,
+          "prevalence_judge": 0.0,
+          "agreement": 0.926829268292683,
+          "kappa": 0.0,
+          "pabak": 0.853658536585366,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ties_excluded": 0,
+          "kappa_ci": [
+            0.0,
+            0.0
+          ],
+          "human_positives": 3,
+          "judge_constant": true,
+          "descriptive_only": true
+        },
+        "OVERGEN": {
+          "n": 41,
+          "prevalence": 0.0,
+          "prevalence_judge": 0.14634146341463414,
+          "agreement": 0.8536585365853658,
+          "kappa": 0.0,
+          "pabak": 0.7073170731707317,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0,
+          "ties_excluded": 0,
+          "kappa_ci": [
+            0.0,
+            0.0
+          ],
+          "human_positives": 0,
+          "judge_constant": false,
+          "descriptive_only": true
+        },
+        "UNREQ": {
+          "n": 41,
+          "prevalence": 0.07317073170731707,
+          "prevalence_judge": 0.4146341463414634,
+          "agreement": 0.6097560975609756,
+          "kappa": 0.08635097493036215,
+          "pabak": 0.2195121951219512,
+          "precision": 0.11764705882352941,
+          "recall": 0.6666666666666666,
+          "f1": 0.2,
+          "ties_excluded": 0,
+          "kappa_ci": [
+            -0.0949554896142435,
+            0.2906574394463668
+          ],
+          "human_positives": 3,
+          "judge_constant": false,
+          "descriptive_only": true
+        },
+        "COLOR": {
+          "n": 41,
+          "prevalence": 0.2682926829268293,
+          "prevalence_judge": 0.3902439024390244,
+          "agreement": 0.4878048780487805,
+          "kappa": -0.14039735099337758,
+          "pabak": -0.024390243902439046,
+          "precision": 0.1875,
+          "recall": 0.2727272727272727,
+          "f1": 0.2222222222222222,
+          "ties_excluded": 0,
+          "kappa_ci": [
+            -0.3995400292987397,
+            0.1611788193538282
+          ],
+          "human_positives": 11,
+          "judge_constant": false,
+          "descriptive_only": false
+        },
+        "LAYOUT": {
+          "n": 41,
+          "prevalence": 0.34146341463414637,
+          "prevalence_judge": 0.43902439024390244,
+          "agreement": 0.5609756097560976,
+          "kappa": 0.0866336633663366,
+          "pabak": 0.12195121951219523,
+          "precision": 0.3888888888888889,
+          "recall": 0.5,
+          "f1": 0.4375,
+          "ties_excluded": 0,
+          "kappa_ci": [
+            -0.21182266009852224,
+            0.3930013458950201
+          ],
+          "human_positives": 14,
+          "judge_constant": false,
+          "descriptive_only": false
+        },
+        "LGND": {
+          "n": 41,
+          "prevalence": 0.17073170731707318,
+          "prevalence_judge": 0.3170731707317073,
+          "agreement": 0.7073170731707317,
+          "kappa": 0.2288401253918496,
+          "pabak": 0.41463414634146334,
+          "precision": 0.3076923076923077,
+          "recall": 0.5714285714285714,
+          "f1": 0.4,
+          "ties_excluded": 0,
+          "kappa_ci": [
+            -0.08344923504867885,
+            0.541044776119403
+          ],
+          "human_positives": 7,
+          "judge_constant": false,
+          "descriptive_only": true
+        },
+        "TEXT": {
+          "n": 40,
+          "prevalence": 0.925,
+          "prevalence_judge": 0.525,
+          "agreement": 0.5,
+          "kappa": -0.044386422976501416,
+          "pabak": 0.0,
+          "precision": 0.9047619047619048,
+          "recall": 0.5135135135135135,
+          "f1": 0.6551724137931034,
+          "ties_excluded": 1,
+          "kappa_ci": [
+            -0.22586304470854557,
+            0.13043478260869557
+          ],
+          "human_positives": 37,
+          "judge_constant": false,
+          "descriptive_only": false
+        },
+        "QUALITY": {
+          "n": 41,
+          "prevalence": 0.0,
+          "prevalence_judge": 0.14634146341463414,
+          "agreement": 0.8536585365853658,
+          "kappa": 0.0,
+          "pabak": 0.7073170731707317,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0,
+          "ties_excluded": 0,
+          "kappa_ci": [
+            0.0,
+            0.0
+          ],
+          "human_positives": 0,
+          "judge_constant": false,
+          "descriptive_only": true
+        }
+      },
+      "by_cell": {
+        "category=DELETE": {
+          "n": 12,
+          "qwk": -0.21875,
+          "exact": 0.08333333333333333,
+          "adjacent": 0.5,
+          "mae": 1.5833333333333333
+        },
+        "category=EDIT": {
+          "n": 15,
+          "qwk": 0.2962962962962963,
+          "exact": 0.3333333333333333,
+          "adjacent": 0.8,
+          "mae": 0.8666666666666667
+        },
+        "category=GENERATE": {
+          "n": 14,
+          "qwk": -0.20083682008368187,
+          "exact": 0.0,
+          "adjacent": 0.35714285714285715,
+          "mae": 1.6428571428571428
+        },
+        "chart_type=bar": {
+          "n": 9,
+          "qwk": 0.15094339622641495,
+          "exact": 0.3333333333333333,
+          "adjacent": 0.6666666666666666,
+          "mae": 1.0
+        },
+        "chart_type=line": {
+          "n": 10,
+          "qwk": -0.03703703703703698,
+          "exact": 0.0,
+          "adjacent": 0.4,
+          "mae": 1.6
+        },
+        "chart_type=pie": {
+          "n": 11,
+          "qwk": -0.4347826086956521,
+          "exact": 0.2727272727272727,
+          "adjacent": 0.45454545454545453,
+          "mae": 1.4545454545454546
+        },
+        "chart_type=scatter": {
+          "n": 11,
+          "qwk": 0.026548672566371723,
+          "exact": 0.0,
+          "adjacent": 0.7272727272727273,
+          "mae": 1.2727272727272727
+        },
+        "method=three": {
+          "n": 21,
+          "qwk": -0.07692307692307687,
+          "exact": 0.14285714285714285,
+          "adjacent": 0.47619047619047616,
+          "mae": 1.4285714285714286
+        },
+        "method=zero": {
+          "n": 20,
+          "qwk": 0.06521739130434778,
+          "exact": 0.15,
+          "adjacent": 0.65,
+          "mae": 1.25
+        }
+      },
+      "loo": {
+        "human_vs_rest_acc": {
+          "n": 207,
+          "qwk": 0.507798695490936,
+          "exact": 0.6473429951690821,
+          "adjacent": 0.9420289855072463,
+          "mae": 0.4106280193236715
+        },
+        "judge_vs_rest_acc": {
+          "n": 207,
+          "qwk": -0.07079609613624438,
+          "exact": 0.1642512077294686,
+          "adjacent": 0.5652173913043478,
+          "mae": 1.328502415458937
+        },
+        "human_vs_rest_outcome": {
+          "n": 207,
+          "prevalence": 0.5893719806763285,
+          "prevalence_judge": 0.6086956521739131,
+          "agreement": 0.748792270531401,
+          "kappa": 0.4772727272727273,
+          "pabak": 0.4975845410628019,
+          "precision": 0.7777777777777778,
+          "recall": 0.8032786885245902,
+          "f1": 0.7903225806451613
+        },
+        "judge_vs_rest_outcome": {
+          "n": 207,
+          "prevalence": 0.5893719806763285,
+          "prevalence_judge": 0.3961352657004831,
+          "agreement": 0.5072463768115942,
+          "kappa": 0.04977497749774973,
+          "pabak": 0.01449275362318847,
+          "precision": 0.6219512195121951,
+          "recall": 0.4180327868852459,
+          "f1": 0.5
+        },
+        "human_vs_rest_NOACT": {
+          "n": 204,
+          "prevalence": 0.07352941176470588,
+          "prevalence_judge": 0.1568627450980392,
+          "agreement": 0.8970588235294118,
+          "kappa": 0.5034770514603617,
+          "pabak": 0.7941176470588236,
+          "precision": 0.40625,
+          "recall": 0.8666666666666667,
+          "f1": 0.5531914893617021
+        },
+        "judge_vs_rest_NOACT": {
+          "n": 204,
+          "prevalence": 0.07352941176470588,
+          "prevalence_judge": 0.0,
+          "agreement": 0.9264705882352942,
+          "kappa": 0.0,
+          "pabak": 0.8529411764705883,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "human_vs_rest_OVERGEN": {
+          "n": 201,
+          "prevalence": 0.0,
+          "prevalence_judge": 0.06965174129353234,
+          "agreement": 0.9303482587064676,
+          "kappa": 0.0,
+          "pabak": 0.8606965174129353,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "judge_vs_rest_OVERGEN": {
+          "n": 201,
+          "prevalence": 0.0,
+          "prevalence_judge": 0.13432835820895522,
+          "agreement": 0.8656716417910447,
+          "kappa": 0.0,
+          "pabak": 0.7313432835820894,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "human_vs_rest_UNREQ": {
+          "n": 195,
+          "prevalence": 0.046153846153846156,
+          "prevalence_judge": 0.07692307692307693,
+          "agreement": 0.9179487179487179,
+          "kappa": 0.2925170068027211,
+          "pabak": 0.8358974358974358,
+          "precision": 0.26666666666666666,
+          "recall": 0.4444444444444444,
+          "f1": 0.3333333333333333
+        },
+        "judge_vs_rest_UNREQ": {
+          "n": 195,
+          "prevalence": 0.046153846153846156,
+          "prevalence_judge": 0.40512820512820513,
+          "agreement": 0.6205128205128205,
+          "kappa": 0.08311094166984356,
+          "pabak": 0.24102564102564106,
+          "precision": 0.08860759493670886,
+          "recall": 0.7777777777777778,
+          "f1": 0.1590909090909091
+        },
+        "human_vs_rest_COLOR": {
+          "n": 183,
+          "prevalence": 0.23497267759562843,
+          "prevalence_judge": 0.22404371584699453,
+          "agreement": 0.8688524590163934,
+          "kappa": 0.6292419382069897,
+          "pabak": 0.7377049180327868,
+          "precision": 0.7317073170731707,
+          "recall": 0.6976744186046512,
+          "f1": 0.7142857142857143
+        },
+        "judge_vs_rest_COLOR": {
+          "n": 183,
+          "prevalence": 0.23497267759562843,
+          "prevalence_judge": 0.3770491803278688,
+          "agreement": 0.48633879781420764,
+          "kappa": -0.18129377832715288,
+          "pabak": -0.02732240437158473,
+          "precision": 0.13043478260869565,
+          "recall": 0.20930232558139536,
+          "f1": 0.16071428571428573
+        },
+        "human_vs_rest_LAYOUT": {
+          "n": 156,
+          "prevalence": 0.3141025641025641,
+          "prevalence_judge": 0.4358974358974359,
+          "agreement": 0.6602564102564102,
+          "kappa": 0.2865032792544011,
+          "pabak": 0.3205128205128205,
+          "precision": 0.47058823529411764,
+          "recall": 0.6530612244897959,
+          "f1": 0.5470085470085471
+        },
+        "judge_vs_rest_LAYOUT": {
+          "n": 156,
+          "prevalence": 0.3141025641025641,
+          "prevalence_judge": 0.4807692307692308,
+          "agreement": 0.5384615384615384,
+          "kappa": 0.06353176588294152,
+          "pabak": 0.07692307692307687,
+          "precision": 0.3466666666666667,
+          "recall": 0.5306122448979592,
+          "f1": 0.41935483870967744
+        },
+        "human_vs_rest_LGND": {
+          "n": 189,
+          "prevalence": 0.15343915343915343,
+          "prevalence_judge": 0.20634920634920634,
+          "agreement": 0.8835978835978836,
+          "kappa": 0.6073654390934844,
+          "pabak": 0.7671957671957672,
+          "precision": 0.5897435897435898,
+          "recall": 0.7931034482758621,
+          "f1": 0.6764705882352942
+        },
+        "judge_vs_rest_LGND": {
+          "n": 189,
+          "prevalence": 0.15343915343915343,
+          "prevalence_judge": 0.2804232804232804,
+          "agreement": 0.746031746031746,
+          "kappa": 0.26980038634900194,
+          "pabak": 0.4920634920634921,
+          "precision": 0.32075471698113206,
+          "recall": 0.5862068965517241,
+          "f1": 0.4146341463414634
+        },
+        "human_vs_rest_TEXT": {
+          "n": 174,
+          "prevalence": 0.9482758620689655,
+          "prevalence_judge": 0.8448275862068966,
+          "agreement": 0.7931034482758621,
+          "kappa": -0.0841121495327104,
+          "pabak": 0.5862068965517242,
+          "precision": 0.9387755102040817,
+          "recall": 0.8363636363636363,
+          "f1": 0.8846153846153846
+        },
+        "judge_vs_rest_TEXT": {
+          "n": 174,
+          "prevalence": 0.9482758620689655,
+          "prevalence_judge": 0.5,
+          "agreement": 0.5057471264367817,
+          "kappa": 0.011494252873563204,
+          "pabak": 0.011494252873563315,
+          "precision": 0.9540229885057471,
+          "recall": 0.503030303030303,
+          "f1": 0.6587301587301587
+        },
+        "human_vs_rest_QUALITY": {
+          "n": 207,
+          "prevalence": 0.0,
+          "prevalence_judge": 0.0,
+          "agreement": 1.0,
+          "kappa": null,
+          "pabak": 1.0,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "judge_vs_rest_QUALITY": {
+          "n": 207,
+          "prevalence": 0.0,
+          "prevalence_judge": 0.14492753623188406,
+          "agreement": 0.855072463768116,
+          "kappa": 0.0,
+          "pabak": 0.7101449275362319,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        }
+      },
+      "adequacy": {
+        "qwk": -0.044250064316953885,
+        "qwk_min": 0.7,
+        "loo_human": 0.507798695490936,
+        "loo_judge": -0.07079609613624438,
+        "degradation": 0.5785947916271804,
+        "max_degradation": 0.1,
+        "smd": -0.3462463103624697,
+        "max_smd": 0.15,
+        "adequate": false
+      }
+    },
+    {
+      "judge": "luna_zero",
+      "pairs_with_judge": 41,
+      "pairs_missing_judge": 0,
+      "accuracy": {
+        "n": 41,
+        "qwk": 0.1342578001890955,
+        "exact": 0.17073170731707318,
+        "adjacent": 0.7317073170731707,
+        "mae": 1.0975609756097562,
+        "qwk_ci": [
+          0.03450064291820213,
+          0.24377648445648603
+        ]
+      },
+      "outcome": {
+        "n": 41,
+        "prevalence": 0.6585365853658537,
+        "prevalence_judge": 0.0,
+        "agreement": 0.34146341463414637,
+        "kappa": 0.0,
+        "pabak": -0.31707317073170727,
+        "precision": null,
+        "recall": 0.0,
+        "f1": 0.0,
+        "kappa_ci": [
+          0.0,
+          0.0
+        ]
+      },
+      "families": {
+        "NOACT": {
+          "n": 41,
+          "prevalence": 0.07317073170731707,
+          "prevalence_judge": 0.14634146341463414,
+          "agreement": 0.926829268292683,
+          "kappa": 0.6306306306306306,
+          "pabak": 0.853658536585366,
+          "precision": 0.5,
+          "recall": 1.0,
+          "f1": 0.6666666666666666,
+          "ties_excluded": 0,
+          "kappa_ci": [
+            0.0,
+            1.0
+          ],
+          "human_positives": 3,
+          "judge_constant": false,
+          "descriptive_only": true
+        },
+        "OVERGEN": {
+          "n": 41,
+          "prevalence": 0.0,
+          "prevalence_judge": 0.07317073170731707,
+          "agreement": 0.926829268292683,
+          "kappa": 0.0,
+          "pabak": 0.853658536585366,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0,
+          "ties_excluded": 0,
+          "kappa_ci": [
+            0.0,
+            0.0
+          ],
+          "human_positives": 0,
+          "judge_constant": false,
+          "descriptive_only": true
+        },
+        "UNREQ": {
+          "n": 41,
+          "prevalence": 0.07317073170731707,
+          "prevalence_judge": 0.2682926829268293,
+          "agreement": 0.7073170731707317,
+          "kappa": 0.03149606299212604,
+          "pabak": 0.41463414634146334,
+          "precision": 0.09090909090909091,
+          "recall": 0.3333333333333333,
+          "f1": 0.14285714285714285,
+          "ties_excluded": 0,
+          "kappa_ci": [
+            -0.17142857142857149,
+            0.3000258338858269
+          ],
+          "human_positives": 3,
+          "judge_constant": false,
+          "descriptive_only": true
+        },
+        "COLOR": {
+          "n": 41,
+          "prevalence": 0.2682926829268293,
+          "prevalence_judge": 0.4146341463414634,
+          "agreement": 0.6585365853658537,
+          "kappa": 0.25839793281653745,
+          "pabak": 0.3170731707317074,
+          "precision": 0.4117647058823529,
+          "recall": 0.6363636363636364,
+          "f1": 0.5,
+          "ties_excluded": 0,
+          "kappa_ci": [
+            -0.03363632305511856,
+            0.5472392638036809
+          ],
+          "human_positives": 11,
+          "judge_constant": false,
+          "descriptive_only": false
+        },
+        "LAYOUT": {
+          "n": 41,
+          "prevalence": 0.34146341463414637,
+          "prevalence_judge": 0.975609756097561,
+          "agreement": 0.36585365853658536,
+          "kappa": 0.025594149908592212,
+          "pabak": -0.2682926829268293,
+          "precision": 0.35,
+          "recall": 1.0,
+          "f1": 0.5185185185185185,
+          "ties_excluded": 0,
+          "kappa_ci": [
+            0.0,
+            0.09558823529411775
+          ],
+          "human_positives": 14,
+          "judge_constant": true,
+          "descriptive_only": true
+        },
+        "LGND": {
+          "n": 41,
+          "prevalence": 0.17073170731707318,
+          "prevalence_judge": 0.36585365853658536,
+          "agreement": 0.8048780487804879,
+          "kappa": 0.5260115606936416,
+          "pabak": 0.6097560975609757,
+          "precision": 0.4666666666666667,
+          "recall": 1.0,
+          "f1": 0.6363636363636364,
+          "ties_excluded": 0,
+          "kappa_ci": [
+            0.2648275862068966,
+            0.7960199004975124
+          ],
+          "human_positives": 7,
+          "judge_constant": false,
+          "descriptive_only": true
+        },
+        "TEXT": {
+          "n": 40,
+          "prevalence": 0.925,
+          "prevalence_judge": 0.9,
+          "agreement": 0.875,
+          "kappa": 0.21875,
+          "pabak": 0.75,
+          "precision": 0.9444444444444444,
+          "recall": 0.918918918918919,
+          "f1": 0.9315068493150684,
+          "ties_excluded": 1,
+          "kappa_ci": [
+            -0.10344827586206895,
+            0.6551724137931034
+          ],
+          "human_positives": 37,
+          "judge_constant": false,
+          "descriptive_only": false
+        },
+        "QUALITY": {
+          "n": 41,
+          "prevalence": 0.0,
+          "prevalence_judge": 0.0975609756097561,
+          "agreement": 0.9024390243902439,
+          "kappa": 0.0,
+          "pabak": 0.8048780487804879,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0,
+          "ties_excluded": 0,
+          "kappa_ci": [
+            0.0,
+            0.0
+          ],
+          "human_positives": 0,
+          "judge_constant": false,
+          "descriptive_only": true
+        }
+      },
+      "by_cell": {
+        "category=DELETE": {
+          "n": 12,
+          "qwk": 0.15625,
+          "exact": 0.25,
+          "adjacent": 0.5,
+          "mae": 1.25
+        },
+        "category=EDIT": {
+          "n": 15,
+          "qwk": 0.08333333333333337,
+          "exact": 0.13333333333333333,
+          "adjacent": 0.8,
+          "mae": 1.0666666666666667
+        },
+        "category=GENERATE": {
+          "n": 14,
+          "qwk": 0.11888111888111896,
+          "exact": 0.14285714285714285,
+          "adjacent": 0.8571428571428571,
+          "mae": 1.0
+        },
+        "chart_type=bar": {
+          "n": 9,
+          "qwk": 0.22857142857142865,
+          "exact": 0.3333333333333333,
+          "adjacent": 0.8888888888888888,
+          "mae": 0.7777777777777778
+        },
+        "chart_type=line": {
+          "n": 10,
+          "qwk": 0.06976744186046502,
+          "exact": 0.1,
+          "adjacent": 0.5,
+          "mae": 1.4
+        },
+        "chart_type=pie": {
+          "n": 11,
+          "qwk": 0.29239766081871343,
+          "exact": 0.2727272727272727,
+          "adjacent": 0.9090909090909091,
+          "mae": 0.8181818181818182
+        },
+        "chart_type=scatter": {
+          "n": 11,
+          "qwk": 0.08664259927797835,
+          "exact": 0.0,
+          "adjacent": 0.6363636363636364,
+          "mae": 1.3636363636363635
+        },
+        "method=three": {
+          "n": 21,
+          "qwk": 0.047337278106508895,
+          "exact": 0.09523809523809523,
+          "adjacent": 0.5714285714285714,
+          "mae": 1.3333333333333333
+        },
+        "method=zero": {
+          "n": 20,
+          "qwk": 0.304635761589404,
+          "exact": 0.25,
+          "adjacent": 0.9,
+          "mae": 0.85
+        }
+      },
+      "loo": {
+        "human_vs_rest_acc": {
+          "n": 207,
+          "qwk": 0.507798695490936,
+          "exact": 0.6473429951690821,
+          "adjacent": 0.9420289855072463,
+          "mae": 0.4106280193236715
+        },
+        "judge_vs_rest_acc": {
+          "n": 207,
+          "qwk": 0.15634357325052672,
+          "exact": 0.15942028985507245,
+          "adjacent": 0.8067632850241546,
+          "mae": 1.0338164251207729
+        },
+        "human_vs_rest_outcome": {
+          "n": 207,
+          "prevalence": 0.5893719806763285,
+          "prevalence_judge": 0.6086956521739131,
+          "agreement": 0.748792270531401,
+          "kappa": 0.4772727272727273,
+          "pabak": 0.4975845410628019,
+          "precision": 0.7777777777777778,
+          "recall": 0.8032786885245902,
+          "f1": 0.7903225806451613
+        },
+        "judge_vs_rest_outcome": {
+          "n": 207,
+          "prevalence": 0.5893719806763285,
+          "prevalence_judge": 0.0,
+          "agreement": 0.4106280193236715,
+          "kappa": 0.0,
+          "pabak": -0.17874396135265702,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "human_vs_rest_NOACT": {
+          "n": 204,
+          "prevalence": 0.07352941176470588,
+          "prevalence_judge": 0.1568627450980392,
+          "agreement": 0.8970588235294118,
+          "kappa": 0.5034770514603617,
+          "pabak": 0.7941176470588236,
+          "precision": 0.40625,
+          "recall": 0.8666666666666667,
+          "f1": 0.5531914893617021
+        },
+        "judge_vs_rest_NOACT": {
+          "n": 204,
+          "prevalence": 0.07352941176470588,
+          "prevalence_judge": 0.14705882352941177,
+          "agreement": 0.9264705882352942,
+          "kappa": 0.6304347826086956,
+          "pabak": 0.8529411764705883,
+          "precision": 0.5,
+          "recall": 1.0,
+          "f1": 0.6666666666666666
+        },
+        "human_vs_rest_OVERGEN": {
+          "n": 201,
+          "prevalence": 0.0,
+          "prevalence_judge": 0.06965174129353234,
+          "agreement": 0.9303482587064676,
+          "kappa": 0.0,
+          "pabak": 0.8606965174129353,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "judge_vs_rest_OVERGEN": {
+          "n": 201,
+          "prevalence": 0.0,
+          "prevalence_judge": 0.05970149253731343,
+          "agreement": 0.9402985074626866,
+          "kappa": 0.0,
+          "pabak": 0.8805970149253732,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "human_vs_rest_UNREQ": {
+          "n": 195,
+          "prevalence": 0.046153846153846156,
+          "prevalence_judge": 0.07692307692307693,
+          "agreement": 0.9179487179487179,
+          "kappa": 0.2925170068027211,
+          "pabak": 0.8358974358974358,
+          "precision": 0.26666666666666666,
+          "recall": 0.4444444444444444,
+          "f1": 0.3333333333333333
+        },
+        "judge_vs_rest_UNREQ": {
+          "n": 195,
+          "prevalence": 0.046153846153846156,
+          "prevalence_judge": 0.2717948717948718,
+          "agreement": 0.7333333333333333,
+          "kappa": 0.0894396551724137,
+          "pabak": 0.46666666666666656,
+          "precision": 0.09433962264150944,
+          "recall": 0.5555555555555556,
+          "f1": 0.16129032258064516
+        },
+        "human_vs_rest_COLOR": {
+          "n": 183,
+          "prevalence": 0.23497267759562843,
+          "prevalence_judge": 0.22404371584699453,
+          "agreement": 0.8688524590163934,
+          "kappa": 0.6292419382069897,
+          "pabak": 0.7377049180327868,
+          "precision": 0.7317073170731707,
+          "recall": 0.6976744186046512,
+          "f1": 0.7142857142857143
+        },
+        "judge_vs_rest_COLOR": {
+          "n": 183,
+          "prevalence": 0.23497267759562843,
+          "prevalence_judge": 0.37158469945355194,
+          "agreement": 0.6775956284153005,
+          "kappa": 0.25357760110611816,
+          "pabak": 0.35519125683060104,
+          "precision": 0.38235294117647056,
+          "recall": 0.6046511627906976,
+          "f1": 0.46846846846846846
+        },
+        "human_vs_rest_LAYOUT": {
+          "n": 156,
+          "prevalence": 0.3141025641025641,
+          "prevalence_judge": 0.4358974358974359,
+          "agreement": 0.6602564102564102,
+          "kappa": 0.2865032792544011,
+          "pabak": 0.3205128205128205,
+          "precision": 0.47058823529411764,
+          "recall": 0.6530612244897959,
+          "f1": 0.5470085470085471
+        },
+        "judge_vs_rest_LAYOUT": {
+          "n": 156,
+          "prevalence": 0.3141025641025641,
+          "prevalence_judge": 0.9615384615384616,
+          "agreement": 0.3525641025641026,
+          "kappa": 0.03597650513950079,
+          "pabak": -0.2948717948717948,
+          "precision": 0.32666666666666666,
+          "recall": 1.0,
+          "f1": 0.49246231155778897
+        },
+        "human_vs_rest_LGND": {
+          "n": 189,
+          "prevalence": 0.15343915343915343,
+          "prevalence_judge": 0.20634920634920634,
+          "agreement": 0.8835978835978836,
+          "kappa": 0.6073654390934844,
+          "pabak": 0.7671957671957672,
+          "precision": 0.5897435897435898,
+          "recall": 0.7931034482758621,
+          "f1": 0.6764705882352942
+        },
+        "judge_vs_rest_LGND": {
+          "n": 189,
+          "prevalence": 0.15343915343915343,
+          "prevalence_judge": 0.30687830687830686,
+          "agreement": 0.8465608465608465,
+          "kappa": 0.5809312638580931,
+          "pabak": 0.693121693121693,
+          "precision": 0.5,
+          "recall": 1.0,
+          "f1": 0.6666666666666666
+        },
+        "human_vs_rest_TEXT": {
+          "n": 174,
+          "prevalence": 0.9482758620689655,
+          "prevalence_judge": 0.8448275862068966,
+          "agreement": 0.7931034482758621,
+          "kappa": -0.0841121495327104,
+          "pabak": 0.5862068965517242,
+          "precision": 0.9387755102040817,
+          "recall": 0.8363636363636363,
+          "f1": 0.8846153846153846
+        },
+        "judge_vs_rest_TEXT": {
+          "n": 174,
+          "prevalence": 0.9482758620689655,
+          "prevalence_judge": 0.9022988505747126,
+          "agreement": 0.8735632183908046,
+          "kappa": 0.09246088193456603,
+          "pabak": 0.7471264367816093,
+          "precision": 0.9554140127388535,
+          "recall": 0.9090909090909091,
+          "f1": 0.9316770186335404
+        },
+        "human_vs_rest_QUALITY": {
+          "n": 207,
+          "prevalence": 0.0,
+          "prevalence_judge": 0.0,
+          "agreement": 1.0,
+          "kappa": null,
+          "pabak": 1.0,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "judge_vs_rest_QUALITY": {
+          "n": 207,
+          "prevalence": 0.0,
+          "prevalence_judge": 0.10628019323671498,
+          "agreement": 0.893719806763285,
+          "kappa": 0.0,
+          "pabak": 0.78743961352657,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        }
+      },
+      "adequacy": {
+        "qwk": 0.1342578001890955,
+        "qwk_min": 0.7,
+        "loo_human": 0.507798695490936,
+        "loo_judge": 0.15634357325052672,
+        "degradation": 0.3514551222404093,
+        "max_degradation": 0.1,
+        "smd": -1.8552166567211341,
+        "max_smd": 0.15,
+        "adequate": false
+      }
+    },
+    {
+      "judge": "luna_few",
+      "pairs_with_judge": 41,
+      "pairs_missing_judge": 0,
+      "accuracy": {
+        "n": 41,
+        "qwk": 0.09539260220635948,
+        "exact": 0.1951219512195122,
+        "adjacent": 0.7560975609756098,
+        "mae": 1.0731707317073171,
+        "qwk_ci": [
+          -0.017326159817015047,
+          0.2330055090170676
+        ]
+      },
+      "outcome": {
+        "n": 41,
+        "prevalence": 0.6585365853658537,
+        "prevalence_judge": 0.0,
+        "agreement": 0.34146341463414637,
+        "kappa": 0.0,
+        "pabak": -0.31707317073170727,
+        "precision": null,
+        "recall": 0.0,
+        "f1": 0.0,
+        "kappa_ci": [
+          0.0,
+          0.0
+        ]
+      },
+      "families": {
+        "NOACT": {
+          "n": 41,
+          "prevalence": 0.07317073170731707,
+          "prevalence_judge": 0.17073170731707318,
+          "agreement": 0.9024390243902439,
+          "kappa": 0.5543478260869565,
+          "pabak": 0.8048780487804879,
+          "precision": 0.42857142857142855,
+          "recall": 1.0,
+          "f1": 0.6,
+          "ties_excluded": 0,
+          "kappa_ci": [
+            0.0,
+            0.8951406649616368
+          ],
+          "human_positives": 3,
+          "judge_constant": false,
+          "descriptive_only": true
+        },
+        "OVERGEN": {
+          "n": 41,
+          "prevalence": 0.0,
+          "prevalence_judge": 0.07317073170731707,
+          "agreement": 0.926829268292683,
+          "kappa": 0.0,
+          "pabak": 0.853658536585366,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0,
+          "ties_excluded": 0,
+          "kappa_ci": [
+            0.0,
+            0.0
+          ],
+          "human_positives": 0,
+          "judge_constant": false,
+          "descriptive_only": true
+        },
+        "UNREQ": {
+          "n": 41,
+          "prevalence": 0.07317073170731707,
+          "prevalence_judge": 0.14634146341463414,
+          "agreement": 0.8292682926829268,
+          "kappa": 0.13813813813813802,
+          "pabak": 0.6585365853658536,
+          "precision": 0.16666666666666666,
+          "recall": 0.3333333333333333,
+          "f1": 0.2222222222222222,
+          "ties_excluded": 0,
+          "kappa_ci": [
+            -0.1325966850828728,
+            0.5323193916349811
+          ],
+          "human_positives": 3,
+          "judge_constant": false,
+          "descriptive_only": true
+        },
+        "COLOR": {
+          "n": 41,
+          "prevalence": 0.2682926829268293,
+          "prevalence_judge": 0.3902439024390244,
+          "agreement": 0.6341463414634146,
+          "kappa": 0.1854304635761589,
+          "pabak": 0.2682926829268293,
+          "precision": 0.375,
+          "recall": 0.5454545454545454,
+          "f1": 0.4444444444444444,
+          "ties_excluded": 0,
+          "kappa_ci": [
+            -0.11384217335058211,
+            0.49107297712529857
+          ],
+          "human_positives": 11,
+          "judge_constant": false,
+          "descriptive_only": false
+        },
+        "LAYOUT": {
+          "n": 41,
+          "prevalence": 0.34146341463414637,
+          "prevalence_judge": 1.0,
+          "agreement": 0.34146341463414637,
+          "kappa": 0.0,
+          "pabak": -0.31707317073170727,
+          "precision": 0.34146341463414637,
+          "recall": 1.0,
+          "f1": 0.509090909090909,
+          "ties_excluded": 0,
+          "kappa_ci": [
+            0.0,
+            0.0
+          ],
+          "human_positives": 14,
+          "judge_constant": true,
+          "descriptive_only": true
+        },
+        "LGND": {
+          "n": 41,
+          "prevalence": 0.17073170731707318,
+          "prevalence_judge": 0.34146341463414637,
+          "agreement": 0.8292682926829268,
+          "kappa": 0.5684210526315789,
+          "pabak": 0.6585365853658536,
+          "precision": 0.5,
+          "recall": 1.0,
+          "f1": 0.6666666666666666,
+          "ties_excluded": 0,
+          "kappa_ci": [
+            0.2906574394463668,
+            0.8284518828451883
+          ],
+          "human_positives": 7,
+          "judge_constant": false,
+          "descriptive_only": true
+        },
+        "TEXT": {
+          "n": 40,
+          "prevalence": 0.925,
+          "prevalence_judge": 0.825,
+          "agreement": 0.8,
+          "kappa": 0.10614525139664799,
+          "pabak": 0.6000000000000001,
+          "precision": 0.9393939393939394,
+          "recall": 0.8378378378378378,
+          "f1": 0.8857142857142857,
+          "ties_excluded": 1,
+          "kappa_ci": [
+            -0.14583333333333348,
+            0.48051948051948046
+          ],
+          "human_positives": 37,
+          "judge_constant": false,
+          "descriptive_only": false
+        },
+        "QUALITY": {
+          "n": 41,
+          "prevalence": 0.0,
+          "prevalence_judge": 0.07317073170731707,
+          "agreement": 0.926829268292683,
+          "kappa": 0.0,
+          "pabak": 0.853658536585366,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0,
+          "ties_excluded": 0,
+          "kappa_ci": [
+            0.0,
+            0.0
+          ],
+          "human_positives": 0,
+          "judge_constant": false,
+          "descriptive_only": true
+        }
+      },
+      "by_cell": {
+        "category=DELETE": {
+          "n": 12,
+          "qwk": 0.09375,
+          "exact": 0.25,
+          "adjacent": 0.5833333333333334,
+          "mae": 1.25
+        },
+        "category=EDIT": {
+          "n": 15,
+          "qwk": 0.12307692307692308,
+          "exact": 0.13333333333333333,
+          "adjacent": 0.8666666666666667,
+          "mae": 1.0
+        },
+        "category=GENERATE": {
+          "n": 14,
+          "qwk": 0.020979020979021046,
+          "exact": 0.21428571428571427,
+          "adjacent": 0.7857142857142857,
+          "mae": 1.0
+        },
+        "chart_type=bar": {
+          "n": 9,
+          "qwk": 0.22857142857142865,
+          "exact": 0.3333333333333333,
+          "adjacent": 0.8888888888888888,
+          "mae": 0.7777777777777778
+        },
+        "chart_type=line": {
+          "n": 10,
+          "qwk": 0.04761904761904767,
+          "exact": 0.2,
+          "adjacent": 0.6,
+          "mae": 1.2
+        },
+        "chart_type=pie": {
+          "n": 11,
+          "qwk": 0.10204081632653073,
+          "exact": 0.2727272727272727,
+          "adjacent": 0.9090909090909091,
+          "mae": 0.9090909090909091
+        },
+        "chart_type=scatter": {
+          "n": 11,
+          "qwk": 0.08664259927797835,
+          "exact": 0.0,
+          "adjacent": 0.6363636363636364,
+          "mae": 1.3636363636363635
+        },
+        "method=three": {
+          "n": 21,
+          "qwk": -0.027055150884495394,
+          "exact": 0.14285714285714285,
+          "adjacent": 0.6190476190476191,
+          "mae": 1.2857142857142858
+        },
+        "method=zero": {
+          "n": 20,
+          "qwk": 0.304635761589404,
+          "exact": 0.25,
+          "adjacent": 0.9,
+          "mae": 0.85
+        }
+      },
+      "loo": {
+        "human_vs_rest_acc": {
+          "n": 207,
+          "qwk": 0.507798695490936,
+          "exact": 0.6473429951690821,
+          "adjacent": 0.9420289855072463,
+          "mae": 0.4106280193236715
+        },
+        "judge_vs_rest_acc": {
+          "n": 207,
+          "qwk": 0.1343115285251424,
+          "exact": 0.18357487922705315,
+          "adjacent": 0.8164251207729468,
+          "mae": 1.0096618357487923
+        },
+        "human_vs_rest_outcome": {
+          "n": 207,
+          "prevalence": 0.5893719806763285,
+          "prevalence_judge": 0.6086956521739131,
+          "agreement": 0.748792270531401,
+          "kappa": 0.4772727272727273,
+          "pabak": 0.4975845410628019,
+          "precision": 0.7777777777777778,
+          "recall": 0.8032786885245902,
+          "f1": 0.7903225806451613
+        },
+        "judge_vs_rest_outcome": {
+          "n": 207,
+          "prevalence": 0.5893719806763285,
+          "prevalence_judge": 0.0,
+          "agreement": 0.4106280193236715,
+          "kappa": 0.0,
+          "pabak": -0.17874396135265702,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "human_vs_rest_NOACT": {
+          "n": 204,
+          "prevalence": 0.07352941176470588,
+          "prevalence_judge": 0.1568627450980392,
+          "agreement": 0.8970588235294118,
+          "kappa": 0.5034770514603617,
+          "pabak": 0.7941176470588236,
+          "precision": 0.40625,
+          "recall": 0.8666666666666667,
+          "f1": 0.5531914893617021
+        },
+        "judge_vs_rest_NOACT": {
+          "n": 204,
+          "prevalence": 0.07352941176470588,
+          "prevalence_judge": 0.1715686274509804,
+          "agreement": 0.9019607843137255,
+          "kappa": 0.5540983606557377,
+          "pabak": 0.803921568627451,
+          "precision": 0.42857142857142855,
+          "recall": 1.0,
+          "f1": 0.6
+        },
+        "human_vs_rest_OVERGEN": {
+          "n": 201,
+          "prevalence": 0.0,
+          "prevalence_judge": 0.06965174129353234,
+          "agreement": 0.9303482587064676,
+          "kappa": 0.0,
+          "pabak": 0.8606965174129353,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "judge_vs_rest_OVERGEN": {
+          "n": 201,
+          "prevalence": 0.0,
+          "prevalence_judge": 0.05970149253731343,
+          "agreement": 0.9402985074626866,
+          "kappa": 0.0,
+          "pabak": 0.8805970149253732,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "human_vs_rest_UNREQ": {
+          "n": 195,
+          "prevalence": 0.046153846153846156,
+          "prevalence_judge": 0.07692307692307693,
+          "agreement": 0.9179487179487179,
+          "kappa": 0.2925170068027211,
+          "pabak": 0.8358974358974358,
+          "precision": 0.26666666666666666,
+          "recall": 0.4444444444444444,
+          "f1": 0.3333333333333333
+        },
+        "judge_vs_rest_UNREQ": {
+          "n": 195,
+          "prevalence": 0.046153846153846156,
+          "prevalence_judge": 0.15897435897435896,
+          "agreement": 0.8461538461538461,
+          "kappa": 0.19221209610604817,
+          "pabak": 0.6923076923076923,
+          "precision": 0.16129032258064516,
+          "recall": 0.5555555555555556,
+          "f1": 0.25
+        },
+        "human_vs_rest_COLOR": {
+          "n": 183,
+          "prevalence": 0.23497267759562843,
+          "prevalence_judge": 0.22404371584699453,
+          "agreement": 0.8688524590163934,
+          "kappa": 0.6292419382069897,
+          "pabak": 0.7377049180327868,
+          "precision": 0.7317073170731707,
+          "recall": 0.6976744186046512,
+          "f1": 0.7142857142857143
+        },
+        "judge_vs_rest_COLOR": {
+          "n": 183,
+          "prevalence": 0.23497267759562843,
+          "prevalence_judge": 0.3770491803278688,
+          "agreement": 0.6502732240437158,
+          "kappa": 0.1957148743304491,
+          "pabak": 0.3005464480874316,
+          "precision": 0.34782608695652173,
+          "recall": 0.5581395348837209,
+          "f1": 0.42857142857142855
+        },
+        "human_vs_rest_LAYOUT": {
+          "n": 156,
+          "prevalence": 0.3141025641025641,
+          "prevalence_judge": 0.4358974358974359,
+          "agreement": 0.6602564102564102,
+          "kappa": 0.2865032792544011,
+          "pabak": 0.3205128205128205,
+          "precision": 0.47058823529411764,
+          "recall": 0.6530612244897959,
+          "f1": 0.5470085470085471
+        },
+        "judge_vs_rest_LAYOUT": {
+          "n": 156,
+          "prevalence": 0.3141025641025641,
+          "prevalence_judge": 1.0,
+          "agreement": 0.3141025641025641,
+          "kappa": 0.0,
+          "pabak": -0.3717948717948718,
+          "precision": 0.3141025641025641,
+          "recall": 1.0,
+          "f1": 0.47804878048780486
+        },
+        "human_vs_rest_LGND": {
+          "n": 189,
+          "prevalence": 0.15343915343915343,
+          "prevalence_judge": 0.20634920634920634,
+          "agreement": 0.8835978835978836,
+          "kappa": 0.6073654390934844,
+          "pabak": 0.7671957671957672,
+          "precision": 0.5897435897435898,
+          "recall": 0.7931034482758621,
+          "f1": 0.6764705882352942
+        },
+        "judge_vs_rest_LGND": {
+          "n": 189,
+          "prevalence": 0.15343915343915343,
+          "prevalence_judge": 0.2962962962962963,
+          "agreement": 0.8571428571428571,
+          "kappa": 0.6018569087930092,
+          "pabak": 0.7142857142857142,
+          "precision": 0.5178571428571429,
+          "recall": 1.0,
+          "f1": 0.6823529411764706
+        },
+        "human_vs_rest_TEXT": {
+          "n": 174,
+          "prevalence": 0.9482758620689655,
+          "prevalence_judge": 0.8448275862068966,
+          "agreement": 0.7931034482758621,
+          "kappa": -0.0841121495327104,
+          "pabak": 0.5862068965517242,
+          "precision": 0.9387755102040817,
+          "recall": 0.8363636363636363,
+          "f1": 0.8846153846153846
+        },
+        "judge_vs_rest_TEXT": {
+          "n": 174,
+          "prevalence": 0.9482758620689655,
+          "prevalence_judge": 0.8333333333333334,
+          "agreement": 0.8045977011494253,
+          "kappa": 0.02857142857142858,
+          "pabak": 0.6091954022988506,
+          "precision": 0.9517241379310345,
+          "recall": 0.8363636363636363,
+          "f1": 0.8903225806451613
+        },
+        "human_vs_rest_QUALITY": {
+          "n": 207,
+          "prevalence": 0.0,
+          "prevalence_judge": 0.0,
+          "agreement": 1.0,
+          "kappa": null,
+          "pabak": 1.0,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "judge_vs_rest_QUALITY": {
+          "n": 207,
+          "prevalence": 0.0,
+          "prevalence_judge": 0.07729468599033816,
+          "agreement": 0.9227053140096618,
+          "kappa": 0.0,
+          "pabak": 0.8454106280193237,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        }
+      },
+      "adequacy": {
+        "qwk": 0.09539260220635948,
+        "qwk_min": 0.7,
+        "loo_human": 0.507798695490936,
+        "loo_judge": 0.1343115285251424,
+        "degradation": 0.37348716696579365,
+        "max_degradation": 0.1,
+        "smd": -1.815571817868267,
+        "max_smd": 0.15,
+        "adequate": false
+      }
+    },
+    {
+      "judge": "terra_zero",
+      "pairs_with_judge": 41,
+      "pairs_missing_judge": 0,
+      "accuracy": {
+        "n": 41,
+        "qwk": 0.14160639512752193,
+        "exact": 0.24390243902439024,
+        "adjacent": 0.8048780487804879,
+        "mae": 0.9512195121951219,
+        "qwk_ci": [
+          0.007734241774912879,
+          0.28196312556998393
+        ]
+      },
+      "outcome": {
+        "n": 41,
+        "prevalence": 0.6585365853658537,
+        "prevalence_judge": 0.0,
+        "agreement": 0.34146341463414637,
+        "kappa": 0.0,
+        "pabak": -0.31707317073170727,
+        "precision": null,
+        "recall": 0.0,
+        "f1": 0.0,
+        "kappa_ci": [
+          0.0,
+          0.0
+        ]
+      },
+      "families": {
+        "NOACT": {
+          "n": 41,
+          "prevalence": 0.07317073170731707,
+          "prevalence_judge": 0.17073170731707318,
+          "agreement": 0.9024390243902439,
+          "kappa": 0.5543478260869565,
+          "pabak": 0.8048780487804879,
+          "precision": 0.42857142857142855,
+          "recall": 1.0,
+          "f1": 0.6,
+          "ties_excluded": 0,
+          "kappa_ci": [
+            0.0,
+            0.9086859688195991
+          ],
+          "human_positives": 3,
+          "judge_constant": false,
+          "descriptive_only": true
+        },
+        "OVERGEN": {
+          "n": 41,
+          "prevalence": 0.0,
+          "prevalence_judge": 0.0975609756097561,
+          "agreement": 0.9024390243902439,
+          "kappa": 0.0,
+          "pabak": 0.8048780487804879,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0,
+          "ties_excluded": 0,
+          "kappa_ci": [
+            0.0,
+            0.0
+          ],
+          "human_positives": 0,
+          "judge_constant": false,
+          "descriptive_only": true
+        },
+        "UNREQ": {
+          "n": 41,
+          "prevalence": 0.07317073170731707,
+          "prevalence_judge": 0.2926829268292683,
+          "agreement": 0.7317073170731707,
+          "kappa": 0.1694290976058931,
+          "pabak": 0.46341463414634143,
+          "precision": 0.16666666666666666,
+          "recall": 0.6666666666666666,
+          "f1": 0.26666666666666666,
+          "ties_excluded": 0,
+          "kappa_ci": [
+            -0.08217505314279522,
+            0.4478114478114479
+          ],
+          "human_positives": 3,
+          "judge_constant": false,
+          "descriptive_only": true
+        },
+        "COLOR": {
+          "n": 41,
+          "prevalence": 0.2682926829268293,
+          "prevalence_judge": 0.5609756097560976,
+          "agreement": 0.6097560975609756,
+          "kappa": 0.26126126126126115,
+          "pabak": 0.2195121951219512,
+          "precision": 0.391304347826087,
+          "recall": 0.8181818181818182,
+          "f1": 0.5294117647058824,
+          "ties_excluded": 0,
+          "kappa_ci": [
+            0.013074998080540329,
+            0.5060537824374419
+          ],
+          "human_positives": 11,
+          "judge_constant": false,
+          "descriptive_only": false
+        },
+        "LAYOUT": {
+          "n": 41,
+          "prevalence": 0.34146341463414637,
+          "prevalence_judge": 1.0,
+          "agreement": 0.34146341463414637,
+          "kappa": 0.0,
+          "pabak": -0.31707317073170727,
+          "precision": 0.34146341463414637,
+          "recall": 1.0,
+          "f1": 0.509090909090909,
+          "ties_excluded": 0,
+          "kappa_ci": [
+            0.0,
+            0.0
+          ],
+          "human_positives": 14,
+          "judge_constant": true,
+          "descriptive_only": true
+        },
+        "LGND": {
+          "n": 41,
+          "prevalence": 0.17073170731707318,
+          "prevalence_judge": 0.3170731707317073,
+          "agreement": 0.8536585365853658,
+          "kappa": 0.6144200626959249,
+          "pabak": 0.7073170731707317,
+          "precision": 0.5384615384615384,
+          "recall": 1.0,
+          "f1": 0.7,
+          "ties_excluded": 0,
+          "kappa_ci": [
+            0.32768318087129783,
+            0.8681672025723473
+          ],
+          "human_positives": 7,
+          "judge_constant": false,
+          "descriptive_only": true
+        },
+        "TEXT": {
+          "n": 40,
+          "prevalence": 0.925,
+          "prevalence_judge": 0.975,
+          "agreement": 0.9,
+          "kappa": -0.038961038961039085,
+          "pabak": 0.8,
+          "precision": 0.9230769230769231,
+          "recall": 0.972972972972973,
+          "f1": 0.9473684210526315,
+          "ties_excluded": 1,
+          "kappa_ci": [
+            -0.09375,
+            0.0
+          ],
+          "human_positives": 37,
+          "judge_constant": true,
+          "descriptive_only": true
+        },
+        "QUALITY": {
+          "n": 41,
+          "prevalence": 0.0,
+          "prevalence_judge": 0.14634146341463414,
+          "agreement": 0.8536585365853658,
+          "kappa": 0.0,
+          "pabak": 0.7073170731707317,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0,
+          "ties_excluded": 0,
+          "kappa_ci": [
+            0.0,
+            0.0
+          ],
+          "human_positives": 0,
+          "judge_constant": false,
+          "descriptive_only": true
+        }
+      },
+      "by_cell": {
+        "category=DELETE": {
+          "n": 12,
+          "qwk": 0.29166666666666663,
+          "exact": 0.3333333333333333,
+          "adjacent": 0.75,
+          "mae": 0.9166666666666666
+        },
+        "category=EDIT": {
+          "n": 15,
+          "qwk": 0.11764705882352944,
+          "exact": 0.2,
+          "adjacent": 0.9333333333333333,
+          "mae": 0.8666666666666667
+        },
+        "category=GENERATE": {
+          "n": 14,
+          "qwk": -0.012578616352201255,
+          "exact": 0.21428571428571427,
+          "adjacent": 0.7142857142857143,
+          "mae": 1.0714285714285714
+        },
+        "chart_type=bar": {
+          "n": 9,
+          "qwk": 0.05714285714285727,
+          "exact": 0.4444444444444444,
+          "adjacent": 0.7777777777777778,
+          "mae": 0.7777777777777778
+        },
+        "chart_type=line": {
+          "n": 10,
+          "qwk": 0.1358024691358024,
+          "exact": 0.2,
+          "adjacent": 0.8,
+          "mae": 1.0
+        },
+        "chart_type=pie": {
+          "n": 11,
+          "qwk": 0.29239766081871343,
+          "exact": 0.2727272727272727,
+          "adjacent": 0.9090909090909091,
+          "mae": 0.8181818181818182
+        },
+        "chart_type=scatter": {
+          "n": 11,
+          "qwk": 0.06278026905829603,
+          "exact": 0.09090909090909091,
+          "adjacent": 0.7272727272727273,
+          "mae": 1.1818181818181819
+        },
+        "method=three": {
+          "n": 21,
+          "qwk": 0.004987531172069848,
+          "exact": 0.19047619047619047,
+          "adjacent": 0.6666666666666666,
+          "mae": 1.1428571428571428
+        },
+        "method=zero": {
+          "n": 20,
+          "qwk": 0.3560606060606061,
+          "exact": 0.3,
+          "adjacent": 0.95,
+          "mae": 0.75
+        }
+      },
+      "loo": {
+        "human_vs_rest_acc": {
+          "n": 207,
+          "qwk": 0.507798695490936,
+          "exact": 0.6473429951690821,
+          "adjacent": 0.9420289855072463,
+          "mae": 0.4106280193236715
+        },
+        "judge_vs_rest_acc": {
+          "n": 207,
+          "qwk": 0.16764400361893927,
+          "exact": 0.2463768115942029,
+          "adjacent": 0.8647342995169082,
+          "mae": 0.8888888888888888
+        },
+        "human_vs_rest_outcome": {
+          "n": 207,
+          "prevalence": 0.5893719806763285,
+          "prevalence_judge": 0.6086956521739131,
+          "agreement": 0.748792270531401,
+          "kappa": 0.4772727272727273,
+          "pabak": 0.4975845410628019,
+          "precision": 0.7777777777777778,
+          "recall": 0.8032786885245902,
+          "f1": 0.7903225806451613
+        },
+        "judge_vs_rest_outcome": {
+          "n": 207,
+          "prevalence": 0.5893719806763285,
+          "prevalence_judge": 0.0,
+          "agreement": 0.4106280193236715,
+          "kappa": 0.0,
+          "pabak": -0.17874396135265702,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "human_vs_rest_NOACT": {
+          "n": 204,
+          "prevalence": 0.07352941176470588,
+          "prevalence_judge": 0.1568627450980392,
+          "agreement": 0.8970588235294118,
+          "kappa": 0.5034770514603617,
+          "pabak": 0.7941176470588236,
+          "precision": 0.40625,
+          "recall": 0.8666666666666667,
+          "f1": 0.5531914893617021
+        },
+        "judge_vs_rest_NOACT": {
+          "n": 204,
+          "prevalence": 0.07352941176470588,
+          "prevalence_judge": 0.1715686274509804,
+          "agreement": 0.9019607843137255,
+          "kappa": 0.5540983606557377,
+          "pabak": 0.803921568627451,
+          "precision": 0.42857142857142855,
+          "recall": 1.0,
+          "f1": 0.6
+        },
+        "human_vs_rest_OVERGEN": {
+          "n": 201,
+          "prevalence": 0.0,
+          "prevalence_judge": 0.06965174129353234,
+          "agreement": 0.9303482587064676,
+          "kappa": 0.0,
+          "pabak": 0.8606965174129353,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "judge_vs_rest_OVERGEN": {
+          "n": 201,
+          "prevalence": 0.0,
+          "prevalence_judge": 0.0845771144278607,
+          "agreement": 0.9154228855721394,
+          "kappa": 0.0,
+          "pabak": 0.8308457711442787,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "human_vs_rest_UNREQ": {
+          "n": 195,
+          "prevalence": 0.046153846153846156,
+          "prevalence_judge": 0.07692307692307693,
+          "agreement": 0.9179487179487179,
+          "kappa": 0.2925170068027211,
+          "pabak": 0.8358974358974358,
+          "precision": 0.26666666666666666,
+          "recall": 0.4444444444444444,
+          "f1": 0.3333333333333333
+        },
+        "judge_vs_rest_UNREQ": {
+          "n": 195,
+          "prevalence": 0.046153846153846156,
+          "prevalence_judge": 0.28717948717948716,
+          "agreement": 0.7384615384615385,
+          "kappa": 0.14759578297762932,
+          "pabak": 0.476923076923077,
+          "precision": 0.125,
+          "recall": 0.7777777777777778,
+          "f1": 0.2153846153846154
+        },
+        "human_vs_rest_COLOR": {
+          "n": 183,
+          "prevalence": 0.23497267759562843,
+          "prevalence_judge": 0.22404371584699453,
+          "agreement": 0.8688524590163934,
+          "kappa": 0.6292419382069897,
+          "pabak": 0.7377049180327868,
+          "precision": 0.7317073170731707,
+          "recall": 0.6976744186046512,
+          "f1": 0.7142857142857143
+        },
+        "judge_vs_rest_COLOR": {
+          "n": 183,
+          "prevalence": 0.23497267759562843,
+          "prevalence_judge": 0.5409836065573771,
+          "agreement": 0.6174863387978142,
+          "kappa": 0.26682692307692313,
+          "pabak": 0.23497267759562845,
+          "precision": 0.36363636363636365,
+          "recall": 0.8372093023255814,
+          "f1": 0.5070422535211268
+        },
+        "human_vs_rest_LAYOUT": {
+          "n": 156,
+          "prevalence": 0.3141025641025641,
+          "prevalence_judge": 0.4358974358974359,
+          "agreement": 0.6602564102564102,
+          "kappa": 0.2865032792544011,
+          "pabak": 0.3205128205128205,
+          "precision": 0.47058823529411764,
+          "recall": 0.6530612244897959,
+          "f1": 0.5470085470085471
+        },
+        "judge_vs_rest_LAYOUT": {
+          "n": 156,
+          "prevalence": 0.3141025641025641,
+          "prevalence_judge": 1.0,
+          "agreement": 0.3141025641025641,
+          "kappa": 0.0,
+          "pabak": -0.3717948717948718,
+          "precision": 0.3141025641025641,
+          "recall": 1.0,
+          "f1": 0.47804878048780486
+        },
+        "human_vs_rest_LGND": {
+          "n": 189,
+          "prevalence": 0.15343915343915343,
+          "prevalence_judge": 0.20634920634920634,
+          "agreement": 0.8835978835978836,
+          "kappa": 0.6073654390934844,
+          "pabak": 0.7671957671957672,
+          "precision": 0.5897435897435898,
+          "recall": 0.7931034482758621,
+          "f1": 0.6764705882352942
+        },
+        "judge_vs_rest_LGND": {
+          "n": 189,
+          "prevalence": 0.15343915343915343,
+          "prevalence_judge": 0.2698412698412698,
+          "agreement": 0.8835978835978836,
+          "kappa": 0.6581154415392205,
+          "pabak": 0.7671957671957672,
+          "precision": 0.5686274509803921,
+          "recall": 1.0,
+          "f1": 0.725
+        },
+        "human_vs_rest_TEXT": {
+          "n": 174,
+          "prevalence": 0.9482758620689655,
+          "prevalence_judge": 0.8448275862068966,
+          "agreement": 0.7931034482758621,
+          "kappa": -0.0841121495327104,
+          "pabak": 0.5862068965517242,
+          "precision": 0.9387755102040817,
+          "recall": 0.8363636363636363,
+          "f1": 0.8846153846153846
+        },
+        "judge_vs_rest_TEXT": {
+          "n": 174,
+          "prevalence": 0.9482758620689655,
+          "prevalence_judge": 0.9712643678160919,
+          "agreement": 0.9195402298850575,
+          "kappa": -0.038363171355498826,
+          "pabak": 0.8390804597701149,
+          "precision": 0.9467455621301775,
+          "recall": 0.9696969696969697,
+          "f1": 0.9580838323353293
+        },
+        "human_vs_rest_QUALITY": {
+          "n": 207,
+          "prevalence": 0.0,
+          "prevalence_judge": 0.0,
+          "agreement": 1.0,
+          "kappa": null,
+          "pabak": 1.0,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "judge_vs_rest_QUALITY": {
+          "n": 207,
+          "prevalence": 0.0,
+          "prevalence_judge": 0.15458937198067632,
+          "agreement": 0.8454106280193237,
+          "kappa": 0.0,
+          "pabak": 0.6908212560386473,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        }
+      },
+      "adequacy": {
+        "qwk": 0.14160639512752193,
+        "qwk_min": 0.7,
+        "loo_human": 0.507798695490936,
+        "loo_judge": 0.16764400361893927,
+        "degradation": 0.34015469187199676,
+        "max_degradation": 0.1,
+        "smd": -1.6380988622495956,
+        "max_smd": 0.15,
+        "adequate": false
+      }
+    },
+    {
+      "judge": "terra_few",
+      "pairs_with_judge": 41,
+      "pairs_missing_judge": 0,
+      "accuracy": {
+        "n": 41,
+        "qwk": 0.12697160883280756,
+        "exact": 0.2682926829268293,
+        "adjacent": 0.8048780487804879,
+        "mae": 0.926829268292683,
+        "qwk_ci": [
+          -0.015113619708058678,
+          0.27199843832829484
+        ]
+      },
+      "outcome": {
+        "n": 41,
+        "prevalence": 0.6585365853658537,
+        "prevalence_judge": 0.0,
+        "agreement": 0.34146341463414637,
+        "kappa": 0.0,
+        "pabak": -0.31707317073170727,
+        "precision": null,
+        "recall": 0.0,
+        "f1": 0.0,
+        "kappa_ci": [
+          0.0,
+          0.0
+        ]
+      },
+      "families": {
+        "NOACT": {
+          "n": 41,
+          "prevalence": 0.07317073170731707,
+          "prevalence_judge": 0.14634146341463414,
+          "agreement": 0.926829268292683,
+          "kappa": 0.6306306306306306,
+          "pabak": 0.853658536585366,
+          "precision": 0.5,
+          "recall": 1.0,
+          "f1": 0.6666666666666666,
+          "ties_excluded": 0,
+          "kappa_ci": [
+            0.0,
+            1.0
+          ],
+          "human_positives": 3,
+          "judge_constant": false,
+          "descriptive_only": true
+        },
+        "OVERGEN": {
+          "n": 41,
+          "prevalence": 0.0,
+          "prevalence_judge": 0.07317073170731707,
+          "agreement": 0.926829268292683,
+          "kappa": 0.0,
+          "pabak": 0.853658536585366,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0,
+          "ties_excluded": 0,
+          "kappa_ci": [
+            0.0,
+            0.0
+          ],
+          "human_positives": 0,
+          "judge_constant": false,
+          "descriptive_only": true
+        },
+        "UNREQ": {
+          "n": 41,
+          "prevalence": 0.07317073170731707,
+          "prevalence_judge": 0.34146341463414637,
+          "agreement": 0.6829268292682927,
+          "kappa": 0.13050570962479624,
+          "pabak": 0.36585365853658547,
+          "precision": 0.14285714285714285,
+          "recall": 0.6666666666666666,
+          "f1": 0.23529411764705882,
+          "ties_excluded": 0,
+          "kappa_ci": [
+            -0.08997955010224956,
+            0.39323467230443965
+          ],
+          "human_positives": 3,
+          "judge_constant": false,
+          "descriptive_only": true
+        },
+        "COLOR": {
+          "n": 41,
+          "prevalence": 0.2682926829268293,
+          "prevalence_judge": 0.43902439024390244,
+          "agreement": 0.7317073170731707,
+          "kappa": 0.43127364438839844,
+          "pabak": 0.46341463414634143,
+          "precision": 0.5,
+          "recall": 0.8181818181818182,
+          "f1": 0.6206896551724138,
+          "ties_excluded": 0,
+          "kappa_ci": [
+            0.1551075355323144,
+            0.6821705426356589
+          ],
+          "human_positives": 11,
+          "judge_constant": false,
+          "descriptive_only": false
+        },
+        "LAYOUT": {
+          "n": 41,
+          "prevalence": 0.34146341463414637,
+          "prevalence_judge": 0.975609756097561,
+          "agreement": 0.36585365853658536,
+          "kappa": 0.025594149908592212,
+          "pabak": -0.2682926829268293,
+          "precision": 0.35,
+          "recall": 1.0,
+          "f1": 0.5185185185185185,
+          "ties_excluded": 0,
+          "kappa_ci": [
+            0.0,
+            0.09558823529411775
+          ],
+          "human_positives": 14,
+          "judge_constant": true,
+          "descriptive_only": true
+        },
+        "LGND": {
+          "n": 41,
+          "prevalence": 0.17073170731707318,
+          "prevalence_judge": 0.34146341463414637,
+          "agreement": 0.8292682926829268,
+          "kappa": 0.5684210526315789,
+          "pabak": 0.6585365853658536,
+          "precision": 0.5,
+          "recall": 1.0,
+          "f1": 0.6666666666666666,
+          "ties_excluded": 0,
+          "kappa_ci": [
+            0.2906574394463668,
+            0.8284518828451883
+          ],
+          "human_positives": 7,
+          "judge_constant": false,
+          "descriptive_only": true
+        },
+        "TEXT": {
+          "n": 40,
+          "prevalence": 0.925,
+          "prevalence_judge": 1.0,
+          "agreement": 0.925,
+          "kappa": 0.0,
+          "pabak": 0.8500000000000001,
+          "precision": 0.925,
+          "recall": 1.0,
+          "f1": 0.961038961038961,
+          "ties_excluded": 1,
+          "kappa_ci": [
+            0.0,
+            0.0
+          ],
+          "human_positives": 37,
+          "judge_constant": true,
+          "descriptive_only": true
+        },
+        "QUALITY": {
+          "n": 41,
+          "prevalence": 0.0,
+          "prevalence_judge": 0.04878048780487805,
+          "agreement": 0.9512195121951219,
+          "kappa": 0.0,
+          "pabak": 0.9024390243902438,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0,
+          "ties_excluded": 0,
+          "kappa_ci": [
+            0.0,
+            0.0
+          ],
+          "human_positives": 0,
+          "judge_constant": true,
+          "descriptive_only": true
+        }
+      },
+      "by_cell": {
+        "category=DELETE": {
+          "n": 12,
+          "qwk": 0.29166666666666663,
+          "exact": 0.3333333333333333,
+          "adjacent": 0.75,
+          "mae": 0.9166666666666666
+        },
+        "category=EDIT": {
+          "n": 15,
+          "qwk": 0.045454545454545414,
+          "exact": 0.26666666666666666,
+          "adjacent": 0.9333333333333333,
+          "mae": 0.8
+        },
+        "category=GENERATE": {
+          "n": 14,
+          "qwk": -0.012578616352201255,
+          "exact": 0.21428571428571427,
+          "adjacent": 0.7142857142857143,
+          "mae": 1.0714285714285714
+        },
+        "chart_type=bar": {
+          "n": 9,
+          "qwk": 0.4,
+          "exact": 0.5555555555555556,
+          "adjacent": 1.0,
+          "mae": 0.4444444444444444
+        },
+        "chart_type=line": {
+          "n": 10,
+          "qwk": 0.08602150537634412,
+          "exact": 0.2,
+          "adjacent": 0.7,
+          "mae": 1.1
+        },
+        "chart_type=pie": {
+          "n": 11,
+          "qwk": 0.16374269005847952,
+          "exact": 0.36363636363636365,
+          "adjacent": 0.8181818181818182,
+          "mae": 0.8181818181818182
+        },
+        "chart_type=scatter": {
+          "n": 11,
+          "qwk": 0.12,
+          "exact": 0.0,
+          "adjacent": 0.7272727272727273,
+          "mae": 1.2727272727272727
+        },
+        "method=three": {
+          "n": 21,
+          "qwk": 0.018691588785046842,
+          "exact": 0.19047619047619047,
+          "adjacent": 0.7142857142857143,
+          "mae": 1.0952380952380953
+        },
+        "method=zero": {
+          "n": 20,
+          "qwk": 0.2803030303030303,
+          "exact": 0.35,
+          "adjacent": 0.9,
+          "mae": 0.75
+        }
+      },
+      "loo": {
+        "human_vs_rest_acc": {
+          "n": 207,
+          "qwk": 0.507798695490936,
+          "exact": 0.6473429951690821,
+          "adjacent": 0.9420289855072463,
+          "mae": 0.4106280193236715
+        },
+        "judge_vs_rest_acc": {
+          "n": 207,
+          "qwk": 0.15563000121504567,
+          "exact": 0.27053140096618356,
+          "adjacent": 0.8647342995169082,
+          "mae": 0.8647342995169082
+        },
+        "human_vs_rest_outcome": {
+          "n": 207,
+          "prevalence": 0.5893719806763285,
+          "prevalence_judge": 0.6086956521739131,
+          "agreement": 0.748792270531401,
+          "kappa": 0.4772727272727273,
+          "pabak": 0.4975845410628019,
+          "precision": 0.7777777777777778,
+          "recall": 0.8032786885245902,
+          "f1": 0.7903225806451613
+        },
+        "judge_vs_rest_outcome": {
+          "n": 207,
+          "prevalence": 0.5893719806763285,
+          "prevalence_judge": 0.0,
+          "agreement": 0.4106280193236715,
+          "kappa": 0.0,
+          "pabak": -0.17874396135265702,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "human_vs_rest_NOACT": {
+          "n": 204,
+          "prevalence": 0.07352941176470588,
+          "prevalence_judge": 0.1568627450980392,
+          "agreement": 0.8970588235294118,
+          "kappa": 0.5034770514603617,
+          "pabak": 0.7941176470588236,
+          "precision": 0.40625,
+          "recall": 0.8666666666666667,
+          "f1": 0.5531914893617021
+        },
+        "judge_vs_rest_NOACT": {
+          "n": 204,
+          "prevalence": 0.07352941176470588,
+          "prevalence_judge": 0.14705882352941177,
+          "agreement": 0.9264705882352942,
+          "kappa": 0.6304347826086956,
+          "pabak": 0.8529411764705883,
+          "precision": 0.5,
+          "recall": 1.0,
+          "f1": 0.6666666666666666
+        },
+        "human_vs_rest_OVERGEN": {
+          "n": 201,
+          "prevalence": 0.0,
+          "prevalence_judge": 0.06965174129353234,
+          "agreement": 0.9303482587064676,
+          "kappa": 0.0,
+          "pabak": 0.8606965174129353,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "judge_vs_rest_OVERGEN": {
+          "n": 201,
+          "prevalence": 0.0,
+          "prevalence_judge": 0.05970149253731343,
+          "agreement": 0.9402985074626866,
+          "kappa": 0.0,
+          "pabak": 0.8805970149253732,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "human_vs_rest_UNREQ": {
+          "n": 195,
+          "prevalence": 0.046153846153846156,
+          "prevalence_judge": 0.07692307692307693,
+          "agreement": 0.9179487179487179,
+          "kappa": 0.2925170068027211,
+          "pabak": 0.8358974358974358,
+          "precision": 0.26666666666666666,
+          "recall": 0.4444444444444444,
+          "f1": 0.3333333333333333
+        },
+        "judge_vs_rest_UNREQ": {
+          "n": 195,
+          "prevalence": 0.046153846153846156,
+          "prevalence_judge": 0.3384615384615385,
+          "agreement": 0.6871794871794872,
+          "kappa": 0.11475775842822045,
+          "pabak": 0.37435897435897436,
+          "precision": 0.10606060606060606,
+          "recall": 0.7777777777777778,
+          "f1": 0.18666666666666668
+        },
+        "human_vs_rest_COLOR": {
+          "n": 183,
+          "prevalence": 0.23497267759562843,
+          "prevalence_judge": 0.22404371584699453,
+          "agreement": 0.8688524590163934,
+          "kappa": 0.6292419382069897,
+          "pabak": 0.7377049180327868,
+          "precision": 0.7317073170731707,
+          "recall": 0.6976744186046512,
+          "f1": 0.7142857142857143
+        },
+        "judge_vs_rest_COLOR": {
+          "n": 183,
+          "prevalence": 0.23497267759562843,
+          "prevalence_judge": 0.41530054644808745,
+          "agreement": 0.7431693989071039,
+          "kappa": 0.435666950987468,
+          "pabak": 0.48633879781420775,
+          "precision": 0.47368421052631576,
+          "recall": 0.8372093023255814,
+          "f1": 0.6050420168067226
+        },
+        "human_vs_rest_LAYOUT": {
+          "n": 156,
+          "prevalence": 0.3141025641025641,
+          "prevalence_judge": 0.4358974358974359,
+          "agreement": 0.6602564102564102,
+          "kappa": 0.2865032792544011,
+          "pabak": 0.3205128205128205,
+          "precision": 0.47058823529411764,
+          "recall": 0.6530612244897959,
+          "f1": 0.5470085470085471
+        },
+        "judge_vs_rest_LAYOUT": {
+          "n": 156,
+          "prevalence": 0.3141025641025641,
+          "prevalence_judge": 0.9615384615384616,
+          "agreement": 0.3525641025641026,
+          "kappa": 0.03597650513950079,
+          "pabak": -0.2948717948717948,
+          "precision": 0.32666666666666666,
+          "recall": 1.0,
+          "f1": 0.49246231155778897
+        },
+        "human_vs_rest_LGND": {
+          "n": 189,
+          "prevalence": 0.15343915343915343,
+          "prevalence_judge": 0.20634920634920634,
+          "agreement": 0.8835978835978836,
+          "kappa": 0.6073654390934844,
+          "pabak": 0.7671957671957672,
+          "precision": 0.5897435897435898,
+          "recall": 0.7931034482758621,
+          "f1": 0.6764705882352942
+        },
+        "judge_vs_rest_LGND": {
+          "n": 189,
+          "prevalence": 0.15343915343915343,
+          "prevalence_judge": 0.2804232804232804,
+          "agreement": 0.873015873015873,
+          "kappa": 0.634900193174501,
+          "pabak": 0.746031746031746,
+          "precision": 0.5471698113207547,
+          "recall": 1.0,
+          "f1": 0.7073170731707317
+        },
+        "human_vs_rest_TEXT": {
+          "n": 174,
+          "prevalence": 0.9482758620689655,
+          "prevalence_judge": 0.8448275862068966,
+          "agreement": 0.7931034482758621,
+          "kappa": -0.0841121495327104,
+          "pabak": 0.5862068965517242,
+          "precision": 0.9387755102040817,
+          "recall": 0.8363636363636363,
+          "f1": 0.8846153846153846
+        },
+        "judge_vs_rest_TEXT": {
+          "n": 174,
+          "prevalence": 0.9482758620689655,
+          "prevalence_judge": 1.0,
+          "agreement": 0.9482758620689655,
+          "kappa": 0.0,
+          "pabak": 0.896551724137931,
+          "precision": 0.9482758620689655,
+          "recall": 1.0,
+          "f1": 0.9734513274336283
+        },
+        "human_vs_rest_QUALITY": {
+          "n": 207,
+          "prevalence": 0.0,
+          "prevalence_judge": 0.0,
+          "agreement": 1.0,
+          "kappa": null,
+          "pabak": 1.0,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "judge_vs_rest_QUALITY": {
+          "n": 207,
+          "prevalence": 0.0,
+          "prevalence_judge": 0.05314009661835749,
+          "agreement": 0.9468599033816425,
+          "kappa": 0.0,
+          "pabak": 0.893719806763285,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        }
+      },
+      "adequacy": {
+        "qwk": 0.12697160883280756,
+        "qwk_min": 0.7,
+        "loo_human": 0.507798695490936,
+        "loo_judge": 0.15563000121504567,
+        "degradation": 0.35216869427589037,
+        "max_degradation": 0.1,
+        "smd": -1.6062951296691026,
+        "max_smd": 0.15,
+        "adequate": false
+      }
+    }
+  ]
+}
