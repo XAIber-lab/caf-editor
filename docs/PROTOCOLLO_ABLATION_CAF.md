@@ -538,3 +538,107 @@ Senza il braccio grande il risultato resterebbe un aggregato nullo con due anedo
   rigenerati il 26 novembre e dicono 209 contro 7 (la deriva 36 contro 0), cosi' la
   stratificazione e' coerente fra i bracci: prima `manifest_control.csv` portava ancora la
   lettura vecchia e vinceva lei nel concatenamento.
+
+
+## 17. Il braccio Fix: una passata di correzione guidata dal verdetto (26 nov 2026)
+
+Preparato il 26 novembre con `ablation_fix.py`, **provato a secco e non lanciato**. Il
+disegno e' fissato prima dei dati, come la regola della sez. 15 della preregistrazione.
+
+### 17.1 Perche'
+
+La sez. 16 dice che le clausole nel prompt aiutano dove il modello **aggiunge** contenuto e
+danneggiano dove lo **modifica**: su EDIT l'esecuzione sale da 70,8% a 85,9% e l'esito
+positivo scende da 41,7% a 19,4%. Le clausole non possono aggiustare quel caso, perche'
+agiscono prima di vedere il risultato. Il passo Fix agisce dopo: legge il verdetto del
+giudice, mappa le famiglie di errore sulle correzioni di `caf_engine.fix` e rimanda
+l'immagine al modello con l'istruzione di correggere quello e nient'altro.
+
+E' la meta' del framework che il braccio Control non misura, ed e' la tesi del progetto: il
+loop col giudice dentro, non il prompt piu' lungo.
+
+### 17.2 Disegno
+
+**Appaiato per item.** La stessa coppia ha l'Accuracy del braccio CAF e quella dopo il Fix,
+giudicate dallo stesso giudice con la stessa domanda.
+
+**L'immagine di partenza del Fix e' l'output del braccio CAF**, non il BEFORE: il Fix
+corregge l'artefatto, non rifa' la richiesta. Per il giudice, invece, il BEFORE resta
+l'originale e la richiesta resta quella del corpus **per intero**: verificato su 181 righe su
+181 che il `prompt_text` del manifest del Fix e' identico a quello del pannello CAF, quindi la
+domanda non cambia fra i pannelli.
+
+**Una passata, con tutte le correzioni applicabili insieme.** `caf_engine.fix` propone le
+correzioni una alla volta, una variante per fix. Qui si compongono in un unico prompt, nello
+ordine delle famiglie della tassonomia. E' la richiesta esplicita dell'autore senior ("di
+quelle applicabili vengono applicate tutte in batteria e si valuta l'errore") ed e' l'unica
+forma che sta nel tempo rimasto; la versione una alla volta resta possibile sugli stessi
+item, perche' i verdetti sono grezzi.
+
+**La richiesta dentro i modelli di fix e' la sola prima riga** del prompt del corpus. Il
+prompt del corpus porta anche il conteggio degli elementi, le righe "Do not ..." e la
+clausola di salvaguardia che autorizza a non fare niente: dentro un prompt di Fix quella
+clausola si contraddice da se', perche' il Fix esiste per correggere.
+
+**Selezione condizionata all'esito, dichiarata.** Entrano solo le coppie che il giudice
+**non** ha accettato (`route` diverso da `auto_accept`): dove non c'e' errore il Fix non ha
+niente da correggere, e includerle diluirebbe l'effetto con zeri. Il confronto resta
+appaiato **dentro** quelle coppie e non si estende alle altre. Campione: 150 per cella, seme
+20261127.
+
+### 17.3 Ipotesi, dichiarate prima
+
+- **H5.** Sulle coppie selezionate, l'Accuracy dopo il Fix e' maggiore di quella del braccio
+  CAF. Seme di stima: +0,21 su 4 dal campione piccolo del precedente Gemini, mai confermato.
+- **H6.** Il recupero e' **maggiore su EDIT** che su GENERATE, perche' su EDIT il braccio CAF
+  lascia piu' da correggere.
+- **H7.** Il recupero e' maggiore dove il verdetto segnala famiglie che hanno una correzione
+  diretta (LAYOUT, COLOR, UNREQ, OVERGEN) che dove segnala TEXT, corretta piu' debolmente.
+
+### 17.4 Verificato a secco sul gold giudicato
+
+Su `analisi/ablation/eval_exec` (216 item, giudicati il 26 nov), con 18 per cella:
+
+- 195 candidati su 216 (21 accettati dal giudice escono), **181 con almeno una correzione a
+  pagamento**; 14 escono perche' le loro correzioni sono tutte locali o nessuna.
+- 12 celle, da 8 a 18 per cella: lo squilibrio e' inevitabile, perche' il numero di coppie
+  non accettate per cella varia (GENERATE/scatter ne ha 8).
+- Famiglie da correggere: LAYOUT 51,9%, COLOR 37,6%, OVERGEN 30,9%, UNREQ 29,8%, TEXT 19,9%,
+  LGND 19,3%, NOACT 9,4%, QUALITY 1,1%. Regole: RAC-001 su 177, VVC-002 su 54, TCV-001 su 36,
+  TCV-002 su 2.
+- Accuracy media del braccio CAF su queste 181: **1,751**, piu' bassa dell'1,98 del braccio
+  intero, come deve essere dato che sono le non accettate.
+- Preventivo: **11,67 $**. Catena provata con `ablation_run.py --arm fix --dry-run`: 181 item,
+  12 celle, zero immagini di partenza mancanti.
+
+### 17.5 Limiti da dichiarare
+
+- **I fix locali non entrano mai.** VVC-001 normalizza la tela, ma il percorso di generazione
+  di `ablation_run.py` ripristina gia' l'aspetto originale, quindi non c'e' niente da
+  normalizzare: 0 su 181. Il braccio Fix qui e' interamente una passata di prompt.
+- **TEXT senza OCR.** I modelli di TCV-001 vorrebbero i testi persi, che si otterrebbero
+  confrontando l'OCR delle due immagini. Senza OCR il modello riceve la formulazione generica
+  "the original labels", quindi TEXT e' corretta piu' debolmente delle altre famiglie. E'
+  l'ipotesi H7.
+- **Selezione condizionata**: i risultati non si estendono alle coppie accettate.
+- **Una sola passata**: niente iterazione fino a convergenza, che e' la forma piena del loop.
+  Si dichiara come limite e come lavoro futuro.
+
+### 17.6 Comandi
+
+Il braccio sul corpus aspetta la fine del giudizio del braccio CAF. Lo script **si rifiuta**
+di lavorare su un report parziale, perche' pescherebbe in silenzio solo fra le coppie
+giudicate per prime:
+
+    python ablation_fix.py                     # corpus, 150 per cella, niente speso
+    python ablation_run.py --arm fix --manifest analisi/ablation_fix/fix_manifest.csv \
+        --out analisi/ablation_fix --input-col input_path --workers 12 --budget 120
+    python ablation_manifest.py --arm fix --manifest analisi/ablation_fix/fix_manifest.csv \
+        --dir analisi/ablation_fix
+    python evaluate_outputs.py --gold analisi/ablation_fix/manifest_fix.csv \
+        --prompt-version v3 --backend vllm --out-dir analisi/ablation_fix/eval_fix \
+        --no-annotate --resume
+
+Sul gold, se serve una prova a 11,67 $ prima di impegnare il corpus, bastano
+`--eval analisi/ablation/eval_exec --arm-results analisi/ablation/exec_results.csv
+--manifest analisi/ablation/manifest_exec.csv --out analisi/ablation_fix_gold --per-cell 18`.

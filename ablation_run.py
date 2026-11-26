@@ -162,7 +162,8 @@ def _attendi_uno(futuri):
 
 def main() -> int:
     ap = argparse.ArgumentParser()
-    ap.add_argument("--arm", choices=["control", "exec", "drift"], required=True)
+    ap.add_argument("--arm", choices=["control", "exec", "drift", "fix"],
+                    required=True)
     ap.add_argument("--out", default=OUT_DEFAULT)
     ap.add_argument("--manifest", default=MANIFEST,
                     help="gold_manifest.csv (default) oppure corpus_manifest.csv")
@@ -176,6 +177,10 @@ def main() -> int:
                     help="orario di arresto, formato 2026-12-01 09:00")
     ap.add_argument("--max-error-rate", type=float, default=10.0,
                     help="percentuale di errori oltre la quale la run si ferma")
+    ap.add_argument("--input-col", default="before_path",
+                    help="colonna del manifest con l'immagine di partenza; il "
+                         "braccio fix corregge l'output del braccio CAF, quindi "
+                         "passa input_path")
     ap.add_argument("--dry-run", action="store_true",
                     help="verifica item, prompt e percorsi senza chiamare l'API")
     a = ap.parse_args()
@@ -187,7 +192,10 @@ def main() -> int:
         items = items[:a.limit]
     celle = Counter((i["row"]["chart_type"], i["row"]["category"],
                      i["row"].get("method", "")) for i in items)
-    mancanti = [i for i in items if not os.path.exists(i["row"]["before_path"])]
+    def _ingresso(r):
+        return r.get(a.input_col) or r["before_path"]
+
+    mancanti = [i for i in items if not os.path.exists(_ingresso(i["row"]))]
     da_fare = [i for i in items
                if not fatto(percorso_png(a.out, a.arm, i["row"]))]
 
@@ -195,7 +203,7 @@ def main() -> int:
     print(f"braccio {a.arm}: {len(items)} item, {len(celle)} celle, "
           f"{dim if len(dim) > 1 else dim[0]} per cella")
     print(f"manifest: {os.path.relpath(a.manifest, ROOT)}  regime: {a.method}")
-    print(f"BEFORE mancanti: {len(mancanti)}")
+    print(f"immagini di partenza mancanti ({a.input_col}): {len(mancanti)}")
     print(f"gia' generati: {len(items) - len(da_fare)}  da generare: {len(da_fare)}")
     preventivo = len(da_fare) * COST_PER_IMAGE
     print(f"preventivo: {len(da_fare)} x {COST_PER_IMAGE:.4f} $ = {preventivo:.2f} $")
@@ -259,7 +267,7 @@ def main() -> int:
             t = time.time()
             err = ""
             try:
-                genera(client, r["before_path"], i["prompt"], out_path)
+                genera(client, _ingresso(r), i["prompt"], out_path)
             except Exception as exc:          # noqa: BLE001
                 err = f"{type(exc).__name__}: {exc}"[:300]
             riga = {"pair_id": r["pair_id"], "arm": a.arm,
