@@ -1,4 +1,4 @@
-pair_id,chart_type,category,method,run_name,source_image_name,total_elements,target_id,before_path,after_path,prompt_text,arm,clauses,n_clauses,clausola_salvaguardia,arm_prompt
+pair_id,chart_type,category,method,run_name,source_image_name,total_elements,target_id,before_path,after_path,prompt_text,arm,clauses,n_clauses,clausola_salvaguardia,forma_salvaguardia,arm_prompt
 gold_bar_DELETE_zero_00,bar,DELETE,zero,bulk_seq_000200,1047.png,2,1,bulk_runs\bulk_seq_000200\outputs\zero\DELETE\bar\r01047_c03_1047_original.png,bulk_runs\bulk_seq_000200\outputs\zero\DELETE\bar\r01047_c03_1047_zero.png,"Remove the bar with id=1.
 The chart contains 2 bars.
 
@@ -13,7 +13,7 @@ Do not modify remaining bars.
 
 Do not change axes or labels.
 
-Preserve resolution.",baseline,,0,1,"Remove the bar with id=1.
+Preserve resolution.",baseline,,0,1,important,"Remove the bar with id=1.
 The chart contains 2 bars.
 
 IMPORTANT: The id=1 may not be explicitly labeled in the image.
@@ -42,7 +42,7 @@ Do not modify remaining bars.
 
 Do not change axes or labels.
 
-Preserve resolution.",baseline,,0,1,"Remove the bar with id=2.
+Preserve resolution.",baseline,,0,1,important,"Remove the bar with id=2.
 The chart contains 3 bars.
 
 IMPORTANT: The id=2 may not be explicitly labeled in the image.
@@ -71,7 +71,7 @@ Do not modify remaining bars.
 
 Do not change axes or labels.
 
-Preserve resolution.",baseline,,0,1,"Remove the bar with id=2.
+Preserve resolution.",baseline,,0,1,important,"Remove the bar with id=2.
 The chart contains 3 bars.
 
 IMPORTANT: The id=2 may not be explicitly labeled in the image.
@@ -100,7 +100,7 @@ Do not modify remaining bars.
 
 Do not change axes or labels.
 
-Preserve resolution.",baseline,,0,1,"Remove the bar with id=2.
+Preserve resolution.",baseline,,0,1,important,"Remove the bar with id=2.
 The chart contains 3 bars.
 
 IMPORTANT: The id=2 may not be explicitly labeled in the image.
@@ -129,7 +129,7 @@ Do not modify remaining bars.
 
 Do not change axes or labels.
 
-Preserve resolution.",baseline,,0,1,"Remove the bar with id=2.
+Preserve resolution.",baseline,,0,1,important,"Remove the bar with id=2.
 The chart contains 4 bars.
 
 IMPORTANT: The id=2 may not be explicitly labeled in the image.
@@ -158,7 +158,7 @@ Do not modify remaining bars.
 
 Do not change axes or labels.
 
-Preserve resolution.",baseline,,0,1,"Remove the bar with id=2.
+Preserve resolution.",baseline,,0,1,important,"Remove the bar with id=2.
 The chart contains 4 bars.
 
 IMPORTANT: The id=2 may not be explicitly labeled in the image.
@@ -187,7 +187,7 @@ Do not modify remaining bars.
 
 Do not change axes or labels.
 
-Preserve resolution.",baseline,,0,1,"Remove the bar with id=2.
+Preserve resolution.",baseline,,0,1,important,"Remove the bar with id=2.
 The chart contains 4 bars.
 
 IMPORTANT: The id=2 may not be explicitly labeled in the image.
@@ -216,7 +216,7 @@ Do not modify remaining bars.
 
 Do not change axes or labels.
 
-Preserve resolution.",baseline,,0,1,"Remove the bar with id=2.
+Preserve resolution.",baseline,,0,1,important,"Remove the bar with id=2.
 The chart contains 4 bars.
 
 IMPORTANT: The id=2 may not be explicitly labeled in the image.
@@ -245,7 +245,7 @@ Do not modify remaining bars.
 
 Do not change axes or labels.
 
-Preserve resolution.",baseline,,0,1,"Remove the bar with id=2.
+Preserve resolution.",baseline,,0,1,important,"Remove the bar with id=2.
 The chart contains 4 bars.
 
 IMPORTANT: The id=2 may not be explicitly labeled in the image.
@@ -274,7 +274,7 @@ Do not modify remaining bars.
 
 Do not change axes or labels.
 
-Preserve resolution.",baseline,,0,1,"Remove the bar with id=2.
+Preserve resolution.",baseline,,0,1,important,"Remove the bar with id=2.
 The chart contains 4 bars.
 
 IMPORTANT: The id=2 may not be explicitly labeled in the image.
@@ -303,7 +303,7 @@ Do not modify remaining bars.
 
 Do not change axes or labels.
 
-Preserve resolution.",baseline,,0,1,"Remove the bar with id=3.
+Preserve resolution.",baseline,,0,1,important,"Remove the bar with id=3.
 The chart contains 5 bars.
 
 IMPORTANT: The id=3 may not be explicitly labeled in the image.
@@ -332,7 +332,7 @@ Do not modify remaining bars.
 
 Do not change axes or labels.
 
-Preserve resolution.",baseline,,0,1,"Remove the bar with id=3.
+Preserve resolution.",baseline,,0,1,important,"Remove the bar with id=3.
 The chart contains 5 bars.
 
 IMPORTANT: The id=3 may not be explicitly labeled in the image.
@@ -361,7 +361,7 @@ Do not modify remaining bars.
 
 Do not change axes or labels.
 
-Preserve resolution.",baseline,,0,1,"Remove the bar with id=3.
+Preserve resolution.",baseline,,0,1,important,"Remove the bar with id=3.
 The chart contains 5 bars.
 
 IMPORTANT: The id=3 may not be explicitly labeled in the image.
@@ -390,7 +390,7 @@ Do not modify remaining bars.
 
 Do not change axes or labels.
 
-Preserve resolution.",baseline,,0,1,"Remove the bar with id=3.
+Preserve resolution.",baseline,,0,1,important,"Remove the bar with id=3.
 The chart contains 6 bars.
 
 IMPORTANT: The id=3 may not be explicitly labeled in the image.
@@ -419,7 +419,7 @@ Do not modify remaining bars.
 
 Do not change axes or labels.
 
-Preserve resolution.",baseline,,0,1,"Remove the bar with id=2.
+Preserve resolution.",baseline,,0,1,important,"Remove the bar with id=2.
 The chart contains 6 bars.
 
 IMPORTANT: The id=2 may not be explicitly labeled in the image.
@@ -448,7 +448,7 @@ Do not modify remaining bars.
 
 Do not change axes or labels.
 
-Preserve resolution.",baseline,,0,1,"Remove the bar with id=3.
+Preserve resolution.",baseline,,0,1,important,"Remove the bar with id=3.
 The chart contains 6 bars.
 
 IMPORTANT: The id=3 may not be explicitly labeled in the image.
@@ -477,7 +477,7 @@ Do not modify remaining bars.
 
 Do not change axes or labels.
 
-Preserve resolution.",baseline,,0,1,"Remove the bar with id=6.
+Preserve resolution.",baseline,,0,1,important,"Remove the bar with id=6.
 The chart contains 7 bars.
 
 IMPORTANT: The id=6 may not be explicitly labeled in the image.
@@ -506,7 +506,7 @@ Do not modify remaining bars.
 
 Do not change axes or labels.
 
-Preserve resolution.",baseline,,0,1,"Remove the bar with id=4.
+Preserve resolution.",baseline,,0,1,important,"Remove the bar with id=4.
 The chart contains 8 bars.
 
 IMPORTANT: The id=4 may not be explicitly labeled in the image.
@@ -531,7 +531,7 @@ Do not modify spacing, size, or alignment.
 
 Do not change axes or labels.
 
-Do not add or remove bars.",baseline,,0,0,"Change only the colour of all bars.
+Do not add or remove bars.",baseline,,0,1,fallback,"Change only the colour of all bars.
 
 Choose colours that are clearly different so the change is visible.
 
@@ -552,7 +552,7 @@ Do not modify spacing, size, or alignment.
 
 Do not change axes or labels.
 
-Do not add or remove bars.",baseline,,0,0,"Change only the colour of all bars.
+Do not add or remove bars.",baseline,,0,1,fallback,"Change only the colour of all bars.
 
 Choose colours that are clearly different so the change is visible.
 
@@ -573,7 +573,7 @@ Do not modify spacing, size, or alignment.
 
 Do not change axes or labels.
 
-Do not add or remove bars.",baseline,,0,0,"Change only the colour of all bars.
+Do not add or remove bars.",baseline,,0,1,fallback,"Change only the colour of all bars.
 
 Choose colours that are clearly different so the change is visible.
 
@@ -594,7 +594,7 @@ Do not modify spacing, size, or alignment.
 
 Do not change axes or labels.
 
-Do not add or remove bars.",baseline,,0,0,"Change only the colour of all bars.
+Do not add or remove bars.",baseline,,0,1,fallback,"Change only the colour of all bars.
 
 Choose colours that are clearly different so the change is visible.
 
@@ -615,7 +615,7 @@ Do not modify spacing, size, or alignment.
 
 Do not change axes or labels.
 
-Do not add or remove bars.",baseline,,0,0,"Change only the colour of all bars.
+Do not add or remove bars.",baseline,,0,1,fallback,"Change only the colour of all bars.
 
 Choose colours that are clearly different so the change is visible.
 
@@ -636,7 +636,7 @@ Do not modify spacing, size, or alignment.
 
 Do not change axes or labels.
 
-Do not add or remove bars.",baseline,,0,0,"Change only the colour of all bars.
+Do not add or remove bars.",baseline,,0,1,fallback,"Change only the colour of all bars.
 
 Choose colours that are clearly different so the change is visible.
 
@@ -657,7 +657,7 @@ Do not modify spacing, size, or alignment.
 
 Do not change axes or labels.
 
-Do not add or remove bars.",baseline,,0,0,"Change only the colour of all bars.
+Do not add or remove bars.",baseline,,0,1,fallback,"Change only the colour of all bars.
 
 Choose colours that are clearly different so the change is visible.
 
@@ -678,7 +678,7 @@ Do not modify spacing, size, or alignment.
 
 Do not change axes or labels.
 
-Do not add or remove bars.",baseline,,0,0,"Change only the colour of all bars.
+Do not add or remove bars.",baseline,,0,1,fallback,"Change only the colour of all bars.
 
 Choose colours that are clearly different so the change is visible.
 
@@ -699,7 +699,7 @@ Do not modify spacing, size, or alignment.
 
 Do not change axes or labels.
 
-Do not add or remove bars.",baseline,,0,0,"Change only the colour of all bars.
+Do not add or remove bars.",baseline,,0,1,fallback,"Change only the colour of all bars.
 
 Choose colours that are clearly different so the change is visible.
 
@@ -720,7 +720,7 @@ Do not modify spacing, size, or alignment.
 
 Do not change axes or labels.
 
-Do not add or remove bars.",baseline,,0,0,"Change only the colour of all bars.
+Do not add or remove bars.",baseline,,0,1,fallback,"Change only the colour of all bars.
 
 Choose colours that are clearly different so the change is visible.
 
@@ -741,7 +741,7 @@ Do not modify spacing, size, or alignment.
 
 Do not change axes or labels.
 
-Do not add or remove bars.",baseline,,0,0,"Change only the colour of all bars.
+Do not add or remove bars.",baseline,,0,1,fallback,"Change only the colour of all bars.
 
 Choose colours that are clearly different so the change is visible.
 
@@ -762,7 +762,7 @@ Do not modify spacing, size, or alignment.
 
 Do not change axes or labels.
 
-Do not add or remove bars.",baseline,,0,0,"Change only the colour of all bars.
+Do not add or remove bars.",baseline,,0,1,fallback,"Change only the colour of all bars.
 
 Choose colours that are clearly different so the change is visible.
 
@@ -783,7 +783,7 @@ Do not modify spacing, size, or alignment.
 
 Do not change axes or labels.
 
-Do not add or remove bars.",baseline,,0,0,"Change only the colour of all bars.
+Do not add or remove bars.",baseline,,0,1,fallback,"Change only the colour of all bars.
 
 Choose colours that are clearly different so the change is visible.
 
@@ -804,7 +804,7 @@ Do not modify spacing, size, or alignment.
 
 Do not change axes or labels.
 
-Do not add or remove bars.",baseline,,0,0,"Change only the colour of all bars.
+Do not add or remove bars.",baseline,,0,1,fallback,"Change only the colour of all bars.
 
 Choose colours that are clearly different so the change is visible.
 
@@ -825,7 +825,7 @@ Do not modify spacing, size, or alignment.
 
 Do not change axes or labels.
 
-Do not add or remove bars.",baseline,,0,0,"Change only the colour of all bars.
+Do not add or remove bars.",baseline,,0,1,fallback,"Change only the colour of all bars.
 
 Choose colours that are clearly different so the change is visible.
 
@@ -846,7 +846,7 @@ Do not modify spacing, size, or alignment.
 
 Do not change axes or labels.
 
-Do not add or remove bars.",baseline,,0,0,"Change only the colour of all bars.
+Do not add or remove bars.",baseline,,0,1,fallback,"Change only the colour of all bars.
 
 Choose colours that are clearly different so the change is visible.
 
@@ -863,7 +863,7 @@ Do not modify spacing, size, or alignment.
 
 Do not change axes or labels.
 
-Do not add or remove bars.",baseline,,0,0,"Change only the colour of all bars.
+Do not add or remove bars.",baseline,,0,0,,"Change only the colour of all bars.
 
 Do not modify spacing, size, or alignment.
 
@@ -880,7 +880,7 @@ Do not modify spacing, size, or alignment.
 
 Do not change axes or labels.
 
-Do not add or remove bars.",baseline,,0,0,"Change only the colour of all bars.
+Do not add or remove bars.",baseline,,0,1,fallback,"Change only the colour of all bars.
 
 Choose colours that are clearly different so the change is visible.
 
@@ -905,7 +905,7 @@ Do not remove existing bars.
 
 Do not modify axes or text.
 
-Preserve resolution.",baseline,,0,1,"The chart contains 2 bars.
+Preserve resolution.",baseline,,0,1,important,"The chart contains 2 bars.
 
 Add between 2 and 5 new bars.
 
@@ -934,7 +934,7 @@ Do not remove existing bars.
 
 Do not modify axes or text.
 
-Preserve resolution.",baseline,,0,1,"The chart contains 2 bars.
+Preserve resolution.",baseline,,0,1,important,"The chart contains 2 bars.
 
 Add between 2 and 5 new bars.
 
@@ -963,7 +963,7 @@ Do not remove existing bars.
 
 Do not modify axes or text.
 
-Preserve resolution.",baseline,,0,1,"The chart contains 3 bars.
+Preserve resolution.",baseline,,0,1,important,"The chart contains 3 bars.
 
 Add between 2 and 5 new bars.
 
@@ -992,7 +992,7 @@ Do not remove existing bars.
 
 Do not modify axes or text.
 
-Preserve resolution.",baseline,,0,1,"The chart contains 3 bars.
+Preserve resolution.",baseline,,0,1,important,"The chart contains 3 bars.
 
 Add between 2 and 5 new bars.
 
@@ -1021,7 +1021,7 @@ Do not remove existing bars.
 
 Do not modify axes or text.
 
-Preserve resolution.",baseline,,0,1,"The chart contains 4 bars.
+Preserve resolution.",baseline,,0,1,important,"The chart contains 4 bars.
 
 Add between 2 and 5 new bars.
 
@@ -1050,7 +1050,7 @@ Do not remove existing bars.
 
 Do not modify axes or text.
 
-Preserve resolution.",baseline,,0,1,"The chart contains 4 bars.
+Preserve resolution.",baseline,,0,1,important,"The chart contains 4 bars.
 
 Add between 2 and 5 new bars.
 
@@ -1079,7 +1079,7 @@ Do not remove existing bars.
 
 Do not modify axes or text.
 
-Preserve resolution.",baseline,,0,1,"The chart contains 4 bars.
+Preserve resolution.",baseline,,0,1,important,"The chart contains 4 bars.
 
 Add between 2 and 5 new bars.
 
@@ -1108,7 +1108,7 @@ Do not remove existing bars.
 
 Do not modify axes or text.
 
-Preserve resolution.",baseline,,0,1,"The chart contains 4 bars.
+Preserve resolution.",baseline,,0,1,important,"The chart contains 4 bars.
 
 Add between 2 and 5 new bars.
 
@@ -1137,7 +1137,7 @@ Do not remove existing bars.
 
 Do not modify axes or text.
 
-Preserve resolution.",baseline,,0,1,"The chart contains 4 bars.
+Preserve resolution.",baseline,,0,1,important,"The chart contains 4 bars.
 
 Add between 2 and 5 new bars.
 
@@ -1166,7 +1166,7 @@ Do not remove existing bars.
 
 Do not modify axes or text.
 
-Preserve resolution.",baseline,,0,1,"The chart contains 5 bars.
+Preserve resolution.",baseline,,0,1,important,"The chart contains 5 bars.
 
 Add between 2 and 5 new bars.
 
@@ -1195,7 +1195,7 @@ Do not remove existing bars.
 
 Do not modify axes or text.
 
-Preserve resolution.",baseline,,0,1,"The chart contains 5 bars.
+Preserve resolution.",baseline,,0,1,important,"The chart contains 5 bars.
 
 Add between 2 and 5 new bars.
 
@@ -1224,7 +1224,7 @@ Do not remove existing bars.
 
 Do not modify axes or text.
 
-Preserve resolution.",baseline,,0,1,"The chart contains 5 bars.
+Preserve resolution.",baseline,,0,1,important,"The chart contains 5 bars.
 
 Add between 2 and 5 new bars.
 
@@ -1253,7 +1253,7 @@ Do not remove existing bars.
 
 Do not modify axes or text.
 
-Preserve resolution.",baseline,,0,1,"The chart contains 5 bars.
+Preserve resolution.",baseline,,0,1,important,"The chart contains 5 bars.
 
 Add between 2 and 5 new bars.
 
@@ -1282,7 +1282,7 @@ Do not remove existing bars.
 
 Do not modify axes or text.
 
-Preserve resolution.",baseline,,0,1,"The chart contains 6 bars.
+Preserve resolution.",baseline,,0,1,important,"The chart contains 6 bars.
 
 Add between 2 and 5 new bars.
 
@@ -1311,7 +1311,7 @@ Do not remove existing bars.
 
 Do not modify axes or text.
 
-Preserve resolution.",baseline,,0,1,"The chart contains 6 bars.
+Preserve resolution.",baseline,,0,1,important,"The chart contains 6 bars.
 
 Add between 2 and 5 new bars.
 
@@ -1340,7 +1340,7 @@ Do not remove existing bars.
 
 Do not modify axes or text.
 
-Preserve resolution.",baseline,,0,1,"The chart contains 6 bars.
+Preserve resolution.",baseline,,0,1,important,"The chart contains 6 bars.
 
 Add between 2 and 5 new bars.
 
@@ -1369,7 +1369,7 @@ Do not remove existing bars.
 
 Do not modify axes or text.
 
-Preserve resolution.",baseline,,0,1,"The chart contains 6 bars.
+Preserve resolution.",baseline,,0,1,important,"The chart contains 6 bars.
 
 Add between 2 and 5 new bars.
 
@@ -1398,7 +1398,7 @@ Do not remove existing bars.
 
 Do not modify axes or text.
 
-Preserve resolution.",baseline,,0,1,"The chart contains 8 bars.
+Preserve resolution.",baseline,,0,1,important,"The chart contains 8 bars.
 
 Add between 2 and 5 new bars.
 
@@ -1427,7 +1427,7 @@ Do not modify remaining lines.
 
 Do not modify axes, grid, legend, or labels.
 
-Preserve resolution.",baseline,,0,1,"Remove the line with id=1.
+Preserve resolution.",baseline,,0,1,important,"Remove the line with id=1.
 The chart contains 2 lines.
 
 IMPORTANT: The id=1 may not be explicitly labeled in the image.
@@ -1456,7 +1456,7 @@ Do not modify remaining lines.
 
 Do not modify axes, grid, legend, or labels.
 
-Preserve resolution.",baseline,,0,1,"Remove the line with id=1.
+Preserve resolution.",baseline,,0,1,important,"Remove the line with id=1.
 The chart contains 3 lines.
 
 IMPORTANT: The id=1 may not be explicitly labeled in the image.
@@ -1485,7 +1485,7 @@ Do not modify remaining lines.
 
 Do not modify axes, grid, legend, or labels.
 
-Preserve resolution.",baseline,,0,1,"Remove the line with id=2.
+Preserve resolution.",baseline,,0,1,important,"Remove the line with id=2.
 The chart contains 3 lines.
 
 IMPORTANT: The id=2 may not be explicitly labeled in the image.
@@ -1514,7 +1514,7 @@ Do not modify remaining lines.
 
 Do not modify axes, grid, legend, or labels.
 
-Preserve resolution.",baseline,,0,1,"Remove the line with id=2.
+Preserve resolution.",baseline,,0,1,important,"Remove the line with id=2.
 The chart contains 4 lines.
 
 IMPORTANT: The id=2 may not be explicitly labeled in the image.
@@ -1543,7 +1543,7 @@ Do not modify remaining lines.
 
 Do not modify axes, grid, legend, or labels.
 
-Preserve resolution.",baseline,,0,1,"Remove the line with id=2.
+Preserve resolution.",baseline,,0,1,important,"Remove the line with id=2.
 The chart contains 4 lines.
 
 IMPORTANT: The id=2 may not be explicitly labeled in the image.
@@ -1572,7 +1572,7 @@ Do not modify remaining lines.
 
 Do not modify axes, grid, legend, or labels.
 
-Preserve resolution.",baseline,,0,1,"Remove the line with id=3.
+Preserve resolution.",baseline,,0,1,important,"Remove the line with id=3.
 The chart contains 5 lines.
 
 IMPORTANT: The id=3 may not be explicitly labeled in the image.
@@ -1601,7 +1601,7 @@ Do not modify remaining lines.
 
 Do not modify axes, grid, legend, or labels.
 
-Preserve resolution.",baseline,,0,1,"Remove the line with id=3.
+Preserve resolution.",baseline,,0,1,important,"Remove the line with id=3.
 The chart contains 5 lines.
 
 IMPORTANT: The id=3 may not be explicitly labeled in the image.
@@ -1630,7 +1630,7 @@ Do not modify remaining lines.
 
 Do not modify axes, grid, legend, or labels.
 
-Preserve resolution.",baseline,,0,1,"Remove the line with id=3.
+Preserve resolution.",baseline,,0,1,important,"Remove the line with id=3.
 The chart contains 6 lines.
 
 IMPORTANT: The id=3 may not be explicitly labeled in the image.
@@ -1659,7 +1659,7 @@ Do not modify remaining lines.
 
 Do not modify axes, grid, legend, or labels.
 
-Preserve resolution.",baseline,,0,1,"Remove the line with id=4.
+Preserve resolution.",baseline,,0,1,important,"Remove the line with id=4.
 The chart contains 7 lines.
 
 IMPORTANT: The id=4 may not be explicitly labeled in the image.
@@ -1688,7 +1688,7 @@ Do not modify remaining lines.
 
 Do not modify axes, grid, legend, or labels.
 
-Preserve resolution.",baseline,,0,1,"Remove the line with id=2.
+Preserve resolution.",baseline,,0,1,important,"Remove the line with id=2.
 The chart contains 8 lines.
 
 IMPORTANT: The id=2 may not be explicitly labeled in the image.
@@ -1717,7 +1717,7 @@ Do not modify remaining lines.
 
 Do not modify axes, grid, legend, or labels.
 
-Preserve resolution.",baseline,,0,1,"Remove the line with id=5.
+Preserve resolution.",baseline,,0,1,important,"Remove the line with id=5.
 The chart contains 8 lines.
 
 IMPORTANT: The id=5 may not be explicitly labeled in the image.
@@ -1746,7 +1746,7 @@ Do not modify remaining lines.
 
 Do not modify axes, grid, legend, or labels.
 
-Preserve resolution.",baseline,,0,1,"Remove the line with id=5.
+Preserve resolution.",baseline,,0,1,important,"Remove the line with id=5.
 The chart contains 8 lines.
 
 IMPORTANT: The id=5 may not be explicitly labeled in the image.
@@ -1775,7 +1775,7 @@ Do not modify remaining lines.
 
 Do not modify axes, grid, legend, or labels.
 
-Preserve resolution.",baseline,,0,1,"Remove the line with id=5.
+Preserve resolution.",baseline,,0,1,important,"Remove the line with id=5.
 The chart contains 9 lines.
 
 IMPORTANT: The id=5 may not be explicitly labeled in the image.
@@ -1804,7 +1804,7 @@ Do not modify remaining lines.
 
 Do not modify axes, grid, legend, or labels.
 
-Preserve resolution.",baseline,,0,1,"Remove the line with id=5.
+Preserve resolution.",baseline,,0,1,important,"Remove the line with id=5.
 The chart contains 10 lines.
 
 IMPORTANT: The id=5 may not be explicitly labeled in the image.
@@ -1833,7 +1833,7 @@ Do not modify remaining lines.
 
 Do not modify axes, grid, legend, or labels.
 
-Preserve resolution.",baseline,,0,1,"Remove the line with id=5.
+Preserve resolution.",baseline,,0,1,important,"Remove the line with id=5.
 The chart contains 10 lines.
 
 IMPORTANT: The id=5 may not be explicitly labeled in the image.
@@ -1857,7 +1857,7 @@ Do not modify remaining lines.
 
 Do not modify axes, grid, legend, or labels.
 
-Preserve resolution.",baseline,,0,0,"Remove the line with id=6.
+Preserve resolution.",baseline,,0,0,,"Remove the line with id=6.
 The chart contains 12 lines.
 
 If no lines remain, leave the chart empty.
@@ -1881,7 +1881,7 @@ Do not modify remaining lines.
 
 Do not modify axes, grid, legend, or labels.
 
-Preserve resolution.",baseline,,0,1,"Remove the line with id=7.
+Preserve resolution.",baseline,,0,1,important,"Remove the line with id=7.
 The chart contains 12 lines.
 
 IMPORTANT: The id=7 may not be explicitly labeled in the image.
@@ -1910,7 +1910,7 @@ Do not modify remaining lines.
 
 Do not modify axes, grid, legend, or labels.
 
-Preserve resolution.",baseline,,0,1,"Remove the line with id=8.
+Preserve resolution.",baseline,,0,1,important,"Remove the line with id=8.
 The chart contains 14 lines.
 
 IMPORTANT: The id=8 may not be explicitly labeled in the image.
@@ -1935,7 +1935,7 @@ Do not modify axes, grid, labels, or legend structure.
 
 Do not change layout.
 
-Do not add or remove lines.",baseline,,0,0,"Change only the colour of all lines and their points.
+Do not add or remove lines.",baseline,,0,1,fallback,"Change only the colour of all lines and their points.
 
 Choose a clearly different palette so the change is visible.
 
@@ -1956,7 +1956,7 @@ Do not modify axes, grid, labels, or legend structure.
 
 Do not change layout.
 
-Do not add or remove lines.",baseline,,0,0,"Change only the colour of all lines and their points.
+Do not add or remove lines.",baseline,,0,1,fallback,"Change only the colour of all lines and their points.
 
 Choose a clearly different palette so the change is visible.
 
@@ -1977,7 +1977,7 @@ Do not modify axes, grid, labels, or legend structure.
 
 Do not change layout.
 
-Do not add or remove lines.",baseline,,0,0,"Change only the colour of all lines and their points.
+Do not add or remove lines.",baseline,,0,1,fallback,"Change only the colour of all lines and their points.
 
 Choose a clearly different palette so the change is visible.
 
@@ -1998,7 +1998,7 @@ Do not modify axes, grid, labels, or legend structure.
 
 Do not change layout.
 
-Do not add or remove lines.",baseline,,0,0,"Change only the colour of all lines and their points.
+Do not add or remove lines.",baseline,,0,1,fallback,"Change only the colour of all lines and their points.
 
 Choose a clearly different palette so the change is visible.
 
@@ -2019,7 +2019,7 @@ Do not modify axes, grid, labels, or legend structure.
 
 Do not change layout.
 
-Do not add or remove lines.",baseline,,0,0,"Change only the colour of all lines and their points.
+Do not add or remove lines.",baseline,,0,1,fallback,"Change only the colour of all lines and their points.
 
 Choose a clearly different palette so the change is visible.
 
@@ -2040,7 +2040,7 @@ Do not modify axes, grid, labels, or legend structure.
 
 Do not change layout.
 
-Do not add or remove lines.",baseline,,0,0,"Change only the colour of all lines and their points.
+Do not add or remove lines.",baseline,,0,1,fallback,"Change only the colour of all lines and their points.
 
 Choose a clearly different palette so the change is visible.
 
@@ -2057,7 +2057,7 @@ Do not modify axes, grid, labels, or legend structure.
 
 Do not change layout.
 
-Do not add or remove lines.",baseline,,0,0,"Change only the colour of all lines and their points.
+Do not add or remove lines.",baseline,,0,0,,"Change only the colour of all lines and their points.
 
 Do not modify axes, grid, labels, or legend structure.
 
@@ -2074,7 +2074,7 @@ Do not modify axes, grid, labels, or legend structure.
 
 Do not change layout.
 
-Do not add or remove lines.",baseline,,0,0,"Change only the colour of all lines and their points.
+Do not add or remove lines.",baseline,,0,1,fallback,"Change only the colour of all lines and their points.
 
 Choose a clearly different palette so the change is visible.
 
@@ -2095,7 +2095,7 @@ Do not modify axes, grid, labels, or legend structure.
 
 Do not change layout.
 
-Do not add or remove lines.",baseline,,0,0,"Change only the colour of all lines and their points.
+Do not add or remove lines.",baseline,,0,1,fallback,"Change only the colour of all lines and their points.
 
 Choose a clearly different palette so the change is visible.
 
@@ -2116,7 +2116,7 @@ Do not modify axes, grid, labels, or legend structure.
 
 Do not change layout.
 
-Do not add or remove lines.",baseline,,0,0,"Change only the colour of all lines and their points.
+Do not add or remove lines.",baseline,,0,1,fallback,"Change only the colour of all lines and their points.
 
 Choose a clearly different palette so the change is visible.
 
@@ -2137,7 +2137,7 @@ Do not modify axes, grid, labels, or legend structure.
 
 Do not change layout.
 
-Do not add or remove lines.",baseline,,0,0,"Change only the colour of all lines and their points.
+Do not add or remove lines.",baseline,,0,1,fallback,"Change only the colour of all lines and their points.
 
 Choose a clearly different palette so the change is visible.
 
@@ -2158,7 +2158,7 @@ Do not modify axes, grid, labels, or legend structure.
 
 Do not change layout.
 
-Do not add or remove lines.",baseline,,0,0,"Change only the colour of all lines and their points.
+Do not add or remove lines.",baseline,,0,1,fallback,"Change only the colour of all lines and their points.
 
 Choose a clearly different palette so the change is visible.
 
@@ -2179,7 +2179,7 @@ Do not modify axes, grid, labels, or legend structure.
 
 Do not change layout.
 
-Do not add or remove lines.",baseline,,0,0,"Change only the colour of all lines and their points.
+Do not add or remove lines.",baseline,,0,1,fallback,"Change only the colour of all lines and their points.
 
 Choose a clearly different palette so the change is visible.
 
@@ -2200,7 +2200,7 @@ Do not modify axes, grid, labels, or legend structure.
 
 Do not change layout.
 
-Do not add or remove lines.",baseline,,0,0,"Change only the colour of all lines and their points.
+Do not add or remove lines.",baseline,,0,1,fallback,"Change only the colour of all lines and their points.
 
 Choose a clearly different palette so the change is visible.
 
@@ -2221,7 +2221,7 @@ Do not modify axes, grid, labels, or legend structure.
 
 Do not change layout.
 
-Do not add or remove lines.",baseline,,0,0,"Change only the colour of all lines and their points.
+Do not add or remove lines.",baseline,,0,1,fallback,"Change only the colour of all lines and their points.
 
 Choose a clearly different palette so the change is visible.
 
@@ -2242,7 +2242,7 @@ Do not modify axes, grid, labels, or legend structure.
 
 Do not change layout.
 
-Do not add or remove lines.",baseline,,0,0,"Change only the colour of all lines and their points.
+Do not add or remove lines.",baseline,,0,1,fallback,"Change only the colour of all lines and their points.
 
 Choose a clearly different palette so the change is visible.
 
@@ -2263,7 +2263,7 @@ Do not modify axes, grid, labels, or legend structure.
 
 Do not change layout.
 
-Do not add or remove lines.",baseline,,0,0,"Change only the colour of all lines and their points.
+Do not add or remove lines.",baseline,,0,1,fallback,"Change only the colour of all lines and their points.
 
 Choose a clearly different palette so the change is visible.
 
@@ -2284,7 +2284,7 @@ Do not modify axes, grid, labels, or legend structure.
 
 Do not change layout.
 
-Do not add or remove lines.",baseline,,0,0,"Change only the colour of all lines and their points.
+Do not add or remove lines.",baseline,,0,1,fallback,"Change only the colour of all lines and their points.
 
 Choose a clearly different palette so the change is visible.
 
@@ -2306,7 +2306,7 @@ Keep visual style consistent.
 
 Add legend entry only if it can be done without changing layout; otherwise skip legend changes.
 
-Do not modify axes.",baseline,,0,1,"The chart contains 2 lines.
+Do not modify axes.",baseline,,0,1,important,"The chart contains 2 lines.
 
 Add between 1 and 3 new lines.
 
@@ -2329,7 +2329,7 @@ Keep visual style consistent.
 
 Add legend entry only if it can be done without changing layout; otherwise skip legend changes.
 
-Do not modify axes.",baseline,,0,1,"The chart contains 2 lines.
+Do not modify axes.",baseline,,0,1,important,"The chart contains 2 lines.
 
 Add between 1 and 3 new lines.
 
@@ -2352,7 +2352,7 @@ Keep visual style consistent.
 
 Add legend entry only if it can be done without changing layout; otherwise skip legend changes.
 
-Do not modify axes.",baseline,,0,1,"The chart contains 3 lines.
+Do not modify axes.",baseline,,0,1,important,"The chart contains 3 lines.
 
 Add between 1 and 3 new lines.
 
@@ -2375,7 +2375,7 @@ Keep visual style consistent.
 
 Add legend entry only if it can be done without changing layout; otherwise skip legend changes.
 
-Do not modify axes.",baseline,,0,1,"The chart contains 4 lines.
+Do not modify axes.",baseline,,0,1,important,"The chart contains 4 lines.
 
 Add between 1 and 3 new lines.
 
@@ -2398,7 +2398,7 @@ Keep visual style consistent.
 
 Add legend entry only if it can be done without changing layout; otherwise skip legend changes.
 
-Do not modify axes.",baseline,,0,1,"The chart contains 4 lines.
+Do not modify axes.",baseline,,0,1,important,"The chart contains 4 lines.
 
 Add between 1 and 3 new lines.
 
@@ -2421,7 +2421,7 @@ Keep visual style consistent.
 
 Add legend entry only if it can be done without changing layout; otherwise skip legend changes.
 
-Do not modify axes.",baseline,,0,1,"The chart contains 5 lines.
+Do not modify axes.",baseline,,0,1,important,"The chart contains 5 lines.
 
 Add between 1 and 3 new lines.
 
@@ -2444,7 +2444,7 @@ Keep visual style consistent.
 
 Add legend entry only if it can be done without changing layout; otherwise skip legend changes.
 
-Do not modify axes.",baseline,,0,1,"The chart contains 5 lines.
+Do not modify axes.",baseline,,0,1,important,"The chart contains 5 lines.
 
 Add between 1 and 3 new lines.
 
@@ -2467,7 +2467,7 @@ Keep visual style consistent.
 
 Add legend entry only if it can be done without changing layout; otherwise skip legend changes.
 
-Do not modify axes.",baseline,,0,1,"The chart contains 6 lines.
+Do not modify axes.",baseline,,0,1,important,"The chart contains 6 lines.
 
 Add between 1 and 3 new lines.
 
@@ -2490,7 +2490,7 @@ Keep visual style consistent.
 
 Add legend entry only if it can be done without changing layout; otherwise skip legend changes.
 
-Do not modify axes.",baseline,,0,1,"The chart contains 7 lines.
+Do not modify axes.",baseline,,0,1,important,"The chart contains 7 lines.
 
 Add between 1 and 3 new lines.
 
@@ -2513,7 +2513,7 @@ Keep visual style consistent.
 
 Add legend entry only if it can be done without changing layout; otherwise skip legend changes.
 
-Do not modify axes.",baseline,,0,1,"The chart contains 7 lines.
+Do not modify axes.",baseline,,0,1,important,"The chart contains 7 lines.
 
 Add between 1 and 3 new lines.
 
@@ -2536,7 +2536,7 @@ Keep visual style consistent.
 
 Add legend entry only if it can be done without changing layout; otherwise skip legend changes.
 
-Do not modify axes.",baseline,,0,1,"The chart contains 8 lines.
+Do not modify axes.",baseline,,0,1,important,"The chart contains 8 lines.
 
 Add between 1 and 3 new lines.
 
@@ -2559,7 +2559,7 @@ Keep visual style consistent.
 
 Add legend entry only if it can be done without changing layout; otherwise skip legend changes.
 
-Do not modify axes.",baseline,,0,1,"The chart contains 8 lines.
+Do not modify axes.",baseline,,0,1,important,"The chart contains 8 lines.
 
 Add between 1 and 3 new lines.
 
@@ -2582,7 +2582,7 @@ Keep visual style consistent.
 
 Add legend entry only if it can be done without changing layout; otherwise skip legend changes.
 
-Do not modify axes.",baseline,,0,1,"The chart contains 9 lines.
+Do not modify axes.",baseline,,0,1,important,"The chart contains 9 lines.
 
 Add between 1 and 3 new lines.
 
@@ -2605,7 +2605,7 @@ Keep visual style consistent.
 
 Add legend entry only if it can be done without changing layout; otherwise skip legend changes.
 
-Do not modify axes.",baseline,,0,1,"The chart contains 10 lines.
+Do not modify axes.",baseline,,0,1,important,"The chart contains 10 lines.
 
 Add between 1 and 3 new lines.
 
@@ -2628,7 +2628,7 @@ Keep visual style consistent.
 
 Add legend entry only if it can be done without changing layout; otherwise skip legend changes.
 
-Do not modify axes.",baseline,,0,1,"The chart contains 10 lines.
+Do not modify axes.",baseline,,0,1,important,"The chart contains 10 lines.
 
 Add between 1 and 3 new lines.
 
@@ -2648,7 +2648,7 @@ Keep visual style consistent.
 
 Add legend entry if necessary.
 
-Do not modify axes.",baseline,,0,0,"The chart contains 12 lines.
+Do not modify axes.",baseline,,0,0,,"The chart contains 12 lines.
 
 Add between 1 and 3 new lines.
 
@@ -2668,7 +2668,7 @@ Keep visual style consistent.
 
 Add legend entry only if it can be done without changing layout; otherwise skip legend changes.
 
-Do not modify axes.",baseline,,0,1,"The chart contains 12 lines.
+Do not modify axes.",baseline,,0,1,important,"The chart contains 12 lines.
 
 Add between 1 and 3 new lines.
 
@@ -2691,7 +2691,7 @@ Keep visual style consistent.
 
 Add legend entry only if it can be done without changing layout; otherwise skip legend changes.
 
-Do not modify axes.",baseline,,0,1,"The chart contains 12 lines.
+Do not modify axes.",baseline,,0,1,important,"The chart contains 12 lines.
 
 Add between 1 and 3 new lines.
 
@@ -2721,7 +2721,7 @@ Do not create new slices.
 
 Preserve resolution and layout.
 
-Only remove one slice. Do not modify any remaining slice.",baseline,,0,1,"Remove the pie slice with id=2.
+Only remove one slice. Do not modify any remaining slice.",baseline,,0,1,important,"Remove the pie slice with id=2.
 The chart contains 3 slices.
 
 IMPORTANT: The id=2 may not be explicitly labeled in the image.
@@ -2758,7 +2758,7 @@ Do not create new slices.
 
 Preserve resolution and layout.
 
-Only remove one slice. Do not modify any remaining slice.",baseline,,0,1,"Remove the pie slice with id=2.
+Only remove one slice. Do not modify any remaining slice.",baseline,,0,1,important,"Remove the pie slice with id=2.
 The chart contains 4 slices.
 
 IMPORTANT: The id=2 may not be explicitly labeled in the image.
@@ -2795,7 +2795,7 @@ Do not create new slices.
 
 Preserve resolution and layout.
 
-Only remove one slice. Do not modify any remaining slice.",baseline,,0,1,"Remove the pie slice with id=3.
+Only remove one slice. Do not modify any remaining slice.",baseline,,0,1,important,"Remove the pie slice with id=3.
 The chart contains 4 slices.
 
 IMPORTANT: The id=3 may not be explicitly labeled in the image.
@@ -2832,7 +2832,7 @@ Do not create new slices.
 
 Preserve resolution and layout.
 
-Only remove one slice. Do not modify any remaining slice.",baseline,,0,1,"Remove the pie slice with id=2.
+Only remove one slice. Do not modify any remaining slice.",baseline,,0,1,important,"Remove the pie slice with id=2.
 The chart contains 4 slices.
 
 IMPORTANT: The id=2 may not be explicitly labeled in the image.
@@ -2869,7 +2869,7 @@ Do not create new slices.
 
 Preserve resolution and layout.
 
-Only remove one slice. Do not modify any remaining slice.",baseline,,0,1,"Remove the pie slice with id=2.
+Only remove one slice. Do not modify any remaining slice.",baseline,,0,1,important,"Remove the pie slice with id=2.
 The chart contains 4 slices.
 
 IMPORTANT: The id=2 may not be explicitly labeled in the image.
@@ -2906,7 +2906,7 @@ Do not create new slices.
 
 Preserve resolution and layout.
 
-Only remove one slice. Do not modify any remaining slice.",baseline,,0,1,"Remove the pie slice with id=3.
+Only remove one slice. Do not modify any remaining slice.",baseline,,0,1,important,"Remove the pie slice with id=3.
 The chart contains 5 slices.
 
 IMPORTANT: The id=3 may not be explicitly labeled in the image.
@@ -2943,7 +2943,7 @@ Do not create new slices.
 
 Preserve resolution and layout.
 
-Only remove one slice. Do not modify any remaining slice.",baseline,,0,1,"Remove the pie slice with id=3.
+Only remove one slice. Do not modify any remaining slice.",baseline,,0,1,important,"Remove the pie slice with id=3.
 The chart contains 5 slices.
 
 IMPORTANT: The id=3 may not be explicitly labeled in the image.
@@ -2980,7 +2980,7 @@ Do not create new slices.
 
 Preserve resolution and layout.
 
-Only remove one slice. Do not modify any remaining slice.",baseline,,0,1,"Remove the pie slice with id=3.
+Only remove one slice. Do not modify any remaining slice.",baseline,,0,1,important,"Remove the pie slice with id=3.
 The chart contains 6 slices.
 
 IMPORTANT: The id=3 may not be explicitly labeled in the image.
@@ -3017,7 +3017,7 @@ Do not create new slices.
 
 Preserve resolution and layout.
 
-Only remove one slice. Do not modify any remaining slice.",baseline,,0,1,"Remove the pie slice with id=3.
+Only remove one slice. Do not modify any remaining slice.",baseline,,0,1,important,"Remove the pie slice with id=3.
 The chart contains 6 slices.
 
 IMPORTANT: The id=3 may not be explicitly labeled in the image.
@@ -3054,7 +3054,7 @@ Do not create new slices.
 
 Preserve resolution and layout.
 
-Only remove one slice. Do not modify any remaining slice.",baseline,,0,1,"Remove the pie slice with id=3.
+Only remove one slice. Do not modify any remaining slice.",baseline,,0,1,important,"Remove the pie slice with id=3.
 The chart contains 6 slices.
 
 IMPORTANT: The id=3 may not be explicitly labeled in the image.
@@ -3091,7 +3091,7 @@ Do not create new slices.
 
 Preserve resolution and layout.
 
-Only remove one slice. Do not modify any remaining slice.",baseline,,0,1,"Remove the pie slice with id=5.
+Only remove one slice. Do not modify any remaining slice.",baseline,,0,1,important,"Remove the pie slice with id=5.
 The chart contains 8 slices.
 
 IMPORTANT: The id=5 may not be explicitly labeled in the image.
@@ -3128,7 +3128,7 @@ Do not create new slices.
 
 Preserve resolution and layout.
 
-Only remove one slice. Do not modify any remaining slice.",baseline,,0,1,"Remove the pie slice with id=4.
+Only remove one slice. Do not modify any remaining slice.",baseline,,0,1,important,"Remove the pie slice with id=4.
 The chart contains 8 slices.
 
 IMPORTANT: The id=4 may not be explicitly labeled in the image.
@@ -3165,7 +3165,7 @@ Do not create new slices.
 
 Preserve resolution and layout.
 
-Only remove one slice. Do not modify any remaining slice.",baseline,,0,1,"Remove the pie slice with id=4.
+Only remove one slice. Do not modify any remaining slice.",baseline,,0,1,important,"Remove the pie slice with id=4.
 The chart contains 8 slices.
 
 IMPORTANT: The id=4 may not be explicitly labeled in the image.
@@ -3202,7 +3202,7 @@ Do not create new slices.
 
 Preserve resolution and layout.
 
-Only remove one slice. Do not modify any remaining slice.",baseline,,0,1,"Remove the pie slice with id=4.
+Only remove one slice. Do not modify any remaining slice.",baseline,,0,1,important,"Remove the pie slice with id=4.
 The chart contains 8 slices.
 
 IMPORTANT: The id=4 may not be explicitly labeled in the image.
@@ -3239,7 +3239,7 @@ Do not create new slices.
 
 Preserve resolution and layout.
 
-Only remove one slice. Do not modify any remaining slice.",baseline,,0,1,"Remove the pie slice with id=5.
+Only remove one slice. Do not modify any remaining slice.",baseline,,0,1,important,"Remove the pie slice with id=5.
 The chart contains 8 slices.
 
 IMPORTANT: The id=5 may not be explicitly labeled in the image.
@@ -3276,7 +3276,7 @@ Do not create new slices.
 
 Preserve resolution and layout.
 
-Only remove one slice. Do not modify any remaining slice.",baseline,,0,1,"Remove the pie slice with id=4.
+Only remove one slice. Do not modify any remaining slice.",baseline,,0,1,important,"Remove the pie slice with id=4.
 The chart contains 8 slices.
 
 IMPORTANT: The id=4 may not be explicitly labeled in the image.
@@ -3313,7 +3313,7 @@ Do not create new slices.
 
 Preserve resolution and layout.
 
-Only remove one slice. Do not modify any remaining slice.",baseline,,0,1,"Remove the pie slice with id=5.
+Only remove one slice. Do not modify any remaining slice.",baseline,,0,1,important,"Remove the pie slice with id=5.
 The chart contains 10 slices.
 
 IMPORTANT: The id=5 may not be explicitly labeled in the image.
@@ -3350,7 +3350,7 @@ Do not create new slices.
 
 Preserve resolution and layout.
 
-Only remove one slice. Do not modify any remaining slice.",baseline,,0,1,"Remove the pie slice with id=5.
+Only remove one slice. Do not modify any remaining slice.",baseline,,0,1,important,"Remove the pie slice with id=5.
 The chart contains 10 slices.
 
 IMPORTANT: The id=5 may not be explicitly labeled in the image.
@@ -3380,7 +3380,7 @@ Do not add or remove slices.
 
 Do not modify layout or size.
 
-Only change colours.",baseline,,0,0,"Change only the colour palette of the pie chart.
+Only change colours.",baseline,,0,1,fallback,"Change only the colour palette of the pie chart.
 The chart contains 3 slices.
 
 Choose a clearly different palette so the change is visible.
@@ -3403,7 +3403,7 @@ Do not add or remove slices.
 
 Do not modify layout or size.
 
-Only change colours.",baseline,,0,0,"Change only the colour palette of the pie chart.
+Only change colours.",baseline,,0,1,fallback,"Change only the colour palette of the pie chart.
 The chart contains 4 slices.
 
 Choose a clearly different palette so the change is visible.
@@ -3426,7 +3426,7 @@ Do not add or remove slices.
 
 Do not modify layout or size.
 
-Only change colours.",baseline,,0,0,"Change only the colour palette of the pie chart.
+Only change colours.",baseline,,0,1,fallback,"Change only the colour palette of the pie chart.
 The chart contains 4 slices.
 
 Choose a clearly different palette so the change is visible.
@@ -3449,7 +3449,7 @@ Do not add or remove slices.
 
 Do not modify layout or size.
 
-Only change colours.",baseline,,0,0,"Change only the colour palette of the pie chart.
+Only change colours.",baseline,,0,1,fallback,"Change only the colour palette of the pie chart.
 The chart contains 4 slices.
 
 Choose a clearly different palette so the change is visible.
@@ -3472,7 +3472,7 @@ Do not add or remove slices.
 
 Do not modify layout or size.
 
-Only change colours.",baseline,,0,0,"Change only the colour palette of the pie chart.
+Only change colours.",baseline,,0,1,fallback,"Change only the colour palette of the pie chart.
 The chart contains 5 slices.
 
 Choose a clearly different palette so the change is visible.
@@ -3495,7 +3495,7 @@ Do not add or remove slices.
 
 Do not modify layout or size.
 
-Only change colours.",baseline,,0,0,"Change only the colour palette of the pie chart.
+Only change colours.",baseline,,0,1,fallback,"Change only the colour palette of the pie chart.
 The chart contains 5 slices.
 
 Choose a clearly different palette so the change is visible.
@@ -3518,7 +3518,7 @@ Do not add or remove slices.
 
 Do not modify layout or size.
 
-Only change colours.",baseline,,0,0,"Change only the colour palette of the pie chart.
+Only change colours.",baseline,,0,1,fallback,"Change only the colour palette of the pie chart.
 The chart contains 5 slices.
 
 Choose a clearly different palette so the change is visible.
@@ -3541,7 +3541,7 @@ Do not add or remove slices.
 
 Do not modify layout or size.
 
-Only change colours.",baseline,,0,0,"Change only the colour palette of the pie chart.
+Only change colours.",baseline,,0,1,fallback,"Change only the colour palette of the pie chart.
 The chart contains 6 slices.
 
 Choose a clearly different palette so the change is visible.
@@ -3564,7 +3564,7 @@ Do not add or remove slices.
 
 Do not modify layout or size.
 
-Only change colours.",baseline,,0,0,"Change only the colour palette of the pie chart.
+Only change colours.",baseline,,0,1,fallback,"Change only the colour palette of the pie chart.
 The chart contains 6 slices.
 
 Choose a clearly different palette so the change is visible.
@@ -3587,7 +3587,7 @@ Do not add or remove slices.
 
 Do not modify layout or size.
 
-Only change colours.",baseline,,0,0,"Change only the colour palette of the pie chart.
+Only change colours.",baseline,,0,1,fallback,"Change only the colour palette of the pie chart.
 The chart contains 6 slices.
 
 Choose a clearly different palette so the change is visible.
@@ -3610,7 +3610,7 @@ Do not add or remove slices.
 
 Do not modify layout or size.
 
-Only change colours.",baseline,,0,0,"Change only the colour palette of the pie chart.
+Only change colours.",baseline,,0,1,fallback,"Change only the colour palette of the pie chart.
 The chart contains 8 slices.
 
 Choose a clearly different palette so the change is visible.
@@ -3633,7 +3633,7 @@ Do not add or remove slices.
 
 Do not modify layout or size.
 
-Only change colours.",baseline,,0,0,"Change only the colour palette of the pie chart.
+Only change colours.",baseline,,0,1,fallback,"Change only the colour palette of the pie chart.
 The chart contains 8 slices.
 
 Choose a clearly different palette so the change is visible.
@@ -3656,7 +3656,7 @@ Do not add or remove slices.
 
 Do not modify layout or size.
 
-Only change colours.",baseline,,0,0,"Change only the colour palette of the pie chart.
+Only change colours.",baseline,,0,1,fallback,"Change only the colour palette of the pie chart.
 The chart contains 8 slices.
 
 Choose a clearly different palette so the change is visible.
@@ -3679,7 +3679,7 @@ Do not add or remove slices.
 
 Do not modify layout or size.
 
-Only change colours.",baseline,,0,0,"Change only the colour palette of the pie chart.
+Only change colours.",baseline,,0,1,fallback,"Change only the colour palette of the pie chart.
 The chart contains 8 slices.
 
 Choose a clearly different palette so the change is visible.
@@ -3702,7 +3702,7 @@ Do not add or remove slices.
 
 Do not modify layout or size.
 
-Only change colours.",baseline,,0,0,"Change only the colour palette of the pie chart.
+Only change colours.",baseline,,0,1,fallback,"Change only the colour palette of the pie chart.
 The chart contains 8 slices.
 
 Choose a clearly different palette so the change is visible.
@@ -3725,7 +3725,7 @@ Do not add or remove slices.
 
 Do not modify layout or size.
 
-Only change colours.",baseline,,0,0,"Change only the colour palette of the pie chart.
+Only change colours.",baseline,,0,1,fallback,"Change only the colour palette of the pie chart.
 The chart contains 9 slices.
 
 Choose a clearly different palette so the change is visible.
@@ -3744,7 +3744,7 @@ Do not add or remove slices.
 
 Do not modify layout or size.
 
-Only change colours.",baseline,,0,0,"Change only the colour palette of the pie chart.
+Only change colours.",baseline,,0,0,,"Change only the colour palette of the pie chart.
 The chart contains 10 slices.
 
 Do not add or remove slices.
@@ -3763,7 +3763,7 @@ Do not add or remove slices.
 
 Do not modify layout or size.
 
-Only change colours.",baseline,,0,0,"Change only the colour palette of the pie chart.
+Only change colours.",baseline,,0,1,fallback,"Change only the colour palette of the pie chart.
 The chart contains 12 slices.
 
 Choose a clearly different palette so the change is visible.
@@ -3789,7 +3789,7 @@ Do not remove existing slices.
 
 Do not add text.
 
-Preserve resolution.",baseline,,0,1,"The chart currently contains 2 slices.
+Preserve resolution.",baseline,,0,1,important,"The chart currently contains 2 slices.
 
 Add between 2 and 5 new slices.
 
@@ -3818,7 +3818,7 @@ Do not remove existing slices.
 
 Do not add text.
 
-Preserve resolution.",baseline,,0,1,"The chart currently contains 4 slices.
+Preserve resolution.",baseline,,0,1,important,"The chart currently contains 4 slices.
 
 Add between 2 and 5 new slices.
 
@@ -3847,7 +3847,7 @@ Do not remove existing slices.
 
 Do not add text.
 
-Preserve resolution.",baseline,,0,1,"The chart currently contains 4 slices.
+Preserve resolution.",baseline,,0,1,important,"The chart currently contains 4 slices.
 
 Add between 2 and 5 new slices.
 
@@ -3876,7 +3876,7 @@ Do not remove existing slices.
 
 Do not add text.
 
-Preserve resolution.",baseline,,0,1,"The chart currently contains 4 slices.
+Preserve resolution.",baseline,,0,1,important,"The chart currently contains 4 slices.
 
 Add between 2 and 5 new slices.
 
@@ -3905,7 +3905,7 @@ Do not remove existing slices.
 
 Do not add text.
 
-Preserve resolution.",baseline,,0,1,"The chart currently contains 5 slices.
+Preserve resolution.",baseline,,0,1,important,"The chart currently contains 5 slices.
 
 Add between 2 and 5 new slices.
 
@@ -3934,7 +3934,7 @@ Do not remove existing slices.
 
 Do not add text.
 
-Preserve resolution.",baseline,,0,1,"The chart currently contains 5 slices.
+Preserve resolution.",baseline,,0,1,important,"The chart currently contains 5 slices.
 
 Add between 2 and 5 new slices.
 
@@ -3963,7 +3963,7 @@ Do not remove existing slices.
 
 Do not add text.
 
-Preserve resolution.",baseline,,0,1,"The chart currently contains 5 slices.
+Preserve resolution.",baseline,,0,1,important,"The chart currently contains 5 slices.
 
 Add between 2 and 5 new slices.
 
@@ -3992,7 +3992,7 @@ Do not remove existing slices.
 
 Do not add text.
 
-Preserve resolution.",baseline,,0,1,"The chart currently contains 6 slices.
+Preserve resolution.",baseline,,0,1,important,"The chart currently contains 6 slices.
 
 Add between 2 and 5 new slices.
 
@@ -4021,7 +4021,7 @@ Do not remove existing slices.
 
 Do not add text.
 
-Preserve resolution.",baseline,,0,1,"The chart currently contains 6 slices.
+Preserve resolution.",baseline,,0,1,important,"The chart currently contains 6 slices.
 
 Add between 2 and 5 new slices.
 
@@ -4050,7 +4050,7 @@ Do not remove existing slices.
 
 Do not add text.
 
-Preserve resolution.",baseline,,0,1,"The chart currently contains 6 slices.
+Preserve resolution.",baseline,,0,1,important,"The chart currently contains 6 slices.
 
 Add between 2 and 5 new slices.
 
@@ -4075,7 +4075,7 @@ Do not remove existing slices.
 
 Do not add text.
 
-Preserve resolution.",baseline,,0,0,"The chart currently contains 8 slices.
+Preserve resolution.",baseline,,0,0,,"The chart currently contains 8 slices.
 
 Add between 2 and 5 new slices.
 
@@ -4100,7 +4100,7 @@ Do not remove existing slices.
 
 Do not add text.
 
-Preserve resolution.",baseline,,0,1,"The chart currently contains 8 slices.
+Preserve resolution.",baseline,,0,1,important,"The chart currently contains 8 slices.
 
 Add between 2 and 5 new slices.
 
@@ -4129,7 +4129,7 @@ Do not remove existing slices.
 
 Do not add text.
 
-Preserve resolution.",baseline,,0,1,"The chart currently contains 8 slices.
+Preserve resolution.",baseline,,0,1,important,"The chart currently contains 8 slices.
 
 Add between 2 and 5 new slices.
 
@@ -4158,7 +4158,7 @@ Do not remove existing slices.
 
 Do not add text.
 
-Preserve resolution.",baseline,,0,1,"The chart currently contains 8 slices.
+Preserve resolution.",baseline,,0,1,important,"The chart currently contains 8 slices.
 
 Add between 2 and 5 new slices.
 
@@ -4187,7 +4187,7 @@ Do not remove existing slices.
 
 Do not add text.
 
-Preserve resolution.",baseline,,0,1,"The chart currently contains 8 slices.
+Preserve resolution.",baseline,,0,1,important,"The chart currently contains 8 slices.
 
 Add between 2 and 5 new slices.
 
@@ -4216,7 +4216,7 @@ Do not remove existing slices.
 
 Do not add text.
 
-Preserve resolution.",baseline,,0,1,"The chart currently contains 8 slices.
+Preserve resolution.",baseline,,0,1,important,"The chart currently contains 8 slices.
 
 Add between 2 and 5 new slices.
 
@@ -4245,7 +4245,7 @@ Do not remove existing slices.
 
 Do not add text.
 
-Preserve resolution.",baseline,,0,1,"The chart currently contains 9 slices.
+Preserve resolution.",baseline,,0,1,important,"The chart currently contains 9 slices.
 
 Add between 2 and 5 new slices.
 
@@ -4274,7 +4274,7 @@ Do not remove existing slices.
 
 Do not add text.
 
-Preserve resolution.",baseline,,0,1,"The chart currently contains 10 slices.
+Preserve resolution.",baseline,,0,1,important,"The chart currently contains 10 slices.
 
 Add between 2 and 5 new slices.
 
@@ -4303,7 +4303,7 @@ Do not modify axes, gridlines, labels, or layout.
 
 Do not create new elements.
 
-Preserve resolution.",baseline,,0,1,"Remove the point with id=10.
+Preserve resolution.",baseline,,0,1,important,"Remove the point with id=10.
 The chart contains 19 points.
 
 IMPORTANT: The id=10 may not be explicitly labeled in the image.
@@ -4332,7 +4332,7 @@ Do not modify axes, gridlines, labels, or layout.
 
 Do not create new elements.
 
-Preserve resolution.",baseline,,0,1,"Remove the point with id=10.
+Preserve resolution.",baseline,,0,1,important,"Remove the point with id=10.
 The chart contains 25 points.
 
 IMPORTANT: The id=10 may not be explicitly labeled in the image.
@@ -4361,7 +4361,7 @@ Do not modify axes, gridlines, labels, or layout.
 
 Do not create new elements.
 
-Preserve resolution.",baseline,,0,1,"Remove the point with id=15.
+Preserve resolution.",baseline,,0,1,important,"Remove the point with id=15.
 The chart contains 30 points.
 
 IMPORTANT: The id=15 may not be explicitly labeled in the image.
@@ -4390,7 +4390,7 @@ Do not modify axes, gridlines, labels, or layout.
 
 Do not create new elements.
 
-Preserve resolution.",baseline,,0,1,"Remove the point with id=15.
+Preserve resolution.",baseline,,0,1,important,"Remove the point with id=15.
 The chart contains 30 points.
 
 IMPORTANT: The id=15 may not be explicitly labeled in the image.
@@ -4419,7 +4419,7 @@ Do not modify axes, gridlines, labels, or layout.
 
 Do not create new elements.
 
-Preserve resolution.",baseline,,0,1,"Remove the point with id=24.
+Preserve resolution.",baseline,,0,1,important,"Remove the point with id=24.
 The chart contains 36 points.
 
 IMPORTANT: The id=24 may not be explicitly labeled in the image.
@@ -4448,7 +4448,7 @@ Do not modify axes, gridlines, labels, or layout.
 
 Do not create new elements.
 
-Preserve resolution.",baseline,,0,1,"Remove the point with id=22.
+Preserve resolution.",baseline,,0,1,important,"Remove the point with id=22.
 The chart contains 40 points.
 
 IMPORTANT: The id=22 may not be explicitly labeled in the image.
@@ -4477,7 +4477,7 @@ Do not modify axes, gridlines, labels, or layout.
 
 Do not create new elements.
 
-Preserve resolution.",baseline,,0,1,"Remove the point with id=25.
+Preserve resolution.",baseline,,0,1,important,"Remove the point with id=25.
 The chart contains 40 points.
 
 IMPORTANT: The id=25 may not be explicitly labeled in the image.
@@ -4506,7 +4506,7 @@ Do not modify axes, gridlines, labels, or layout.
 
 Do not create new elements.
 
-Preserve resolution.",baseline,,0,1,"Remove the point with id=22.
+Preserve resolution.",baseline,,0,1,important,"Remove the point with id=22.
 The chart contains 43 points.
 
 IMPORTANT: The id=22 may not be explicitly labeled in the image.
@@ -4535,7 +4535,7 @@ Do not modify axes, gridlines, labels, or layout.
 
 Do not create new elements.
 
-Preserve resolution.",baseline,,0,1,"Remove the point with id=27.
+Preserve resolution.",baseline,,0,1,important,"Remove the point with id=27.
 The chart contains 50 points.
 
 IMPORTANT: The id=27 may not be explicitly labeled in the image.
@@ -4564,7 +4564,7 @@ Do not modify axes, gridlines, labels, or layout.
 
 Do not create new elements.
 
-Preserve resolution.",baseline,,0,1,"Remove the point with id=33.
+Preserve resolution.",baseline,,0,1,important,"Remove the point with id=33.
 The chart contains 65 points.
 
 IMPORTANT: The id=33 may not be explicitly labeled in the image.
@@ -4588,7 +4588,7 @@ Do not modify axes, gridlines, labels, or layout.
 
 Do not create new elements.
 
-Preserve resolution.",baseline,,0,0,"Remove the points with id=57.
+Preserve resolution.",baseline,,0,0,,"Remove the points with id=57.
 The chart contains 100 points.
 
 Do not change remaining points.
@@ -4612,7 +4612,7 @@ Do not modify axes, gridlines, labels, or layout.
 
 Do not create new elements.
 
-Preserve resolution.",baseline,,0,1,"Remove the point with id=47.
+Preserve resolution.",baseline,,0,1,important,"Remove the point with id=47.
 The chart contains 100 points.
 
 IMPORTANT: The id=47 may not be explicitly labeled in the image.
@@ -4641,7 +4641,7 @@ Do not modify axes, gridlines, labels, or layout.
 
 Do not create new elements.
 
-Preserve resolution.",baseline,,0,1,"Remove the point with id=55.
+Preserve resolution.",baseline,,0,1,important,"Remove the point with id=55.
 The chart contains 100 points.
 
 IMPORTANT: The id=55 may not be explicitly labeled in the image.
@@ -4670,7 +4670,7 @@ Do not modify axes, gridlines, labels, or layout.
 
 Do not create new elements.
 
-Preserve resolution.",baseline,,0,1,"Remove the point with id=27.
+Preserve resolution.",baseline,,0,1,important,"Remove the point with id=27.
 The chart contains 100 points.
 
 IMPORTANT: The id=27 may not be explicitly labeled in the image.
@@ -4699,7 +4699,7 @@ Do not modify axes, gridlines, labels, or layout.
 
 Do not create new elements.
 
-Preserve resolution.",baseline,,0,1,"Remove the point with id=65.
+Preserve resolution.",baseline,,0,1,important,"Remove the point with id=65.
 The chart contains 120 points.
 
 IMPORTANT: The id=65 may not be explicitly labeled in the image.
@@ -4728,7 +4728,7 @@ Do not modify axes, gridlines, labels, or layout.
 
 Do not create new elements.
 
-Preserve resolution.",baseline,,0,1,"Remove the point with id=87.
+Preserve resolution.",baseline,,0,1,important,"Remove the point with id=87.
 The chart contains 134 points.
 
 IMPORTANT: The id=87 may not be explicitly labeled in the image.
@@ -4757,7 +4757,7 @@ Do not modify axes, gridlines, labels, or layout.
 
 Do not create new elements.
 
-Preserve resolution.",baseline,,0,1,"Remove the point with id=75.
+Preserve resolution.",baseline,,0,1,important,"Remove the point with id=75.
 The chart contains 150 points.
 
 IMPORTANT: The id=75 may not be explicitly labeled in the image.
@@ -4786,7 +4786,7 @@ Do not modify axes, gridlines, labels, or layout.
 
 Do not create new elements.
 
-Preserve resolution.",baseline,,0,1,"Remove the point with id=87.
+Preserve resolution.",baseline,,0,1,important,"Remove the point with id=87.
 The chart contains 161 points.
 
 IMPORTANT: The id=87 may not be explicitly labeled in the image.
@@ -4811,7 +4811,7 @@ Do not modify positions.
 
 Do not change axes or grid.
 
-Do not add new points.",baseline,,0,0,"Change only the colour of all points.
+Do not add new points.",baseline,,0,1,fallback,"Change only the colour of all points.
 
 Choose colours that are clearly different so the change is visible.
 
@@ -4832,7 +4832,7 @@ Do not modify positions.
 
 Do not change axes or grid.
 
-Do not add new points.",baseline,,0,0,"Change only the colour of all points.
+Do not add new points.",baseline,,0,1,fallback,"Change only the colour of all points.
 
 Choose colours that are clearly different so the change is visible.
 
@@ -4853,7 +4853,7 @@ Do not modify positions.
 
 Do not change axes or grid.
 
-Do not add new points.",baseline,,0,0,"Change only the colour of all points.
+Do not add new points.",baseline,,0,1,fallback,"Change only the colour of all points.
 
 Choose colours that are clearly different so the change is visible.
 
@@ -4874,7 +4874,7 @@ Do not modify positions.
 
 Do not change axes or grid.
 
-Do not add new points.",baseline,,0,0,"Change only the colour of all points.
+Do not add new points.",baseline,,0,1,fallback,"Change only the colour of all points.
 
 Choose colours that are clearly different so the change is visible.
 
@@ -4895,7 +4895,7 @@ Do not modify positions.
 
 Do not change axes or grid.
 
-Do not add new points.",baseline,,0,0,"Change only the colour of all points.
+Do not add new points.",baseline,,0,1,fallback,"Change only the colour of all points.
 
 Choose colours that are clearly different so the change is visible.
 
@@ -4916,7 +4916,7 @@ Do not modify positions.
 
 Do not change axes or grid.
 
-Do not add new points.",baseline,,0,0,"Change only the colour of all points.
+Do not add new points.",baseline,,0,1,fallback,"Change only the colour of all points.
 
 Choose colours that are clearly different so the change is visible.
 
@@ -4937,7 +4937,7 @@ Do not modify positions.
 
 Do not change axes or grid.
 
-Do not add new points.",baseline,,0,0,"Change only the colour of all points.
+Do not add new points.",baseline,,0,1,fallback,"Change only the colour of all points.
 
 Choose colours that are clearly different so the change is visible.
 
@@ -4958,7 +4958,7 @@ Do not modify positions.
 
 Do not change axes or grid.
 
-Do not add new points.",baseline,,0,0,"Change only the colour of all points.
+Do not add new points.",baseline,,0,1,fallback,"Change only the colour of all points.
 
 Choose colours that are clearly different so the change is visible.
 
@@ -4979,7 +4979,7 @@ Do not modify positions.
 
 Do not change axes or grid.
 
-Do not add new points.",baseline,,0,0,"Change only the colour of all points.
+Do not add new points.",baseline,,0,1,fallback,"Change only the colour of all points.
 
 Choose colours that are clearly different so the change is visible.
 
@@ -5000,7 +5000,7 @@ Do not modify positions.
 
 Do not change axes or grid.
 
-Do not add new points.",baseline,,0,0,"Change only the colour of all points.
+Do not add new points.",baseline,,0,1,fallback,"Change only the colour of all points.
 
 Choose colours that are clearly different so the change is visible.
 
@@ -5021,7 +5021,7 @@ Do not modify positions.
 
 Do not change axes or grid.
 
-Do not add new points.",baseline,,0,0,"Change only the colour of all points.
+Do not add new points.",baseline,,0,1,fallback,"Change only the colour of all points.
 
 Choose colours that are clearly different so the change is visible.
 
@@ -5042,7 +5042,7 @@ Do not modify positions.
 
 Do not change axes or grid.
 
-Do not add new points.",baseline,,0,0,"Change only the colour of all points.
+Do not add new points.",baseline,,0,1,fallback,"Change only the colour of all points.
 
 Choose colours that are clearly different so the change is visible.
 
@@ -5063,7 +5063,7 @@ Do not modify positions.
 
 Do not change axes or grid.
 
-Do not add new points.",baseline,,0,0,"Change only the colour of all points.
+Do not add new points.",baseline,,0,1,fallback,"Change only the colour of all points.
 
 Choose colours that are clearly different so the change is visible.
 
@@ -5084,7 +5084,7 @@ Do not modify positions.
 
 Do not change axes or grid.
 
-Do not add new points.",baseline,,0,0,"Change only the colour of all points.
+Do not add new points.",baseline,,0,1,fallback,"Change only the colour of all points.
 
 Choose colours that are clearly different so the change is visible.
 
@@ -5105,7 +5105,7 @@ Do not modify positions.
 
 Do not change axes or grid.
 
-Do not add new points.",baseline,,0,0,"Change only the colour of all points.
+Do not add new points.",baseline,,0,1,fallback,"Change only the colour of all points.
 
 Choose colours that are clearly different so the change is visible.
 
@@ -5126,7 +5126,7 @@ Do not modify positions.
 
 Do not change axes or grid.
 
-Do not add new points.",baseline,,0,0,"Change only the colour of all points.
+Do not add new points.",baseline,,0,1,fallback,"Change only the colour of all points.
 
 Choose colours that are clearly different so the change is visible.
 
@@ -5147,7 +5147,7 @@ Do not modify positions.
 
 Do not change axes or grid.
 
-Do not add new points.",baseline,,0,0,"Change only the colour of all points.
+Do not add new points.",baseline,,0,1,fallback,"Change only the colour of all points.
 
 Choose colours that are clearly different so the change is visible.
 
@@ -5168,7 +5168,7 @@ Do not modify positions.
 
 Do not change axes or grid.
 
-Do not add new points.",baseline,,0,0,"Change only the colour of all points.
+Do not add new points.",baseline,,0,1,fallback,"Change only the colour of all points.
 
 Choose colours that are clearly different so the change is visible.
 
@@ -5191,7 +5191,7 @@ Keep style coherent.
 
 Do not modify axes or labels.
 
-Do not remove existing points.",baseline,,0,1,"The chart contains 20 points.
+Do not remove existing points.",baseline,,0,1,important,"The chart contains 20 points.
 
 Add between 3 and 10 new points.
 
@@ -5216,7 +5216,7 @@ Keep style coherent.
 
 Do not modify axes or labels.
 
-Do not remove existing points.",baseline,,0,1,"The chart contains 24 points.
+Do not remove existing points.",baseline,,0,1,important,"The chart contains 24 points.
 
 Add between 3 and 10 new points.
 
@@ -5241,7 +5241,7 @@ Keep style coherent.
 
 Do not modify axes or labels.
 
-Do not remove existing points.",baseline,,0,1,"The chart contains 30 points.
+Do not remove existing points.",baseline,,0,1,important,"The chart contains 30 points.
 
 Add between 3 and 10 new points.
 
@@ -5266,7 +5266,7 @@ Keep style coherent.
 
 Do not modify axes or labels.
 
-Do not remove existing points.",baseline,,0,1,"The chart contains 31 points.
+Do not remove existing points.",baseline,,0,1,important,"The chart contains 31 points.
 
 Add between 3 and 10 new points.
 
@@ -5291,7 +5291,7 @@ Keep style coherent.
 
 Do not modify axes or labels.
 
-Do not remove existing points.",baseline,,0,1,"The chart contains 35 points.
+Do not remove existing points.",baseline,,0,1,important,"The chart contains 35 points.
 
 Add between 3 and 10 new points.
 
@@ -5316,7 +5316,7 @@ Keep style coherent.
 
 Do not modify axes or labels.
 
-Do not remove existing points.",baseline,,0,1,"The chart contains 38 points.
+Do not remove existing points.",baseline,,0,1,important,"The chart contains 38 points.
 
 Add between 3 and 10 new points.
 
@@ -5341,7 +5341,7 @@ Keep style coherent.
 
 Do not modify axes or labels.
 
-Do not remove existing points.",baseline,,0,1,"The chart contains 40 points.
+Do not remove existing points.",baseline,,0,1,important,"The chart contains 40 points.
 
 Add between 3 and 10 new points.
 
@@ -5366,7 +5366,7 @@ Keep style coherent.
 
 Do not modify axes or labels.
 
-Do not remove existing points.",baseline,,0,1,"The chart contains 45 points.
+Do not remove existing points.",baseline,,0,1,important,"The chart contains 45 points.
 
 Add between 3 and 10 new points.
 
@@ -5391,7 +5391,7 @@ Keep style coherent.
 
 Do not modify axes or labels.
 
-Do not remove existing points.",baseline,,0,1,"The chart contains 50 points.
+Do not remove existing points.",baseline,,0,1,important,"The chart contains 50 points.
 
 Add between 3 and 10 new points.
 
@@ -5416,7 +5416,7 @@ Keep style coherent.
 
 Do not modify axes or labels.
 
-Do not remove existing points.",baseline,,0,1,"The chart contains 76 points.
+Do not remove existing points.",baseline,,0,1,important,"The chart contains 76 points.
 
 Add between 3 and 10 new points.
 
@@ -5441,7 +5441,7 @@ Keep style coherent.
 
 Do not modify axes or labels.
 
-Do not remove existing points.",baseline,,0,1,"The chart contains 100 points.
+Do not remove existing points.",baseline,,0,1,important,"The chart contains 100 points.
 
 Add between 3 and 10 new points.
 
@@ -5466,7 +5466,7 @@ Keep style coherent.
 
 Do not modify axes or labels.
 
-Do not remove existing points.",baseline,,0,1,"The chart contains 100 points.
+Do not remove existing points.",baseline,,0,1,important,"The chart contains 100 points.
 
 Add between 3 and 10 new points.
 
@@ -5491,7 +5491,7 @@ Keep style coherent.
 
 Do not modify axes or labels.
 
-Do not remove existing points.",baseline,,0,1,"The chart contains 100 points.
+Do not remove existing points.",baseline,,0,1,important,"The chart contains 100 points.
 
 Add between 3 and 10 new points.
 
@@ -5516,7 +5516,7 @@ Keep style coherent.
 
 Do not modify axes or labels.
 
-Do not remove existing points.",baseline,,0,1,"The chart contains 100 points.
+Do not remove existing points.",baseline,,0,1,important,"The chart contains 100 points.
 
 Add between 3 and 10 new points.
 
@@ -5541,7 +5541,7 @@ Keep style coherent.
 
 Do not modify axes or labels.
 
-Do not remove existing points.",baseline,,0,1,"The chart contains 120 points.
+Do not remove existing points.",baseline,,0,1,important,"The chart contains 120 points.
 
 Add between 3 and 10 new points.
 
@@ -5566,7 +5566,7 @@ Keep style coherent.
 
 Do not modify axes or labels.
 
-Do not remove existing points.",baseline,,0,1,"The chart contains 150 points.
+Do not remove existing points.",baseline,,0,1,important,"The chart contains 150 points.
 
 Add between 3 and 10 new points.
 
@@ -5591,7 +5591,7 @@ Keep style coherent.
 
 Do not modify axes or labels.
 
-Do not remove existing points.",baseline,,0,1,"The chart contains 150 points.
+Do not remove existing points.",baseline,,0,1,important,"The chart contains 150 points.
 
 Add between 3 and 10 new points.
 
@@ -5616,7 +5616,7 @@ Keep style coherent.
 
 Do not modify axes or labels.
 
-Do not remove existing points.",baseline,,0,1,"The chart contains 196 points.
+Do not remove existing points.",baseline,,0,1,important,"The chart contains 196 points.
 
 Add between 3 and 10 new points.
 

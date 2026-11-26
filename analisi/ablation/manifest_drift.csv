@@ -1,4 +1,4 @@
-pair_id,chart_type,category,method,run_name,source_image_name,total_elements,target_id,before_path,after_path,prompt_text,arm,clauses,n_clauses,clausola_salvaguardia,arm_prompt
+pair_id,chart_type,category,method,run_name,source_image_name,total_elements,target_id,before_path,after_path,prompt_text,arm,clauses,n_clauses,clausola_salvaguardia,forma_salvaguardia,arm_prompt
 gold_bar_DELETE_zero_00,bar,DELETE,zero,bulk_seq_000200,1047.png,2,1,bulk_runs\bulk_seq_000200\outputs\zero\DELETE\bar\r01047_c03_1047_original.png,analisi\ablation\drift\bar\DELETE\gold_bar_DELETE_zero_00.png,"Remove the bar with id=1.
 The chart contains 2 bars.
 
@@ -13,7 +13,7 @@ Do not modify remaining bars.
 
 Do not change axes or labels.
 
-Preserve resolution.",drift,,0,1,"Remove the bar with id=1.
+Preserve resolution.",drift,,0,1,important,"Remove the bar with id=1.
 The chart contains 2 bars.
 
 IMPORTANT: The id=1 may not be explicitly labeled in the image.
@@ -42,7 +42,7 @@ Do not modify remaining bars.
 
 Do not change axes or labels.
 
-Preserve resolution.",drift,,0,1,"Remove the bar with id=2.
+Preserve resolution.",drift,,0,1,important,"Remove the bar with id=2.
 The chart contains 3 bars.
 
 IMPORTANT: The id=2 may not be explicitly labeled in the image.
@@ -71,7 +71,7 @@ Do not modify remaining bars.
 
 Do not change axes or labels.
 
-Preserve resolution.",drift,,0,1,"Remove the bar with id=2.
+Preserve resolution.",drift,,0,1,important,"Remove the bar with id=2.
 The chart contains 3 bars.
 
 IMPORTANT: The id=2 may not be explicitly labeled in the image.
@@ -96,7 +96,7 @@ Do not modify spacing, size, or alignment.
 
 Do not change axes or labels.
 
-Do not add or remove bars.",drift,,0,0,"Change only the colour of all bars.
+Do not add or remove bars.",drift,,0,1,fallback,"Change only the colour of all bars.
 
 Choose colours that are clearly different so the change is visible.
 
@@ -117,7 +117,7 @@ Do not modify spacing, size, or alignment.
 
 Do not change axes or labels.
 
-Do not add or remove bars.",drift,,0,0,"Change only the colour of all bars.
+Do not add or remove bars.",drift,,0,1,fallback,"Change only the colour of all bars.
 
 Choose colours that are clearly different so the change is visible.
 
@@ -138,7 +138,7 @@ Do not modify spacing, size, or alignment.
 
 Do not change axes or labels.
 
-Do not add or remove bars.",drift,,0,0,"Change only the colour of all bars.
+Do not add or remove bars.",drift,,0,1,fallback,"Change only the colour of all bars.
 
 Choose colours that are clearly different so the change is visible.
 
@@ -163,7 +163,7 @@ Do not remove existing bars.
 
 Do not modify axes or text.
 
-Preserve resolution.",drift,,0,1,"The chart contains 2 bars.
+Preserve resolution.",drift,,0,1,important,"The chart contains 2 bars.
 
 Add between 2 and 5 new bars.
 
@@ -192,7 +192,7 @@ Do not remove existing bars.
 
 Do not modify axes or text.
 
-Preserve resolution.",drift,,0,1,"The chart contains 2 bars.
+Preserve resolution.",drift,,0,1,important,"The chart contains 2 bars.
 
 Add between 2 and 5 new bars.
 
@@ -221,7 +221,7 @@ Do not remove existing bars.
 
 Do not modify axes or text.
 
-Preserve resolution.",drift,,0,1,"The chart contains 3 bars.
+Preserve resolution.",drift,,0,1,important,"The chart contains 3 bars.
 
 Add between 2 and 5 new bars.
 
@@ -250,7 +250,7 @@ Do not modify remaining lines.
 
 Do not modify axes, grid, legend, or labels.
 
-Preserve resolution.",drift,,0,1,"Remove the line with id=1.
+Preserve resolution.",drift,,0,1,important,"Remove the line with id=1.
 The chart contains 2 lines.
 
 IMPORTANT: The id=1 may not be explicitly labeled in the image.
@@ -279,7 +279,7 @@ Do not modify remaining lines.
 
 Do not modify axes, grid, legend, or labels.
 
-Preserve resolution.",drift,,0,1,"Remove the line with id=1.
+Preserve resolution.",drift,,0,1,important,"Remove the line with id=1.
 The chart contains 3 lines.
 
 IMPORTANT: The id=1 may not be explicitly labeled in the image.
@@ -308,7 +308,7 @@ Do not modify remaining lines.
 
 Do not modify axes, grid, legend, or labels.
 
-Preserve resolution.",drift,,0,1,"Remove the line with id=2.
+Preserve resolution.",drift,,0,1,important,"Remove the line with id=2.
 The chart contains 3 lines.
 
 IMPORTANT: The id=2 may not be explicitly labeled in the image.
@@ -333,7 +333,7 @@ Do not modify axes, grid, labels, or legend structure.
 
 Do not change layout.
 
-Do not add or remove lines.",drift,,0,0,"Change only the colour of all lines and their points.
+Do not add or remove lines.",drift,,0,1,fallback,"Change only the colour of all lines and their points.
 
 Choose a clearly different palette so the change is visible.
 
@@ -354,7 +354,7 @@ Do not modify axes, grid, labels, or legend structure.
 
 Do not change layout.
 
-Do not add or remove lines.",drift,,0,0,"Change only the colour of all lines and their points.
+Do not add or remove lines.",drift,,0,1,fallback,"Change only the colour of all lines and their points.
 
 Choose a clearly different palette so the change is visible.
 
@@ -375,7 +375,7 @@ Do not modify axes, grid, labels, or legend structure.
 
 Do not change layout.
 
-Do not add or remove lines.",drift,,0,0,"Change only the colour of all lines and their points.
+Do not add or remove lines.",drift,,0,1,fallback,"Change only the colour of all lines and their points.
 
 Choose a clearly different palette so the change is visible.
 
@@ -397,7 +397,7 @@ Keep visual style consistent.
 
 Add legend entry only if it can be done without changing layout; otherwise skip legend changes.
 
-Do not modify axes.",drift,,0,1,"The chart contains 2 lines.
+Do not modify axes.",drift,,0,1,important,"The chart contains 2 lines.
 
 Add between 1 and 3 new lines.
 
@@ -420,7 +420,7 @@ Keep visual style consistent.
 
 Add legend entry only if it can be done without changing layout; otherwise skip legend changes.
 
-Do not modify axes.",drift,,0,1,"The chart contains 2 lines.
+Do not modify axes.",drift,,0,1,important,"The chart contains 2 lines.
 
 Add between 1 and 3 new lines.
 
@@ -443,7 +443,7 @@ Keep visual style consistent.
 
 Add legend entry only if it can be done without changing layout; otherwise skip legend changes.
 
-Do not modify axes.",drift,,0,1,"The chart contains 3 lines.
+Do not modify axes.",drift,,0,1,important,"The chart contains 3 lines.
 
 Add between 1 and 3 new lines.
 
@@ -473,7 +473,7 @@ Do not create new slices.
 
 Preserve resolution and layout.
 
-Only remove one slice. Do not modify any remaining slice.",drift,,0,1,"Remove the pie slice with id=2.
+Only remove one slice. Do not modify any remaining slice.",drift,,0,1,important,"Remove the pie slice with id=2.
 The chart contains 3 slices.
 
 IMPORTANT: The id=2 may not be explicitly labeled in the image.
@@ -510,7 +510,7 @@ Do not create new slices.
 
 Preserve resolution and layout.
 
-Only remove one slice. Do not modify any remaining slice.",drift,,0,1,"Remove the pie slice with id=2.
+Only remove one slice. Do not modify any remaining slice.",drift,,0,1,important,"Remove the pie slice with id=2.
 The chart contains 4 slices.
 
 IMPORTANT: The id=2 may not be explicitly labeled in the image.
@@ -547,7 +547,7 @@ Do not create new slices.
 
 Preserve resolution and layout.
 
-Only remove one slice. Do not modify any remaining slice.",drift,,0,1,"Remove the pie slice with id=3.
+Only remove one slice. Do not modify any remaining slice.",drift,,0,1,important,"Remove the pie slice with id=3.
 The chart contains 4 slices.
 
 IMPORTANT: The id=3 may not be explicitly labeled in the image.
@@ -577,7 +577,7 @@ Do not add or remove slices.
 
 Do not modify layout or size.
 
-Only change colours.",drift,,0,0,"Change only the colour palette of the pie chart.
+Only change colours.",drift,,0,1,fallback,"Change only the colour palette of the pie chart.
 The chart contains 3 slices.
 
 Choose a clearly different palette so the change is visible.
@@ -600,7 +600,7 @@ Do not add or remove slices.
 
 Do not modify layout or size.
 
-Only change colours.",drift,,0,0,"Change only the colour palette of the pie chart.
+Only change colours.",drift,,0,1,fallback,"Change only the colour palette of the pie chart.
 The chart contains 4 slices.
 
 Choose a clearly different palette so the change is visible.
@@ -623,7 +623,7 @@ Do not add or remove slices.
 
 Do not modify layout or size.
 
-Only change colours.",drift,,0,0,"Change only the colour palette of the pie chart.
+Only change colours.",drift,,0,1,fallback,"Change only the colour palette of the pie chart.
 The chart contains 4 slices.
 
 Choose a clearly different palette so the change is visible.
@@ -649,7 +649,7 @@ Do not remove existing slices.
 
 Do not add text.
 
-Preserve resolution.",drift,,0,1,"The chart currently contains 2 slices.
+Preserve resolution.",drift,,0,1,important,"The chart currently contains 2 slices.
 
 Add between 2 and 5 new slices.
 
@@ -678,7 +678,7 @@ Do not remove existing slices.
 
 Do not add text.
 
-Preserve resolution.",drift,,0,1,"The chart currently contains 4 slices.
+Preserve resolution.",drift,,0,1,important,"The chart currently contains 4 slices.
 
 Add between 2 and 5 new slices.
 
@@ -707,7 +707,7 @@ Do not remove existing slices.
 
 Do not add text.
 
-Preserve resolution.",drift,,0,1,"The chart currently contains 4 slices.
+Preserve resolution.",drift,,0,1,important,"The chart currently contains 4 slices.
 
 Add between 2 and 5 new slices.
 
@@ -736,7 +736,7 @@ Do not modify axes, gridlines, labels, or layout.
 
 Do not create new elements.
 
-Preserve resolution.",drift,,0,1,"Remove the point with id=10.
+Preserve resolution.",drift,,0,1,important,"Remove the point with id=10.
 The chart contains 19 points.
 
 IMPORTANT: The id=10 may not be explicitly labeled in the image.
@@ -765,7 +765,7 @@ Do not modify axes, gridlines, labels, or layout.
 
 Do not create new elements.
 
-Preserve resolution.",drift,,0,1,"Remove the point with id=10.
+Preserve resolution.",drift,,0,1,important,"Remove the point with id=10.
 The chart contains 25 points.
 
 IMPORTANT: The id=10 may not be explicitly labeled in the image.
@@ -794,7 +794,7 @@ Do not modify axes, gridlines, labels, or layout.
 
 Do not create new elements.
 
-Preserve resolution.",drift,,0,1,"Remove the point with id=15.
+Preserve resolution.",drift,,0,1,important,"Remove the point with id=15.
 The chart contains 30 points.
 
 IMPORTANT: The id=15 may not be explicitly labeled in the image.
@@ -819,7 +819,7 @@ Do not modify positions.
 
 Do not change axes or grid.
 
-Do not add new points.",drift,,0,0,"Change only the colour of all points.
+Do not add new points.",drift,,0,1,fallback,"Change only the colour of all points.
 
 Choose colours that are clearly different so the change is visible.
 
@@ -840,7 +840,7 @@ Do not modify positions.
 
 Do not change axes or grid.
 
-Do not add new points.",drift,,0,0,"Change only the colour of all points.
+Do not add new points.",drift,,0,1,fallback,"Change only the colour of all points.
 
 Choose colours that are clearly different so the change is visible.
 
@@ -861,7 +861,7 @@ Do not modify positions.
 
 Do not change axes or grid.
 
-Do not add new points.",drift,,0,0,"Change only the colour of all points.
+Do not add new points.",drift,,0,1,fallback,"Change only the colour of all points.
 
 Choose colours that are clearly different so the change is visible.
 
@@ -884,7 +884,7 @@ Keep style coherent.
 
 Do not modify axes or labels.
 
-Do not remove existing points.",drift,,0,1,"The chart contains 20 points.
+Do not remove existing points.",drift,,0,1,important,"The chart contains 20 points.
 
 Add between 3 and 10 new points.
 
@@ -909,7 +909,7 @@ Keep style coherent.
 
 Do not modify axes or labels.
 
-Do not remove existing points.",drift,,0,1,"The chart contains 24 points.
+Do not remove existing points.",drift,,0,1,important,"The chart contains 24 points.
 
 Add between 3 and 10 new points.
 
@@ -934,7 +934,7 @@ Keep style coherent.
 
 Do not modify axes or labels.
 
-Do not remove existing points.",drift,,0,1,"The chart contains 30 points.
+Do not remove existing points.",drift,,0,1,important,"The chart contains 30 points.
 
 Add between 3 and 10 new points.
 

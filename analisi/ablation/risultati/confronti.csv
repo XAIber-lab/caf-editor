@@ -1,0 +1,9 @@
+braccio,contro,perche,strato,n,delta_executed_pp,delta_esito_pp,delta_accuracy,risolvibile
+control,baseline,clausole Control,tutte,216,5.1,0.9,0.083,False
+control,baseline,clausole Control,con clausola,209,5.7,1.4,0.081,False
+control,baseline,clausole Control,senza clausola,7,-14.3,-14.3,0.143,True
+exec,control,solo CAP-005,tutte,216,0.9,-3.2,-0.037,False
+exec,control,solo CAP-005,con clausola,209,0.4,-3.3,-0.038,False
+exec,control,solo CAP-005,senza clausola,7,14.3,0.0,0.0,True
+drift,baseline,deriva del modello,tutte,36,0.0,13.9,0.278,False
+drift,baseline,deriva del modello,con clausola,36,0.0,13.9,0.278,False

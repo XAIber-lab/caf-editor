@@ -42,3 +42,8 @@ quando,blocco,script,backend,modello,shot,prompt_version,n_item,chiamate,tok_in,
 2026-11-26 06:25,P2 ablation,ablation_run.py --arm exec,openai,gpt-image-1.5,zero,,7,9,,,,0.4515,49.6,analisi\ablation_corpus\exec_results.csv,,8867680+modifiche,"braccio exec, quality medium, 1024x1024, regime zero, 12 paralleli, 8.5 img/min, errori 2"
 2026-11-26 06:27,P2 ablation,ablation_run.py --arm exec,openai,gpt-image-1.5,zero,,1,2,,,,0.0645,42.5,analisi\ablation_corpus\exec_results.csv,,8867680+modifiche,"braccio exec, quality medium, 1024x1024, regime zero, 12 paralleli, 1.4 img/min, errori 1"
 2026-11-26 06:29,P2 ablation,ablation_run.py --arm exec,openai,gpt-image-1.5,zero,,1,1,,,,0.0645,12.6,analisi\ablation_corpus\exec_results.csv,,8867680+modifiche,"braccio exec, quality medium, 1024x1024, regime zero, 12 paralleli, 4.7 img/min, errori 0"
+2026-11-26 11:24,,evaluate_outputs.py,vllm,judge,zero-shot,v3,216,0,0,0,0,0.0,319,analisi/ablation/eval_control,f7f7b5fcc48e,78c22b0, | 1 judge errors
+2026-11-26 11:29,,evaluate_outputs.py,vllm,judge,zero-shot,v3,216,0,0,0,0,0.0,298,analisi/ablation/eval_exec,f7f7b5fcc48e,78c22b0+modifiche, | 1 judge errors
+2026-11-26 11:30,,evaluate_outputs.py,vllm,judge,zero-shot,v3,36,0,0,0,0,0.0,70,analisi/ablation/eval_drift,f7f7b5fcc48e,78c22b0+modifiche,
+2026-11-26 11:30,,evaluate_outputs.py,vllm,judge,zero-shot,v3,216,0,0,0,0,0.0,2,analisi/ablation/eval_control,f7f7b5fcc48e,78c22b0+modifiche,
+2026-11-26 11:33,,evaluate_outputs.py,vllm,judge,zero-shot,v3,216,0,0,0,0,0.0,181,analisi/ablation/eval_exec,f7f7b5fcc48e,78c22b0+modifiche, | 1 judge errors

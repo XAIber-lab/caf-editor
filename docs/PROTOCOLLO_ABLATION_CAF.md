@@ -460,3 +460,81 @@ costruzione. Questo rafforza anche il risultato ereditato "three-shot non aiuta"
 umano non e' stabilito. Sono il pannello di partenza, non un risultato: entrano nel paper
 dopo la chiusura della crowd, e con la configurazione di giudice che l'agreement promuove.
 Rigiudicare non costa niente.
+
+
+## 16. L'ablation sui 216: l'effetto cambia segno fra le operazioni (26 nov 2026)
+
+Giudicati il 26 novembre, dopo il rimedio sul box, con la configurazione del corpus
+(`fewshot: null`, temperatura 0, seme 42, template `f7f7b5fcc48e`): 468 coppie in circa
+13 minuti, **zero dollari**. Baseline config-matched: `gold_eval_v3_nofewshot/eval_report.csv`.
+Un solo `judge error` resta nel braccio esecuzione, quindi l'appaiamento con quel braccio
+sta su 215 item invece di 216.
+
+### 16.1 I bracci
+
+| braccio | n | esecuzione | Accuracy | esito positivo | NOACT | LAYOUT |
+|---|---|---|---|---|---|---|
+| baseline | 216 | 81,0% | 1,93 | 23,6% | 16,2% | 52,8% |
+| control | 216 | 86,1% | **2,01** | 24,5% | **12,0%** | 50,0% |
+| esecuzione | 216 | 87,0% | 1,98 | 21,3% | 13,0% | **43,5%** |
+| deriva | 36 | 77,8% | 2,06 | 33,3% | 19,4% | 55,6% |
+
+Nessuna differenza sulla quota di esecuzione raggiunge i 12 punti che 216 item per braccio
+risolvono, quindi tutte restano descrittive: `control - baseline` vale +5,1 punti,
+`esecuzione - control` vale +0,9.
+
+### 16.2 Il risultato vero: l'aggregato nasconde due effetti opposti
+
+Differenza di Accuracy **appaiata per item**, media e intervallo al 95%:
+
+| confronto | strato | n | differenza |
+|---|---|---|---|
+| control - baseline | tutte | 216 | +0,083 +- 0,159 |
+| control - baseline | DELETE | 72 | **+0,208 +- 0,201** |
+| control - baseline | EDIT | 72 | -0,292 +- 0,330 |
+| control - baseline | GENERATE | 72 | **+0,333 +- 0,260** |
+| esecuzione - baseline | tutte | 215 | +0,042 +- 0,151 |
+| esecuzione - baseline | EDIT | 71 | **-0,394 +- 0,277** |
+| esecuzione - baseline | GENERATE | 72 | **+0,472 +- 0,282** |
+| esecuzione - control | tutte | 215 | -0,042 +- 0,141 |
+
+In grassetto gli intervalli che non contengono lo zero. L'aggregato e' compatibile con zero
+**perche' e' la media di un guadagno e di una perdita**, non perche' le clausole non facciano
+niente:
+
+- **GENERATE: le clausole guadagnano.** Accuracy 1,78 -> 2,11 -> 2,25 lungo i tre bracci,
+  esito positivo 15,3% -> 25,0% -> 30,6% (raddoppiato), NOACT 41,7% -> 30,6%, LAYOUT
+  50,0% -> 37,5%. Monotono.
+- **EDIT: le clausole perdono.** La quota di esecuzione sale 70,8% -> 77,8% -> 85,9%, ma
+  l'Accuracy scende 2,32 -> 2,03 -> 1,94 e l'esito positivo crolla 41,7% -> 27,8% -> 19,4%.
+  CAP-005 fa esattamente quello che dichiara, cioe' costringe ad agire, e su EDIT agire
+  rende peggio che astenersi.
+- **DELETE: Control guadagna, CAP-005 lo annulla.** Accuracy 1,69 -> 1,90 -> 1,74, esito
+  13,9% -> 20,8% -> 13,9%.
+
+La lettura meccanica: le clausole aiutano quando il modello deve **aggiungere** contenuto e
+danneggiano quando deve **modificare** contenuto esistente, perche' l'obbligo di agire lo
+porta a ridisegnare e a rompere cio' che c'era.
+
+### 16.3 Perche' il braccio da 21.100 ora serve davvero
+
+A 72 item per operazione l'intervallo e' +-0,26 fino a +-0,33, cioe' appena sotto l'effetto.
+Sul corpus ci sono **1.758 coppie per cella**: lo stesso intervallo si restringe di circa 4,9
+volte, intorno a **+-0,06**. Un effetto che **cambia segno fra le celle** si misura solo per
+cella, e la figura giusta per mostrarlo e' esattamente la coppia di heatmap chiesta dal prof.
+Senza il braccio grande il risultato resterebbe un aggregato nullo con due anedotti dentro.
+
+### 16.4 Limiti da dichiarare
+
+- 216 item, 72 per operazione: intervalli larghi, nessuna differenza di esecuzione sopra la
+  soglia di risoluzione dichiarata.
+- Il giudice non e' ancora validato contro il giudizio umano. Questi numeri si rifanno con la
+  configurazione che l'agreement promuove, e rigiudicare non costa niente.
+- **Deriva**: sulle stesse 36 coppie e con lo stesso prompt di luglio l'esito positivo e'
+  +13,9 punti. Su 36 item non e' una misura, ma vieta di dichiarare lo strumento identico a
+  quello di luglio.
+- Lo strato "senza clausola di salvaguardia" conta **7 item** dopo la correzione della
+  sez. 14, quindi non sostiene niente. Tutti e quattro i manifest dei bracci sono stati
+  rigenerati il 26 novembre e dicono 209 contro 7 (la deriva 36 contro 0), cosi' la
+  stratificazione e' coerente fra i bracci: prima `manifest_control.csv` portava ancora la
+  lettura vecchia e vinceva lei nel concatenamento.
