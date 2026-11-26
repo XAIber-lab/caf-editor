@@ -635,20 +635,30 @@ Su `analisi/ablation/eval_exec` (216 item, giudicati il 26 nov), con 18 per cell
 - **Una sola passata**: niente iterazione fino a convergenza, che e' la forma piena del loop.
   Si dichiara come limite e come lavoro futuro.
 
-### 17.6 Comandi
+### 17.6 Comandi, come sono andati davvero
 
-Il braccio sul corpus aspetta la fine del giudizio del braccio CAF. Lo script **si rifiuta**
-di lavorare su un report parziale, perche' pescherebbe in silenzio solo fra le coppie
-giudicate per prime:
+Lo script lavora su un prefisso del report del braccio CAF quando le celle sono bilanciate
+(sez. 17.2), e si ferma se non lo sono. Non serve `ablation_manifest.py`: quello e' scritto
+intorno ai 216 item del gold, mentre `fix_manifest.csv` porta gia' `before_path` (il BEFORE
+del corpus, che e' quello che il giudice deve vedere) e `after_path`, cioe' le due colonne
+che `evaluate_outputs.py` rinomina da se' in `original_image_path` e `output_path`.
 
-    python ablation_fix.py                     # corpus, 150 per cella, niente speso
+    python ablation_fix.py                     # 1.060 coppie da 1.800, niente speso
     python ablation_run.py --arm fix --manifest analisi/ablation_fix/fix_manifest.csv \
-        --out analisi/ablation_fix --input-col input_path --workers 12 --budget 120
-    python ablation_manifest.py --arm fix --manifest analisi/ablation_fix/fix_manifest.csv \
-        --dir analisi/ablation_fix
-    python evaluate_outputs.py --gold analisi/ablation_fix/manifest_fix.csv \
-        --prompt-version v3 --backend vllm --out-dir analisi/ablation_fix/eval_fix \
-        --no-annotate --resume
+        --out analisi/ablation_fix --input-col input_path --workers 12 --budget 72
+    python evaluate_outputs.py --gold analisi/ablation_fix/fix_manifest.csv \
+        --prompt-version v3 --backend vllm --host http://192.168.33.21:8000 --model judge \
+        --workers 24 --out-dir analisi/ablation_fix/eval_fix --no-annotate --resume
+    python analisi_fix.py
+
+**Niente `--fewshot`**, come per il braccio CAF e per il pannello nudo: il corpus e'
+etichettato con `fewshot: null` e `analisi_fix.py` si ferma se le tre configurazioni del
+giudice non coincidono.
+
+Generazione del 26 novembre: 1.060 immagini, **zero errori**, 23,7 minuti a 44,6 al minuto,
+**68,37 $**. Le 740 coppie uscite dalle 1.800 selezionate "senza correzioni a pagamento"
+sono esattamente i timeout del giudice (sez. 18), quindi il braccio ha usato solo verdetti
+veri.
 
 Sul gold, se serve una prova a 11,67 $ prima di impegnare il corpus, bastano
 `--eval analisi/ablation/eval_exec --arm-results analisi/ablation/exec_results.csv
@@ -758,3 +768,94 @@ la sua cella piu' popolata e' proprio EDIT/scatter, 99 item su 1.060.
   test dichiarato prima, e si riporta come tale.
 - **H1 e H2 vanno ricalcolati** sulla run completa, non su questo prefisso.
 - Le stime dei 216 item su DELETE (+0,208 +/- 0,201) erano rumore: il corpus le azzera.
+
+
+## 19. Il braccio Fix misurato: nessun recupero in media, e un motivo preciso (26 nov 2026)
+
+1.060 coppie generate e giudicate il 26 novembre, **1.050 con le tre misure** appaiate
+(scartate 9 per un UNCERTAIN del giudice sul Fix e 1 per la coppia che il CAF non chiude).
+Configurazione del giudice identica nei tre pannelli, controllata da `analisi_fix.py`, che si
+rifiuta di lavorare se divergono. Numeri rigenerabili con `python analisi_fix.py`, per coppia
+in `analisi/ablation_fix/risultati_fix.csv`.
+
+### 19.1 Le tre ipotesi
+
+**H5 e' smentita.** Accuracy dopo il Fix meno braccio CAF, su tutte le coppie selezionate:
+**-0,012 +/- 0,048**. A 1.050 item l'intervallo e' abbastanza stretto da escludere il
++0,21 del vecchio campione Gemini: quel seme non si conferma.
+
+**H6 e' smentita e in parte rovesciata.** Il recupero per operazione: GENERATE +0,066 +/-
+0,094, EDIT +0,005 +/- 0,083, **DELETE -0,114 +/- 0,065**, che esclude lo zero. Il recupero
+non e' maggiore su EDIT, e su DELETE la passata di Fix **danneggia**.
+
+**H7 non e' decidibile come scritta.** Le coppie con una famiglia a correzione diretta sono
+1.003 su 1.050: senza contrasto non c'e' confronto. Il taglio informativo e' un altro, ed e'
+sotto.
+
+### 19.2 Dove il Fix fa qualcosa
+
+| cella | nudo | CAF | Fix | Fix meno CAF | Fix meno nudo |
+|---|---|---|---|---|---|
+| EDIT/scatter | 3,434 | 1,929 | 2,232 | **+0,303 +/- 0,196** | -1,202 +/- 0,264 |
+| GENERATE/pie | 1,640 | 1,697 | 1,933 | **+0,236 +/- 0,196** | +0,292 +/- 0,213 |
+| EDIT/pie | 2,444 | 2,545 | 2,242 | **-0,303 +/- 0,124** | -0,202 +/- 0,182 |
+| DELETE/scatter | 2,115 | 1,897 | 1,731 | **-0,167 +/- 0,149** | -0,385 +/- 0,224 |
+| DELETE/bar | 1,476 | 1,393 | 1,250 | **-0,143 +/- 0,116** | -0,226 +/- 0,121 |
+
+Sulla cella che le clausole distruggono il Fix **recupera, e si misura**: da 1,929 a 2,232,
+cioe' il **20% del crollo** rispetto al 3,434 del prompt nudo. Resta 1,202 sotto il prompt
+nudo: il ciclo attenua il danno delle clausole, non lo annulla. E su EDIT/pie, una cella dove
+le clausole avevano guadagnato, il Fix la riporta indietro.
+
+### 19.3 Perche' su DELETE peggiora: una regola che contraddice la richiesta
+
+Delle 333 coppie di DELETE, **72 peggiorano**, e l'**89%** di quelle ha LAYOUT nel verdetto,
+cioe' ha ricevuto **RAC-001**, *Restore the original layout: same canvas size, positions,
+sizes, axes, gridlines and frame as before the edit*. Su una cancellazione quell'istruzione
+dice al modello di riportare il chart com'era, mentre la richiesta dice che un elemento non
+ci deve essere piu': le due cose si contraddicono, e il modello ridisegna l'elemento o
+l'impalcatura intorno. RAC-001 e' proposta su **1.033 coppie su 1.050** e il suo effetto
+complessivo e' **-0,004 +/- 0,048**, cioe' niente.
+
+Il taglio che separa qualcosa e' la famiglia del problema, non la regola:
+
+| | n | recupero |
+|---|---|---|
+| il verdetto segnalava COLOR (VVC-002 proposta) | 385 | **+0,161 +/- 0,083** |
+| non lo segnalava | 665 | **-0,113 +/- 0,056** |
+
+**Non attribuire questo alla clausola VVC-002.** 377 di quelle 385 coppie portano anche
+RAC-001, quindi i due insiemi non isolano una regola: dicono che il Fix aiuta dove il
+problema era di colore e danneggia dove non lo era. E il recupero di EDIT/scatter non viene
+da quel sottoinsieme (+0,462 +/- 0,489 con VVC-002, +0,247 +/- 0,202 senza: intervalli
+sovrapposti), quindi nemmeno li' la correzione del colore spiega il guadagno.
+
+### 19.4 Esito positivo sulle coppie selezionate
+
+Quota accettata dal giudice, sulle stesse 1.050: **prompt nudo 13,9%**, braccio CAF 0,0% per
+costruzione, **dopo il Fix 5,6%**. Il Fix riporta 59 coppie ad accettazione piena partendo da
+zero, ma su quelle stesse coppie il prompt nudo ne accettava 146. Il confronto e' condizionato
+all'esito e **non si riporta come "il CAF e' peggio di niente"**: per quello serve il corpus
+intero, dove il braccio CAF non e' selezionato sui propri fallimenti.
+
+### 19.5 Limiti, oltre a quelli della sez. 17.5
+
+- **Una passata sola, con tutte le correzioni insieme**: era la forma chiesta dall'autore
+  senior, e mescola una regola che non fa niente su quasi tutte le coppie (RAC-001) con il
+  resto. Una versione selettiva e' un'altra cosa e andrebbe preregistrata prima di provarla,
+  su coppie non usate qui.
+- **Zero fix locali applicati** (0 su 1.060): il braccio e' interamente una passata di prompt.
+- **Selezione condizionata all'esito**, dichiarata: i risultati non si estendono alle coppie
+  che il giudice aveva accettato.
+- Il giudice non e' ancora validato contro la crowd. Vale per tutte le sezioni da 15 a 19.
+
+### 19.6 Cosa ne viene per il paper
+
+Le due meta' del framework falliscono per la stessa ragione, e la ragione e' il contributo.
+Le clausole (Control piu' Avoid) cambiano segno fra le celle; la passata di Fix non recupera
+in media e danneggia DELETE con una regola che contraddice la richiesta. Entrambe sono
+**applicate uniformemente**, ed e' l'uniformita' il difetto, non le singole regole: RAC-001
+su una cancellazione e' sbagliata per costruzione, non per caso. Quello che l'esperimento
+consegna e' la **mappa di dove ogni regola aiuta e dove danneggia**, su 21.100 coppie per le
+clausole e 1.050 per il Fix, e la conseguenza di disegno: un loop che sceglie la regola per
+operazione, invece di applicarle tutte.

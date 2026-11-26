@@ -107,16 +107,28 @@ def leggi_csv(path, chiave="pair_id"):
 
 
 def scegli(candidati, per_cella, seme):
-    """Per cella, mescolati con seme dichiarato."""
+    """Per cella, mescolati con seme dichiarato, poi intercalati un giro per volta.
+
+    L'intercalatura non e' cosmetica: `corpus_manifest.py` la fa per lo stesso motivo.
+    Generazione e giudizio lavorano nell'ordine del manifest, quindi se le celle
+    stanno in blocchi un braccio interrotto a meta' copre le prime celle e nessuna
+    delle altre, e il suo prefisso non e' un campione di niente. Intercalate, un
+    prefisso resta bilanciato e si puo' leggere dichiarandolo.
+    """
     gruppi = defaultdict(list)
     for r in candidati:
         gruppi[(r["category"], r["chart_type"])].append(r)
     rng = random.Random(seme)
-    out = []
+    code = {}
     for k in sorted(gruppi):
         g = sorted(gruppi[k], key=lambda x: x["pair_id"])
         rng.shuffle(g)
-        out.extend(g[:per_cella])
+        code[k] = g[:per_cella]
+    out = []
+    for i in range(max((len(v) for v in code.values()), default=0)):
+        for k in sorted(code):
+            if i < len(code[k]):
+                out.append(code[k][i])
     return out
 
 

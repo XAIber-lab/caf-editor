@@ -47,3 +47,5 @@ quando,blocco,script,backend,modello,shot,prompt_version,n_item,chiamate,tok_in,
 2026-11-26 11:30,,evaluate_outputs.py,vllm,judge,zero-shot,v3,36,0,0,0,0,0.0,70,analisi/ablation/eval_drift,f7f7b5fcc48e,78c22b0+modifiche,
 2026-11-26 11:30,,evaluate_outputs.py,vllm,judge,zero-shot,v3,216,0,0,0,0,0.0,2,analisi/ablation/eval_control,f7f7b5fcc48e,78c22b0+modifiche,
 2026-11-26 11:33,,evaluate_outputs.py,vllm,judge,zero-shot,v3,216,0,0,0,0,0.0,181,analisi/ablation/eval_exec,f7f7b5fcc48e,78c22b0+modifiche, | 1 judge errors
+2026-11-26 15:16,P2 ablation,ablation_run.py --arm fix,openai,gpt-image-1.5,zero,,1060,1060,,,,68.37,1424.9,analisi\ablation_fix\fix_results.csv,,92aa2c5,"braccio fix, quality medium, 1024x1024, regime zero, 12 paralleli, 44.6 img/min, errori 0"
+2026-11-26 15:48,ablation_fix,evaluate_outputs.py,vllm,judge,zero-shot,v3,1060,0,0,0,0,0.0,1459,analisi/ablation_fix/eval_fix,f7f7b5fcc48e,5da9559,"braccio Fix sul corpus, 1060 coppie, fewshot null | 9 judge errors"
