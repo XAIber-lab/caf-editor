@@ -1,5 +1,5 @@
 {
-  "config_giudice": "box_nofewshot",
+  "config_giudice": "locale_zero",
   "outcome_t": 3,
   "tiers_tenuti": "tutti",
   "min_diff_pp": 12.0,

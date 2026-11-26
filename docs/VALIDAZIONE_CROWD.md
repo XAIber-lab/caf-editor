@@ -168,9 +168,19 @@ preservare. I rater lo descrivono senza avere una casella per dirlo.
 ## 4. La tassonomia: cosa manca davvero e cosa e' solo mal collocato
 
 39 testi "Other" su 729 occorrenze, il 5,3%. Letti uno per uno, si dividono in tre, e
-solo il primo gruppo chiede categorie nuove. La codifica sta in
-`analisi/commenti_crowd/other.csv`, un codificatore solo, e si corregge nella tabella
-`DESTINO` dello script.
+solo il primo gruppo chiede categorie nuove: **8 buchi, 26 mal collocati, 5 non difetti**.
+
+La codifica autoritativa e' **per singolo testo** e sta in
+`analisi/codifica_doppia/codifica_A.csv`, prodotta da `codifica_doppia.py`, dove ogni voce
+e' agganciata a una sottostringa che compare in uno e un solo testo. La tabella `DESTINO`
+di `analisi_commenti_crowd.py` resta come lettura per sottotipo e assegna "misto" dove i
+testi di uno stesso sottotipo vanno in direzioni diverse, quindi **non si cita come conteggio**.
+
+**I 39 testi sono stati codificati due volte.** Ordine dichiarato: A ha codificato per
+primo, mentre scriveva questa analisi, quindi A non e' indipendente da essa; B, il secondo
+autore, ha codificato alla cieca su `analisi/codifica_doppia/scheda.html`, testi mescolati
+con seme 20261126 e nessuna traccia della codifica di A. Risultati al §4.4, rigenerabili con
+`python codifica_doppia.py --confronta`.
 
 ### 4.1 Buchi veri
 
@@ -212,7 +222,7 @@ solo il primo gruppo chiede categorie nuove. La codifica sta in
 
 ### 4.2 Mal collocati, e non a caso
 
-Venti testi avevano una casella e hanno preso "Other", e l'errore ha una regola:
+Ventisei testi avevano una casella e hanno preso "Other", e l'errore ha una regola:
 **i rater classificano per intenzione della richiesta, non per oggetto danneggiato.**
 Chi vede "ha cambiato le dimensioni quando avevo chiesto solo i colori" pensa "non ha
 fatto quello che ho chiesto" e va su NOACT, dove `NOACT_IGN` dice esattamente "Requested
@@ -233,6 +243,48 @@ slightly changed proportions, but the marks 'tendency' is kept right". Manca l'o
 **"cambiato ma lecito"**, e senza di essa i conteggi di difetto includono conseguenze
 necessarie della richiesta. Piu' i testi sul numero sbagliato nei prompt, che sono difetti
 dello stimolo e non del modello.
+
+### 4.4 La doppia codifica, e cosa dice della tassonomia
+
+**Destinazione**, sui 39 testi: accordo grezzo **76,9%**, kappa di Cohen **0,400**.
+**Sottotipo**, sui 26 testi che entrambi chiamano collocati: accordo **53,8%**, kappa
+**0,502**, e 5 dei disaccordi restano dentro la stessa famiglia mentre 7 la attraversano.
+Due autori che conoscono la tassonomia e l'hanno costruita scelgono la stessa casella **poco
+piu' di una volta su due**. Questo e' il numero piu' severo che abbiamo sullo strumento.
+
+**Il disaccordo e' a senso unico.** Tutti e nove i disaccordi sulla destinazione hanno la
+stessa forma: A dice buco o non difetto, B dice collocato. Nessuno va nel verso opposto.
+Non e' rumore, e' una regola di codifica diversa, e le note di B la rendono esplicita: su 4
+dei 35 testi che chiama collocati la nota **nega la copertura** che il codice afferma, per
+esempio *"Servirebbe una categoria nuova, UNREQUESTED COLOR... tuttavia, forse COLOR_WHP e'
+quello che si avvicina di piu"* e *"questo errore e' troppo particolare per farne una
+categoria; ho scelto quella semanticamente piu' vicina"*. La scheda offriva "collocato" per
+due cose diverse, **la casella esiste** e **ho scelto la piu' vicina**, e non le separava:
+e' un difetto dello strumento di codifica, si dichiara, e un disegno futuro mette la terza
+opzione.
+
+**Il risultato vero sta nelle note, non nel kappa.** I due codificatori arrivano **alla
+stessa lacuna strutturale da due direzioni opposte**.
+
+- B la nomina: **UNREQUESTED REMOVAL**, su entrambi i testi che tutti e due chiamiamo buco.
+- A la deduce dalla tassonomia: `OVERGEN_TME` e' *"More elements added than requested"*, e
+  UNREQ contiene `NCE` nuovi elementi, `NTA` nuovo testo, `NDE` nuove decorazioni.
+
+**Le due famiglie dell'eccesso sono definite solo per le aggiunte, mentre una delle tre
+operazioni e' la cancellazione.** Un terzo del corpus non ha dove andare quando il modello
+toglie piu' del richiesto o toglie quello che non doveva.
+
+B aggiunge una lacuna che A aveva mancato, **UNREQUESTED COLOR**, su 3 testi: `COLOR_ECE` e'
+*"Elements outside the target recoloured"* e presuppone che la richiesta fosse di
+ricolorare, quindi su una DELETE o una GENERATE non c'e' nessun bersaglio da cui stare
+fuori, e il colore che cambia senza che nessuno l'abbia chiesto resta senza casella.
+
+**La generalizzazione che tiene insieme le due.** Diversi sottotipi **presuppongono quale
+operazione sia stata chiesta**: ECE presuppone il ricolorare, TME e UNREQ presuppongono
+l'aggiungere. E' lo stesso difetto del §4.2 visto dall'altro lato: la tassonomia mescola
+*che difetto e'* con *cosa era stato chiesto*, e quando le due cose non coincidono il
+sottotipo non calza. Due codificatori indipendenti ci arrivano per strade diverse, che e'
+evidenza piu' forte di un kappa alto.
 
 ## 5. Cosa ne consegue per la submission
 
@@ -267,8 +319,19 @@ Proposte, non decisioni: la prosa e l'impostazione sono dell'autore.
 - **Lettura pre-chiusura.** La primaria e' il 27 novembre dopo le 22:59:59 UTC con
   `--cutoff`. Non ci si aspetta che cambi il verdetto: da 0,05 a 0,70 non si arriva con
   due o tre rater in piu'.
-- **Un codificatore solo** sui 180 testi, nessun secondo codificatore, nessun accordo
-  inter-codificatore sulla codifica del §4.
+- **Codifica a due, con ordine dichiarato.** A ha codificato per primo mentre scriveva
+  questa analisi, quindi A non e' indipendente da essa; B ha codificato alla cieca. Kappa
+  0,400 sulla destinazione e 0,502 sul sottotipo (§4.4): i conteggi del §4 vanno letti come
+  la lettura di A, con quelli di B accanto, non come una codifica consensuale.
+- **Lo strumento di codifica non separava "la casella esiste" da "ho scelto la piu'
+  vicina"**, e quattro note di B mostrano che la differenza conta. Il disaccordo a senso
+  unico e' in buona parte questo.
+- **La ri-sintesi come buco della tassonomia poggia su un testo solo** alla grana
+  dell'item ("Vorrei dire nothing changed, ma in realta' ha ricreato l'immagine base, ma
+  male"). Gli altri due testi che la nominano descrivono difetti che un sottotipo copre,
+  `LAYOUT_SCH` per il tipo di segno e `LAYOUT_VAL` per i valori inventati. Il **meccanismo**
+  resta sostenuto dall'ablation, dove COLOR passa dal 16% al 99% su EDIT/scatter, che e'
+  evidenza indipendente e forte; **la richiesta di un sottotipo nuovo per la ri-sintesi**, no.
 - **I conteggi del §3 sono limiti inferiori** da regex bilingui, non stime.
 - **Il numero sbagliato nei prompt** contamina un sottoinsieme identificabile delle
   etichette umane.
