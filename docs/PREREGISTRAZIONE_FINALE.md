@@ -115,6 +115,15 @@ sono lo strumento giusto.
 disgiunti, e la regola di selezione e' scritta sopra prima di generare qualunque immagine.
 
 **Costo dichiarato.** 360 immagini, **circa 23 $**.
+**Deviazione sul materiale, 27 novembre 2026, dichiarata appena scoperta.** Le 360 coppie mai
+usate non esistono: il braccio ha coperto **tutte** le 21.100 coppie zero-shot del corpus. La
+separazione fra i dati che scelgono le regole e quelli che le testano si ottiene dividendo il
+campione a meta' con seme dichiarato, celle scelte su A e politica misurata su B. Resta la
+separazione che questa sezione chiedeva, su 10.543 coppie di verifica invece di 360, e il
+costo scende a zero. La prova prospettica sul regime three-shot, che la divisione non copre,
+resta possibile a 9,7 $ e si dichiarerebbe come prova di trasferimento fra regimi, non come
+H12. Esito in PROTOCOLLO sez. 22.
+
 
 **Applicazione della regola ai numeri completi, 27 novembre 2026, prima di generare.** La
 regola di sopra e' una regola, non una lista di celle: si applica alla stima migliore

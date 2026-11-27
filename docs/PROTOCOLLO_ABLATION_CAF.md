@@ -1030,3 +1030,78 @@ meccanismo**, dopo la passata unica (sez. 19) e il braccio sul corpus (sez. 20).
   mappa non e' stata toccata dopo aver visto i verdetti: sarebbe uno dei salvataggi vietati
   della preregistrazione sez. 4.
 - Il giudice non e' validato contro la crowd. Vale qui come per le sezioni da 15 a 20.
+
+## 22. E3: la politica selettiva regge, e non e' rumore (27 nov 2026)
+
+La regola era scritta prima: una cella riceve le clausole **solo se** la sua differenza
+appaiata ha IC 95% interamente sopra lo zero (preregistrazione sez. 3). Questa sezione la
+mette alla prova. Tutto da `python ablation_selettivo.py`, per coppia in
+`analisi/ablation_corpus/selettivo.csv`. **Costo: zero.**
+
+### 22.1 Deviazione dal disegno, e perche' e' piu' severa e non meno
+
+La preregistrazione prevedeva **360 coppie mai usate**, fuori dal prefisso di 4.154 allora
+giudicato. Quelle coppie **non esistono**: il braccio ha coperto tutte le 21.100 coppie
+zero-shot del corpus, e la verifica e' nel manifest (`corpus_manifest.csv` ha 21.100 righe,
+tutte di regime zero, e tutte stanno nel braccio). Misurare la politica sulle stesse coppie
+che hanno scelto le celle sarebbe circolare.
+
+La separazione si ottiene **dividendo il campione**: le celle si scelgono sulla meta' **A**,
+la politica si misura sulla meta' **B**, divisione stratificata per cella con **seme 42**.
+Da' quello che la preregistrazione cercava, dati disgiunti fra scelta e verifica, su
+**10.543 coppie di verifica invece di 360**, nello stesso regime e senza spendere. La
+deviazione si dichiara qui e nel paper.
+
+### 22.2 La scelta sulla meta' A
+
+Le celle accese dalla sola meta' A sono **cinque, le stesse** del braccio intero:
+GENERATE/pie +0,216, GENERATE/line +0,201, EDIT/pie +0,146, EDIT/bar +0,133, GENERATE/bar
++0,097. Spente le altre sette, EDIT/scatter compresa (-1,451 su A).
+
+### 22.3 H12 e H13 sulla meta' B
+
+| misura su B (n = 10.543) | valore |
+|---|---|
+| **selettivo meno baseline (H12)** | **+0,070 +/- 0,012** |
+| solo le celle accese (n = 4.389) | +0,168 +/- 0,028 |
+| braccio uniforme sulle stesse coppie | -0,065 +/- 0,021 |
+| **selettivo meno uniforme (H13), appaiato** | **+0,135 +/- 0,018** |
+
+**H12 regge.** **H13 regge**, e in forma piu' forte di quella dichiarata: il confronto e'
+appaiato sulle stesse coppie invece di non appaiato contro il -0,089 del prefisso.
+
+Per operazione, braccio selettivo su B: GENERATE +0,139 +/- 0,028, EDIT +0,071 +/- 0,022,
+DELETE +0,000 (tutte le celle spente, zero per costruzione).
+
+Nelle celle spente la differenza e' zero **per costruzione e non per misura**: il braccio
+selettivo in quelle celle *e'* la richiesta nuda. Il guadagno complessivo e' quindi il
+guadagno delle celle accese diluito dagli zeri, ed e' la lettura conservativa.
+
+### 22.4 Tre controlli, perche' cinque celle su dodici si scelgono anche per caso
+
+1. **Sensibilita' alla divisione.** Su 200 divisioni alternative (seme 43): differenza media
+   **+0,0663**, intervallo [+0,0576, +0,0740], **200 su 200 positive**. Le celle scelte sono
+   identiche alla primaria in **157 divisioni su 200**, e il numero di celle accese va da 4 a
+   6: la regola e' stabile, non appesa a una divisione fortunata.
+2. **Politica casuale.** Accendendo **cinque celle a caso** su dodici, 200 volte: mediana
+   **+0,0069**, intervallo [-0,1204, +0,0525], e **0 su 200** arrivano al +0,0700 della
+   politica vera. La selezione porta informazione, non e' il numero di celle accese a
+   produrre il guadagno.
+3. **Tetto dell'oracolo.** Scegliendo le celle su B e misurandole su B, cioe' barando:
+   **+0,0700 con cinque celle**, identico alla politica onesta. **Il divario di ottimismo e'
+   nullo**: le celle che A sceglie sono quelle che l'oracolo sceglierebbe su B.
+
+### 22.5 Cosa consegna, e cosa no
+
+Consegna la **contribuzione 3**: la mappa per cella non e' una descrizione a posteriori, e'
+una **politica applicabile** che, su dati disgiunti da quelli che l'hanno prodotta, trasforma
+una perdita di -0,065 in un guadagno di **+0,070**, cioe' uno spostamento di **+0,135** sulla
+stessa coppia. Il valore sta nel sapere **dove non applicare** le clausole, non nelle
+clausole.
+
+Non consegna una grande magnitudine: +0,070 su una scala di 4 punti e' **l'1,8% della
+scala**, e il guadagno nelle celle accese, +0,168, e' il 4,2%. Non consegna nemmeno la
+validita' esterna: la politica e' derivata e verificata nello stesso regime zero-shot, sullo
+stesso modello e con lo stesso giudice, che resta non validato contro la crowd. La prova
+prospettica sul regime three-shot, 150 coppie mai toccate per circa 9,7 $, e' il passo che
+mancherebbe.
