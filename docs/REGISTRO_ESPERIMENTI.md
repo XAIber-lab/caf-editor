@@ -173,10 +173,56 @@ resta senza fix. **Nessuna clausola Control impone l'esecuzione**, e NOACT (119 
 432 con `executed=False`) è affrontata solo in Fix: `docs/AUDIT_CAF.md`. Avoid non è
 ablabile sul corpus (210 avvisi su 210 dove il numero c'è già): `audit_avoid.py`.
 
-## 4. Spesa a oggi
+## 4. Spesa a oggi: circa 5.106 $, e dove e' andata
 
-`python registro.py --totali`. Al 16 novembre, con la griglia P0 ancora in corso:
-**circa 4,2 $** fra misure e prime due configurazioni. Il preventivo della griglia sale
-da 15 $ a **circa 40 $** per effetto della cache che non entra (§3.2): luna 3,6 $, terra
-zero-shot circa 7 $, terra few-shot circa 29 $. Sui 5.000 $ disponibili resta irrilevante,
-ma è il doppio e mezzo di quanto detto il 14 novembre, quindi sta scritto qui.
+Aggiornata il **27 novembre 2026**. Due fonti, con precisione diversa, e la differenza va
+detta: la generazione del corpus di marzo 2026 **non ha un registro di costo**, si ricostruisce
+dai contatori di `bulk_runs/*/status.json` col modello di costo di `docs/EXPERIMENT.md` sez. 3
+(zero 0,0417 $, three 0,1250 $ per uscita, perche' una three-shot genera due immagini); tutto
+quello che viene dal **16 novembre** sta in `docs/registro_run.csv`, scritto dalle run stesse,
+con i costi riportati dall'API. **La cifra autorevole resta la pagina usage di OpenAI**: questa
+tabella e' la nostra ricostruzione, non una fattura.
+
+| voce | quando | stima |
+|---|---|---|
+| corpus, blocco `bulk_seq_000200` (28.796 uscite) | 19-20 mar 2026 | ~2.400 $ |
+| corpus, blocco `bulk_seq_001200` (13.386 uscite) | 22-23 mar 2026 | ~1.115 $ |
+| prove di smoke (238 uscite) | 14 mar 2026 | ~20 $ |
+| **generazione del corpus** | **marzo 2026** | **~3.535 $** |
+| braccio CAF sul corpus (21.043 immagini) | 25-26 nov 2026 | 1.357,27 $ |
+| braccio Fix, passata unica (1.060) | 26 nov 2026 | 68,37 $ |
+| bracci gold dell'ablation, Control + exec + drift (466) | 19-20 nov 2026 | ~30 $ |
+| **E1**, loop iterato, tre giri (416) | 27 nov 2026 | 26,83 $ |
+| **E3**, prova prospettica three-shot (150) | 27 nov 2026 | 9,68 $ |
+| **controllo dello stesso giorno**, 450 richieste nude (150 three + 300 zero) | 27 nov 2026 | 29,03 $ |
+| giudici OpenAI sul gold, griglia P0 e tenuta | 16-19 nov 2026 | 44,52 $ |
+| figure, sonde di costo, probe | nov 2026 | ~1 $ |
+| **dal 16 novembre** | | **1.570,55 $** |
+| **totale ricostruito** | | **~5.106 $** |
+
+Il giudizio dei 42.190 verdetti, le sei configurazioni dell'agreement sul box, il labeling del
+corpus e **E3 nella sua parte principale** (la divisione a meta' campione) sono costati **zero**:
+girano sulla 5090 in casa o rileggono dati che esistono.
+
+### 4.1 Quanto e' costato ogni claim del paper
+
+La domanda giusta non e' quanto si e' speso ma cosa ha comprato ogni voce.
+
+| claim | spesa che lo regge |
+|---|---|
+| i 42.190 before/after, la mappa a 24 celle, DELETE piu' difficile, three-shot peggiore | 3.535 $ |
+| la mappa per cella delle clausole, cioe' **la politica di E3** | 1.357 $ |
+| il meccanismo di RAC-001 che contraddice la cancellazione | 68 $ + 27 $ |
+| **il risultato principale: la politica selettiva regge su dati disgiunti** | **0 $** |
+| il trasferimento fra regimi, e il suo confine |  9,68 $ |
+| **la deriva misurata, e la difesa della mappa contro l'archivio** | **29,03 $** |
+| il disaccordo fra giudice e designer, e il tetto umano | 44,52 $ + la crowd |
+
+**Lettura onesta.** I due risultati piu' taglienti del progetto, E1 e E3, sono costati 27 $ e
+zero. Non e' un argomento contro la spesa grande: **E3 non esisteva senza il braccio da
+1.357 $**, perche' la politica si legge solo per cella e a 346 coppie per cella gli intervalli
+coprivano lo zero (EDIT/pie vale +0,162 +/- 0,036 su 1.758 coppie, e a un quinto dei dati
+sarebbe stato indistinguibile da zero). Quello che si puo' dire col senno di oggi e' piu'
+preciso: la **meta' three-shot del corpus**, circa 2.600 $ dei 3.535, sostiene **un solo
+risultato descrittivo** (il three-shot peggiora) e la prova di trasferimento di oggi. Con il
+disegno di oggi, lo zero-shot da solo avrebbe retto tutto il resto.

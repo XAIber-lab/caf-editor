@@ -1,0 +1,3 @@
+tier,n,outcome_agreement,human_acceptable
+FAIL_CONFIRMED,20.0,0.5,0.5
+FAIL_LIKELY,21.0,0.19047619047619047,0.8095238095238095

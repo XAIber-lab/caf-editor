@@ -354,3 +354,50 @@ python analisi_agreement.py --crowd risultati_crowd/2026-11-26_chiusura/export.c
 python analisi_commenti_crowd.py --crowd risultati_crowd/2026-11-26_chiusura \
   --out analisi/commenti_crowd
 ```
+
+## 8. La chiusura, 27 novembre 2026
+
+**Nessun rater e' arrivato dopo il 26 novembre.** Allo scatto dell'analisi, 36 rater entrati,
+**20 che hanno finito il blocco base**, 247 risposte gold, 729 occorrenze, 48 coppie su 96 con
+k >= 5. La chiusura preregistrata restava il 27 alle 23:59 e l'autore ha deciso di considerare
+chiusa la raccolta in anticipo, visto che il flusso era a zero da ventiquattro ore: l'analisi
+primaria e' girata sull'export del **27 novembre alle 13:28**
+(`risultati_crowd/2026-11-27_chiusura/export.csv`, fuori da git), con
+`python analisi_chiusura.py --crowd ... --out analisi/chiusura_27nov`. Deviazione dichiarata:
+l'ora del taglio e' quella, non le 23:59.
+
+### 8.1 L'accordo, tabella primaria
+
+48 coppie con cinque giudizi o piu', 235 giudizi nel tetto umano.
+
+| giudice | QWK | IC 95% | kappa sull'esito | esatto | MAE |
+|---|---|---|---|---|---|
+| box zero-shot | +0,045 | [-0,108, +0,214] | +0,136 | 0,229 | 1,229 |
+| box few-shot | -0,051 | [-0,258, +0,157] | +0,002 | 0,146 | 1,375 |
+| luna zero-shot | +0,135 | [+0,029, +0,245] | 0,000 | 0,167 | 1,083 |
+| luna few-shot | +0,091 | [-0,027, +0,228] | 0,000 | 0,208 | 1,042 |
+| **terra zero-shot** | **+0,164** | **[+0,038, +0,298]** | 0,000 | 0,229 | 0,938 |
+| terra few-shot | +0,110 | [-0,025, +0,244] | 0,000 | 0,271 | 0,938 |
+| **tetto umano, leave-one-out** | **0,499** | | | | |
+
+**Il gate resta fallito**, e la formulazione precisa e' questa: la configurazione migliore
+arriva a **un terzo del tetto umano**, e due configurazioni su sei hanno l'intervallo che
+**esclude lo zero** (luna e terra zero-shot). Non e' assenza di segnale, e' un segnale debole
+e misurato. Il giudice del box, che ha etichettato i 42.190, e' fra i peggiori: QWK +0,045 con
+intervallo che contiene lo zero.
+
+Il kappa sull'esito e' zero per quattro giudici su sei: su PASS/FAIL i giudici OpenAI non
+aggiungono niente al caso, mentre il box ne ha un po' (+0,136).
+
+### 8.2 Le tre sensibilita' preregistrate, tutte concordi
+
+| variante | QWK, da / a | tetto umano |
+|---|---|---|
+| primaria | -0,051 / +0,164 | 0,499 |
+| controllo di attenzione stretto | -0,051 / +0,164 | 0,560 |
+| solo rater con il controllo superato | -0,051 / +0,164 | 0,501 |
+| k alternativo (41 coppie) | -0,044 / +0,142 | 0,508 |
+
+Nessuna variante muove la conclusione: i filtri sui controlli di attenzione cambiano il tetto
+umano fra 0,499 e 0,560 e lasciano i giudici dove sono. **La misura e' robusta al modo di
+contare**, ed e' quello che la rende pubblicabile come risultato negativo.

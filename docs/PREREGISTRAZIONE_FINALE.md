@@ -148,6 +148,39 @@ Il numero che lo giustifica e' ora diretto: -0,131 +/- 0,090 su **107 correzioni
 (sez. 21.2), non piu' il -0,114 della passata unica.
 
 
+### 3.1 La prova prospettica fra regimi, dichiarata il 27 novembre 2026 alle 11:30
+
+Scritta **prima di generare**, dopo che la divisione a meta' campione ha dato il suo esito
+(PROTOCOLLO sez. 22) e prima che esista una sola immagine di questa prova.
+
+**Materiale.** Le **cinque celle accese** dalla politica, che sono GENERATE/bar,
+GENERATE/line, GENERATE/pie, EDIT/bar, EDIT/pie, nel **regime three-shot**, mai toccato dal
+braccio. Dal manifest di `corpus_manifest.py --method three` (seme 20261125, celle
+intercalate e mescolate dentro la cella), si prendono le **prime 30 coppie per cella in
+ordine di manifest**: 150 coppie. L'ordine e' fissato dal seme, quindi e' un campione
+stratificato e non una scelta.
+
+**Ipotesi.**
+
+- **H14.** La differenza appaiata fra il braccio con le clausole e il baseline archiviato, su
+  queste 150 coppie three-shot, e' positiva con IC 95% sopra lo zero.
+
+**Letture dichiarate prima.** Se H14 regge, la politica derivata sullo zero-shot **trasferisce**
+al three-shot, e il paper lo dice come prova di trasferimento fra regimi, **non** come H12, che
+e' gia' deciso dalla divisione a meta' campione. Se cade, la politica e' specifica del regime
+in cui e' stata derivata, e il paper lo scrive: una mappa per regime, non una mappa sola.
+
+**Confondimento noto, dichiarato ora e non dopo.** Il baseline three-shot e' archiviato
+(marzo 2026), il braccio con le clausole si genera oggi: una differenza positiva mescola
+politica e **deriva del modello**, che il controllo del 20 novembre ha misurato in +13,9 punti
+di esito su 36 coppie a richiesta nuda. Vale per tutti i confronti di questo progetto contro
+l'archivio, la sez. 20 compresa, ed e' il terzo limite del paper. La correzione pulita e'
+rigenerare oggi anche la richiesta nuda sulle stesse 150 coppie, altre 150 immagini e circa
+9,7 $: se si fa, il confronto diventa appaiato nello stesso giorno e la deriva esce dal
+conto. **H14 si legge con il confondimento dentro** fino a quel momento.
+
+**Costo.** 150 immagini, **9,68 $**. Il giudizio e' sul box e non costa.
+
 ## 4. Salvataggi vietati, per tutti e tre
 
 1. Non si cambia la metrica primaria dopo aver visto i numeri.

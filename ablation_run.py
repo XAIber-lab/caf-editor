@@ -101,15 +101,21 @@ def item_control(out_dir, arm="control", manifest=None, method="zero"):
     return out
 
 
-def item_drift(manifest=None, method="zero"):
-    """Item del controllo di deriva: DRIFT_PER_CELL per cella, scelta deterministica."""
+def item_drift(manifest=None, method="zero", n_cella=None):
+    """Item del controllo di deriva: per_cella per cella, scelta deterministica.
+
+    Il controllo del 20 novembre usa DRIFT_PER_CELL = 3. Il controllo del 27
+    novembre ne vuole di piu' per stringere l'intervallo, quindi il numero si
+    passa; il default non cambia, cosi' il vecchio comando resta riproducibile.
+    """
+    n_cella = DRIFT_PER_CELL if n_cella is None else n_cella
     per_cella = defaultdict(list)
     for r in sorted(leggi_manifest(manifest or MANIFEST, method),
                     key=lambda x: x["pair_id"]):
         per_cella[(r["chart_type"], r["category"])].append(r)
     out = []
     for _, righe in sorted(per_cella.items()):
-        for r in righe[:DRIFT_PER_CELL]:
+        for r in righe[:n_cella]:
             out.append({"row": r, "prompt": r.get("prompt_text", ""), "clauses": ""})
     return out
 
@@ -181,12 +187,14 @@ def main() -> int:
                     help="colonna del manifest con l'immagine di partenza; il "
                          "braccio fix corregge l'output del braccio CAF, quindi "
                          "passa input_path")
+    ap.add_argument("--drift-per-cell", type=int, default=None,
+                    help=f"braccio drift: quanti item per cella, default {DRIFT_PER_CELL}")
     ap.add_argument("--dry-run", action="store_true",
                     help="verifica item, prompt e percorsi senza chiamare l'API")
     a = ap.parse_args()
 
     stop_at = _ora(a.stop_at)
-    items = (item_drift(a.manifest, a.method) if a.arm == "drift"
+    items = (item_drift(a.manifest, a.method, a.drift_per_cell) if a.arm == "drift"
              else item_control(a.out, a.arm, a.manifest, a.method))
     if a.limit:
         items = items[:a.limit]

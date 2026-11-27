@@ -1105,3 +1105,136 @@ validita' esterna: la politica e' derivata e verificata nello stesso regime zero
 stesso modello e con lo stesso giudice, che resta non validato contro la crowd. La prova
 prospettica sul regime three-shot, 150 coppie mai toccate per circa 9,7 $, e' il passo che
 mancherebbe.
+
+## 23. H14: la politica trasferisce al three-shot, e la deriva vale quanto l'effetto (27 nov 2026)
+
+Prova prospettica dichiarata in `docs/PREREGISTRAZIONE_FINALE.md` sez. 3.1 **prima di
+generare**. 150 coppie three-shot, 30 per cella nelle cinque celle che la politica accende,
+prese in ordine di manifest dal seme 20261125. Generazione 9,68 $, giudizio sul box, baseline
+ritagliato dai verdetti archiviati del labeling (150 su 150 trovati, stessa configurazione di
+giudice). Tutto da `analisi_corpus_caf.py` sui report di `analisi/e3_prospettivo/`.
+
+### 23.1 Il numero nominale
+
+| misura, n = 150 | valore |
+|---|---|
+| **clausole meno archivio (H14)** | **+0,413 +/- 0,184** |
+| GENERATE (n = 90) | +0,411 +/- 0,259 |
+| EDIT (n = 60) | +0,417 +/- 0,248 |
+| esecuzione | +10,7 +/- 8,1 punti |
+| esito positivo | +6,7 +/- 6,6 punti |
+
+Per cella: GENERATE/pie **+0,667**, GENERATE/line **+0,633**, EDIT/pie **+0,433**, EDIT/bar
+**+0,400**, tutte con intervallo sopra lo zero; GENERATE/bar -0,067, che contiene lo zero.
+**Quattro celle su cinque** confermano il segno che lo zero-shot aveva dato, e tutte e otto le
+famiglie di errore scendono, fra -0,7 e -27,3 punti.
+
+Le clausole partono da piu' in basso in questo regime: le stesse cinque celle hanno baseline
+1,10 a 2,03 contro 1,21 a 2,44 nello zero-shot, cioe' **gli esempi nel prompt peggiorano il
+materiale**, terza conferma di un risultato vecchio.
+
+### 23.2 La deriva, misurata, e perche' questo numero non si puo' rivendicare
+
+Il confondimento era dichiarato prima: il baseline e' archiviato (marzo 2026), il braccio e'
+generato oggi. Finora era dichiarato in punti di esito (+13,9 su 36 coppie). **In Accuracy, che
+e' la scala di tutti i numeri del paper, vale +0,278 +/- 0,363** (36 coppie del controllo di
+deriva, richiesta nuda, archivio 1,778 contro 2,056 di oggi; 9 migliorate, 23 identiche, 4
+peggiorate).
+
+**+0,278 su +0,413.** Sottraendo la stima puntuale resta **+0,135**, e l'intervallo della
+deriva e' cosi' largo che non si puo' escludere che la trasferibilita' sia tutta deriva. H14
+**regge come test preregistrato** e **non regge come claim**: si scrive cosi', con i due numeri
+accanto.
+
+### 23.3 Lo stesso problema tocca la sezione 20, e si chiude con 29 $
+
+La deriva non riguarda solo H14: **ogni** differenza della sez. 20 confronta un braccio
+generato a novembre con un archivio di marzo, e la politica della sez. 22 e' costruita su
+quelle differenze. Con la stima puntuale della deriva, il guadagno delle celle accese sullo
+zero-shot (+0,168) sarebbe interamente assorbito. La sez. 22 ne e' colpita meno: H13 confronta
+selettivo e uniforme, dove la deriva sta **dentro entrambi** i bracci sulle celle accese e
+sopravvive solo sulle spente, nel verso che rende il +0,135 una **sottostima**.
+
+La chiusura pulita non e' un'analisi, e' una generazione, e costa poco:
+
+1. **richiesta nuda rigenerata oggi sulle stesse 150 coppie three-shot**: 150 immagini,
+   **9,68 $**. Rende H14 un confronto appaiato dello stesso giorno, senza deriva.
+2. **richiesta nuda rigenerata oggi su 300 coppie zero-shot del braccio**, 25 per cella sulle
+   12: 300 immagini, **19,35 $**. Da' una stima di deriva con intervallo intorno a +/- 0,12
+   invece di +/- 0,363, e la sez. 20 si corregge con quella.
+
+**29 $ in tutto**, meno dello 0,6% di quanto l'esperimento e' costato finora, per togliere il
+confondimento dal numero centrale del paper. Decisione dell'autore, e finche' non e' fatta
+**ogni numero contro l'archivio porta la deriva accanto**.
+
+## 24. Il controllo dello stesso giorno: la mappa regge, il trasferimento no (27 nov 2026)
+
+450 richieste nude rigenerate il 27 novembre, **29,03 $**: 150 three-shot sulle stesse coppie
+della prova prospettica e 300 zero-shot, 25 per cella su dodici, prese in ordine di manifest
+(campione stratificato dal seme 20261125). Giudicate sul box con la stessa configurazione.
+Numeri da `analisi_corpus_caf.py` sui report di `analisi/deriva_27nov/`.
+
+### 24.1 La deriva misurata due volte, e non e' la stessa nei due regimi
+
+| regime | n | nuda di oggi meno archivio di marzo |
+|---|---|---|
+| three-shot | 149 | **+0,242 +/- 0,163** |
+| zero-shot | 300 | +0,087 +/- 0,116 (contiene lo zero) |
+
+Nello **zero-shot la deriva non si distingue da zero**; nel three-shot si distingue. La
+differenza fra i due regimi vale +0,155 con intervallo di circa +/- 0,20, quindi **non e'
+risolta**: si riportano le due stime, non la loro differenza. Per operazione, nello zero-shot:
+GENERATE +0,050 +/- 0,213, EDIT +0,060 +/- 0,239, DELETE +0,150 +/- 0,140, l'unica che
+esclude lo zero. Il controllo del 20 novembre, 36 coppie, dava +0,278 +/- 0,363: compatibile
+con entrambe e troppo largo per servire.
+
+### 24.2 La sezione 20 regge, confrontata nello stesso giorno
+
+Braccio CAF di novembre meno **richiesta nuda di oggi**, sulle 300 coppie zero-shot, accanto a
+quello che la sez. 20 aveva misurato contro l'archivio su 21.080:
+
+| misura | stesso giorno, n = 300 | contro archivio, n = 21.080 |
+|---|---|---|
+| tutte | -0,100 +/- 0,124 | **-0,068 +/- 0,015** |
+| GENERATE | +0,130 +/- 0,202 | **+0,126 +/- 0,026** |
+| EDIT | **-0,330 +/- 0,269** | **-0,320 +/- 0,030** |
+| DELETE | -0,100 +/- 0,149 | -0,010 +/- 0,020 |
+| esecuzione | +2,7 +/- 5,3 punti | +4,1 +/- 0,6 |
+| esito | **-8,3 +/- 4,6** | **-7,3 +/- 0,5** |
+| esito su EDIT | **-22,0 +/- 10,6** | **-22,2 +/- 1,2** |
+
+Le stime puntuali coincidono quasi cifra per cifra, con intervalli dieci volte piu' larghi
+perche' le coppie sono settanta volte meno. **Il confondimento esisteva e nello zero-shot non
+morde**: la mappa della sez. 20 e la politica della sez. 22, che ne discende, restano in piedi.
+Per cella il controllo non decide, perche' 25 coppie danno intervalli da +/- 0,25 a +/- 0,64:
+l'unica cella che esclude lo zero e' DELETE/line a -0,440, che sull'archivio valeva +0,023.
+
+### 24.3 H14 ridimensionata, e la parte che resta
+
+Clausole di oggi meno nuda di oggi, 149 coppie three-shot:
+
+| misura | valore | contro archivio |
+|---|---|---|
+| tutte | **+0,174 +/- 0,179** (contiene lo zero) | +0,413 +/- 0,184 |
+| GENERATE | **+0,281 +/- 0,256** | +0,411 +/- 0,259 |
+| EDIT | +0,017 +/- 0,226 | +0,417 +/- 0,248 |
+| esito | +6,0 +/- 6,0 | +6,7 +/- 6,6 |
+
+0,174 piu' 0,242 fa 0,416: l'aritmetica della deriva torna. **H14 non regge** come test pulito.
+Quello che trasferisce al three-shot e' **GENERATE**, +0,281, mentre su EDIT non resta niente,
+e sono proprio le due celle di EDIT che la politica accende sullo zero-shot. Lettura
+dichiarata prima: la politica **non e' indipendente dal regime di prompting**, e il paper dice
+questo invece di un trasferimento che non c'e'.
+
+### 24.4 Cosa consegna al paper
+
+1. **Una difesa**: il risultato centrale non e' un artefatto dell'archivio, e c'e' il
+   controllo appaiato dello stesso giorno che lo dice.
+2. **Un limite quantificato** al posto di uno dichiarato: la deriva vale +0,087 +/- 0,116
+   nello zero-shot e +0,242 +/- 0,163 nel three-shot, non piu' "il modello potrebbe essere
+   cambiato".
+3. **Una regola di metodo**, che in un venue di visualization vale una sottosezione: valutare
+   editing generativo contro output archiviati non e' sicuro, e la correzione non e' una
+   costante, perche' la deriva cambia con il regime di prompting e con l'operazione.
+4. **Un confine alla politica**: derivata sullo zero-shot, trasferisce solo sulle celle di
+   GENERATE.
