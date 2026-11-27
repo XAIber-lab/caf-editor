@@ -859,3 +859,174 @@ su una cancellazione e' sbagliata per costruzione, non per caso. Quello che l'es
 consegna e' la **mappa di dove ogni regola aiuta e dove danneggia**, su 21.100 coppie per le
 clausole e 1.050 per il Fix, e la conseguenza di disegno: un loop che sceglie la regola per
 operazione, invece di applicarle tutte.
+
+## 20. Il braccio completo: cinque celle su dodici guadagnano, una porta il segno (27 nov 2026)
+
+Il giudizio del braccio e' finito il 27 novembre alle 04:18, e il recupero delle coppie
+fallite alle 09:41. **21.080 coppie appaiate pulite su 21.100**: 19 senza verdetto sul lato
+CAF, quelle che il giudice non chiude nemmeno al secondo tentativo (timeout a 180 secondi),
+1 senza verdetto sul lato baseline. Tutto quello che segue esce da
+`python analisi_corpus_caf.py`, che scrive `risultati_caf.csv`, `per_cella.csv` e
+`tabella_caf.tex`: i conti a mano del 26 novembre (sez. 18) sono sostituiti, non corretti.
+
+### 20.1 Il numero complessivo, e il numero che lo spiega
+
+Accuracy, CAF meno baseline, appaiata per item:
+
+| insieme | n | differenza |
+|---|---|---|
+| tutte le 12 celle | 21.080 | **-0,068 +/- 0,015** |
+| **senza EDIT/scatter** | 19.322 | **+0,056 +/- 0,014** |
+| senza tutto EDIT | 14.055 | +0,058 +/- 0,016 |
+
+Una cella su dodici cambia il segno dell'esperimento. Non e' un motivo per toglierla: e' il
+risultato, e si riporta in questo ordine, prima il totale e poi la cella.
+
+Per operazione: **GENERATE +0,126 +/- 0,026** (n = 7.019), **EDIT -0,320 +/- 0,030**
+(n = 7.025), DELETE -0,010 +/- 0,020 (n = 7.036, contiene lo zero).
+
+La media nasconde una redistribuzione: **26,1% delle coppie migliora, 26,0% peggiora, 47,9%
+resta identica**. Le clausole non spostano quasi la metà del corpus e spostano il resto nei
+due versi, quasi in parti uguali.
+
+### 20.2 Esecuzione e esito, in punti percentuali
+
+| | esecuzione | esito positivo |
+|---|---|---|
+| tutte | **+4,1 +/- 0,6** | **-7,3 +/- 0,5** |
+| GENERATE | +1,4 +/- 0,7 | +0,1 +/- 0,9 |
+| EDIT | **+8,6 +/- 1,1** | **-22,2 +/- 1,2** |
+| DELETE | +2,2 +/- 1,4 | +0,1 +/- 0,5 |
+
+CAP-005 fa quello che dichiara: il modello agisce piu' spesso, su EDIT quasi nove punti piu'
+spesso. L'esito pero' peggiora di ventidue punti sulla stessa operazione. **Il mandato
+compra esecuzione e la paga in esito**, ed e' la frase che il paper deve portare.
+
+### 20.3 Le dodici celle
+
+| cella | nudo | CAF | differenza | esecuzione |
+|---|---|---|---|---|
+| GENERATE/line | 1,212 | 1,448 | **+0,237 +/- 0,041** | -1,0 |
+| GENERATE/pie | 1,594 | 1,796 | **+0,202 +/- 0,047** | +5,2 |
+| EDIT/pie | 2,444 | 2,606 | **+0,162 +/- 0,036** | +1,6 |
+| EDIT/bar | 1,518 | 1,638 | **+0,120 +/- 0,048** | +23,7 |
+| GENERATE/bar | 1,405 | 1,501 | **+0,096 +/- 0,045** | +1,3 |
+| DELETE/line | 1,590 | 1,613 | +0,023 +/- 0,041 | +3,9 |
+| DELETE/bar | 1,479 | 1,489 | +0,010 +/- 0,033 | +4,7 |
+| DELETE/scatter | 2,150 | 2,131 | -0,018 +/- 0,043 | +0,5 |
+| GENERATE/scatter | 2,775 | 2,745 | -0,030 +/- 0,069 | +0,2 |
+| DELETE/pie | 1,534 | 1,478 | **-0,056 +/- 0,039** | -0,2 |
+| EDIT/line | 1,736 | 1,609 | **-0,127 +/- 0,065** | +6,6 |
+| **EDIT/scatter** | **3,361** | **1,927** | **-1,434 +/- 0,054** | +2,4 |
+
+**Cinque celle guadagnano** con intervallo sopra lo zero, **tre perdono**, quattro non si
+distinguono dallo zero. Le cinque che guadagnano sono tre celle di GENERATE su quattro e due
+di EDIT su quattro: la lettura "le clausole aiutano le aggiunte e danneggiano le modifiche"
+regge come tendenza e non come legge, perche' EDIT/pie e EDIT/bar guadagnano.
+
+Su EDIT/scatter la famiglia COLOR passa dal **17,3% al 98,5%** degli output: la risintesi,
+descritta in sez. 18.2, si conferma su 1.758 coppie invece di 346.
+
+### 20.4 Le famiglie di errore, su tutto il braccio
+
+Quota di coppie in cui la famiglia compare, baseline verso CAF: **LGND 32,5% -> 23,1%**
+(-9,5), **TEXT 24,6% -> 19,7%** (-4,9), LAYOUT 54,1% -> 51,0%, NOACT 13,0% -> 10,3%,
+UNREQ 33,0% -> 31,9%, QUALITY 2,8% -> 1,5%, **COLOR 35,4% -> 38,7%** (+3,3).
+
+Le clausole riducono sette famiglie su otto e ne alzano una. Il guadagno sulle legende e sui
+testi e' il piu' grande e non si vede nell'Accuracy complessiva, perche' l'Accuracy pesa
+l'esecuzione della richiesta piu' della conservazione del contorno.
+
+### 20.5 Le due leggi, misurate sul braccio intero
+
+**(a) "Le clausole aiutano dove il modello e' scarso."** Fra le 12 medie di cella,
+r = **-0,732** (t = -3,40); split-half su 200 ripetizioni con seme 42, r = -0,731,
+intervallo [-0,758, -0,694]; **senza EDIT/scatter r = -0,267** (t = -0,83). Resta quello che
+era sul prefisso: un punto di leva, non una legge.
+
+**(b) "Il danno scala col numero di marche."** Dentro le celle, dove N e' dichiarato nel
+prompt: **10 pendenze su 12 contengono lo zero**, 2 lo escludono, entrambe nella direzione
+prevista, EDIT/line -0,0357 +/- 0,0187 per marca e GENERATE/scatter -0,00101 +/- 0,00101.
+Su dodici test al 95% il caso ne darebbe 0,6, quindi due non bastano a sostenere la legge;
+pero' la pendenza di GENERATE/scatter, su N da 5 a 2.000, vale **due punti di Accuracy
+sull'intero intervallo**, e tacerla sarebbe comodo. **Correzione a sez. 18.3**: la legge (b)
+era stata dichiarata caduta dentro le celle sul prefisso, dove la pendenza di
+GENERATE/scatter era +0,00113 +/- 0,00301. Sul braccio intero cambia segno. La formulazione
+corretta e': debole, locale, non refutata.
+
+### 20.6 Quello che questa sezione NON dice
+
+L'ordinamento delle celle non replica lo studio umano preliminare: Spearman fra le 12 celle
+umane della Figura 1 e le 12 del judge vale **-0,158** (p = 0,62), misurato il 26 novembre.
+Replica solo DELETE ultima per entrambi. Il braccio misura l'effetto delle clausole dentro lo
+stesso giudice, e quella e' la sua portata.
+
+## 21. E1: il loop iterato non recupera, e il perche' si misura su 413 correzioni (27 nov 2026)
+
+Eseguito il 27 novembre fra le 09:30 e le 10:13, preregistrato in
+`docs/PREREGISTRAZIONE_FINALE.md` sez. 1 e 5.1. Tre giri, una correzione per giro scelta
+dall'ordine di priorita' fissato prima dei dati, uscita a Accuracy >= 3, sulle 216 coppie
+zero-shot del gold. Costo: **26,83 $** in tutto (10,00 + 8,77 + 8,06), 416 immagini.
+
+### 21.1 La curva, e le tre ipotesi
+
+Ultimo valore portato avanti, n = 216 a ogni giro:
+
+| giro | Accuracy media | usciti nel giro | usciti cumulati |
+|---|---|---|---|
+| 0 (braccio Control) | 2,014 | 53 | 24,5% |
+| 1 | 2,000 | 13 | 30,6% |
+| 2 | **2,051** | 7 | 33,8% |
+| 3 | 2,014 | 1 | 34,3% |
+
+**H8 cade.** Accuracy al giro 3 meno giro 0, appaiata: **+0,000 +/- 0,104** su 216 item, e
+**+0,000 +/- 0,139** sui soli 163 che il giro 0 non aveva accettato. Il loop non converge su
+questo materiale, e il paper lo scrive come ha scritto il resto.
+
+Per operazione: GENERATE +0,028 +/- 0,201, EDIT +0,194 +/- 0,207,
+**DELETE -0,222 +/- 0,104**, l'unica che esclude lo zero, e nel verso sbagliato.
+
+**H9 cade, con un massimo.** La curva non e' monotona: sale al giro 2 (2,051) e scende al
+giro 3 (2,014). La lettura dichiarata prima era questa: si riporta il punto di massimo e si
+dice che oltre quel punto il loop danneggia. **Il massimo e' al secondo giro.**
+
+**H10 regge solo nella forma cumulata.** La quota di usciti cresce, 24,5% -> 30,6% -> 33,8%
+-> 34,3%, ma il rendimento per giro crolla: 13 usciti, poi 7, poi 1. Un quarto giro non
+avrebbe prodotto niente.
+
+### 21.2 Il perche': 413 correzioni, una per volta
+
+Ogni correzione applicata nei tre giri, con l'Accuracy prima e dopo nello stesso giro:
+
+| regola o famiglia | n | effetto |
+|---|---|---|
+| RAC-001 (tutte le operazioni) | 384 | +0,003 +/- 0,064 |
+| VVC-002 | 29 | -0,034 +/- 0,315 |
+| famiglia LAYOUT | 163 | -0,043 +/- 0,097 |
+| famiglia OVERGEN | 119 | +0,067 +/- 0,098 |
+| famiglia NOACT | 45 | +0,156 +/- 0,215 |
+| famiglia COLOR | 47 | -0,064 +/- 0,218 |
+| famiglia LGND | 10 | **-0,400 +/- 0,320** |
+| **DELETE con correzione LAYOUT** | **107** | **-0,131 +/- 0,090** |
+| **EDIT con correzione OVERGEN** | **31** | **+0,194 +/- 0,191** |
+
+Effetto medio di una correzione su 413: **+0,000**. La media e' la somma di una perdita dove
+la regola contraddice l'operazione e di un guadagno dove non la contraddice. Il caso che si
+legge nel prompt: su una cancellazione la correzione scelta e' RAC-001, *Restore the original
+layout: same canvas size, positions, sizes, axes, gridlines and frame as before the edit.
+Keep only this change: Remove the bar with id=2*. Ripristinare e cancellare nella stessa
+frase, e il modello obbedisce alla prima metà. **Terza misura indipendente dello stesso
+meccanismo**, dopo la passata unica (sez. 19) e il braccio sul corpus (sez. 20).
+
+### 21.3 Limiti di questa sezione
+
+- **8 item su 216 non ricevono nessuna proposta** dalla mappa al giro 1, e restano fermi al
+  valore del giro 0. Sono dichiarati nel conteggio, non esclusi.
+- Due coppie al giro 1 e una al giro 2 non ricevono verdetto (timeout del giudice): il valore
+  portato avanti e' quello del giro precedente, convenzione dichiarata nello script.
+- Il manifest dei giri e' **ordinato per cella** e non intercalato, quindi un giro interrotto
+  a metà non sarebbe un campione del disegno. Nessuno dei tre giri si e' interrotto.
+- Dentro la famiglia scelta, la correzione e' la prima della mappa di `caf_engine.fix`. La
+  mappa non e' stata toccata dopo aver visto i verdetti: sarebbe uno dei salvataggi vietati
+  della preregistrazione sez. 4.
+- Il giudice non e' validato contro la crowd. Vale qui come per le sezioni da 15 a 20.

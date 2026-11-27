@@ -1,0 +1,14 @@
+{
+  "version": "judge_v3_taxonomy_v3",
+  "template_fingerprint": "f7f7b5fcc48e",
+  "fewshot": null,
+  "temperature": 0,
+  "seed": 42,
+  "model": "judge",
+  "backend": "vllm",
+  "source": "verdetti del corpus, non una run nuova",
+  "blocchi": [
+    "bulk_seq_000200",
+    "bulk_seq_001200"
+  ]
+}
