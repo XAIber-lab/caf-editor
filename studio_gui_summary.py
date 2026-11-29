@@ -213,33 +213,54 @@ def scrivi_csv(path, campi, righe):
             w.writerow({k: r.get(k, "") for k in campi})
 
 
-def tabella_tex(righe, sus, path):
-    """Una riga per partecipante, le due condizioni accostate. Nessuna media."""
+def per_condizione(righe):
+    """participant -> condition -> row. A session prepared again leaves an unused project
+    with zero requests next to the real one: the row with more requests wins, otherwise
+    the last project read would silently replace the session that ran."""
     per = defaultdict(dict)
     for r in righe:
-        per[r["partecipante"]][r["condizione"]] = r
+        p, c = r["partecipante"], r["condizione"]
+        prima = per[p].get(c)
+        if prima is None or int(r.get("richieste") or 0) > int(prima.get("richieste") or 0):
+            per[p][c] = r
+    return per
+
+
+def tabella_tex(righe, sus, path):
+    """Una riga per partecipante, le due condizioni accostate. Nessuna media."""
+    per = per_condizione(righe)
+    # A participant enters the table once both sessions have run. Projects prepared for a
+    # session that has not happened carry zero requests, and an empty row in the paper
+    # would read as a result.
+    per = {p: c for p, c in per.items()
+           if len(c) == 2 and all(int(r.get("richieste") or 0) > 0 for r in c.values())}
     out = [r"% generato da studio_gui_summary.py, non modificare a mano",
            r"\begin{table}[tb]", r"\centering",
-           r"\caption{One row per participant. Each participant is their own control; "
-           r"with this many participants we report every row and no average. Accepted "
-           r"accuracy is the score of the variant the participant accepted, on the 0 to 4 "
-           r"rubric. Iterations and minutes run higher in the CAF arm partly by design, "
-           r"because three of the six tasks exist only where the controls are visible, so "
-           r"the arms are compared on the accepted outcome.}",
+           r"\caption{One row per participant, each value given as baseline then CAF. "
+           r"Each participant is their own control, and with this many participants we "
+           r"report every row and no average. Accepted accuracy is the platform's own "
+           r"estimate, on the 1 to 4 rubric, for the variant the participant accepted, "
+           r"shown to the participant only in the CAF condition, and warn.\ is the "
+           r"Avoid warnings followed over those raised. Three of the six tasks exist only "
+           r"where the controls are visible, so the arms are compared on the accepted "
+           r"outcome.}",
            r"\label{tab:study}",
-           r"\begin{tabular}{lrrrrrrrr}", r"\toprule",
-           r"& \multicolumn{2}{c}{accepted accuracy} & \multicolumn{2}{c}{iterations} "
-           r"& \multicolumn{2}{c}{minutes} & \multicolumn{2}{c}{} \\",
-           r"\cmidrule(lr){2-3} \cmidrule(lr){4-5} \cmidrule(lr){6-7}",
-           r"participant & base & CAF & base & CAF & base & CAF & warnings & SUS \\",
+           r"\footnotesize",
+           # 29 nov: minutes dropped at the author's request. The sessions were interrupted
+           # by external events, so wall-clock time does not measure the work.
+           r"\begin{tabular}{lccrr}", r"\toprule",
+           r"participant & accepted acc. & iterations & warn. & SUS \\",
            r"\midrule"]
     for p in sorted(per):
         b, c = per[p].get("baseline", {}), per[p].get("caf", {})
+
+        def coppia(chiave):
+            return (f'{b.get(chiave, "")} $\\to$ {c.get(chiave, "")}')
+
         out.append(" & ".join([
             p.replace("_", r"\_"),
-            str(b.get("accuracy_accettata", "")), str(c.get("accuracy_accettata", "")),
-            str(b.get("iterazioni_al_primo_si", "")), str(c.get("iterazioni_al_primo_si", "")),
-            str(b.get("minuti", "")), str(c.get("minuti", "")),
+            coppia("accuracy_accettata"),
+            coppia("iterazioni_al_primo_si"),
             f'{c.get("avvisi_seguiti", 0)}/{c.get("avvisi_alzati", 0)}',
             str(sus.get(p, ""))]) + r" \\")
     out += [r"\bottomrule", r"\end{tabular}", r"\end{table}", ""]
@@ -249,9 +270,7 @@ def tabella_tex(righe, sus, path):
 
 def conteggi(righe, form, intestazioni):
     """Le frasi che il paper puo' scrivere a questo N: conteggi, non medie."""
-    per = defaultdict(dict)
-    for r in righe:
-        per[r["partecipante"]][r["condizione"]] = r
+    per = per_condizione(righe)
     appaiati = [(p, d["baseline"], d["caf"]) for p, d in per.items()
                 if "baseline" in d and "caf" in d]
     giu = [p for p, b, c in appaiati

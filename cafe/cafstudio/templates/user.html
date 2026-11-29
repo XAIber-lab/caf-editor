@@ -1,0 +1,43 @@
+{% extends "base.html" %}
+{% block title %}{{ name }} · review{% endblock %}
+{% block bodyclass %}userview{% endblock %}
+{% block crumb %}{{ name }} · review{% endblock %}
+{% block body %}
+<main class="userpage">
+  <section class="viewer big">
+    <div class="viewer-head">
+      <span>Latest version</span><span class="spacer"></span>
+      <span class="hint">Drag on the image to point at an area, then comment.</span>
+    </div>
+    <div class="stage" id="stage">
+      <img id="mainimg" alt="mockup">
+      <canvas id="overlay"></canvas>
+    </div>
+  </section>
+  <aside class="col right">
+    <section class="panel">
+      <h3>Your comment</h3>
+      <div class="row">
+        <label class="inline"><input type="radio" name="kind" value="change" checked> Change this</label>
+        <label class="inline"><input type="radio" name="kind" value="keep"> Keep this</label>
+      </div>
+      <textarea id="comment" rows="4" placeholder="What should change here, and how?"></textarea>
+      <div class="row"><span id="status" class="muted"></span><span class="spacer"></span>
+        <button id="send" class="primary">Send</button></div>
+    </section>
+    <section class="panel">
+      <h3>Your feedback</h3>
+      <ul id="feedback" class="feedback"></ul>
+    </section>
+    <section class="panel">
+      <h3>Versions</h3>
+      <div id="history" class="thumbs"></div>
+      <button id="approve" class="primary wide">Approve this version 👍</button>
+      <p id="approved" class="ok" hidden>Approved.</p>
+    </section>
+  </aside>
+</main>
+<script id="boot" type="application/json">{{ {"pid": pid}|tojson }}</script>
+{% endblock %}
+{% block scripts %}<script src="{{ url_for('static', filename='common.js') }}"></script>
+<script src="{{ url_for('static', filename='user.js') }}"></script>{% endblock %}

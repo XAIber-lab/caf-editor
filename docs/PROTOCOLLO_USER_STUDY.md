@@ -416,3 +416,36 @@ dal CSV di Forms, perche' lo script per prima cosa svuota il modulo e Forms non 
 risposte di una domanda cancellata. Nella tabella per partecipante P01 porta la colonna
 `strumento = v1`, e le tre domande toccate dalla revisione (conteggio degli avvisi, caselle
 libere, pannello Elements) si leggono sapendolo.
+
+## 12. Correzione del 27 novembre 2026 (versione 2.1)
+
+**Che cosa non andava.** Il contatore accanto al pulsante **Fix** sommava le proposte di
+**tutte** le varianti pendenti, mentre il pannello, una volta aperto, elenca solo quelle
+della variante selezionata. Con due varianti da una proposta ciascuna il pulsante diceva
+**2** e dentro ce n'era **una**. E' il difetto riportato da P02 nella casella libera del 25
+novembre: conteggio e contenuto non combaciavano.
+
+**Che cosa e' cambiato.** Una sola funzione dell'interfaccia
+(`cafstudio/static/designer.js`, `renderFixPanel`): il contatore mostra le proposte della
+variante selezionata e, quando nessuna variante e' selezionata, il totale di quelle
+pendenti, cosi' il segnale "ci sono correzioni disponibili" non si perde. Se le altre
+varianti ne hanno, il pannello lo dice in chiaro in fondo ("N other fixes on the variants
+not selected."). Il pulsante di ogni singola variante, che gia' portava il numero giusto,
+non cambia.
+
+**Che cosa non e' cambiato.** Task, tempi, questionario, mockup, regole CAF, motore e
+rubrica restano quelli della versione 2. Non si tocca nessuna proposta di correzione, nessun
+prompt e nessun punteggio: cambia solo il numero stampato sul pulsante. Il modulo **non** si
+rigenera, quindi P04 risponde allo stesso modulo di P02 e P03.
+
+**Come si riporta.** P01 resta `strumento = v1`, P02 e P03 `v2`, P04 `v2.1`. La distinzione
+non si legge dai dati, perche' il questionario e' lo stesso e
+`studio_gui_summary.py` ricava lo strumento dal file di risposte: sta qui, e va detta nel
+paper dove si cita la confusione di P02 sul pannello Fix. Il senso della correzione e'
+quello della revisione del 24 novembre: un difetto che fa perdere minuti al partecipante si
+chiude prima della seduta seguente, e la versione dello strumento si dichiara.
+
+**Controlli.** Suite della GUI **28 test su 28** verdi. Verifica della sola interfaccia su
+un'istanza in mock con dati finti, senza toccare i progetti dello studio: con una variante
+selezionata il pulsante dice **1**, il pannello mostra **una** proposta e la riga finale
+dichiara le altre; senza selezione il pulsante dice **2**, cioe' il totale pendente.

@@ -41,13 +41,39 @@ OUT_DEFAULT = os.path.join(ROOT, "analisi", "ablation")
 COST_PER_IMAGE = 0.0645
 
 ELEMENT_WORD = {"bar": "bar", "pie": "slice", "line": "line", "scatter": "point"}
+# Bersaglio di categoria delle celle EDIT. La richiesta del corpus e' di categoria
+# ("Change only the colour of all bars", "the colour palette of the pie chart"):
+# passare un id singolo mette SPC-001 contro la richiesta e lascia SPC-003 a vietare
+# tutto il resto. Le etichette ricalcano la richiesta parola per parola.
+CATEGORY_LABEL = {"bar": "all bars",
+                  "line": "all lines and their points",
+                  "pie": "all slices of the pie chart",
+                  "scatter": "all points"}
+CATEGORY_ID = "ALL"
 
 
 def element_of(row):
-    """Bersaglio e contesto dal manifest: nessun parse semantico, come da protocollo 4."""
-    word = ELEMENT_WORD.get((row.get("chart_type") or "").lower(), "element")
+    """Bersaglio e contesto dal manifest, per operazione. Nessun parse semantico.
+
+    DELETE   un solo elemento, l'id del manifest: la richiesta ne nomina uno.
+    EDIT     bersaglio di categoria: la richiesta vale per tutti gli elementi.
+    GENERATE nessun bersaglio: la richiesta aggiunge elementi che non esistono,
+             quindi SPC-001 e SPC-002 non hanno niente da indicare.
+    """
+    chart = (row.get("chart_type") or "").lower()
+    cat = (row.get("category") or "").strip().upper()
+    word = ELEMENT_WORD.get(chart, "element")
     tid = (row.get("target_id") or "").strip()
     total = (row.get("total_elements") or "").strip()
+    if cat == "GENERATE":
+        return [], []
+    if cat == "EDIT":
+        return ([{"id": CATEGORY_ID, "type": f"all {word}s",
+                  "label": CATEGORY_LABEL.get(chart, f"all {word}s"),
+                  "position": (f"every {word} in the chart, {total} in total"
+                               if total else f"every {word} in the chart"),
+                  "attributes": {"chart": row.get("chart_type", ""),
+                                 "elements_in_chart": total}}], [CATEGORY_ID])
     if not tid:
         return [], []
     return ([{"id": tid, "type": word, "label": f"the {word} with id {tid}",

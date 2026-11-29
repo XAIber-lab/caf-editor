@@ -1,0 +1,41 @@
+{% extends "base.html" %}
+{% block crumb %}Projects{% endblock %}
+{% block body %}
+<main class="page">
+  <section class="card">
+    <h2>New mockup</h2>
+    <form method="post" action="{{ url_for('caf.create_project') }}" enctype="multipart/form-data" class="form">
+      <label>Mockup image (PNG, JPG)
+        <input type="file" name="mockup" accept="image/*" required></label>
+      <label>Name <input type="text" name="name" placeholder="e.g. Sales dashboard v1"></label>
+      <label>Participant ID <input type="text" name="participant" placeholder="e.g. P07 (study only)"></label>
+      <fieldset>
+        <legend>Condition</legend>
+        <label class="inline"><input type="radio" name="condition" value="caf" checked> CAF (Control, Avoid, Fix)</label>
+        <label class="inline"><input type="radio" name="condition" value="baseline"> Baseline (plain prompt)</label>
+      </fieldset>
+      <button class="primary" type="submit">Create project</button>
+    </form>
+  </section>
+  <section class="card">
+    <h2>Projects</h2>
+    {% if projects %}
+    <table class="list">
+      <thead><tr><th>Name</th><th>Condition</th><th>Participant</th><th>Created</th><th>Approved</th><th></th></tr></thead>
+      <tbody>
+      {% for p in projects %}
+        <tr>
+          <td><a href="{{ url_for('caf.designer', pid=p.id) }}">{{ p.name }}</a></td>
+          <td><span class="pill {{ p.condition }}">{{ p.condition }}</span></td>
+          <td>{{ p.participant or "" }}</td>
+          <td>{{ p.created }}</td>
+          <td>{{ "yes" if p.approved else "" }}</td>
+          <td><a href="{{ url_for('caf.user_view', pid=p.id) }}">user view</a></td>
+        </tr>
+      {% endfor %}
+      </tbody>
+    </table>
+    {% else %}<p class="muted">No projects yet.</p>{% endif %}
+  </section>
+</main>
+{% endblock %}

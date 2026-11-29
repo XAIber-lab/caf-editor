@@ -86,19 +86,37 @@ def rules_for(category, chart):
     return "\n".join(f"- {r}" for r in rules)
 
 
-def build_prompt(row, tiers):
-    return TEMPLATE.format(
+# v3a: the one declared change of E9 (docs/PREREGISTRAZIONE_STRUMENTO.md sec. 2).
+# The 48 items the designers graded put 30 of them at 3, while every judge
+# configuration answers the eight defect questions first and then grades 1 or 2:
+# the checklist drives the grade. This block says what the grade is for and
+# anchors the 3 where the raters put it. Nothing else changes, not even the word
+# "strict", so the comparison with v3 has one variable.
+ANCHOR_TEXT = """The grade answers one question only: was the change the request
+asked for carried out? The families of Step 1 record what else happened in the
+image, and a family marked true does not by itself lower the grade. A result
+that carries out the request and leaves minor collateral damage is a 3. Reserve
+1 for a result where the requested change was not made, or where a different
+change was made instead."""
+
+
+def build_prompt(row, tiers, anchored=False):
+    out = TEMPLATE.format(
         category=row["category"], chart=row["chart_type"],
         prompt=(row.get("prompt_text", "") or "")[:PROMPT_CHARS],
         rules=rules_for(row["category"], row["chart_type"]),
         families=_families_block(), grains=GRAINS_TEXT, accuracy=ACCURACY_TEXT,
         json_families=JSON_FAMILIES, tiers=tiers)
+    if anchored:
+        out = out.replace(ACCURACY_TEXT, ACCURACY_TEXT + "\n" + ANCHOR_TEXT, 1)
+    return out
 
 
-def template_fingerprint():
+def template_fingerprint(anchored=False):
     """Hash of the generic prompt (taxonomy + rules): logged with every run."""
-    probe = "\n".join(build_prompt({"category": c, "chart_type": ch, "prompt_text": "<request>"},
-                                   ["T"]) for c in ("GENERATE", "EDIT", "DELETE")
+    probe = "\n".join(build_prompt({"category": c, "chart_type": ch,
+                                    "prompt_text": "<request>"}, ["T"], anchored)
+                      for c in ("GENERATE", "EDIT", "DELETE")
                       for ch in ("bar", "pie"))
     return hashlib.sha1(probe.encode("utf-8")).hexdigest()[:12]
 

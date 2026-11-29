@@ -1,0 +1,114 @@
+{% extends "base.html" %}
+{% block title %}{{ name }} · CAFE{% endblock %}
+{% block bodyclass %}designer {{ condition }}{% endblock %}
+{# The condition is named only when nobody is being studied: a participant who reads
+   "baseline" at the top of one session is no longer blind to which one it is. #}
+{% block crumb %}{{ name }}
+  {% if not participant %}<span class="pill {{ condition }}">{% if condition == 'caf' %}CAF{% else %}baseline{% endif %}</span>{% endif %}
+{% endblock %}
+{% block actions %}
+  <a class="btn ghost" href="{{ url_for('caf.user_view', pid=pid) }}" target="_blank">Open user view</a>
+  <a class="btn ghost" href="{{ url_for('caf.api_export', pid=pid) }}" id="export">Export</a>
+{% endblock %}
+{% block body %}
+<main class="workspace">
+  <!-- LEFT: elements (semantic parse) + feedback from the user -->
+  <aside class="col left">
+    <section class="panel zone">
+      <p class="zone-label">Mockup</p>
+      <h3>Elements <small id="charttype" class="muted"></small></h3>
+      <p class="hint">Click an element to make it a target of the next request.</p>
+      <ul id="elements" class="elements"></ul>
+    </section>
+    <section class="panel zone">
+      <p class="zone-label">Collaboration</p>
+      <h3>Feedback <small class="muted">from the user view</small></h3>
+      <ul id="feedback" class="feedback thread"></ul>
+    </section>
+  </aside>
+
+  <!-- CENTER: CAF toolbar, canvas, request, history -->
+  <section class="col center">
+    {% if condition == 'caf' %}
+    <nav class="caf-toolbar" id="caftoolbar">
+      <button data-panel="control" class="caf control">Control</button>
+      <button data-panel="avoid" class="caf avoid">Avoid <span id="avoidcount" class="count"></span></button>
+      <button data-panel="fix" class="caf fix">Fix <span id="fixcount" class="count"></span></button>
+    </nav>
+    <div class="caf-panel" id="panel-control" hidden>
+      <p class="hint">Rules added to every request. Switch them off to see what changes.</p>
+      <div class="rules">
+        {% for r in rules.control %}
+        <label class="rule" title="{{ r.description }}">
+          <input type="checkbox" class="rule-toggle" value="{{ r.id }}" {% if r.id in default_rules %}checked{% endif %}>
+          <code>{{ r.id }}</code> {{ r.name }}
+        </label>
+        {% endfor %}
+      </div>
+    </div>
+    <div class="caf-panel" id="panel-avoid" hidden>
+      <p class="hint">Wording that image models misread. Rewrite before generating.</p>
+      <ul id="avoidlist" class="warnings"></ul>
+    </div>
+    <div class="caf-panel" id="panel-fix" hidden>
+      <p class="hint">Problems detected in the selected variant; each fix produces a new variant.</p>
+      <div id="fixbody" class="muted">Select a variant on the right.</div>
+    </div>
+    {% endif %}
+
+    <div class="viewer">
+      <div class="viewer-head">
+        <span id="viewlabel">Current version</span>
+        <span class="spacer"></span>
+        <button id="selectarea" class="btn small" title="Drag on the image to limit the edit to an area">Select area</button>
+        <button id="cleararea" class="btn small ghost" hidden>Clear area</button>
+        <button id="holdbefore" class="btn small ghost" hidden title="Hold to see the version before the edit">Hold: before</button>
+      </div>
+      <div class="stage" id="stage">
+        <img id="mainimg" alt="mockup">
+        <canvas id="overlay"></canvas>
+      </div>
+    </div>
+
+    <div class="request">
+      <div id="targets" class="chips"></div>
+      {# The example is itself a CAF-shaped request (exact color, legend named), so the
+         baseline gets a neutral one: the placeholder must not teach what the study
+         measures. #}
+      <textarea id="req" rows="3" placeholder="{% if condition == 'caf' %}Describe the change, e.g. 'Color the bar of category B #E53935 and update the legend accordingly.'{% else %}Describe the change you want.{% endif %}"></textarea>
+      {% if condition == 'caf' %}
+      <ul id="inlinewarn" class="warnings inline"></ul>
+      <details id="promptpreview" open>
+        <summary>Prompt sent to the model <span id="clausecount" class="muted"></span></summary>
+        <pre id="enriched"></pre>
+      </details>
+      {% endif %}
+      <div class="row">
+        <label class="inline">Variants
+          <select id="nvar"><option>1</option><option selected>2</option><option>3</option></select></label>
+        <span class="spacer"></span>
+        <span id="status" class="muted"></span>
+        <button id="generate" class="primary">Generate</button>
+      </div>
+    </div>
+
+    <section class="history zone">
+      <p class="zone-label">Session</p>
+      <h3>History <small class="muted">click to revert</small></h3>
+      <div id="history" class="thumbs"></div>
+    </section>
+  </section>
+
+  <!-- RIGHT: variants -->
+  <aside class="col right">
+    <section class="panel zone">
+      <p class="zone-label">Exploration</p>
+      <h3>Variants <span id="variantcount" class="count"></span></h3>
+      <div id="variants" class="variants"><p class="muted">Generated variants appear here.</p></div>
+    </section>
+  </aside>
+</main>
+<script id="boot" type="application/json">{{ {"pid": pid, "condition": condition, "families": families}|tojson }}</script>
+{% endblock %}
+{% block scripts %}<script src="{{ url_for('static', filename='common.js') }}"></script>
+<script src="{{ url_for('static', filename='designer.js') }}"></script>{% endblock %}

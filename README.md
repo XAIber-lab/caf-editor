@@ -1,10 +1,21 @@
-# CAF Framework: code and data
+# CAFE: the CAF Editor, code and data
 
 Replication material for the study on natural language editing of data visualization
-mockups and the CAF loop (Control, Avoid, Fix). Submitted to EuroVis 2027.
+mockups and the CAF loop (Control, Avoid, Fix), and for CAFE, the editor that puts the
+loop in the hands of a designer. Submitted to EuroVis 2027, where the paper cites this
+repository as `github.com/xaiberlab/caf-editor`.
 
 This repository is generated from the private working repository. Do not edit files
 here by hand: changes are overwritten at the next sync.
+
+## The editor
+
+`cafe/` is CAFE itself, the application the paper describes in Section 5: the Flask app
+(`cafe/cafstudio/`), the CAF engine it runs on, the sample mockups, the tests, and the
+scripts that prepare a study session. Start it with `pip install -r cafe/requirements.txt`
+and `python cafe/run.py`, with an OpenAI key in `cafe/.env`; without a key the app runs in
+mock mode. The projects of the user study are not here: they carry participant logs, and
+publishing them is the authors' decision.
 
 ## What is here
 

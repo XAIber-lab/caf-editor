@@ -57,6 +57,28 @@ def leggi(paths):
     return rows
 
 
+def pannello_preliminare():
+    """The preliminary study on the same grid, or None when its CSV is absent.
+
+    Source: fewshot_pack/annotations_items.csv, the same file make_fig_gemini.py reads,
+    with the two prompting regimes pooled as in that figure.
+    """
+    src = os.path.join(ROOT, "fewshot_pack", "annotations_items.csv")
+    if not os.path.exists(src):
+        return None
+    mappa = {"Generate": "GENERATE", "Color Change": "EDIT", "Delete": "DELETE"}
+    cella = defaultdict(list)
+    with open(src, encoding="utf-8") as fh:
+        for r in csv.DictReader(fh):
+            enc = r["image_id"].split("_")[0]
+            op = mappa.get(r["operation"])
+            if op:
+                cella[(enc, op)] += [float(r["acc_0shot"]), float(r["acc_3shot"])]
+    if len(cella) != 12:
+        return None
+    return [[mean(cella[(e, o)]) for o, _ in OPERATIONS] for e, _ in ENCODINGS]
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--report", action="append", default=[], help="eval_report.csv, ripetibile")
@@ -102,11 +124,19 @@ def main():
                          "font.serif": ["Times New Roman", "Nimbus Roman", "DejaVu Serif"],
                          "font.size": 8, "pdf.fonttype": 42})
     cmap = LinearSegmentedColormap.from_list("seq_blue", RAMP)
-    fig, axes = plt.subplots(1, 2, figsize=(6.9, 1.9), constrained_layout=False)
+    # Panel (a) is the preliminary study, graded by hand, on the same quantity and the
+    # same ramp: the three panels carry two models and the two regimes in one picture.
+    prelim = pannello_preliminare()
+    pannelli = ([("prelim", "(a) Gemini 2.0 Flash, by hand")] if prelim else []) \
+        + [(reg, f"({chr(98 + k)}) gpt-image-1.5, {lbl}")
+           for k, (reg, lbl) in enumerate(REGIMES)]
+    fig, axes = plt.subplots(1, len(pannelli), figsize=(7.0, 1.95),
+                             constrained_layout=False)
     im = None
-    for k, (reg, reg_lbl) in enumerate(REGIMES):
+    for k, (reg, reg_lbl) in enumerate(pannelli):
         ax = axes[k]
-        grid = [[mean(cell[(e, o, reg)]) for o, _ in OPERATIONS] for e, _ in ENCODINGS]
+        grid = prelim if reg == "prelim" else \
+            [[mean(cell[(e, o, reg)]) for o, _ in OPERATIONS] for e, _ in ENCODINGS]
         im = ax.imshow(grid, cmap=cmap, vmin=1, vmax=4, aspect="auto")
         ax.set_xticks(range(len(OPERATIONS)), [lbl for _, lbl in OPERATIONS])
         ax.set_yticks(range(len(ENCODINGS)),
@@ -118,9 +148,9 @@ def main():
             for j, (o, _) in enumerate(OPERATIONS):
                 v = grid[i][j]
                 ax.text(j, i, f"{v:.2f}", ha="center", va="center",
-                        color="white" if v >= 2.3 else INK, fontsize=8.5)
-                print(f"  cella {reg:5} {e:8} x {o:9} {v:.3f}  "
-                      f"(n = {len(cell[(e, o, reg)])})")
+                        color="white" if v >= 2.3 else INK, fontsize=8)
+                n = "" if reg == "prelim" else f"  (n = {len(cell[(e, o, reg)])})"
+                print(f"  cella {reg:6} {e:8} x {o:9} {v:.3f}{n}")
         ax.set_xticks([x - 0.5 for x in range(1, len(OPERATIONS))], minor=True)
         ax.set_yticks([y - 0.5 for y in range(1, len(ENCODINGS))], minor=True)
         ax.grid(which="minor", color="white", linewidth=2)

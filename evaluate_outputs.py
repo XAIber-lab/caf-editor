@@ -214,6 +214,78 @@ Use UNCERTAIN when you cannot tell."""
 
 JUDGE_VERSION = "judge_v2_8fam"
 
+# Ritentativi sulle chiamate API: coprono i buchi brevi del servizio senza che la
+# run muoia e senza mai cambiare strumento. I buchi lunghi li copre il supervisore
+# (`--supervisiona`), che rilancia la stessa riga di comando con --resume.
+# Una sola run per cartella di uscita. Il 29 novembre 2026 due processi hanno
+# etichettato lo stesso manifest nella stessa out-dir per cinque ore, ciascuno
+# pagando le proprie chiamate: metà della spesa è andata a rifare lo stesso
+# lavoro, e i crediti sono finiti a tre quarti del corpus. Il lucchetto porta il
+# PID: se il processo che lo ha scritto è morto, si riparte; se è vivo, si rifiuta
+# di partire. Il supervisore rilancia in sequenza, quindi non lo tocca mai.
+LUCCHETTO = ".in_corso.json"
+
+
+def prendi_lucchetto(out_dir, argv):
+    """Rifiuta la partenza se un altro processo vivo scrive qui. Torna il path."""
+    import atexit
+    p = os.path.join(out_dir, LUCCHETTO)
+    if os.path.exists(p):
+        try:
+            with open(p, encoding="utf-8") as fh:
+                vecchio = json.load(fh)
+        except (OSError, json.JSONDecodeError):
+            vecchio = None
+        pid = (vecchio or {}).get("pid")
+        if pid and pid != os.getpid() and _vivo(pid):
+            quando = (vecchio or {}).get("quando", "?")
+            comando = (vecchio or {}).get("comando", "?")
+            raise SystemExit("\n".join([
+                "",
+                f"out-dir occupata da un'altra run viva (pid {pid}, avviata {quando}).",
+                f"  comando: {comando}",
+                "Due processi sulla stessa cartella pagano due volte lo stesso lavoro.",
+                "Aspetta che finisca, oppure usa un'altra --out-dir.",
+                f"Se quel processo e' morto male, togli {p} a mano.",
+            ]))
+    with open(p, "w", encoding="utf-8") as fh:
+        json.dump({"pid": os.getpid(), "quando": time.strftime("%Y-%m-%d %H:%M:%S"),
+                   "comando": " ".join(argv)}, fh, indent=2)
+
+    def molla():
+        try:
+            with open(p, encoding="utf-8") as fh:
+                if json.load(fh).get("pid") == os.getpid():
+                    os.remove(p)
+        except (OSError, json.JSONDecodeError):
+            pass
+
+    atexit.register(molla)
+    return p
+
+
+def _vivo(pid):
+    """True se il processo esiste ancora. Senza dipendenze esterne."""
+    if os.name == "nt":
+        import ctypes
+        h = ctypes.windll.kernel32.OpenProcess(0x1000, False, int(pid))
+        if not h:
+            return False
+        codice = ctypes.c_ulong()
+        ok = ctypes.windll.kernel32.GetExitCodeProcess(h, ctypes.byref(codice))
+        ctypes.windll.kernel32.CloseHandle(h)
+        return bool(ok) and codice.value == 259          # STILL_ACTIVE
+    try:
+        os.kill(int(pid), 0)
+    except (OSError, ValueError):
+        return False
+    return True
+
+
+RETRY_API = 6
+RETRY_BASE = 4.0
+RETRY_MAX = 120.0
+
 def load_judge_template(version):
     """v1 -> legacy incorporato; v2 -> prompt_book.json["JUDGE"] se registrato,
     altrimenti il default incorporato."""
@@ -243,9 +315,9 @@ def register_prompt():
     print(f"registrato {JUDGE_VERSION} in {book_path}")
 
 def build_prompt(row, version):
-    if version == "v3":
+    if version in ("v3", "v3a"):
         import judge_v3
-        return judge_v3.build_prompt(row, TIERS)
+        return judge_v3.build_prompt(row, TIERS, anchored=version == "v3a")
     return load_judge_template(version).format(
         category=row["category"], chart=row["chart_type"],
         target_id=row.get("target_id", "?"), total_elements=row.get("total_elements", "?"),
@@ -387,9 +459,25 @@ def judge_openai(before, after, row, model, version="v2", fewshot=None,
                      "content": content_block(prompt or build_prompt(row, version),
                                               [before, after])})
     kw = {"reasoning_effort": effort} if effort and effort != "default" else {}
-    r = openai_client().chat.completions.create(
-        model=model, messages=messages, response_format={"type": "json_object"},
-        timeout=timeout, **kw)
+    # Ritenta gli errori di trasporto (429, 5xx, timeout) con attesa che raddoppia.
+    # Il modello e il prompt NON cambiano mai: un corpus etichettato per meta' con
+    # uno strumento e per meta' con un altro non misura niente. Esaurito il giro,
+    # l'eccezione risale e la coppia resta segnata come errore, cosi' `--resume`
+    # la ripesca al passaggio dopo.
+    ultimo = None
+    for tentativo in range(RETRY_API):
+        try:
+            r = openai_client().chat.completions.create(
+                model=model, messages=messages,
+                response_format={"type": "json_object"}, timeout=timeout, **kw)
+            break
+        except Exception as exc:                                    # noqa: BLE001
+            ultimo = exc
+            if tentativo == RETRY_API - 1:
+                raise
+            time.sleep(min(RETRY_BASE * (2 ** tentativo), RETRY_MAX))
+    else:                                                           # pragma: no cover
+        raise ultimo
     u = r.usage
     cached = getattr(getattr(u, "prompt_tokens_details", None), "cached_tokens", 0) or 0
     pin, pcache, pout = OPENAI_PRICES.get(model, (0.0, 0.0, 0.0))
@@ -506,7 +594,7 @@ def main():
     ap.add_argument("--image-detail", default="high", choices=["low", "high", "auto"],
                     help="solo --backend openai; 'high' = 1.200 patch per immagine 1280x960")
     ap.add_argument("--host", default=os.environ.get("OLLAMA_HOST", "http://localhost:11434"))
-    ap.add_argument("--prompt-version", choices=["v1", "v2", "v3"], default="v2",
+    ap.add_argument("--prompt-version", choices=["v1", "v2", "v3", "v3a"], default="v2",
                     help="v3 = domande, sottotipi, grana e regole della crowd app v2 "
                          "(judge_v3.py); v2 = 8 famiglie v1 + Accuracy 1-4; v1 = 10 codici")
     ap.add_argument("--out-dir", help="cartella di uscita (default: gold_eval per --gold "
@@ -571,6 +659,7 @@ def main():
     json_dir = os.path.join(out_dir, "json")
     for d in (img_dir, json_dir):
         os.makedirs(d, exist_ok=True)
+    prendi_lucchetto(out_dir, sys.argv)
 
     if args.sample and args.sample < len(rows):
         random.Random(args.seed).shuffle(rows)

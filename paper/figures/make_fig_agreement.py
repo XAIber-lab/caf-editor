@@ -104,11 +104,11 @@ def main():
     ymax = len(rows) - 0.5
     if math.isfinite(ceiling):
         ax1.axvline(ceiling, color=HUMAN, linewidth=1.5)
-        ax1.text(ceiling + 0.015, ymax + 0.1, "human ceiling", color=INK, fontsize=6.5,
-                 ha="left", va="bottom")
+        ax1.text(ceiling - 0.02, ymax + 0.1, "human ceiling", color=INK, fontsize=6.5,
+                 ha="right", va="bottom")
     ax1.axvline(QWK_MIN, color=MUTED, linewidth=1, linestyle=(0, (3, 2)))
-    ax1.text(QWK_MIN - 0.015, ymax + 0.1, "0.70", color=MUTED, fontsize=6.5, ha="right",
-             va="bottom")
+    ax1.text(QWK_MIN + 0.02, ymax + 0.1, "adequacy 0.70", color=MUTED, fontsize=6.5,
+             ha="left", va="bottom")
     lows = [num((r["accuracy"].get("qwk_ci") or [None])[0]) for r in rows] \
         + [num(r["accuracy"].get("qwk")) for r in rows]
     ax1.set_xlim(min([-0.1] + [v for v in lows if math.isfinite(v)]) - 0.02, 1.05)

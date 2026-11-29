@@ -175,6 +175,10 @@ def main() -> int:
                     help="gold_manifest.csv (default) oppure corpus_manifest.csv")
     ap.add_argument("--method", choices=["zero", "three", "all"], default="zero")
     ap.add_argument("--limit", type=int, default=0, help="solo i primi N item")
+    ap.add_argument("--category", default="",
+                    help="una o piu' operazioni separate da virgola (EDIT,GENERATE): "
+                         "serve a rigenerare solo le celle che lo richiedono, "
+                         "tenendo le altre dal braccio precedente")
     ap.add_argument("--workers", type=int, default=1,
                     help="richieste in parallelo; 1 e' il comportamento storico")
     ap.add_argument("--budget", type=float, default=0.0,
@@ -189,6 +193,10 @@ def main() -> int:
                          "passa input_path")
     ap.add_argument("--drift-per-cell", type=int, default=None,
                     help=f"braccio drift: quanti item per cella, default {DRIFT_PER_CELL}")
+    ap.add_argument("--blocco", default="P2 ablation",
+                    help="blocco del registro delle run; le run del rinforzo del "
+                         "30 novembre vanno in 'P3 rinforzo', cosi' il tetto di "
+                         "spesa di quella fase si legge da solo")
     ap.add_argument("--dry-run", action="store_true",
                     help="verifica item, prompt e percorsi senza chiamare l'API")
     a = ap.parse_args()
@@ -196,6 +204,10 @@ def main() -> int:
     stop_at = _ora(a.stop_at)
     items = (item_drift(a.manifest, a.method, a.drift_per_cell) if a.arm == "drift"
              else item_control(a.out, a.arm, a.manifest, a.method))
+    if a.category:
+        voluti = {c.strip().upper() for c in a.category.split(",") if c.strip()}
+        items = [i for i in items
+                 if (i["row"].get("category") or "").upper() in voluti]
     if a.limit:
         items = items[:a.limit]
     celle = Counter((i["row"]["chart_type"], i["row"]["category"],
@@ -210,7 +222,8 @@ def main() -> int:
     dim = sorted(set(celle.values()))
     print(f"braccio {a.arm}: {len(items)} item, {len(celle)} celle, "
           f"{dim if len(dim) > 1 else dim[0]} per cella")
-    print(f"manifest: {os.path.relpath(a.manifest, ROOT)}  regime: {a.method}")
+    print(f"manifest: {os.path.relpath(a.manifest, ROOT)}  regime: {a.method}"
+          + (f"  operazioni: {a.category.upper()}" if a.category else ""))
     print(f"immagini di partenza mancanti ({a.input_col}): {len(mancanti)}")
     print(f"gia' generati: {len(items) - len(da_fare)}  da generare: {len(da_fare)}")
     preventivo = len(da_fare) * COST_PER_IMAGE
@@ -330,7 +343,8 @@ def main() -> int:
             f"errori {stato['errori']}")
     if stato["fermato"]:
         note += f", fermata per {stato['fermato']}"
-    registro.append("P2 ablation", f"ablation_run.py --arm {a.arm}",
+    registro.append(a.blocco, f"ablation_run.py --arm {a.arm}"
+                    + (f" --category {a.category.upper()}" if a.category else ""),
                     os.path.relpath(res_path, ROOT), backend="openai",
                     modello=MODEL_IMAGE, shot=a.method, n_item=stato["fatti"],
                     chiamate=stato["fatti"] + stato["errori"], costo_usd=round(costo, 4),

@@ -16,6 +16,10 @@ Three states, which are the three modes of the framework where they act:
   (b) the request box with the vague first wording and the Avoid warnings it raises;
   (c) the Fix panel on a flagged variant, with one correction per detected family.
 
+The mock badge is hidden before the shot: it marks how the figure is produced, not the
+product, and a designer with a key never sees it. Nothing else is touched, so the app on
+screen is the one in `gui_worktree/`, with the name it carries today.
+
 Needs playwright with chromium (`pip install playwright && playwright install chromium`).
 """
 from __future__ import annotations
@@ -78,6 +82,17 @@ def shoot(port):
         browser = p.chromium.launch()
         page = browser.new_context(viewport={"width": 1500, "height": 1270},
                                    device_scale_factor=2).new_page()
+        # The mock badge says how the screenshot was taken, not what the application
+        # is: it exists only because the figure runs without a key, and the deployed
+        # app never shows it. Hidden in the page, not removed from the template, so
+        # gui_worktree/ stays as the author committed it.
+        page.add_init_script("""
+            document.addEventListener('DOMContentLoaded', () => {
+                const s = document.createElement('style');
+                s.textContent = 'header .pill.warn { display: none !important; }';
+                document.head.appendChild(s);
+            });
+        """)
         page.goto(url)
         page.wait_for_selector("#elements li")
         # Put the session back on the version whose variants are still pending, so the
@@ -147,7 +162,7 @@ def compose(out_path):
         ax.set_title(title, fontsize=7.0, fontweight="bold", loc="left", pad=3.0)
         return ax
 
-    ax = shot(gs[:, 0], over, "(a)  The designer view: three zones")
+    ax = shot(gs[:, 0], over, "(a)  The designer view: four zones")
     for x, y, n in ((0.032, 0.80, "1"), (0.46, 0.975, "2"), (0.46, 0.55, "3"),
                     (0.925, 0.93, "4")):
         ax.text(x, y, n, transform=ax.transAxes, fontsize=6.4, fontweight="bold",

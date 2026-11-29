@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% block title %}CAFE{% endblock %}</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='app.css') }}">
+</head>
+<body class="{% block bodyclass %}{% endblock %}">
+  <header class="top">
+    <a class="brand" href="{{ url_for('caf.index') }}">CAFE
+      <small>CAF Editor, AI-assisted mockup design</small></a>
+    <span class="crumb">{% block crumb %}{% endblock %}</span>
+    <span class="spacer"></span>
+    {% if mock %}<span class="pill warn" title="No API calls: edits and checks are simulated">mock mode</span>{% endif %}
+    {% block actions %}{% endblock %}
+  </header>
+  {% block body %}{% endblock %}
+  {% block scripts %}{% endblock %}
+</body>
+</html>

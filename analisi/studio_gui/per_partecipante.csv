@@ -1,7 +1,13 @@
 partecipante,condizione,progetto,richieste,iterazioni_al_primo_si,varianti,fix,revert,minuti,avvisi_alzati,avvisi_seguiti,accuracy_accettata
 P02,baseline,p0e6656fc,2,1,4,0,0,5.1,0,0,3
 P02,caf,p26747d8a,8,1,16,1,0,25.8,1,1,4
+P04,caf,p434c92ed,0,,0,0,0,0.0,0,0,
 P01,baseline,p4bea3ed8,3,1,6,0,0,6.2,0,0,4
+P03,baseline,p64017dc9,0,,0,0,0,0.0,0,0,
 P01,caf,p86a9bc57,7,1,14,4,1,55.5,2,1,4
+P02,caf,p9566a692,0,,0,0,0,0.0,0,0,
+P04,baseline,p9b6e08a4,0,,0,0,0,0.0,0,0,
 P03,caf,pb64942bc,10,1,20,1,0,44.9,1,1,4
 P03,baseline,pbebd36a0,4,2,8,0,0,8.8,0,0,1
+P03,caf,pc8e93239,0,,0,0,0,0.0,0,0,
+P02,baseline,pd8c62ffb,0,,0,0,0,0.0,0,0,
