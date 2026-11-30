@@ -93,3 +93,8 @@ quando,blocco,script,backend,modello,shot,prompt_version,n_item,chiamate,tok_in,
 2026-11-29 22:36,P3 rinforzo,evaluate_outputs.py,openai,gpt-5.6-terra,zero-shot,v3a,42190,0,0,0,0,0.0,419,analisi/labeling_v3a,,31992b2+modifiche,"giro a vuoto: crediti OpenAI esauriti (429 insufficient_quota, credit_balance_exhausted), nessuna chiamata andata a buon fine, nessuna spesa."
 2026-11-29 22:46,,evaluate_outputs.py,vllm,judge,zero-shot,v3,14064,0,0,0,0,0.0,405,analisi/ablation_corpus_v2/eval_exec,f7f7b5fcc48e,31992b2+modifiche, | 139 judge errors
 2026-11-29 22:53,P3 rinforzo,evaluate_outputs.py,openai,gpt-5.6-terra,zero-shot,v3a,42190,0,0,0,0,0.0,417,analisi/labeling_v3a,,31992b2+modifiche,"giro a vuoto: crediti OpenAI esauriti (429 insufficient_quota, credit_balance_exhausted), nessuna chiamata andata a buon fine, nessuna spesa."
+2026-11-30 01:17,,evaluate_outputs.py,vllm,judge,zero-shot,v3,14064,0,0,0,0,0.0,4945,analisi/ablation_corpus_v2/eval_exec,f7f7b5fcc48e,ce32e6c+modifiche, | 41 judge errors
+2026-11-30 01:29,,evaluate_outputs.py,vllm,judge,zero-shot,v3,14064,0,0,0,0,0.0,421,analisi/ablation_corpus_v2/eval_exec,f7f7b5fcc48e,ce32e6c+modifiche, | 11 judge errors
+2026-11-30 01:32,,evaluate_outputs.py,vllm,judge,zero-shot,v3,200,0,0,0,0,0.0,515,analisi/deriva_29nov/eval_drift,f7f7b5fcc48e,ce32e6c+modifiche, | 2 judge errors
+2026-11-30 01:34,,evaluate_outputs.py,vllm,judge,zero-shot,v3,200,0,0,0,0,0.0,4,analisi/deriva_29nov/eval_drift,f7f7b5fcc48e,ce32e6c+modifiche,
+2026-11-30 01:38,,evaluate_outputs.py,vllm,judge,zero-shot,v3,14064,0,0,0,0,0.0,201,analisi/ablation_corpus_v2/eval_exec,f7f7b5fcc48e,ce32e6c+modifiche, | 6 judge errors

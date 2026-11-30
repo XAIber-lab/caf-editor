@@ -5,7 +5,7 @@ contiene numeri, con la fonte dichiarata nel `.tex` col commento `% source:`.
 Serve a due cose: sapere che cosa si rompe quando arrivano i dati della crowd, e
 passare il controllo finale (nessun numero senza fonte).
 
-Frasi con numeri: **167**. Senza fonte dichiarata: **0**.
+Frasi con numeri: **203**. Senza fonte dichiarata: **3**.
 
 Stato: *fisso* = il numero non cambia piu'; *alla chiusura* = si rigenera dopo la
 chiusura della crowd; *senza fonte* = da sistemare prima della submission.
@@ -14,21 +14,22 @@ chiusura della crowd; *senza fonte* = da sistemare prima della submission.
 
 | riga | numeri | afferma | fonte | stato |
 |---|---|---|---|---|
-| 66 | 42,190, 23 | Designing an effective interactive visualization system requires tailoring it to its tasks and to its intended users. The User-Centered Design (UCD) methodology | testo estratto dal PDF di Overleaf del 28 nov 2026 (versione dell'autore, piu' | fisso |
+| 4 | 42,190 | Designing an effective interactive visualization system requires tailoring it to its tasks and to its intended users. The User-Centered Design (UCD) methodology |  | **senza fonte** |
+| 5 | 23 | To address these issues, we contribute CAF (Control, Avoid, Fix), a framework of 23 rules in three families: Control bounds the request before generation, Avoid |  | **senza fonte** |
 
 ## 01_introduction.tex
 
 | riga | numeri | afferma | fonte | stato |
 |---|---|---|---|---|
-| 65 | 2.0 | tasks: a manually evaluated study of \texttt{Gemini 2.0 Flash} and a scaled | build_recap.py -> bulk_runs/_recap/recap_outputs.csv; set di analisi: docs/CHARTER.md §5 | fisso |
-| 66 | 1.5, 42,190 | study of \texttt{gpt-image-1.5} with 42,190 balanced before/after pairs, | build_recap.py -> bulk_runs/_recap/recap_outputs.csv; set di analisi: docs/CHARTER.md §5 | fisso |
-| 71 | 1.48, 4 | \rev{Deletion is the hardest operation, at 1.48 of 4, and repeating the | build_recap.py -> bulk_runs/_recap/recap_outputs.csv; set di analisi: docs/CHARTER.md §5 | fisso |
-| 74 | 0.16 | grades sit from a crowd consensus, at 0.16 QWK against a human ceiling of | build_recap.py -> bulk_runs/_recap/recap_outputs.csv; set di analisi: docs/CHARTER.md §5 | fisso |
-| 75 | 0.50 | 0.50}; | build_recap.py -> bulk_runs/_recap/recap_outputs.csv; set di analisi: docs/CHARTER.md §5 | fisso |
-| 79 | 21,080 | the catalog found missing for the most frequent failure. Measured on 21,080 | build_recap.py -> bulk_runs/_recap/recap_outputs.csv; set di analisi: docs/CHARTER.md §5 | fisso |
-| 80 | 0.126 | paired pairs of the corpus, the rule set gains 0.126 of Accuracy on | build_recap.py -> bulk_runs/_recap/recap_outputs.csv; set di analisi: docs/CHARTER.md §5 | fisso |
-| 81 | 0.320 | generation and loses 0.320 on color editing, and selecting the design cells | build_recap.py -> bulk_runs/_recap/recap_outputs.csv; set di analisi: docs/CHARTER.md §5 | fisso |
-| 82 | 0.065, 0.070 | on one half of the corpus turns an overall loss of 0.065 into a gain of 0.070 | build_recap.py -> bulk_runs/_recap/recap_outputs.csv; set di analisi: docs/CHARTER.md §5 | fisso |
+| 63 | 2.0 | tasks: a manually evaluated study of \texttt{Gemini 2.0 Flash} and a scaled | build_recap.py -> bulk_runs/_recap/recap_outputs.csv; set di analisi: docs/CHARTER.md §5 | fisso |
+| 64 | 1.5, 42,190 | study of \texttt{gpt-image-1.5} with 42,190 balanced before/after pairs, | build_recap.py -> bulk_runs/_recap/recap_outputs.csv; set di analisi: docs/CHARTER.md §5 | fisso |
+| 69 | 1.48, 4 | \rev{Deletion is the hardest operation, at 1.48 of 4, for the judge and for the | python analisi_corpus_caf.py -> analisi/ablation_corpus_corretto/per_cella.csv | fisso |
+| 72 | 0.05, 0.16 | grades sit from a crowd consensus, at 0.05 QWK for the configuration that labeled the corpus and 0.16 for the best of six, against a human ceiling of | python analisi_corpus_caf.py -> analisi/ablation_corpus_corretto/per_cella.csv | fisso |
+| 73 | 0.50 | 0.50}; | python analisi_corpus_caf.py -> analisi/ablation_corpus_corretto/per_cella.csv | fisso |
+| 77 | 21,096 | the catalog found missing for the most frequent failure. Measured on 21,096 | python analisi_corpus_caf.py -> analisi/ablation_corpus_corretto/per_cella.csv | fisso |
+| 80 | 0.001, 0.014, 1.4, 100 | at $-0.001 \pm 0.014$, while the model acts on 1.4 more pairs per 100 and on | python analisi_corpus_caf.py -> analisi/ablation_corpus_corretto/per_cella.csv | fisso |
+| 81 | 2.2 | 2.2 more in deletion, the hardest operation}; | python analisi_corpus_caf.py -> analisi/ablation_corpus_corretto/per_cella.csv | fisso |
+| 88 | 4, 4, 4, 3, 1 | with the controls visible scored 4 of 4 for all three, against 4, 3, and 1 without them}. | python analisi_corpus_caf.py -> analisi/ablation_corpus_corretto/per_cella.csv | fisso |
 
 ## 02_related_work.tex
 
@@ -55,39 +56,40 @@ chiusura della crowd; *senza fonte* = da sistemare prima della submission.
 | 96 | 29, 17 | The families contain 29 subtypes, extended from the 17 of the preliminary | docs/TASSONOMIA_ERRORI.md "In sintesi", §3.1, §3.2; crowd_app/taxonomy.py (SUBTYPE_CODES = | fisso |
 | 109 | 729, 28 | iteration that closes the scheme. It produced 729 defect occurrences, and 28 of | python analisi_commenti_crowd.py --crowd risultati_crowd/2026-11-26_chiusura; python codif | alla chiusura |
 | 110 | 29, 39 | the 29 subtypes were used at least once; the free text under Other carries 39 | python analisi_commenti_crowd.py --crowd risultati_crowd/2026-11-26_chiusura; python codif | alla chiusura |
-| 111 | 5.3 | occurrences, 5.3\% of the total. Two of the authors coded those texts for | python analisi_commenti_crowd.py --crowd risultati_crowd/2026-11-26_chiusura; python codif | alla chiusura |
-| 113 | 76.9, 0.400 | they agree on that question for 76.9\% of them, Cohen's $\kappa = 0.400$, and | python analisi_commenti_crowd.py --crowd risultati_crowd/2026-11-26_chiusura; python codif | alla chiusura |
-| 114 | 53.8, 26 | on which subtype applies for 53.8\% of the 26 both call covered, | python analisi_commenti_crowd.py --crowd risultati_crowd/2026-11-26_chiusura; python codif | alla chiusura |
-| 115 | 0.502 | $\kappa = 0.502$. Two coders who built the scheme pick the same box for about | python analisi_commenti_crowd.py --crowd risultati_crowd/2026-11-26_chiusura; python codif | alla chiusura |
-| 118 | 12 | additions, so the 12 texts reporting the model removing more than the request | python analisi_commenti_crowd.py --crowd risultati_crowd/2026-11-26_chiusura; python codif | alla chiusura |
-| 129 | 3 | confirmation at scale. We therefore replicated the same $3\times4\times2$ | dataset_cleaner.py (filtro su task1 chart_type di CHART-Synthetic); docs/EXPERIMENT.md §2 | fisso |
-| 130 | 3, 4, 2, 1.5 | design (3 operations, 4 chart encodings, 2 prompting regimes) with \texttt{gpt-image-1.5}, fully automated. Source charts come from the | dataset_cleaner.py (filtro su task1 chart_type di CHART-Synthetic); docs/EXPERIMENT.md §2 | fisso |
-| 135 | 134,842 | leaves a pool of 134,842 images. Two properties decide the choice: its charts | dataset_cleaner.py (filtro su task1 chart_type di CHART-Synthetic); docs/EXPERIMENT.md §2 | fisso |
-| 155 | 42,190 | The two sequential production runs yielded 42,190 successful before/after pairs | build_recap.py -> bulk_runs/_recap/recap_outputs.csv e recap_coverage.csv; ricontrollato i | fisso |
-| 156 | 1,755, 1,759, 7,090 | balanced by design cell (1,755--1,759 pairs per cell), drawn from 7,090 unique | build_recap.py -> bulk_runs/_recap/recap_outputs.csv e recap_coverage.csv; ricontrollato i | fisso |
-| 168 | 1, 4 | replicates the human rubric (Accuracy 1--4 plus the eight family labels), and | docs/GEMINI_EXPERIMENT.md 4 (rubrica e otto famiglie); crowd_app/taxonomy.py The | fisso |
+| 111 | 5.3 | occurrences, 5.3\% of the total. | python analisi_commenti_crowd.py --crowd risultati_crowd/2026-11-26_chiusura; python codif | alla chiusura |
+| 114 | 12 | additions, so the 12 texts reporting the model removing more than the request | python analisi_commenti_crowd.py --crowd risultati_crowd/2026-11-26_chiusura; python codif | alla chiusura |
+| 125 | 3 | confirmation at scale. We therefore replicated the same $3\times4\times2$ | dataset_cleaner.py (filtro su task1 chart_type di CHART-Synthetic); docs/EXPERIMENT.md §2 | fisso |
+| 126 | 3, 4, 2, 1.5 | design (3 operations, 4 chart encodings, 2 prompting regimes) with \texttt{gpt-image-1.5}, fully automated. Source charts come from the | dataset_cleaner.py (filtro su task1 chart_type di CHART-Synthetic); docs/EXPERIMENT.md §2 | fisso |
+| 131 | 134,842 | leaves a pool of 134,842 images. Two properties decide the choice: its charts | dataset_cleaner.py (filtro su task1 chart_type di CHART-Synthetic); docs/EXPERIMENT.md §2 | fisso |
+| 151 | 42,190 | The two sequential production runs yielded 42,190 successful before/after pairs | build_recap.py -> bulk_runs/_recap/recap_outputs.csv e recap_coverage.csv; ricontrollato i | fisso |
+| 152 | 1,755, 1,759, 7,090 | balanced by design cell (1,755--1,759 pairs per cell), drawn from 7,090 unique | build_recap.py -> bulk_runs/_recap/recap_outputs.csv e recap_coverage.csv; ricontrollato i | fisso |
+| 164 | 1, 4 | replicates the human rubric (Accuracy 1--4 plus the eight family labels), and | docs/GEMINI_EXPERIMENT.md 4 (rubrica e otto famiglie); crowd_app/taxonomy.py The | fisso |
 
 ## 04_caf_framework.tex
 
 | riga | numeri | afferma | fonte | stato |
 |---|---|---|---|---|
 | 14 | 22 | visualization mockups reliable enough for iterative design. \rev{Of these, 22 | caf_engine/rules.py (23 regole: 12 Control, 6 Avoid, 5 Fix); python -m caf_engine.selftest | fisso |
-| 68 | 1.434 | clauses lose 1.434 points of Accuracy (Section~ ), and a | docs/GEMINI_EXPERIMENT.md §5 (AVOID); docs/CHARTER.md §6; analisi/ablation_corpus/per_cell | fisso |
-| 110 | 001, 001, 001 | it, for example a wrong hue with SPC-001 plus CNA-001 and AVA-001.} | gui_worktree/cafstudio/caf/fix.py (FIX_MAP, proposals); make_tab_caf.py; docs/GEMINI_EXPER | fisso |
-| 117 | 119, 432 | to touch nothing, and the judge marks 119 of the 432 gold pairs as not | docs/AUDIT_CAF.md §4 (colonna "prevenuta da (Control)" vuota per NOACT) | fisso |
-| 121 | 005 | \rev{We therefore add one Control clause, CAP-005 Execution Mandate: the | caf_engine/rules.py (CAP-005, 20 nov 2026); docs/PROTOCOLLO_ABLATION_CAF.md §10 | fisso |
-| 144 | 1, 4 | (Accuracy 1--4 plus family labels); if the result is below the acceptance | docs/CHARTER.md §6 (flusso e direttive del meeting 2026-07-10); | fisso |
-| 153 | 3, 4 | is Accuracy 3 of 4 and the loop stops after three rounds, both fixed before any | docs/CHARTER.md §6 (flusso e direttive del meeting 2026-07-10); | fisso |
+| 54 | 001 | \rev{The target is what the designer selects, and SPC-001 names it while | ablation_caf.py (element_of); ablation_selftest.py (C1-C4); | fisso |
+| 55 | 003 | SPC-003 freezes everything outside it, so the pair is only as good as the | ablation_caf.py (element_of); ablation_selftest.py (C1-C4); | fisso |
+| 59 | 7,032, 21,100 | evaluation prompts did exactly that on 7,032 of 21,100 prompts, all of them | ablation_caf.py (element_of); ablation_selftest.py (C1-C4); | fisso |
+| 63 | 001, 002 | marks that do not yet exist and leaves SPC-001 and SPC-002 out. A syntactic | ablation_caf.py (element_of); ablation_selftest.py (C1-C4); | fisso |
+| 83 | 1.434 | clauses lose 1.434 points of Accuracy (Section~ ), and a | docs/GEMINI_EXPERIMENT.md §5 (AVOID); docs/CHARTER.md §6; analisi/ablation_corpus/per_cell | fisso |
+| 125 | 001, 001, 001 | it, for example a wrong hue with SPC-001 plus CNA-001 and AVA-001.} | gui_worktree/cafstudio/caf/fix.py (FIX_MAP, proposals); make_tab_caf.py; docs/GEMINI_EXPER | fisso |
+| 132 | 119, 432 | to touch nothing, and the judge marks 119 of the 432 gold pairs as not | docs/AUDIT_CAF.md §4 (colonna "prevenuta da (Control)" vuota per NOACT) | fisso |
+| 136 | 005 | \rev{We therefore add one Control clause, CAP-005 Execution Mandate: the | caf_engine/rules.py (CAP-005, 20 nov 2026); docs/PROTOCOLLO_ABLATION_CAF.md §10 | fisso |
+| 151 | 1, 4 | (Accuracy 1--4 plus family labels); if the result is below the acceptance | docs/CHARTER.md §6 (flusso e direttive del meeting 2026-07-10); | fisso |
+| 160 | 3, 4 | is Accuracy 3 of 4 and the loop stops after three rounds, both fixed before any | docs/CHARTER.md §6 (flusso e direttive del meeting 2026-07-10); | fisso |
 
 ## 05_gui.tex
 
 | riga | numeri | afferma | fonte | stato |
 |---|---|---|---|---|
-| 110 | 11 | and the color, Control turns it into a bounded prompt of 11 clauses (b, | analisi/workflow_figura/session.json (11 clausole, due varianti 4/4) | fisso |
-| 112 | 4, 4 | below), and two variants come back scored 4 of 4. The designer accepts one and | analisi/workflow_figura/session.json (11 clausole, due varianti 4/4) | fisso |
-| 116 | 3 | corpus measures as the hardest. Here the two variants separate, one scored 3 of | analisi/workflow_figura/session.json (3 avvisi AVA-001, 11 clausole, 4/4 e 4/4 sul | fisso |
-| 117 | 4, 2, 4 | 4 with a layout flag and the other 2 of 4 with a color flag as well, so the | analisi/workflow_figura/session.json (3 avvisi AVA-001, 11 clausole, 4/4 e 4/4 sul | fisso |
-| 119 | 001 | correction on the first, RAC-001, redistributes the spacing (c), and that | analisi/workflow_figura/session.json (3 avvisi AVA-001, 11 clausole, 4/4 e 4/4 sul | fisso |
+| 111 | 11 | and the color, Control turns it into a bounded prompt of 11 clauses (b, | analisi/workflow_figura/session.json (11 clausole, due varianti 4/4) | fisso |
+| 113 | 4, 4 | below), and two variants come back scored 4 of 4. The designer accepts one and | analisi/workflow_figura/session.json (11 clausole, due varianti 4/4) | fisso |
+| 117 | 3 | corpus measures as the hardest. Here the two variants separate, one scored 3 of | analisi/workflow_figura/session.json (3 avvisi AVA-001, 11 clausole, 4/4 e 4/4 sul | fisso |
+| 118 | 4, 2, 4 | 4 with a layout flag and the other 2 of 4 with a color flag as well, so the | analisi/workflow_figura/session.json (3 avvisi AVA-001, 11 clausole, 4/4 e 4/4 sul | fisso |
+| 120 | 001 | correction on the first, RAC-001, redistributes the spacing (c), and that | analisi/workflow_figura/session.json (3 avvisi AVA-001, 11 clausole, 4/4 e 4/4 sul | fisso |
 
 ## 06_evaluation.tex
 
@@ -121,78 +123,107 @@ chiusura della crowd; *senza fonte* = da sistemare prima della submission.
 | 114 | 5.6, 0.16, 0.04, 0.30 | six, gpt-5.6-terra zero-shot, reaches 0.16 [0.04, 0.30], about one third of the | analisi/chiusura_27nov/primaria/{overall.csv,selection.csv,table_agreement.tex}; sensibili | alla chiusura |
 | 116 | 0.39 | ranking among them is not resolved, and all six carry an SMD between $-0.39$ | analisi/chiusura_27nov/primaria/{overall.csv,selection.csv,table_agreement.tex}; sensibili | alla chiusura |
 | 117 | 1.69 | and $-1.69$, that is, they grade lower than people by a wide and systematic | analisi/chiusura_27nov/primaria/{overall.csv,selection.csv,table_agreement.tex}; sensibili | alla chiusura |
-| 123 | 5.6 | the distance is in the spread: gpt-5.6-terra zero-shot lands within one grade | analisi/chiusura_27nov/primaria/{overall.csv,summary.json} (terra_zero: adjacent 0.833, ex | fisso |
-| 124 | 83.3, 0.94 | of the consensus on 83.3\% of the pairs, with a mean absolute error of 0.94. | analisi/chiusura_27nov/primaria/{overall.csv,summary.json} (terra_zero: adjacent 0.833, ex | fisso |
-| 126 | 0.58, 0.48, 0.67, 0.59 | rater, NOACT at $\kappa = 0.58$ against 0.48 and LGND at 0.67 against 0.59, | analisi/chiusura_27nov/primaria/{overall.csv,summary.json} (terra_zero: adjacent 0.833, ex | fisso |
-| 128 | 0.15 | within 0.15 of zero on every family. | analisi/chiusura_27nov/primaria/{overall.csv,summary.json} (terra_zero: adjacent 0.833, ex | fisso |
-| 138 | 42,190 | The judge labels all 42,190 pairs with a cost-efficient cascade: | docs/EVALUATION.md (pipeline); docs/CHARTER.md §5 (cascata) | fisso |
-| 145 | 42,183, 42,190 | \rev{The pass closed 42,183 of the 42,190 pairs, excluding seven the judge | python paper/figures/make_fig_corpus.py (stampa ogni numero, dai due eval_report.csv del c | fisso |
-| 146 | 1.73, 4 | never returns a parseable verdict for, at a mean Accuracy of 1.73 of 4. | python paper/figures/make_fig_corpus.py (stampa ogni numero, dai due eval_report.csv del c | fisso |
-| 147 | 24 | Figure~ gives the 24 cells, where three readings of the | python paper/figures/make_fig_corpus.py (stampa ogni numero, dai due eval_report.csv del c | fisso |
-| 149 | 1.48, 1.60, 2.12 | at 1.48 against 1.60 for generation and 2.12 for color editing, and it is also | python paper/figures/make_fig_corpus.py (stampa ogni numero, dai due eval_report.csv del c | fisso |
-| 150 | 59.6 | the one the model most often declines, with an execution rate of 59.6\% against | python paper/figures/make_fig_corpus.py (stampa ogni numero, dai due eval_report.csv del c | fisso |
-| 151 | 91.3, 2.48 | 91.3\%. Scatter plots are the easiest encoding at 2.48 and line charts the | python paper/figures/make_fig_corpus.py (stampa ogni numero, dai due eval_report.csv del c | fisso |
-| 152 | 1.38 | hardest at 1.38. Repeating the instruction does not recover the gap, since | python paper/figures/make_fig_corpus.py (stampa ogni numero, dai due eval_report.csv del c | fisso |
-| 153 | 1.56, 1.90 | three-shot scores 1.56 against 1.90 on the same stimuli and the same requests. | python paper/figures/make_fig_corpus.py (stampa ogni numero, dai due eval_report.csv del c | fisso |
-| 154 | 58.0 | Routing follows: 58.0\% of the pairs fall in the tier the cascade rejects | python paper/figures/make_fig_corpus.py (stampa ogni numero, dai due eval_report.csv del c | fisso |
-| 155 | 28.9, 13.1 | without review, 28.9\% go to human review, and 13.1\% are accepted | python paper/figures/make_fig_corpus.py (stampa ogni numero, dai due eval_report.csv del c | fisso |
-| 164 | 42,190 | hand, both prompting regimes pooled; (b) and (c) the 42,190 pairs of the | paper/figures/make_fig_corpus.py (stampa ogni numero della didascalia) | fisso |
-| 166 | 1,758 | analysis corpus graded by the judge, about 1,758 per cell. Deletion is the | paper/figures/make_fig_corpus.py (stampa ogni numero della didascalia) | fisso |
-| 179 | 21,080, 12 | The comparison is paired by identifier over 21,080 pairs and 12 cells, about | python ablation_run.py --arm exec --manifest corpus_manifest.csv --method zero; python ana | fisso |
-| 180 | 1,758 | 1,758 per cell, and Figure~ puts the bare request, the CAF arm and | python ablation_run.py --arm exec --manifest corpus_manifest.csv --method zero; python ana | fisso |
-| 187 | 12, 1,758 | \caption{\rev{The CAF arm on the 12 zero-shot design cells, about 1,758 paired | paper/figures/make_fig_ablation_heatmap.py <- analisi/ablation_corpus/per_cella.csv | fisso |
-| 192 | 0.25, 95 | clipped at 0.25 with open ends; bold marks the cells whose 95\% interval | paper/figures/make_fig_ablation_heatmap.py <- analisi/ablation_corpus/per_cella.csv | fisso |
-| 197 | 0.068, 95 | \rev{Over the whole arm the clauses cost 0.068 points of Accuracy, with a 95\% | analisi/ablation_corpus/per_cella.csv; docs/PROTOCOLLO_ABLATION_CAF.md sez. 20.1 | fisso |
-| 198 | 0.053, 0.083 | interval from 0.053 to 0.083. One cell carries that sign: color editing on scatter | analisi/ablation_corpus/per_cella.csv; docs/PROTOCOLLO_ABLATION_CAF.md sez. 20.1 | fisso |
-| 199 | 1.434, 3.36, 1.93 | plots falls by 1.434, from 3.36 to 1.93, which is the highest cell of the bare | analisi/ablation_corpus/per_cella.csv; docs/PROTOCOLLO_ABLATION_CAF.md sez. 20.1 | fisso |
-| 200 | 0.056 | panel and the one with the most to lose. Without it the same arm gains 0.056 | analisi/ablation_corpus/per_cella.csv; docs/PROTOCOLLO_ABLATION_CAF.md sez. 20.1 | fisso |
-| 201 | 0.042, 0.070, 19,322 | [0.042, 0.070] on the remaining 19,322 pairs. Five cells gain with an interval | analisi/ablation_corpus/per_cella.csv; docs/PROTOCOLLO_ABLATION_CAF.md sez. 20.1 | fisso |
-| 202 | 0.237 | above zero, led by generation on line charts at $+0.237$ and on pie charts at | analisi/ablation_corpus/per_cella.csv; docs/PROTOCOLLO_ABLATION_CAF.md sez. 20.1 | fisso |
-| 203 | 0.202, 0.162 | $+0.202$, and including color editing on pie at $+0.162$ and on bar at | analisi/ablation_corpus/per_cella.csv; docs/PROTOCOLLO_ABLATION_CAF.md sez. 20.1 | fisso |
-| 204 | 0.120 | $+0.120$. Three cells lose, and four are compatible with zero. | analisi/ablation_corpus/per_cella.csv; docs/PROTOCOLLO_ABLATION_CAF.md sez. 20.1 | fisso |
-| 206 | 0.126, 0.100, 0.152 | By operation the split is sharp: generation gains 0.126 [0.100, 0.152], | docs/PROTOCOLLO_ABLATION_CAF.md sez. 20.1 (per operazione e redistribuzione) | fisso |
-| 207 | 0.010, 0.320, 0.290, 0.350 | deletion is flat at $-0.010$, and color editing loses 0.320 [0.290, 0.350]. | docs/PROTOCOLLO_ABLATION_CAF.md sez. 20.1 (per operazione e redistribuzione) | fisso |
-| 208 | 26.1 | The average also hides a redistribution, since 26.1\% of the pairs improve, | docs/PROTOCOLLO_ABLATION_CAF.md sez. 20.1 (per operazione e redistribuzione) | fisso |
-| 209 | 26.0, 47.9 | 26.0\% get worse, and 47.9\% keep the same grade.} | docs/PROTOCOLLO_ABLATION_CAF.md sez. 20.1 (per operazione e redistribuzione) | fisso |
-| 213 | 4.1, 100 | mechanism. The model acts on 4.1 more pairs per 100 under the clauses, and on | docs/PROTOCOLLO_ABLATION_CAF.md sez. 20.2 e 20.4 | fisso |
-| 214 | 8.6 | color editing it acts on 8.6 more, while the share of pairs at or above the | docs/PROTOCOLLO_ABLATION_CAF.md sez. 20.2 e 20.4 | fisso |
-| 215 | 7.3, 22.2 | positive threshold drops by 7.3 points overall and by 22.2 points on color | docs/PROTOCOLLO_ABLATION_CAF.md sez. 20.2 e 20.4 | fisso |
-| 217 | 9.5, 4.9 | legend defects fall by 9.5 points and text defects by 4.9, while color defects | docs/PROTOCOLLO_ABLATION_CAF.md sez. 20.2 e 20.4 | fisso |
-| 218 | 3.3 | rise by 3.3.} | docs/PROTOCOLLO_ABLATION_CAF.md sez. 20.2 e 20.4 | fisso |
-| 224 | 10,543 | the policy on the second: on 10,543 held-out pairs the same clauses that lose | python ablation_selettivo.py -> analisi/ablation_corpus/selettivo.csv; docs/PROTOCOLLO_ABL | fisso |
-| 225 | 0.065, 0.070, 0.058, 0.082 | 0.065 applied everywhere gain 0.070 [0.058, 0.082] applied where the first half | python ablation_selettivo.py -> analisi/ablation_corpus/selettivo.csv; docs/PROTOCOLLO_ABL | fisso |
-| 226 | 0.135 | points, a paired shift of 0.135 on the same pairs. Two controls bound the | python ablation_selettivo.py -> analisi/ablation_corpus/selettivo.csv; docs/PROTOCOLLO_ABL | fisso |
-| 227 | 200 | claim: five cells turned on at random reach that gain in zero of 200 draws, and | python ablation_selettivo.py -> analisi/ablation_corpus/selettivo.csv; docs/PROTOCOLLO_ABL | fisso |
-| 228 | 0.0700 | choosing the cells on the test half itself gains 0.0700, the same value, so the | python ablation_selettivo.py -> analisi/ablation_corpus/selettivo.csv; docs/PROTOCOLLO_ABL | fisso |
-| 235 | 300 | We regenerated 300 zero-shot pairs with the bare request on the day of the | python ablation_deriva.py; docs/PROTOCOLLO_ABLATION_CAF.md sez. 23 e 24 | fisso |
-| 236 | 12 | ablation, over the same 12 cells, and against that baseline the arm reproduces | python ablation_deriva.py; docs/PROTOCOLLO_ABLATION_CAF.md sez. 23 e 24 | fisso |
-| 237 | 0.130, 0.202 | the estimates of the archive digit for digit: generation $+0.130 \pm 0.202$ | python ablation_deriva.py; docs/PROTOCOLLO_ABLATION_CAF.md sez. 23 e 24 | fisso |
-| 238 | 0.126, 0.330, 0.269, 0.320 | against $+0.126$, color editing $-0.330 \pm 0.269$ against $-0.320$. Drift | python ablation_deriva.py; docs/PROTOCOLLO_ABLATION_CAF.md sez. 23 e 24 | fisso |
-| 239 | 0.087, 0.116 | itself is $+0.087 \pm 0.116$ here, an interval that contains zero, so the map | python ablation_deriva.py; docs/PROTOCOLLO_ABLATION_CAF.md sez. 23 e 24 | fisso |
-| 241 | 0.242, 0.163 | corpus. On the three-shot regime the same control returns $+0.242 \pm 0.163$, | python ablation_deriva.py; docs/PROTOCOLLO_ABLATION_CAF.md sez. 23 e 24 | fisso |
-| 249 | 216 | \rev{The corpus arm measures the clause set as a block. On the 216 zero-shot | docs/PROTOCOLLO_ABLATION_CAF.md sez. 12 e 14; python ablation_caf.py --arm control exec; a | fisso |
-| 251 | 005 | Control clauses, the same clauses plus CAP-005, and the Fix loop of | docs/PROTOCOLLO_ABLATION_CAF.md sez. 12 e 14; python ablation_caf.py --arm control exec; a | fisso |
-| 253 | 3 | threshold at Accuracy 3 and a ceiling of three rounds. Avoid is evaluated with | docs/PROTOCOLLO_ABLATION_CAF.md sez. 12 e 14; python ablation_caf.py --arm control exec; a | fisso |
-| 257 | 209, 216 | names a color, and in 209 of the 216 requests the generator had added a | docs/PROTOCOLLO_ABLATION_CAF.md sez. 12 e 14; python ablation_caf.py --arm control exec; a | fisso |
-| 259 | 005 | CAP-005 contradicts.} | docs/PROTOCOLLO_ABLATION_CAF.md sez. 12 e 14; python ablation_caf.py --arm control exec; a | fisso |
-| 264 | 0.083, 0.159 | is compatible with zero for both, $+0.083 \pm 0.159$ for Control and | python paper/tables/make_tab_ablation.py (stampa ogni numero); docs/PROTOCOLLO_ABLATION_CA | fisso |
-| 265 | 0.042, 0.151, 005 | $+0.042 \pm 0.151$ once CAP-005 is added, because it averages a gain on | python paper/tables/make_tab_ablation.py (stampa ogni numero); docs/PROTOCOLLO_ABLATION_CA | fisso |
-| 266 | 0.333, 0.260, 0.472, 0.282 | generation, $0.333 \pm 0.260$ and $0.472 \pm 0.282$, against a loss on color | python paper/tables/make_tab_ablation.py (stampa ogni numero); docs/PROTOCOLLO_ABLATION_CA | fisso |
-| 267 | 0.292, 0.330, 0.394, 0.277, 005 | editing, $0.292 \pm 0.330$ and $0.394 \pm 0.277$. Isolating CAP-005 names its | python paper/tables/make_tab_ablation.py (stampa ogni numero); docs/PROTOCOLLO_ABLATION_CA | fisso |
-| 268 | 77.8 | price: the clause raises the execution rate on color editing from 77.8\% to | python paper/tables/make_tab_ablation.py (stampa ogni numero); docs/PROTOCOLLO_ABLATION_CA | fisso |
-| 269 | 85.9, 27.8, 19.7 | 85.9\% and moves the share at or above the threshold from 27.8\% to 19.7\% on | python paper/tables/make_tab_ablation.py (stampa ogni numero); docs/PROTOCOLLO_ABLATION_CA | fisso |
-| 270 | 100 | the same items, the same trade the corpus measures at 100 times the sample.} | python paper/tables/make_tab_ablation.py (stampa ogni numero); docs/PROTOCOLLO_ABLATION_CA | fisso |
-| 275 | 2.014, 2.000, 2.051, 2.014 | the arm from 2.014 to 2.000, 2.051, and 2.014. The cumulative share of items | python ablation_fix_loop.py -> analisi/e1_fix_loop/traiettorie.csv; docs/PROTOCOLLO_ABLATI | fisso |
-| 276 | 24.5 | that reach the acceptance threshold and leave the loop grows from 24.5\% to | python ablation_fix_loop.py -> analisi/e1_fix_loop/traiettorie.csv; docs/PROTOCOLLO_ABLATI | fisso |
-| 277 | 34.3 | 34.3\%, and the paired difference between the first and the last round is | python ablation_fix_loop.py -> analisi/e1_fix_loop/traiettorie.csv; docs/PROTOCOLLO_ABLATI | fisso |
-| 278 | 0.000, 0.104 | $+0.000 \pm 0.104$: the loop redistributes grades without raising their mean, | python ablation_fix_loop.py -> analisi/e1_fix_loop/traiettorie.csv; docs/PROTOCOLLO_ABLATI | fisso |
-| 281 | 413 | Reading the 413 individual corrections separates the cases: a deletion item | docs/PROTOCOLLO_ABLATION_CAF.md sez. 21.2 (413 correzioni, per famiglia e operazione) | fisso |
-| 282 | 0.131, 0.090, 107 | corrected for a layout defect loses $0.131 \pm 0.090$ on 107 corrections, while | docs/PROTOCOLLO_ABLATION_CAF.md sez. 21.2 (413 correzioni, per famiglia e operazione) | fisso |
-| 283 | 0.194, 0.191 | a color editing item corrected for over-generation gains $0.194 \pm 0.191$ on | docs/PROTOCOLLO_ABLATION_CAF.md sez. 21.2 (413 correzioni, per famiglia e operazione) | fisso |
-| 284 | 31 | 31. The prescription that fires most often is the one that hurts, a property of | docs/PROTOCOLLO_ABLATION_CAF.md sez. 21.2 (413 correzioni, per famiglia e operazione) | fisso |
-| 309 | 4, 4, 4, 3, 1 | three, at 4 of 4 against 4, 3, and 1 in the baseline, and the two participants | python studio_gui_summary.py -> analisi/studio_gui/{per_partecipante.csv,sus.csv}, paper/t | fisso |
-| 314 | 52.5 | followed in three of the four warnings it raised, and the SUS scores are 52.5, | python studio_gui_summary.py -> analisi/studio_gui/{per_partecipante.csv,sus.csv}, paper/t | fisso |
-| 315 | 90.0, 90.0 | 90.0, and 90.0. All three predicted that generation would be the operation most | python studio_gui_summary.py -> analisi/studio_gui/{per_partecipante.csv,sus.csv}, paper/t | fisso |
+| 124 | 0.58, 0.48, 0.67, 0.59, 4, 7 | rater, NOACT at $\kappa = 0.58$ against 0.48 and LGND at 0.67 against 0.59 on 4 and 7 human positives, | analisi/chiusura_27nov/primaria/{overall.csv,summary.json} (terra_zero: adjacent 0.833, ex | fisso |
+| 126 | 0.15 | within 0.15 of zero on every family. | analisi/chiusura_27nov/primaria/{overall.csv,summary.json} (terra_zero: adjacent 0.833, ex | fisso |
+| 135 | 617 | attempt, and separating them changes what the failure means. On the 617 pairs | docs/PREREGISTRAZIONE_STRUMENTO.md (disegno e soglie, congelate prima); | fisso |
+| 138 | 0.05, 30 | corpus is at chance, $\gamma = -0.05$, and resolves 30\% of those pairs; the | docs/PREREGISTRAZIONE_STRUMENTO.md (disegno e soglie, congelate prima); | fisso |
+| 139 | 0.62, 0.61 | two strongest configurations reach $\gamma = 0.62$ and 0.61 and order correctly | docs/PREREGISTRAZIONE_STRUMENTO.md (disegno e soglie, congelate prima); | fisso |
+| 140 | 81 | 81\% of the pairs they commit to, so their near-zero QWK comes from never using | docs/PREREGISTRAZIONE_STRUMENTO.md (disegno e soglie, congelate prima); | fisso |
+| 141 | 65 | the upper half of the scale, where 65\% of the human consensus sits. An | docs/PREREGISTRAZIONE_STRUMENTO.md (disegno e soglie, congelate prima); | fisso |
+| 145 | 0.73, 0.60, 0.86, 9.6 | ordering on 0.73 [0.60, 0.86] of the pairs it decides while abstaining on 9.6\% | docs/PREREGISTRAZIONE_STRUMENTO.md (disegno e soglie, congelate prima); | fisso |
+| 146 | 0.93 | of them, against a leave-one-out human ceiling of 0.93 on the same task. It | docs/PREREGISTRAZIONE_STRUMENTO.md (disegno e soglie, congelate prima); | fisso |
+| 148 | 0.19, 0.10 | is 0.19 where we had fixed 0.10. What separates it from the others is how much | docs/PREREGISTRAZIONE_STRUMENTO.md (disegno e soglie, congelate prima); | fisso |
+| 149 | 0.66, 0.43 | it settles: it resolves 0.66 of all separable pairs, against 0.43 for the best | docs/PREREGISTRAZIONE_STRUMENTO.md (disegno e soglie, congelate prima); | fisso |
+| 150 | 47, 0.30 | absolute configuration, which ties on 47\% of them, and 0.30 for the judge that | docs/PREREGISTRAZIONE_STRUMENTO.md (disegno e soglie, congelate prima); | fisso |
+| 162 | 42,190 | The judge labels all 42,190 pairs with a cost-efficient cascade: | docs/EVALUATION.md (pipeline); docs/CHARTER.md §5 (cascata) | fisso |
+| 169 | 42,183, 42,190 | \rev{The pass closed 42,183 of the 42,190 pairs, excluding seven the judge | python paper/figures/make_fig_corpus.py (stampa ogni numero, dai due eval_report.csv del c | fisso |
+| 170 | 1.73, 4 | never returns a parseable verdict for, at a mean Accuracy of 1.73 of 4. | python paper/figures/make_fig_corpus.py (stampa ogni numero, dai due eval_report.csv del c | fisso |
+| 171 | 24 | Figure~ gives the 24 cells, where the main reading of the | python paper/figures/make_fig_corpus.py (stampa ogni numero, dai due eval_report.csv del c | fisso |
+| 173 | 1.48, 1.60, 2.12 | at 1.48 against 1.60 for generation and 2.12 for color editing, and it is also | python paper/figures/make_fig_corpus.py (stampa ogni numero, dai due eval_report.csv del c | fisso |
+| 174 | 59.6 | the one the model most often declines, with an execution rate of 59.6\% against | python paper/figures/make_fig_corpus.py (stampa ogni numero, dai due eval_report.csv del c | fisso |
+| 175 | 91.3, 2.48 | 91.3\%. Scatter plots score highest at 2.48 and line and bar charts lowest, at | python paper/figures/make_fig_corpus.py (stampa ogni numero, dai due eval_report.csv del c | fisso |
+| 176 | 1.38, 1.39 | 1.38 and 1.39, an ordering the preliminary study does not share. The judge scores | python paper/figures/make_fig_corpus.py (stampa ogni numero, dai due eval_report.csv del c | fisso |
+| 177 | 1.56, 1.90, 16, 2.88, 1.75 | three-shot at 1.56 against 1.90 on the same stimuli and the same requests, while the 16 deletion pairs of the validation sample point the other way, 2.88 agains | python paper/figures/make_fig_corpus.py (stampa ogni numero, dai due eval_report.csv del c | fisso |
+| 178 | 58.0 | Routing follows: 58.0\% of the pairs fall in the tier the cascade rejects | python paper/figures/make_fig_corpus.py (stampa ogni numero, dai due eval_report.csv del c | fisso |
+| 179 | 28.9, 13.1 | without review, 28.9\% are marked for a human review that this paper does not run, and 13.1\% are accepted | python paper/figures/make_fig_corpus.py (stampa ogni numero, dai due eval_report.csv del c | fisso |
+| 185 | 400, 100 | Section~ on 400 deletion pairs, 100 per encoding, in | python analisi_giudice_coppie.py analisi/giudice_coppie/regime_DELETE.jsonl | fisso |
+| 186 | 315, 363 | both orders. Zero-shot wins 315 of the 363 pairs the instrument decides, which | python analisi_giudice_coppie.py analisi/giudice_coppie/regime_DELETE.jsonl | fisso |
+| 187 | 0.132, 0.101, 0.171 | leaves three-shot at 0.132 [0.101, 0.171], and it wins in all four encodings. | python analisi_giudice_coppie.py analisi/giudice_coppie/regime_DELETE.jsonl | fisso |
+| 188 | 16, 400 | The opposite signal rested on 16 pairs and does not survive 400.} | python analisi_giudice_coppie.py analisi/giudice_coppie/regime_DELETE.jsonl | fisso |
+| 191 | 58.0 | The 58.0\% above is what | python confronta_etichette_corpus.py; python stabilita_judge_due_passate.py; | fisso |
+| 194 | 3 | grade 3 to the definition the designers use in practice, a result that carries | python confronta_etichette_corpus.py; python stabilita_judge_due_passate.py; | fisso |
+| 195 | 32,294 | out the request and leaves minor collateral damage. On the 32,294 pairs the pass | python confronta_etichette_corpus.py; python stabilita_judge_due_passate.py; | fisso |
+| 196 | 24, 76.5 | reached before our credits ran out, which cover all 24 cells between 76.5\% and | python confronta_etichette_corpus.py; python stabilita_judge_due_passate.py; | fisso |
+| 197 | 76.6, 58.1, 24.9 | 76.6\%, the rejected share falls from 58.1\% to 24.9\%, and the same change | python confronta_etichette_corpus.py; python stabilita_judge_due_passate.py; | fisso |
+| 198 | 48 | doubles agreement with the designers on the 48 graded items, so it moves toward | python confronta_etichette_corpus.py; python stabilita_judge_due_passate.py; | fisso |
+| 200 | 75.1 | accepts almost nothing on its own and sends 75.1\% to review. Two independent | python confronta_etichette_corpus.py; python stabilita_judge_due_passate.py; | fisso |
+| 201 | 0.009 | passes of it sit 0.009 apart in total variation and reproduce the rejected share | python confronta_etichette_corpus.py; python stabilita_judge_due_passate.py; | fisso |
+| 202 | 0.2 | within 0.2 points, so neither figure rests on a single run.} | python confronta_etichette_corpus.py; python stabilita_judge_due_passate.py; | fisso |
+| 211 | 42,190 | hand, both prompting regimes pooled; (b) and (c) the 42,190 pairs of the | paper/figures/make_fig_corpus.py (stampa ogni numero della didascalia) | fisso |
+| 213 | 1,758 | analysis corpus graded by the judge, about 1,758 per cell. Deletion is the | paper/figures/make_fig_corpus.py (stampa ogni numero della didascalia) | fisso |
+| 226 | 21,096, 12 | The comparison is paired by identifier over 21,096 pairs and 12 cells, about | python ablation_run.py --arm exec --manifest corpus_manifest.csv --method zero; python ana | fisso |
+| 227 | 1,758 | 1,758 per cell, and Figure~ puts the bare request, the CAF arm and | python ablation_run.py --arm exec --manifest corpus_manifest.csv --method zero; python ana | fisso |
+| 234 | 12, 1,758 | \caption{\rev{The CAF arm on the 12 zero-shot design cells, about 1,758 paired | paper/figures/make_fig_ablation_heatmap.py <- analisi/ablation_corpus_corretto/per_cella.c | fisso |
+| 239 | 0.25, 95 | clipped at 0.25 with open ends; bold marks the cells whose 95\% interval | paper/figures/make_fig_ablation_heatmap.py <- analisi/ablation_corpus_corretto/per_cella.c | fisso |
+| 244 | 0.001, 0.014 | \rev{Over the whole arm the clauses change Accuracy by $-0.001 \pm 0.014$, | python componi_braccio_corretto.py --bracci exec --totale 0 --write; python | fisso |
+| 246 | 0.022, 0.025, 0.015, 0.028 | their intervals as well, $+0.022 \pm 0.025$ for generation, $-0.015 \pm 0.028$ | python componi_braccio_corretto.py --bracci exec --totale 0 --write; python | fisso |
+| 247 | 0.010, 0.020 | for color editing and $-0.010 \pm 0.020$ for deletion. Four of the twelve cells | python componi_braccio_corretto.py --bracci exec --totale 0 --write; python | fisso |
+| 249 | 0.138, 0.085 | gains 0.138 on scatter plots and generation gains 0.085 on pie charts, while | python componi_braccio_corretto.py --bracci exec --totale 0 --write; python | fisso |
+| 250 | 0.233, 0.056 | color editing loses 0.233 on line charts and deletion loses 0.056 on pie charts. | python componi_braccio_corretto.py --bracci exec --totale 0 --write; python | fisso |
+| 252 | 0.068, 1.434 | aggregate at $-0.068$ with a single cell falling 1.434, and that arm measured a | python componi_braccio_corretto.py --bracci exec --totale 0 --write; python | fisso |
+| 260 | 1.4, 100 | acts on 1.4 more pairs per 100, an interval that excludes zero, and the gain is | analisi/ablation_corpus_corretto/risultati_caf.csv (esecuzione ed esito per | fisso |
+| 261 | 2.2, 100 | largest where the paper measures the hardest operation: 2.2 more per 100 on | analisi/ablation_corpus_corretto/risultati_caf.csv (esecuzione ed esito per | fisso |
+| 262 | 1.2 | deletion and 1.2 on color editing. The share of pairs the cascade accepts falls | analisi/ablation_corpus_corretto/risultati_caf.csv (esecuzione ed esito per | fisso |
+| 263 | 0.6 | by 0.6 points, which is also outside its interval, so the clauses buy execution | analisi/ablation_corpus_corretto/risultati_caf.csv (esecuzione ed esito per | fisso |
+| 272 | 0.014 | there gains $+0.014$ on the held-out half, but a policy of one random cell | python ablation_selettivo.py -> analisi/ablation_corpus/selettivo.csv; | fisso |
+| 273 | 16, 200 | reaches that value in 16 of 200 draws, so on the corrected arm we do not claim | python ablation_selettivo.py -> analisi/ablation_corpus/selettivo.csv; | fisso |
+| 274 | 0.065 | it. On the earlier arm the same procedure turned a loss of 0.065 into a gain of | python ablation_selettivo.py -> analisi/ablation_corpus/selettivo.csv; | fisso |
+| 275 | 0.070 | 0.070 that random cells never reached, which is one more thing that belonged to | python ablation_selettivo.py -> analisi/ablation_corpus/selettivo.csv; | fisso |
+| 284 | 300 | We regenerated 300 zero-shot pairs with the bare request on the day of the | python ablation_run.py --arm drift (analisi/deriva_27nov/{zero,three}) poi | fisso |
+| 285 | 12 | ablation, over the same 12 cells, and against that baseline the arm reproduces | python ablation_run.py --arm drift (analisi/deriva_27nov/{zero,three}) poi | fisso |
+| 286 | 0.130, 0.202 | the estimates of the archive within their intervals: generation $+0.130 \pm 0.202$ | python ablation_run.py --arm drift (analisi/deriva_27nov/{zero,three}) poi | fisso |
+| 287 | 0.126, 0.330, 0.269, 0.320 | against $+0.126$, color editing $-0.330 \pm 0.269$ against $-0.320$. Drift | python ablation_run.py --arm drift (analisi/deriva_27nov/{zero,three}) poi | fisso |
+| 288 | 0.087, 0.116 | itself is $+0.087 \pm 0.116$ here, an interval that contains zero, and the map | python ablation_run.py --arm drift (analisi/deriva_27nov/{zero,three}) poi | fisso |
+| 290 | 0.242, 0.163 | On the three-shot regime the same control returns $+0.242 \pm 0.163$, | python ablation_run.py --arm drift (analisi/deriva_27nov/{zero,three}) poi | fisso |
+| 293 | 200 | their own day, 200 bare pairs over the eight editing and generation cells, | python ablation_run.py --arm drift (analisi/deriva_27nov/{zero,three}) poi | fisso |
+| 294 | 0.060, 0.161 | where the drift is $-0.060 \pm 0.161$ with no cell whose interval excludes | python ablation_run.py --arm drift (analisi/deriva_27nov/{zero,three}) poi | fisso |
+| 305 | 100 | 100 pairs per cell in both orders, a tie whenever the orders disagree. It reads | python analisi_giudice_coppie.py analisi/giudice_coppie/caf_v2_EDIT.jsonl | fisso |
+| 306 | 0.452, 0.401, 0.504 | editing as flat, 0.452 [0.401, 0.504] for the clauses against the bare request, | python analisi_giudice_coppie.py analisi/giudice_coppie/caf_v2_EDIT.jsonl | fisso |
+| 307 | 0.480, 0.429, 0.532 | and deletion as flat too, 0.480 [0.429, 0.532], which is the direction the local | python analisi_giudice_coppie.py analisi/giudice_coppie/caf_v2_EDIT.jsonl | fisso |
+| 308 | 0.010 | judge gives at $-0.010$. It also prices the contradiction we removed: the arm | python analisi_giudice_coppie.py analisi/giudice_coppie/caf_v2_EDIT.jsonl | fisso |
+| 309 | 0.312, 0.250, 0.382 | built with the earlier target rule sits at 0.312 [0.250, 0.382] on the same | python analisi_giudice_coppie.py analisi/giudice_coppie/caf_v2_EDIT.jsonl | fisso |
+| 310 | 49 | cells, and on scatter plots it wins none of the 49 pairs the instrument decides, | python analisi_giudice_coppie.py analisi/giudice_coppie/caf_v2_EDIT.jsonl | fisso |
+| 311 | 36, 77 | against 36 of 77 once the rule names the category the request names. The two | python analisi_giudice_coppie.py analisi/giudice_coppie/caf_v2_EDIT.jsonl | fisso |
+| 320 | 0.614 | instrument puts the clause set above the bare request on generation, 0.614 | python analisi_giudice_coppie.py analisi/giudice_coppie/caf_difettoso_GENERATE.jsonl; | fisso |
+| 321 | 0.561, 0.664, 400 | [0.561, 0.664] over 400 pairs, an interval that stays above the even split, and | python analisi_giudice_coppie.py analisi/giudice_coppie/caf_difettoso_GENERATE.jsonl; | fisso |
+| 322 | 76, 95 | on pie charts it wins 76 of 95. That arm carries a target reference, which the | python analisi_giudice_coppie.py analisi/giudice_coppie/caf_difettoso_GENERATE.jsonl; | fisso |
+| 326 | 216 | study does not have: our credits ended first, and on the 216 gold pairs | python analisi_giudice_coppie.py analisi/giudice_coppie/caf_difettoso_GENERATE.jsonl; | fisso |
+| 335 | 216 | \rev{The corpus arm measures the clause set as a block. On the 216 zero-shot | docs/PROTOCOLLO_ABLATION_CAF.md sez. 12 e 14; python ablation_caf.py --arm control exec; a | fisso |
+| 337 | 005 | Control clauses, the same clauses plus CAP-005, and the Fix loop of | docs/PROTOCOLLO_ABLATION_CAF.md sez. 12 e 14; python ablation_caf.py --arm control exec; a | fisso |
+| 339 | 3 | threshold at Accuracy 3 and a ceiling of three rounds. Avoid is evaluated with | docs/PROTOCOLLO_ABLATION_CAF.md sez. 12 e 14; python ablation_caf.py --arm control exec; a | fisso |
+| 343 | 209, 216 | names a color, and in 209 of the 216 requests the generator had added a | docs/PROTOCOLLO_ABLATION_CAF.md sez. 12 e 14; python ablation_caf.py --arm control exec; a | fisso |
+| 345 | 005 | CAP-005 contradicts.} | docs/PROTOCOLLO_ABLATION_CAF.md sez. 12 e 14; python ablation_caf.py --arm control exec; a | fisso |
+| 350 | 0.074, 0.139 | is compatible with zero for both, $+0.074 \pm 0.139$ for Control and | python componi_braccio_corretto.py --bracci control,exec --totale 216 --write; python pape | fisso |
+| 351 | 0.023, 0.152, 005 | $+0.023 \pm 0.152$ once CAP-005 is added. Under the earlier target rule the same | python componi_braccio_corretto.py --bracci control,exec --totale 216 --write; python pape | fisso |
+| 352 | 0.333, 0.260 | aggregate hid a gain on generation of $0.333 \pm 0.260$ against a loss on color | python componi_braccio_corretto.py --bracci control,exec --totale 216 --write; python pape | fisso |
+| 353 | 0.292, 0.330 | editing of $0.292 \pm 0.330$; with the rule corrected both move to the middle, | python componi_braccio_corretto.py --bracci control,exec --totale 216 --write; python pape | fisso |
+| 354 | 0.014, 0.224, 0.028, 0.289 | $-0.014 \pm 0.224$ and $+0.028 \pm 0.289$, so that pair of effects belonged to | python componi_braccio_corretto.py --bracci control,exec --totale 216 --write; python pape | fisso |
+| 356 | 0.208, 0.201 | where Control gains $\mathbf{+0.208 \pm 0.201}$ on the operation Section | python componi_braccio_corretto.py --bracci control,exec --totale 216 --write; python pape | fisso |
+| 358 | 005 | leaves untouched. Isolating CAP-005 names its price on that same operation: it | python componi_braccio_corretto.py --bracci control,exec --totale 216 --write; python pape | fisso |
+| 359 | 70.4, 73.6 | lifts the execution rate on editing from 70.4\% to 73.6\% while taking deletion | python componi_braccio_corretto.py --bracci control,exec --totale 216 --write; python pape | fisso |
+| 360 | 1.903, 1.736 | from 1.903 to 1.736, so the clause buys action and pays for it where the action | python componi_braccio_corretto.py --bracci control,exec --totale 216 --write; python pape | fisso |
+| 369 | 2.014, 2.000, 2.051, 2.014 | the arm from 2.014 to 2.000, 2.051, and 2.014. The cumulative share of items | python ablation_fix_loop.py -> analisi/e1_fix_loop/traiettorie.csv; docs/PROTOCOLLO_ABLATI | fisso |
+| 370 | 24.5 | that reach the acceptance threshold and leave the loop grows from 24.5\% to | python ablation_fix_loop.py -> analisi/e1_fix_loop/traiettorie.csv; docs/PROTOCOLLO_ABLATI | fisso |
+| 371 | 34.3 | 34.3\%, and the paired difference between the first and the last round is | python ablation_fix_loop.py -> analisi/e1_fix_loop/traiettorie.csv; docs/PROTOCOLLO_ABLATI | fisso |
+| 372 | 0.000, 0.104 | $+0.000 \pm 0.104$: the loop redistributes grades without raising their mean, | python ablation_fix_loop.py -> analisi/e1_fix_loop/traiettorie.csv; docs/PROTOCOLLO_ABLATI | fisso |
+| 375 | 413 | Reading the 413 individual corrections separates the cases: a deletion item | docs/PROTOCOLLO_ABLATION_CAF.md sez. 21.2 (413 correzioni, per famiglia e operazione) | fisso |
+| 376 | 0.131, 0.090, 107 | corrected for a layout defect loses $0.131 \pm 0.090$ on 107 corrections, while | docs/PROTOCOLLO_ABLATION_CAF.md sez. 21.2 (413 correzioni, per famiglia e operazione) | fisso |
+| 377 | 0.194, 0.191 | a color editing item corrected for over-generation gains $0.194 \pm 0.191$ on | docs/PROTOCOLLO_ABLATION_CAF.md sez. 21.2 (413 correzioni, per famiglia e operazione) | fisso |
+| 378 | 31 | 31. The prescription that fires most often is the one that hurts, a property of | docs/PROTOCOLLO_ABLATION_CAF.md sez. 21.2 (413 correzioni, per famiglia e operazione) | fisso |
+| 402 | 4, 4 | Table~ . The accepted result scores 4 of 4 with CAF for all | python studio_gui_summary.py -> analisi/studio_gui/{per_partecipante.csv,sus.csv}, paper/t | fisso |
+| 403 | 4, 3, 1 | three, against 4, 3, and 1 in the baseline, and the two participants | python studio_gui_summary.py -> analisi/studio_gui/{per_partecipante.csv,sus.csv}, paper/t | fisso |
+| 408 | 52.5 | followed in three of the four warnings it raised, and the SUS scores are 52.5, | python studio_gui_summary.py -> analisi/studio_gui/{per_partecipante.csv,sus.csv}, paper/t | fisso |
+| 409 | 90.0, 90.0 | 90.0, and 90.0. None predicted deletion as the operation most likely to fail, | python studio_gui_summary.py -> analisi/studio_gui/{per_partecipante.csv,sus.csv}, paper/t | fisso |
 
 ## 07_discussion.tex
 
@@ -200,25 +231,30 @@ chiusura della crowd; *senza fonte* = da sistemare prima della submission.
 |---|---|---|---|---|
 | 19 | 0.16, 0.50 | reproduces the crowd consensus at QWK 0.16 against a human ceiling of 0.50, and | i numeri di questo paragrafo sono quelli della Sez. 6.1, analisi/chiusura_27nov/primaria/ | fisso |
 | 22 | 0.35 | people themselves agree, at $\alpha = 0.35$, so part of the gap belongs to the | i numeri di questo paragrafo sono quelli della Sez. 6.1, analisi/chiusura_27nov/primaria/ | fisso |
-| 25 | 83.3 | framework: it stays within one grade of the consensus on 83.3\% of the pairs, | i numeri di questo paragrafo sono quelli della Sez. 6.1, analisi/chiusura_27nov/primaria/ | fisso |
-| 41 | 22.2 | often and the share of acceptable results falls, on color editing by 22.2 | i numeri di questo paragrafo sono quelli della Sez. 6.3, analisi/ablation_corpus/ | fisso |
-| 45 | 0.065, 0.070 | a loss of 0.065 into a gain of 0.070 and which five random cells reach in none | i numeri di questo paragrafo sono quelli della Sez. 6.3, analisi/ablation_corpus/ | fisso |
-| 46 | 200 | of 200 draws. What the framework contributes here is the knowledge of where not | i numeri di questo paragrafo sono quelli della Sez. 6.3, analisi/ablation_corpus/ | fisso |
-| 65 | 48, 96 | Human labels reached 48 of the 96 pooled gold pairs, | crowd_app/config.py (POOL_SIZE = 96, TARGET_JUDGMENTS = 5); docs/DECISIONE_CROWD.md; anali | alla chiusura |
-| 85 | 69, 41 | count of the source chart, and a recheck of 69 pool pairs found 41 where that number | docs/COVARIATE_CORPUS.md; analisi/covariate_pairs.csv; pool_conteggi_n.csv; docs/PROTOCOLL | fisso |
-| 87 | 209, 216 | 209 of the 216 ablation requests and leaves its own effect unmeasurable here.} | docs/COVARIATE_CORPUS.md; analisi/covariate_pairs.csv; pool_conteggi_n.csv; docs/PROTOCOLL | fisso |
-| 92 | 216 | and the color clause never fires on these 216 items.} | docs/AUDIT_CAF.md; python audit_avoid.py; analisi/ablation/control_prompts.csv | fisso |
-| 101 | 39 | Its coding reliability rests on 39 texts and two coders, | python codifica_doppia.py --confronta; docs/VALIDAZIONE_CROWD.md §4.4 | alla chiusura |
-| 102 | 0.128, 0.683 | with intervals from 0.128 to 0.683 on whether a subtype covers a text, and the | python codifica_doppia.py --confronta; docs/VALIDAZIONE_CROWD.md §4.4 | alla chiusura |
+| 33 | 0.661, 0.433 | correctly 0.661 of all the pairs, against 0.433 for the best absolute | Sez. 6.1 e 6.2; python valida_coppie.py; python confronta_etichette_corpus.py; | fisso |
+| 34 | 0.298 | configuration and 0.298 for the one that labeled the corpus. On the scale, a single anchoring sentence doubles agreement | Sez. 6.1 e 6.2; python valida_coppie.py; python confronta_etichette_corpus.py; | fisso |
+| 35 | 58.1 | with the designers and takes the share the cascade rejects from 58.1\% to | Sez. 6.1 e 6.2; python valida_coppie.py; python confronta_etichette_corpus.py; | fisso |
+| 36 | 24.9 | 24.9\% on the same pairs, which is the measure of how much of a rejection rate | Sez. 6.1 e 6.2; python valida_coppie.py; python confronta_etichette_corpus.py; | fisso |
+| 49 | 16 | check settles against the reading of a 16-pair sample. |  | **senza fonte** |
+| 55 | 1.4 | model does, not how well it is graded for doing it: it acts on 1.4 more pairs | i numeri di questo paragrafo sono quelli della Sez. 6.3, analisi/ablation_corpus_corretto/ | fisso |
+| 57 | 100, 2.2 | per 100 and on 2.2 more in deletion, while Accuracy over the whole corpus stays | i numeri di questo paragrafo sono quelli della Sez. 6.3, analisi/ablation_corpus_corretto/ | fisso |
+| 58 | 0.001, 0.014 | at $-0.001 \pm 0.014$. An instruction to act is therefore worth having where the | i numeri di questo paragrafo sono quelli della Sez. 6.3, analisi/ablation_corpus_corretto/ | fisso |
+| 61 | 0.233 | charts by 0.233. Our own measurable thesis asked whether the loop converges on | i numeri di questo paragrafo sono quelli della Sez. 6.3, analisi/ablation_corpus_corretto/ | fisso |
+| 84 | 48, 96 | Human labels reached 48 of the 96 pooled gold pairs, | crowd_app/config.py (POOL_SIZE = 96, TARGET_JUDGMENTS = 5); docs/DECISIONE_CROWD.md; anali | alla chiusura |
+| 104 | 69, 41 | count of the source chart, and a recheck of 69 pool pairs found 41 where that number | docs/COVARIATE_CORPUS.md; analisi/covariate_pairs.csv; pool_conteggi_n.csv; docs/PROTOCOLL | fisso |
+| 106 | 209, 216 | 209 of the 216 ablation requests and leaves its own effect unmeasurable here.} | docs/COVARIATE_CORPUS.md; analisi/covariate_pairs.csv; pool_conteggi_n.csv; docs/PROTOCOLL | fisso |
+| 113 | 003 | material, and one residue stays, since SPC-003 still guards an empty set when | ablation_caf.py (element_of); ablation_selftest.py (C1-C4, I5 7032 su 21100); | fisso |
+| 119 | 216 | and the color clause never fires on these 216 items.} | docs/AUDIT_CAF.md; python audit_avoid.py; analisi/ablation/control_prompts.csv | fisso |
+| 128 | 39 | Its empirical closure rests on 39 texts, and the | python codifica_doppia.py --confronta; docs/VALIDAZIONE_CROWD.md §4.4 | alla chiusura |
 
 ## 08_conclusion.tex
 
 | riga | numeri | afferma | fonte | stato |
 |---|---|---|---|---|
 | 22 | 42,190 | 42,190 before/after pairs coded with a taxonomy of eight error families, where | ogni numero di questo paragrafo e' quello della Sez. 6, con la stessa stringa | fisso |
-| 23 | 1.48, 4 | deletion is the hardest operation at 1.48 of 4 and repeating the instruction | ogni numero di questo paragrafo e' quello della Sez. 6, con la stessa stringa | fisso |
-| 24 | 23 | does not recover the gap. We proposed CAF, 23 identifier-coded rules that bound | ogni numero di questo paragrafo e' quello della Sez. 6, con la stessa stringa | fisso |
-| 26 | 21,080, 0.126 | on 21,080 paired pairs of the same corpus: they gain 0.126 of Accuracy on | ogni numero di questo paragrafo e' quello della Sez. 6, con la stessa stringa | fisso |
-| 27 | 0.320, 0.068 | generation, lose 0.320 on color editing, and cost 0.068 overall, and selecting | ogni numero di questo paragrafo e' quello della Sez. 6, con la stessa stringa | fisso |
-| 28 | 0.070 | the cells on one half of the corpus turns that loss into a gain of 0.070 on the | ogni numero di questo paragrafo e' quello della Sez. 6, con la stessa stringa | fisso |
+| 23 | 1.48, 4 | deletion is the hardest operation at 1.48 of 4, for the judge and for the crowd. | ogni numero di questo paragrafo e' quello della Sez. 6, con la stessa stringa | fisso |
+| 24 | 23 | We proposed CAF, 23 identifier-coded rules that bound | ogni numero di questo paragrafo e' quello della Sez. 6, con la stessa stringa | fisso |
+| 26 | 21,096 | on 21,096 pairs of the same corpus, paired by item: they leave Accuracy where it | ogni numero di questo paragrafo e' quello della Sez. 6, con la stessa stringa | fisso |
+| 27 | 0.001, 0.014, 1.4, 100 | was, at $-0.001 \pm 0.014$, and make the model act on 1.4 more pairs per 100, | ogni numero di questo paragrafo e' quello della Sez. 6, con la stessa stringa | fisso |
+| 28 | 2.2 | with the largest gain on deletion at 2.2. Two of the twelve design cells gain | ogni numero di questo paragrafo e' quello della Sez. 6, con la stessa stringa | fisso |
 

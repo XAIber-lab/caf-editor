@@ -1,0 +1,23 @@
+{
+  "version": "judge_v3_taxonomy_v3",
+  "template_fingerprint": "f7f7b5fcc48e",
+  "backend": "vllm",
+  "model": "judge",
+  "host": "http://192.168.33.21:8000",
+  "fewshot": null,
+  "source": "analisi/ablation_v2/manifest_exec.csv",
+  "sample": 0,
+  "seed": 42,
+  "temperature": 0,
+  "reasoning_effort": null,
+  "image_detail": null,
+  "composto_da": {
+    "operazioni_rigenerate": [
+      "EDIT",
+      "GENERATE"
+    ],
+    "da": "analisi/ablation_v2",
+    "resto_da": "analisi/ablation",
+    "perche": "i prompt delle operazioni non rigenerate sono identici byte per byte fra i due costruttori (ablation_selftest.py)"
+  }
+}

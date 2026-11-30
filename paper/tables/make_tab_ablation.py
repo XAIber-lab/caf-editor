@@ -36,12 +36,26 @@ from analisi_fix import acc, eseguito, intervallo, leggi  # noqa: E402
 OPS = ("GENERATE", "EDIT", "DELETE")
 OUTCOME_T = 3.0  # decision 5 of docs/PIANO_ANALISI_CROWD.md, frozen
 
-ARMS = [
+# I bracci con il costruttore vecchio, che su EDIT dava una clausola in
+# contraddizione con la richiesta. Restano come confronto, nei supplementari.
+ARMS_V1 = [
     ("baseline", "Baseline (corpus prompt)", "gold_eval_v3_nofewshot/eval_report.csv"),
     ("control", "Control clauses", "analisi/ablation/eval_control/eval_report.csv"),
     ("exec", "Control $+$ CAP-005", "analisi/ablation/eval_exec/eval_report.csv"),
     ("drift", "Drift control", "analisi/ablation/eval_drift/eval_report.csv"),
 ]
+
+# Il costruttore corretto: EDIT e GENERATE rigenerati, DELETE invariato perche'
+# i suoi prompt sono identici byte per byte. I report da 216 righe li compone
+# `python ablation_216_corretto.py --write`.
+ARMS_V2 = [
+    ("baseline", "Baseline (corpus prompt)", "gold_eval_v3_nofewshot/eval_report.csv"),
+    ("control", "Control clauses", "analisi/ablation_216_corretto/eval_control/eval_report.csv"),
+    ("exec", "Control $+$ CAP-005", "analisi/ablation_216_corretto/eval_exec/eval_report.csv"),
+    ("drift", "Drift control", "analisi/ablation/eval_drift/eval_report.csv"),
+]
+
+ARMS = ARMS_V2
 
 
 def descrittive(righe):
@@ -71,8 +85,12 @@ def appaiato(arm, base, ids):
 
 def main():
     ap = argparse.ArgumentParser()
+    ap.add_argument("--costruttore", choices=["v1", "v2"], default="v2",
+                    help="v2 = corretto (default), v1 = quello vecchio")
     ap.add_argument("--out", default=os.path.join(ROOT, "paper", "tables", "ablation.tex"))
     a = ap.parse_args()
+    global ARMS
+    ARMS = ARMS_V1 if a.costruttore == "v1" else ARMS_V2
 
     dati = {}
     for key, _, rel in ARMS:
