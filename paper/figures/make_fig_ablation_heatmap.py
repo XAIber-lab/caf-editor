@@ -30,7 +30,7 @@ from matplotlib.colors import LinearSegmentedColormap, TwoSlopeNorm  # noqa: E40
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(os.path.dirname(HERE))
-SRC = os.path.join(ROOT, "analisi", "ablation_corpus", "per_cella.csv")
+SRC = os.path.join(ROOT, "analisi", "ablation_corpus_corretto", "per_cella.csv")
 OUT = os.path.join(HERE, "caf_heatmap.pdf")
 
 ENCODINGS = [("bar", "Bar"), ("line", "Line"), ("pie", "Pie"), ("scatter", "Scatter")]
@@ -77,54 +77,62 @@ def main():
     div = LinearSegmentedColormap.from_list("div_bg", DIV)
 
     # The bare panel is panel (b) of corpus_accuracy.pdf, cell for cell: drawing it twice
-    # would spend a column of the page on a repetition.
+    # would spend a column of the page on a repetition. Panel (c) is the share of pairs
+    # the judge marks as executed, CAF minus bare, in percentage points.
+    CLIP_E = 10.0
     griglie = [
         [[float(cell[(e, o)]["acc_caf"]) for o, _ in OPERATIONS] for e, _ in ENCODINGS],
         [[float(cell[(e, o)]["diff"]) for o, _ in OPERATIONS] for e, _ in ENCODINGS],
+        [[float(cell[(e, o)]["esec_diff_pp"]) for o, _ in OPERATIONS] for e, _ in ENCODINGS],
     ]
-    titoli = ["(a) with CAF", "(b) CAF minus bare"]
+    ic = [None,
+          [[float(cell[(e, o)]["ic95"]) for o, _ in OPERATIONS] for e, _ in ENCODINGS],
+          [[float(cell[(e, o)]["esec_ic95_pp"]) for o, _ in OPERATIONS] for e, _ in ENCODINGS]]
+    titoli = ["(a) Accuracy, CAF", "(b) Δ Accuracy", "(c) Δ Executed, pp"]
+    for r in rows:
+        if abs(float(r["esec_diff_pp"])) > float(r["esec_ic95_pp"]):
+            print(f"  esecuzione esclude lo zero: {r['category']} x {r['chart_type']} "
+                  f"{float(r['esec_diff_pp']):+.2f} +/- {float(r['esec_ic95_pp']):.2f} pp")
 
-    fig, axes = plt.subplots(1, 2, figsize=(3.4, 1.85))
+    fig, axes = plt.subplots(1, 3, figsize=(3.36, 1.42),
+                             gridspec_kw={"wspace": 0.08})
     for k, (ax, grid, titolo) in enumerate(zip(axes, griglie, titoli)):
         if k == 0:
-            im = ax.imshow(grid, cmap=seq, vmin=1, vmax=4, aspect="auto")
+            ax.imshow(grid, cmap=seq, vmin=1, vmax=4, aspect="auto")
+        elif k == 1:
+            ax.imshow(grid, cmap=div, norm=TwoSlopeNorm(vmin=-CLIP, vcenter=0.0, vmax=CLIP),
+                      aspect="auto")
         else:
-            norm = TwoSlopeNorm(vmin=-CLIP, vcenter=0.0, vmax=CLIP)
-            im = ax.imshow(grid, cmap=div, norm=norm, aspect="auto")
-        ax.set_title(titolo, color=INK, fontsize=8, pad=4)
+            ax.imshow(grid, cmap=div, norm=TwoSlopeNorm(vmin=-CLIP_E, vcenter=0.0,
+                                                         vmax=CLIP_E), aspect="auto")
+        ax.set_title(titolo, color=INK, fontsize=6.6, pad=11)
         ax.set_xticks(range(len(OPERATIONS)), [lbl for _, lbl in OPERATIONS])
         ax.set_yticks(range(len(ENCODINGS)),
                       [lbl for _, lbl in ENCODINGS] if k == 0 else [""] * len(ENCODINGS))
-        ax.tick_params(length=0, colors=INK)
+        ax.tick_params(length=0, colors=INK, labelsize=6.3, pad=1.5)
         ax.xaxis.tick_top()
         ax.xaxis.set_label_position("top")
         for i, (e, _) in enumerate(ENCODINGS):
             for j, (o, _) in enumerate(OPERATIONS):
                 v = grid[i][j]
                 if k == 0:
-                    testo, scuro = f"{v:.2f}", v >= 2.3
-                    peso = "normal"
-                else:
+                    testo, scuro, peso = f"{v:.2f}", v >= 2.3, "normal"
+                elif k == 1:
                     testo = f"{v:+.2f}"
                     scuro = abs(v) >= 0.17
-                    peso = "bold" if abs(v) > float(cell[(e, o)]["ic95"]) else "normal"
+                    peso = "bold" if abs(v) > ic[1][i][j] else "normal"
+                else:
+                    testo = f"{v:+.1f}"
+                    scuro = abs(v) >= 6.5
+                    peso = "bold" if abs(v) > ic[2][i][j] else "normal"
                 ax.text(j, i, testo, ha="center", va="center", fontweight=peso,
-                        color="white" if scuro else INK, fontsize=8)
+                        color="white" if scuro else INK, fontsize=6.3)
         ax.set_xticks([x - 0.5 for x in range(1, len(OPERATIONS))], minor=True)
         ax.set_yticks([y - 0.5 for y in range(1, len(ENCODINGS))], minor=True)
-        ax.grid(which="minor", color="white", linewidth=2)
+        ax.grid(which="minor", color="white", linewidth=1.6)
         ax.tick_params(which="minor", length=0)
-        for s in ax.spines.values():
-            s.set_visible(False)
-        if k == 0:
-            cb = fig.colorbar(im, ax=ax, fraction=0.045, pad=0.03, ticks=[1, 4])
-            cb.set_label("", color=MUTED, fontsize=6)
-        else:
-            cb = fig.colorbar(im, ax=ax, fraction=0.045, pad=0.03, extend="both",
-                              ticks=[-CLIP, 0, CLIP])
-            cb.set_label("difference", color=MUTED, fontsize=6)
-        cb.outline.set_visible(False)
-        cb.ax.tick_params(length=0, colors=MUTED, labelsize=6)
+        for sp in ax.spines.values():
+            sp.set_visible(False)
 
     fig.savefig(a.out, bbox_inches="tight", pad_inches=0.02)
     print(f"written {a.out}  <- {a.src}")
