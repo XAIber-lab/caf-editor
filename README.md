@@ -1,5 +1,9 @@
 # CAFE: the CAF Editor, code and data
 
+# CAFE: Demo Video
+
+https://github.com/user-attachments/assets/e2dc6dcb-d706-4c58-9aa9-c244a7d4f2a5
+
 Replication material for the study on natural language editing of data visualization
 mockups and the CAF loop (Control, Avoid, Fix), and for CAFE, the editor that puts the
 loop in the hands of a designer. Submitted to EuroVis 2027, where the paper cites this
