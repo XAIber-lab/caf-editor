@@ -2,7 +2,11 @@
 
 # CAFE: Demo Video
 
-https://github.com/user-attachments/assets/e2dc6dcb-d706-4c58-9aa9-c244a7d4f2a5
+
+
+https://github.com/user-attachments/assets/19e71696-11e7-40c8-863b-1f110d3cd06d
+
+
 
 Replication material for the study on natural language editing of data visualization
 mockups and the CAF loop (Control, Avoid, Fix), and for CAFE, the editor that puts the
