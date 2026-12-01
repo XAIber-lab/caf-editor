@@ -1,6 +1,5 @@
 # CAFE: the CAF Editor, code and data
 
-# CAFE: Demo Video
 
 
 
