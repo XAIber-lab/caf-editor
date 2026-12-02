@@ -5,7 +5,7 @@
 
 Source: fewshot_pack/annotations_items.csv (33 items = 11 stimuli x 3 operations, each
 graded in both prompting regimes; extracted from the workbook of the preliminary study by
-extract_emilio_annotations.py). The script prints every number quoted in
+extract_thesis_annotations.py). The script prints every number quoted in
 paper/sections/03_design_process.tex, so the prose is written from this output.
 """
 import csv

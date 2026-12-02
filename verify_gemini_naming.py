@@ -1,5 +1,5 @@
 # verify_gemini_naming.py
-# Il naming S-T.png degli output Gemini di Emilio NON e' affidabile (trovato
+# Il naming S-T.png degli output Gemini della tesi NON e' affidabile (trovato
 # output "1-3.png" con contenuto dello stimolo 3, e file "i-*.png"). Questo
 # script verifica il mapping output->stimolo PER CONTENUTO: ogni output viene
 # confrontato (64x64, scala di grigi, L2) con i 10 stimoli del suo encoding;

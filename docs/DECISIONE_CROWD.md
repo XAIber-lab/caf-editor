@@ -89,4 +89,4 @@ Con il pool fermo a 96 coppie l'assegnazione breadth-first dà a ogni nuovo uten
 
 `assign_block` dà a ogni utente un blocco completo di 12 coppie (una per encoding × operazione, shot a scacchiera 6/6); online dall'8 ottobre.
 
-Avvertenza: le prevalenze vengono dai 33 item di Emilio su Gemini 2.0 Flash (LGND 6,1%, IC 95% grosso modo 1-20%). Le righe che dipendono da LGND sono le più incerte.
+Avvertenza: le prevalenze vengono dai 33 item della tesi su Gemini 2.0 Flash (LGND 6,1%, IC 95% grosso modo 1-20%). Le righe che dipendono da LGND sono le più incerte.

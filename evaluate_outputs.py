@@ -19,7 +19,7 @@ Backends:
   --backend heuristic  no model; verdict from pixel diff only (smoke test).
 
 Prompt versions (--prompt-version, template versionato in prompt_book.json["JUDGE"]):
-  v2 (default)  8 famiglie di errore di Emilio (URE/INC/LSE/LEG/TEX/NOA/OVE/QIS)
+  v2 (default)  8 famiglie di errore della tesi (URE/INC/LSE/LEG/TEX/NOA/OVE/QIS)
                 + Accuracy 1-4 - schema identico al questionario umano.
   v1            10 codici flat legacy (PROBLEM_TAXONOMY).
 
@@ -28,7 +28,7 @@ Input:
   --gold gold_manifest.csv  valuta il gold set 432 (output con pair_id, per il
                             confronto ID-per-ID umano vs macchina, CHECKLIST 3a/3c)
 
-Few-shot (dal pack di Emilio, CHECKLIST 2c/2d):
+Few-shot (dal pack della tesi, CHECKLIST 2c/2d):
   --fewshot fewshot_pack/fewshot_examples.json   coppie esempio buono/cattivo
              iniettate come turni user/assistant prima dell'item da giudicare.
 
@@ -75,7 +75,7 @@ PROBLEM_TAXONOMY = {
     "FULL_REDRAW":       "Whole chart re-rendered instead of a targeted edit.",
     "INCOMPLETE":        "Operation only partially executed.",
 }
-# 8 famiglie di errore di Emilio (GEMINI_EXPERIMENT.md §4) - tassonomia decisa
+# 8 famiglie di errore della tesi (GEMINI_EXPERIMENT.md §4) - tassonomia decisa
 # per questionario umano e judge (CHECKLIST 2b). NO_OP/FULL_REDRAW restano
 # pre-filtri pixel-diff.
 FAMILIES = {
@@ -307,7 +307,7 @@ def register_prompt():
         "template": JUDGE_INSTRUCTIONS_V2,
         "families": FAMILIES,
         "accuracy_scale": {"1": "BAD", "2": "ALMOST BAD", "3": "ALMOST GOOD", "4": "COMPLETE"},
-        "note": "8 famiglie di Emilio + Accuracy 1-4; stesso schema del questionario umano.",
+        "note": "8 famiglie della tesi + Accuracy 1-4; stesso schema del questionario umano.",
     }
     book["JUDGE"]["active"] = JUDGE_VERSION
     with open(book_path, "w", encoding="utf-8") as f:
@@ -326,7 +326,7 @@ def build_prompt(row, version):
     )
 
 def load_fewshot(path, version="v2"):
-    """Esempi dal pack di Emilio: [{before, after, request, expected}, ...].
+    """Esempi dal pack della tesi: [{before, after, request, expected}, ...].
     I path sono relativi alla ROOT del repo; expected è il JSON atteso dal judge.
     Con v3 le famiglie si rimappano sulle sigle v3 (judge_v3.recode_fewshot_expected)."""
     with open(path, encoding="utf-8") as f:
@@ -610,7 +610,7 @@ def main():
                          "quello che segue non sarebbe un verdetto")
     ap.add_argument("--resume", action="store_true",
                     help="riusa i JSON già scritti in --out-dir (run lunghe, es. 42k)")
-    ap.add_argument("--fewshot", help="path a fewshot_examples.json (pack di Emilio)")
+    ap.add_argument("--fewshot", help="path a fewshot_examples.json (pack della tesi)")
     ap.add_argument("--sample", type=int, default=0, help="0 = all")
     ap.add_argument("--seed", type=int, default=42)
     ap.add_argument("--auto-tiers", default=",".join(DEFAULT_AUTO),

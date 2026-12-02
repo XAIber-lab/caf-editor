@@ -1,6 +1,6 @@
 # link_gemini_images.py
 # Collega le immagini generate dell'esperimento Gemini 2.0 Flash
-# ("AI evaluation manual/output") ai voti item-level del workbook di Emilio
+# ("AI evaluation manual/output") ai voti item-level del workbook della tesi
 # ("Gemini 2.0 Flash (Image Generation) Experimental.xlsx", foglio "Pivot Table 1").
 #
 # Output: gemini_manifest.csv - una riga per PNG generato, con path BEFORE

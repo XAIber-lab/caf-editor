@@ -8,7 +8,7 @@ Risponde a tre domande legate fra loro:
   3. QUANTI rater servono, dato quanto dura una sessione (vincolo: fatica).
 
 Niente numeri a naso: le prevalenze vengono dai dati che abbiamo già
-(codifica manuale di Emilio + le due run congelate del judge sul gold), la
+(codifica manuale della tesi + le due run congelate del judge sul gold), la
 precisione su kappa da una simulazione Monte Carlo, il carico dei rater da un
 modello di abbandono con due parametri da misurare nella dry run.
 
@@ -30,7 +30,7 @@ ROOT = os.path.dirname(os.path.abspath(__file__))
 OUT_MD = os.path.join(ROOT, "docs", "DIMENSIONAMENTO_CROWD.md")
 OUT_DECISION = os.path.join(ROOT, "docs", "DECISIONE_CROWD.md")
 
-EMILIO_CSV = os.path.join(ROOT, "fewshot_pack", "errors_matrix.csv")
+THESIS_CSV = os.path.join(ROOT, "fewshot_pack", "errors_matrix.csv")
 JUDGE_RUNS = {"judge three-shot": os.path.join(ROOT, "gold_eval", "eval_report.csv"),
               "judge zero-shot": os.path.join(ROOT, "gold_eval_nofewshot",
                                               "eval_report.csv")}
@@ -72,10 +72,10 @@ P_RATER = 0.80               # accuratezza del singolo rater: ipotesi illustrati
 
 
 # ------------------------------------------------------------ prevalenze ---
-def prevalence_emilio():
-    """33 item del precedente Gemini, codificati a mano da Emilio: unica
+def prevalence_thesis():
+    """33 item del precedente Gemini, codificati a mano nella tesi: unica
     fonte con etichette UMANE, ma su un modello più debole del nostro."""
-    rows = list(csv.DictReader(open(EMILIO_CSV, encoding="utf-8")))
+    rows = list(csv.DictReader(open(THESIS_CSV, encoding="utf-8")))
     items = {r["image_id"] + "|" + r["operation"] for r in rows}
     hit = collections.defaultdict(set)
     for r in rows:
@@ -96,7 +96,7 @@ def prevalence_judge(path):
 
 
 def planning_prevalence(human):
-    """Valore di pianificazione: la codifica UMANA di Emilio.
+    """Valore di pianificazione: la codifica UMANA della tesi.
 
     Perché non le run del judge, che pure stanno sulle 432 coppie giuste:
     sono le etichette che l'esperimento deve validare, quindi usarle per
@@ -278,12 +278,12 @@ def table_inverse(pool, n_base, k, plan):
 
 # ------------------------------------------------------------------ main ---
 def build():
-    emilio, n_emilio = prevalence_emilio()
-    sources = {f"Emilio (umano, {n_emilio} item)": emilio}
+    thesis, n_thesis = prevalence_thesis()
+    sources = {f"tesi (umano, {n_thesis} item)": thesis}
     for name, path in JUDGE_RUNS.items():
         pv, n = prevalence_judge(path)
         sources[f"{name} ({n} coppie)"] = pv
-    plan = planning_prevalence(emilio)
+    plan = planning_prevalence(thesis)
 
     rarest = min(FAMILIES, key=lambda f: plan[f])
     n_for_min = math.ceil(MIN_POS / plan[rarest])
@@ -351,7 +351,7 @@ def build():
       "usare le etichette che l'esperimento deve validare per dimensionare "
       "l'esperimento stesso è circolare, e comunque le due configurazioni si "
       "contraddicono (LGND al 34-37% contro il 6% umano).\n")
-    w("Avvertenza sulla fonte scelta: i 33 item di Emilio vengono dal "
+    w("Avvertenza sulla fonte scelta: i 33 item della tesi vengono dal "
       "precedente esperimento su Gemini 2.0 Flash, un modello più debole, e "
       "33 item sono pochi (l'IC 95% su una prevalenza del 6% con n=33 va "
       "grosso modo dall'1% al 20%). Le prevalenze vere su gpt-image-1.5 sono "
@@ -476,7 +476,7 @@ def build():
     w("## Come rigenerare\n")
     w("```bash\npython crowd_sizing.py --write\n```\n")
     w("Fonti dei dati: `fewshot_pack/errors_matrix.csv` (codifica manuale di "
-      "Emilio), `gold_eval/eval_report.csv` e "
+      "tesi), `gold_eval/eval_report.csv` e "
       "`gold_eval_nofewshot/eval_report.csv` (run congelate del judge). "
       "Parametri e soglie in testa allo script.\n")
     return "\n".join(p)
@@ -508,9 +508,9 @@ def majority_correct(k, p=P_RATER):
 def build_decision():
     """Documento corto per decidere Q (coppie per utente) e r (coppie per
     cella) prima della dry run. U = celle x r x K / Q."""
-    emilio, n_emilio = prevalence_emilio()
-    rarest = min(FAMILIES, key=lambda f: emilio[f])
-    p_min = emilio[rarest]
+    thesis, n_thesis = prevalence_thesis()
+    rarest = min(FAMILIES, key=lambda f: thesis[f])
+    p_min = thesis[rarest]
     enc, op = FACTORS["encoding"], FACTORS["operazione"]
     full = math.lcm(enc, op)                      # blocco completo enc x op
     per_enc = CELLS // enc                        # celle per encoding
@@ -588,7 +588,7 @@ def build_decision():
         n = CELLS * r
         j = n * K
         (u12, m12), (u8, m8) = users(j, full), users(j, q_alt)
-        fams = sum(1 for f in FAMILIES if n * emilio[f] >= MIN_POS)
+        fams = sum(1 for f in FAMILIES if n * thesis[f] >= MIN_POS)
         rows.append([r, n, j, f"{u12:.0f} ({m12})",
                      f"{u8:.0f} ({m8})",
                      f"{hours(u12, full):.0f} / {hours(u8, q_alt):.0f} h",
@@ -703,7 +703,7 @@ def build_decision():
     w(f"`assign_block` dà a ogni utente un blocco completo di {full} coppie "
       "(una per encoding × operazione, shot a scacchiera "
       f"{full // 2}/{full // 2}); online dall'8 ottobre.\n")
-    w(f"Avvertenza: le prevalenze vengono dai {n_emilio} item di Emilio su "
+    w(f"Avvertenza: le prevalenze vengono dai {n_thesis} item della tesi su "
       f"Gemini 2.0 Flash ({rarest} {it(p_min * 100)}%, IC 95% grosso modo "
       "1-20%). "
       f"Le righe che dipendono da {rarest} sono le più incerte.\n")

@@ -26,7 +26,7 @@ Tre obiettivi, tre vincoli diversi.
 
 ## 2. Prevalenza delle famiglie: le tre fonti che abbiamo
 
-| Famiglia | Emilio (umano, 33 item) | judge three-shot (432 coppie) | judge zero-shot (432 coppie) | pianificazione | coppie per 20 positivi | se la prevalenza fosse la metà |
+| Famiglia | tesi (umano, 33 item) | judge three-shot (432 coppie) | judge zero-shot (432 coppie) | pianificazione | coppie per 20 positivi | se la prevalenza fosse la metà |
 |---|---|---|---|---|---|---|
 | LGND | 6.1% | 37% | 34% | **6.1%** | 330 | 660 |
 | QUALITY | 9.1% | 26% | 0.7% | **9.1%** | 220 | 440 |
@@ -41,7 +41,7 @@ Le tre fonti non concordano, e la cosa è informativa: il judge three-shot vede 
 
 Per questo pianifichiamo sulla **codifica umana**, non sul judge: usare le etichette che l'esperimento deve validare per dimensionare l'esperimento stesso è circolare, e comunque le due configurazioni si contraddicono (LGND al 34-37% contro il 6% umano).
 
-Avvertenza sulla fonte scelta: i 33 item di Emilio vengono dal precedente esperimento su Gemini 2.0 Flash, un modello più debole, e 33 item sono pochi (l'IC 95% su una prevalenza del 6% con n=33 va grosso modo dall'1% al 20%). Le prevalenze vere su gpt-image-1.5 sono plausibilmente più basse: l'ultima colonna della tabella dice quanto costerebbe se fossero la metà. La conclusione qualitativa non cambia, è LGND a comandare in ogni scenario.
+Avvertenza sulla fonte scelta: i 33 item della tesi vengono dal precedente esperimento su Gemini 2.0 Flash, un modello più debole, e 33 item sono pochi (l'IC 95% su una prevalenza del 6% con n=33 va grosso modo dall'1% al 20%). Le prevalenze vere su gpt-image-1.5 sono plausibilmente più basse: l'ultima colonna della tabella dice quanto costerebbe se fossero la metà. La conclusione qualitativa non cambia, è LGND a comandare in ogni scenario.
 
 ## 3. Quante coppie: comanda la famiglia più rara
 
@@ -171,4 +171,4 @@ Con quei quattro numeri veri, `python crowd_sizing.py --write` riscrive questo d
 python crowd_sizing.py --write
 ```
 
-Fonti dei dati: `fewshot_pack/errors_matrix.csv` (codifica manuale di Emilio), `gold_eval/eval_report.csv` e `gold_eval_nofewshot/eval_report.csv` (run congelate del judge). Parametri e soglie in testa allo script.
+Fonti dei dati: `fewshot_pack/errors_matrix.csv` (codifica manuale della tesi), `gold_eval/eval_report.csv` e `gold_eval_nofewshot/eval_report.csv` (run congelate del judge). Parametri e soglie in testa allo script.

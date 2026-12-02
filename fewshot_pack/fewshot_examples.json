@@ -192,7 +192,7 @@
       "confidence_tier": "FAIL_CONFIRMED", "confirmed_regions": [],
       "rationale": "The chart was redrawn as a spreadsheet-like table with unreadable garbled text rows: severe quality loss and artifacts across the whole image."
     },
-    "_provenance": "audit 2026-07-13 (slot lasciato vuoto dall'utente; coerente con nota di Emilio '0-shot completely distorted the image')"
+    "_provenance": "audit 2026-07-13 (slot lasciato vuoto dall'utente; coerente con nota della tesi '0-shot completely distorted the image')"
   },
   {
     "family": "QIS", "role": "GOOD",

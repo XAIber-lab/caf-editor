@@ -7,24 +7,24 @@ Documento di lavoro, versione 3. La versione 2 (22 settembre) è stata approvata
 ## In sintesi
 
 - **Stato al 28 settembre**: tassonomia confermata; radici rinominate per renderle leggibili (§3); strumento v2 caricato con le 8 domande, i 29 sottotipi, la grana, il pennello e il controllo di attenzione (§8); dimensionamento dell'esperimento calcolato a parte in `docs/DIMENSIONAMENTO_CROWD.md`. Manca solo la dry run.
-- **Le 8 famiglie restano** (UNREQ, COLOR, LAYOUT, LGND, TEXT, NOACT, OVERGEN, QUALITY) e restano le domande Yes/No per famiglia. Si completa ciò che sta **dentro** le famiglie: da 17 a **29 sottotipi** (12 nuovi, 2 sottotipi di Emilio divisi in due, 3 fusi in uno grazie alla grana, 1 spostato di famiglia, 11 invariati).
+- **Le 8 famiglie restano** (UNREQ, COLOR, LAYOUT, LGND, TEXT, NOACT, OVERGEN, QUALITY) e restano le domande Yes/No per famiglia. Si completa ciò che sta **dentro** le famiglie: da 17 a **29 sottotipi** (12 nuovi, 2 sottotipi della tesi divisi in due, 3 fusi in uno grazie alla grana, 1 spostato di famiglia, 11 invariati).
 - Ogni sottotipo nuovo ha almeno una fonte in cui gli errori sono stati **annotati da persone su corpus reali**, non inventati. Le principali: Lo et al. 2022 (1.143 visualizzazioni, 74 tipi di problema), Lan e Liu 2025 (2.227 visualizzazioni, 76 difetti), Keck e Stöckl 2026 (100 infografiche prodotte da un modello text-to-image), Yosef et al. 2025 (783 modifiche di immagini, tre annotatori ciascuna).
 - **Coperti i buchi emersi nel sync**: sovrapposizione (LAYOUT_OVL), immagine o elemento traslato (LAYOUT_TRN), deformazione tipo wobbling (LAYOUT_WOB). In più, dalla lettura dei prompt dei 42k: marchi di dati spariti (LAYOUT_MRM), valori del grafico alterati (LAYOUT_VAL), testo rovinato e testo cambiato (TEXT_COR, TEXT_VAL), ritaglio al bordo (LAYOUT_CRP).
 - **Grana** come seconda dimensione, ortogonale alle famiglie: immagine intera (IMG), singolo elemento (ELM), parziale, cioè alcuni componenti visivi (PAR, per esempio 4 barre su 10). La chiediamo a rater e judge per ogni sottotipo segnalato. Dice anche la portata della correzione CAF: globale, sul sottoinsieme di componenti, sul singolo elemento.
 - Due **attributi derivati**, fissati nel codebook e gratuiti per i rater: il luogo dell'errore (esecuzione della richiesta o effetto collaterale) e un **indice di integrità dei dati** (errori che cambiano ciò che il grafico dice sui dati), metrica di taglio visualization per il paper.
 - Metodo di chiusura: Nickerson et al. 2013. Oggi la tassonomia è chiusa sul piano concettuale; **il pilota è l'iterazione empirica di conferma**, con un criterio di saturazione esplicito (campo "Other" nello strumento).
 - **Già consolidate**: grana PAR come "alcuni componenti visivi"; FCH da LAYOUT a TEXT; CIS, CSE ed ESE fusi in LAYOUT_SIZ; nuovi testi delle domande di famiglia, con "far" tolto da OVERGEN (22 settembre). Radici parlanti e localizzazione col pennello (28 settembre).
-- Scoperte laterali da discutere: il catalogo CAF non ha un Fix per la fedeltà ai dati né per il riallineamento geometrico; il workbook di Emilio contiene già le regole CAF per sottotipo; il prompt pie-DELETE è internamente contraddittorio; COLOR_WHP non ha lo stesso significato nei due esperimenti.
+- Scoperte laterali da discutere: il catalogo CAF non ha un Fix per la fedeltà ai dati né per il riallineamento geometrico; il workbook della tesi contiene già le regole CAF per sottotipo; il prompt pie-DELETE è internamente contraddittorio; COLOR_WHP non ha lo stesso significato nei due esperimenti.
 
 ## 1. Punto di partenza
 
 ### 1.1 Cosa esiste oggi
 
-La tassonomia nasce dalla codifica manuale di Emilio sull'esperimento Gemini 2.0 Flash (Tabella A1 della tesi): 8 famiglie e 17 sottotipi, applicati a 33 item (11 stimoli per 3 operazioni). Fino al 28 settembre, nello strumento online (`caf.pythonanywhere.com`) e nel prompt del judge (v2) comparivano solo le 8 domande di famiglia, in inglese e verbatim, più l'Accuracy 1-4 e un riquadro sul problema; i sottotipi restavano nel materiale di Emilio. Il database era, ed è tuttora, vuoto: ogni modifica fatta prima della dry run costa zero, dopo il primo rater rompe la confrontabilità dei giudizi. È la finestra in cui stiamo lavorando.
+La tassonomia nasce dalla codifica manuale della tesi sull'esperimento Gemini 2.0 Flash (Tabella A1 della tesi): 8 famiglie e 17 sottotipi, applicati a 33 item (11 stimoli per 3 operazioni). Fino al 28 settembre, nello strumento online (`caf.pythonanywhere.com`) e nel prompt del judge (v2) comparivano solo le 8 domande di famiglia, in inglese e verbatim, più l'Accuracy 1-4 e un riquadro sul problema; i sottotipi restavano nel materiale della tesi. Il database era, ed è tuttora, vuoto: ogni modifica fatta prima della dry run costa zero, dopo il primo rater rompe la confrontabilità dei giudizi. È la finestra in cui stiamo lavorando.
 
-Frequenze dei sottotipi nei dati di Emilio (numero di item, su 33, in cui il sottotipo è segnato; dettaglio per operazione in Appendice B):
+Frequenze dei sottotipi nei dati della tesi (numero di item, su 33, in cui il sottotipo è segnato; dettaglio per operazione in Appendice B):
 
-| Famiglia | Sottotipi di Emilio (item su 33) |
+| Famiglia | Sottotipi della tesi (item su 33) |
 |---|---|
 | UNREQ | NCE 7 · NTA 4 · NDE 4 |
 | COLOR | WHP 13 · ICA 1 · ECE 4 |
@@ -41,7 +41,7 @@ Frequenze dei sottotipi nei dati di Emilio (numero di item, su 33, in cui il sot
 2. **Famiglie eterogenee.** LAYOUT mette insieme dimensione, font, cornice e forma; COLOR mette insieme tinta sbagliata, applicazione parziale e ricolorazione fuori bersaglio. Sono errori distinti che chiamano regole CAF distinte. Lo stesso vale per LEG_MO (legenda assente oppure non aggiornata) e TEX_LDM (etichette sparite oppure spostate).
 3. **Nessuna dimensione di portata.** La stessa alterazione a livello di immagine o di elemento ha due codici diversi (LSE_CIS e LSE_CSE), e non c'è modo di dire che il difetto tocca solo alcuni componenti (per esempio 4 barre su 10).
 4. **Coppie fragili.** LGND contro TEXT (ha già richiesto una disambiguazione nell'aiuto) e UNREQ contro OVERGEN ("roba in più" in entrambe).
-5. **L'operazione più difficile è la meno descritta.** Delete è l'operazione peggiore (Bar-Delete 1,33 su 4), ma nei dati di Emilio i suoi fallimenti si leggono solo come "nessuna modifica" (NMA, 5 item su 11) più effetti collaterali: non c'è modo di dire che ha tolto troppo, che ha lasciato un residuo o che ha alterato le proporzioni del resto.
+5. **L'operazione più difficile è la meno descritta.** Delete è l'operazione peggiore (Bar-Delete 1,33 su 4), ma nei dati della tesi i suoi fallimenti si leggono solo come "nessuna modifica" (NMA, 5 item su 11) più effetti collaterali: non c'è modo di dire che ha tolto troppo, che ha lasciato un residuo o che ha alterato le proporzioni del resto.
 
 ## 2. Metodo di chiusura
 
@@ -54,7 +54,7 @@ Le nostre scelte:
 - **Meta-caratteristica**: lo scostamento osservabile dell'immagine AFTER dalla modifica ideale (la BEFORE modificata esattamente e solo come richiesto), descritto alla granularità alla quale un'azione CAF può intervenire.
 - **Criterio di divisione (azionabilità)**: due errori meritano sottotipi distinti se un rater li distingue guardando BEFORE e AFTER **e** se chiamano azioni CAF diverse. Se manca una delle due condizioni, restano uniti. È il criterio emerso nel sync su COLOR: tinta sbagliata e applicazione parziale stanno nella stessa famiglia ma sono errori diversi.
 - **Oggetto classificato: l'occorrenza di difetto**, non la coppia. Una coppia può contenere zero o più occorrenze; ciascuna riceve un solo sottotipo e una sola grana. Il Yes di una famiglia è l'OR dei suoi sottotipi. Così più famiglie possono essere Yes sulla stessa coppia senza violare la mutua esclusività.
-- **Iterazioni**: la prima (empirico-concettuale) l'ha fatta Emilio sui 33 item Gemini; questo documento è la seconda (concettuale-empirica: letteratura e prompt dei 42k); il pilota è la terza, di conferma sul gold delle 432 coppie.
+- **Iterazioni**: la prima (empirico-concettuale) l'ha fatta la tesi sui 33 item Gemini; questo documento è la seconda (concettuale-empirica: letteratura e prompt dei 42k); il pilota è la terza, di conferma sul gold delle 432 coppie.
 
 ### 2.2 Fonti: dove altri hanno già annotato gli errori a mano
 
@@ -94,7 +94,7 @@ Richiesta del sync: *"la radice si può fare più evocativa, anche aggiungendo c
 | TEX | **TEXT** | Text | TEX già si leggeva, ma TEXT non si confonde con LaTeX |
 | QIS | **QUALITY** | Image quality | e toglie di mezzo un QIS_LOL che si leggeva male |
 
-I codici pieni diventano quindi `COLOR_WHP`, `LAYOUT_OVL`, `LGND_OUT`, `TEXT_COR`. La conversione è meccanica e reversibile: la mappa vive in `crowd_app/taxonomy.py` (`LEGACY_FAMILY_MAP`), che è l'unica fonte di verità dello strumento, dell'export e del prompt del judge v3. Dove si citano i dati di Emilio con i suoi codici (§6.1, Appendice B) restano le sigle v1.
+I codici pieni diventano quindi `COLOR_WHP`, `LAYOUT_OVL`, `LGND_OUT`, `TEXT_COR`. La conversione è meccanica e reversibile: la mappa vive in `crowd_app/taxonomy.py` (`LEGACY_FAMILY_MAP`), che è l'unica fonte di verità dello strumento, dell'export e del prompt del judge v3. Dove si citano i dati della tesi con i suoi codici (§6.1, Appendice B) restano le sigle v1.
 
 Resta aperto se rendere parlanti anche le sigle dei sottotipi (§10.2, punto 7): costa zero adesso e nulla dopo, perché il rater non le vede, ma cambia le tabelle del paper.
 
@@ -119,7 +119,7 @@ Test per il rater: *il problema riguarda tutta l'immagine, un solo elemento, o a
 
 Regola di assorbimento: un difetto uniforme su tutta l'immagine si codifica una volta sola a grana IMG. Se tutto il grafico è traslato, non si codifica anche lo spostamento di ogni etichetta.
 
-La distinzione fra modifiche globali e modifiche su regioni è corrente nella letteratura sull'editing (Sheynin et al. 2024 separano region-based e free-form editing), e l'annotazione di difetti per regione è praticata su larga scala (Liang et al. 2024). La grana ha anche un ruolo operativo, perché dice la portata della correzione: a IMG corrispondono correzioni globali e spesso deterministiche (riallineamento, ridimensionamento, correzione cromatica); a PAR un intervento sul sottoinsieme di componenti rimasto indietro o alterato, cioè il caso che la regola CAP-004 di Emilio (applicare la modifica a tutti gli elementi pertinenti) vuole prevenire; a ELM un'azione mirata al singolo elemento.
+La distinzione fra modifiche globali e modifiche su regioni è corrente nella letteratura sull'editing (Sheynin et al. 2024 separano region-based e free-form editing), e l'annotazione di difetti per regione è praticata su larga scala (Liang et al. 2024). La grana ha anche un ruolo operativo, perché dice la portata della correzione: a IMG corrispondono correzioni globali e spesso deterministiche (riallineamento, ridimensionamento, correzione cromatica); a PAR un intervento sul sottoinsieme di componenti rimasto indietro o alterato, cioè il caso che la regola CAP-004 della tesi (applicare la modifica a tutti gli elementi pertinenti) vuole prevenire; a ELM un'azione mirata al singolo elemento.
 
 ### 3.2 Gli attributi derivati
 
@@ -129,7 +129,7 @@ La distinzione fra modifiche globali e modifiche su regioni è corrente nella le
 
 ## 4. Le famiglie e i 29 sottotipi
 
-Per ogni famiglia: la domanda di famiglia (EN, verbatim nello strumento e nel judge; testi consolidati il 22 settembre) e, dove cambia, quella precedente; poi i sottotipi. L'etichetta EN è il testo della checkbox nello strumento. Nella colonna "Grana · stato": grane ammesse, poi provenienza (Emilio, Emilio modificato, nuovo).
+Per ogni famiglia: la domanda di famiglia (EN, verbatim nello strumento e nel judge; testi consolidati il 22 settembre) e, dove cambia, quella precedente; poi i sottotipi. L'etichetta EN è il testo della checkbox nello strumento. Nella colonna "Grana · stato": grane ammesse, poi provenienza (tesi, tesi modificato, nuovo).
 
 ### 4.1 NOACT · No action
 
@@ -137,7 +137,7 @@ Luogo: esecuzione. Domanda: *Is the requested change missing (AFTER ~ BEFORE, or
 
 | Codice | Etichetta EN | Definizione operativa ed esempio | Grana · stato | Fonti |
 |---|---|---|---|---|
-| NOACT_NMA | Nothing changed | AFTER praticamente identica a BEFORE. Rilevabile senza VLM dal pre-filtro pixel-diff (NO_OP). | IMG · Emilio | Tesi 2025 |
+| NOACT_NMA | Nothing changed | AFTER praticamente identica a BEFORE. Rilevabile senza VLM dal pre-filtro pixel-diff (NO_OP). | IMG · tesi | Tesi 2025 |
 | NOACT_IGN | Requested change missing, other things changed | L'immagine è cambiata (rigenerata, spostata, ricolorata altrove) ma la modifica richiesta manca sul bersaglio. Es.: EDIT su bar, barre del colore di prima e sfondo virato al crema. | ELM, PAR · nuovo | Chefer et al. 2023 (catastrophic neglect); Yosef et al. 2025 (Inaccurate) |
 
 ### 4.2 OVERGEN · Overgeneration
@@ -146,7 +146,7 @@ Luogo: esecuzione. Domanda: *Were MORE elements added than requested?* Precedent
 
 | Codice | Etichetta EN | Definizione operativa ed esempio | Grana · stato | Fonti |
 |---|---|---|---|---|
-| OVERGEN_TME | More elements added than requested | In GENERATE, elementi del tipo richiesto oltre il massimo del prompt (bar e pie 5, line 3, scatter 10). Aggiungerne meno del minimo non è errore: i prompt lo permettono. | ELM, PAR · Emilio | Tesi 2025 |
+| OVERGEN_TME | More elements added than requested | In GENERATE, elementi del tipo richiesto oltre il massimo del prompt (bar e pie 5, line 3, scatter 10). Aggiungerne meno del minimo non è errore: i prompt lo permettono. | ELM, PAR · tesi | Tesi 2025 |
 
 ### 4.3 UNREQ · Unrequested additions
 
@@ -154,9 +154,9 @@ Luogo: effetto collaterale. Domanda invariata: *Were new elements, text, or deta
 
 | Codice | Etichetta EN | Definizione operativa ed esempio | Grana · stato | Fonti |
 |---|---|---|---|---|
-| UNREQ_NCE | New chart elements | Elementi grafici o di dati non richiesti: barre, fette, punti, linee, serie, forme. In GENERATE vale per elementi di tipo diverso da quello richiesto. Integrità dei dati. | ELM, PAR · Emilio | Tesi 2025; Keck e Stöckl 2026; Yosef et al. 2025 (Missing/Extra Objects) |
-| UNREQ_NTA | New text or annotations | Testo non richiesto fuori dalla legenda: etichette, numeri, titoli, note; anche una legenda comparsa dove prima non c'era, se corrisponde al grafico. Le voci in più in una legenda che c'era già passano a LGND_ALT. | ELM, PAR · Emilio modificato | Tesi 2025 |
-| UNREQ_NDE | New decorations or details | Effetto 3D, ombre, gradienti, texture, icone, cornici o griglie aggiunte; a grana IMG, restyling dell'intera immagine (schizzo, fotorealismo). | ELM, PAR, IMG · Emilio | Tesi 2025; Bateman et al. 2010; Lo et al. 2022 (3D); Lan e Liu 2025 (stylized effect on data marks) |
+| UNREQ_NCE | New chart elements | Elementi grafici o di dati non richiesti: barre, fette, punti, linee, serie, forme. In GENERATE vale per elementi di tipo diverso da quello richiesto. Integrità dei dati. | ELM, PAR · tesi | Tesi 2025; Keck e Stöckl 2026; Yosef et al. 2025 (Missing/Extra Objects) |
+| UNREQ_NTA | New text or annotations | Testo non richiesto fuori dalla legenda: etichette, numeri, titoli, note; anche una legenda comparsa dove prima non c'era, se corrisponde al grafico. Le voci in più in una legenda che c'era già passano a LGND_ALT. | ELM, PAR · tesi modificato | Tesi 2025 |
+| UNREQ_NDE | New decorations or details | Effetto 3D, ombre, gradienti, texture, icone, cornici o griglie aggiunte; a grana IMG, restyling dell'intera immagine (schizzo, fotorealismo). | ELM, PAR, IMG · tesi | Tesi 2025; Bateman et al. 2010; Lo et al. 2022 (3D); Lan e Liu 2025 (stylized effect on data marks) |
 
 ### 4.4 COLOR · Colour errors
 
@@ -164,9 +164,9 @@ Luogo: esecuzione, tranne ECE (effetto collaterale). Domanda: *Is any colouring 
 
 | Codice | Etichetta EN | Definizione operativa ed esempio | Grana · stato | Fonti |
 |---|---|---|---|---|
-| COLOR_WHP | Wrong hue or palette | Il bersaglio ha una tinta o una palette diversa da quella richiesta; in GENERATE, i nuovi elementi non seguono la palette esistente. Vedi la nota di protocollo in §5.2. | ELM, PAR · Emilio | Tesi 2025; Chefer et al. 2023 (attribute binding) |
-| COLOR_ICA | Colour applied only partially | Solo parte del bersaglio è ricolorata: per esempio 4 barre su 10 (PAR), oppure una sola barra colorata a metà (ELM). | ELM, PAR · Emilio | Tesi 2025 |
-| COLOR_ECE | Elements outside the target recoloured | Cambia colore qualcosa fuori dal bersaglio: assi, sfondo, testi, altri marchi. A grana IMG include la dominante cromatica globale (il bianco che vira al crema). | ELM, PAR, IMG · Emilio modificato | Tesi 2025; Yan et al. 2025 (dominante calda, preprint) |
+| COLOR_WHP | Wrong hue or palette | Il bersaglio ha una tinta o una palette diversa da quella richiesta; in GENERATE, i nuovi elementi non seguono la palette esistente. Vedi la nota di protocollo in §5.2. | ELM, PAR · tesi | Tesi 2025; Chefer et al. 2023 (attribute binding) |
+| COLOR_ICA | Colour applied only partially | Solo parte del bersaglio è ricolorata: per esempio 4 barre su 10 (PAR), oppure una sola barra colorata a metà (ELM). | ELM, PAR · tesi | Tesi 2025 |
+| COLOR_ECE | Elements outside the target recoloured | Cambia colore qualcosa fuori dal bersaglio: assi, sfondo, testi, altri marchi. A grana IMG include la dominante cromatica globale (il bianco che vira al crema). | ELM, PAR, IMG · tesi modificato | Tesi 2025; Yan et al. 2025 (dominante calda, preprint) |
 | COLOR_IND | Categories no longer distinguishable | Dopo la modifica due categorie o serie diverse hanno colori troppo simili per essere distinte: si perde la corrispondenza colore-categoria. Controllabile in automatico con la differenza di colore fra categorie. | PAR · nuovo | Lo et al. 2022 (Indistinguishable Colors); Lan e Liu 2025; Szafir 2018 |
 
 ### 4.5 LAYOUT · Layout and geometry
@@ -177,15 +177,15 @@ CIS, CSE ed ESE sono fusi in LAYOUT_SIZ (deciso il 22 settembre): con la grana, 
 
 | Codice | Etichetta EN | Definizione operativa ed esempio | Grana · stato | Fonti |
 |---|---|---|---|---|
-| LAYOUT_SIZ | Size or proportions changed | Cambia la scala senza cambiare i valori: tela ridimensionata, zoom, proporzioni alterate (IMG, era CIS); barre più larghe, marker o spessori diversi, riquadro della legenda ridimensionato (ELM o PAR, erano CSE ed ESE non testuali). | IMG, ELM, PAR · Emilio, fusione | Tesi 2025; Lo et al. 2022 (Inappropriate Aspect Ratio); Lan e Liu 2025 (stretched imagery); Yan et al. 2025 (proporzioni, preprint) |
+| LAYOUT_SIZ | Size or proportions changed | Cambia la scala senza cambiare i valori: tela ridimensionata, zoom, proporzioni alterate (IMG, era CIS); barre più larghe, marker o spessori diversi, riquadro della legenda ridimensionato (ELM o PAR, erano CSE ed ESE non testuali). | IMG, ELM, PAR · tesi, fusione | Tesi 2025; Lo et al. 2022 (Inappropriate Aspect Ratio); Lan e Liu 2025 (stretched imagery); Yan et al. 2025 (proporzioni, preprint) |
 | LAYOUT_TRN | Shifted, rotated or mirrored | Trasformazione rigida senza ridimensionamento: tutto il contenuto traslato, ruotato o specchiato (IMG); un elemento spostato o disallineato (ELM), oppure alcuni (PAR). Se lo spostamento cambia un valore letto vale LAYOUT_VAL; se riguarda testo, TEXT_MOV. | IMG, ELM, PAR · nuovo | Zitová e Flusser 2003; Yosef et al. 2025 (Placement); Lo et al. 2022 (Misalignment); Yan et al. 2025 (preservazione del contenuto, preprint) |
 | LAYOUT_CRP | Cropped or cut off at the border | Parte del grafico tagliata al bordo della tela (IMG), oppure uno o più elementi che escono dalla tela o dall'area del grafico (ELM, PAR). | IMG, ELM, PAR · nuovo | Lan e Liu 2025 (exceeding the canvas, cut-off imagery); Lo et al. 2022 (Plotting Out of Chart); Chen et al. 2025 (overflow); Yan et al. 2025 (ritaglio automatico, preprint) |
 | LAYOUT_OVL | Elements overlap or hide each other | Elementi che ora si sovrappongono e si nascondono: barra nuova sopra una esistente, etichette sopra i marchi, legenda sopra i dati. Prevale su TRN e TEXT_MOV quando lo spostamento produce occlusione. | ELM, PAR · nuovo | Lan e Liu 2025 (overlapping data marks); Lo et al. 2022 (Overplotting, Cluttering, Illegible Text); Chen et al. 2025; Pan et al. 2025 (preprint); Ellis e Dix 2007 |
-| LAYOUT_SCH | Shape or mark type changed | Cambia la forma o il tipo di marchio: barre arrotondate o cilindriche, simbolo dei punti diverso, spezzata che diventa curva, torta che diventa ciambella. | ELM, PAR · Emilio | Tesi 2025; Munzner 2014 (la forma come canale) |
+| LAYOUT_SCH | Shape or mark type changed | Cambia la forma o il tipo di marchio: barre arrotondate o cilindriche, simbolo dei punti diverso, spezzata che diventa curva, torta che diventa ciambella. | ELM, PAR · tesi | Tesi 2025; Munzner 2014 (la forma come canale) |
 | LAYOUT_WOB | Wobbly or distorted geometry | Stessa forma, geometria irregolare: bordi ondulati o tremolanti, linee non più dritte, contorni deformati, spesso solo su una parte dell'elemento. Non è solo estetica: la resa irregolare peggiora il confronto fra aree (Wood et al. 2012). | ELM, PAR, IMG · nuovo | Wood et al. 2012; Yosef et al. 2025 (Shape/Proportion, Edges); Lan e Liu 2025 (irregular segmentation/shaping) |
 | LAYOUT_VAL | Plotted values changed | Cambia la geometria che codifica i valori: lunghezza delle barre, angolo delle fette, posizione dei punti, vertici delle linee. Il grafico ora dice numeri diversi. Prevale su SIZ, TRN e SCH. Integrità dei dati. | ELM, PAR · nuovo | Lo et al. 2022 (Misrepresentation); Lan e Liu 2025 (data-visual disproportion); Kindlmann e Scheidegger 2014; Munzner 2014; Li et al. 2025 (preprint) |
 | LAYOUT_MRM | Data marks missing | Marchi di dati spariti senza richiesta (EDIT, GENERATE) o in numero superiore al richiesto (DELETE). Integrità dei dati. | ELM, PAR · nuovo | Yosef et al. 2025 (Missing/Extra Objects); Keck e Stöckl 2026 (grafici incompleti) |
-| LAYOUT_GFR | Axes, gridlines or frame removed | Rimosse le strutture di riferimento: linee degli assi, tacche, griglia, cornice. | ELM, PAR · Emilio | Tesi 2025; Lo et al. 2022 (Missing Axis, Missing Axis Ticks); Lan e Liu 2025 (lack of scales) |
+| LAYOUT_GFR | Axes, gridlines or frame removed | Rimosse le strutture di riferimento: linee degli assi, tacche, griglia, cornice. | ELM, PAR · tesi | Tesi 2025; Lo et al. 2022 (Missing Axis, Missing Axis Ticks); Lan e Liu 2025 (lack of scales) |
 
 ### 4.6 LGND · Legend
 
@@ -193,8 +193,8 @@ Luogo: effetto collaterale, tranne OUT (esecuzione: l'aggiornamento implicito no
 
 | Codice | Etichetta EN | Definizione operativa ed esempio | Grana · stato | Fonti |
 |---|---|---|---|---|
-| LGND_MIS | Legend missing | La legenda presente in BEFORE manca in AFTER. | ELM · Emilio, da MO | Lo et al. 2022 (Missing Legend); Lan e Liu 2025 (lack of legends) |
-| LGND_OUT | Legend not updated | La legenda non riflette la modifica: nuova serie assente, campione ancora del vecchio colore, categoria cancellata ancora elencata. Integrità dei dati. | ELM · Emilio, da MO | Tesi 2025 (LEG_MO, regola AVA-002); Lan e Liu 2025 (legend-visualization inconsistency); Li et al. 2025 (preprint) |
+| LGND_MIS | Legend missing | La legenda presente in BEFORE manca in AFTER. | ELM · tesi, da MO | Lo et al. 2022 (Missing Legend); Lan e Liu 2025 (lack of legends) |
+| LGND_OUT | Legend not updated | La legenda non riflette la modifica: nuova serie assente, campione ancora del vecchio colore, categoria cancellata ancora elencata. Integrità dei dati. | ELM · tesi, da MO | Tesi 2025 (LEG_MO, regola AVA-002); Lan e Liu 2025 (legend-visualization inconsistency); Li et al. 2025 (preprint) |
 | LGND_ALT | Legend changed, no longer matches | La legenda cambia per conto suo: voci cambiate, aggiunte, duplicate, riordinate o colori scambiati, e non corrisponde più ai marchi. Integrità dei dati. | ELM · nuovo | Lo et al. 2022 (Confusing Legend); Lan e Liu 2025 (legend-visualization inconsistency) |
 
 ### 4.7 TEXT · Text
@@ -205,11 +205,11 @@ FCH passa da LAYOUT a TEXT (deciso il 22 settembre): così TEXT raccoglie tutte 
 
 | Codice | Etichetta EN | Definizione operativa ed esempio | Grana · stato | Fonti |
 |---|---|---|---|---|
-| TEXT_MIS | Text missing | Testo sparito: etichette, valori, titoli, numeri delle tacche. | ELM, PAR · Emilio, da LDM | Tesi 2025; Lo et al. 2022 (Missing Value Labels, Missing Axis Title); Lan e Liu 2025 (lack of labels) |
-| TEXT_MOV | Text moved or detached | Testo spostato o staccato dal suo elemento, oppure attaccato all'elemento sbagliato. | ELM, PAR · Emilio, da LDM | Tesi 2025; Lan e Liu 2025 (wrong label placement); Lo et al. 2022 (Misalignment) |
+| TEXT_MIS | Text missing | Testo sparito: etichette, valori, titoli, numeri delle tacche. | ELM, PAR · tesi, da LDM | Tesi 2025; Lo et al. 2022 (Missing Value Labels, Missing Axis Title); Lan e Liu 2025 (lack of labels) |
+| TEXT_MOV | Text moved or detached | Testo spostato o staccato dal suo elemento, oppure attaccato all'elemento sbagliato. | ELM, PAR · tesi, da LDM | Tesi 2025; Lan e Liu 2025 (wrong label placement); Lo et al. 2022 (Misalignment) |
 | TEXT_COR | Text garbled or misspelled | Caratteri alterati: lettere inventate, refusi, pseudo-scrittura, glifi mezzi cancellati. Nel judge v1 finiva in ARTIFACT. | ELM, PAR · nuovo | Liu et al. 2023; Lan e Liu 2025 (typo/grammatical error); Lo et al. 2022 (Illegible Text) |
 | TEXT_VAL | Text readable but content changed | Testo leggibile ma diverso: numeri delle tacche, valori, nomi di categoria, titolo. Integrità dei dati. | ELM, PAR · nuovo | Lo et al. 2022 (Inconsistent Tick Labels, Inconsistent Value Labels); Keck e Stöckl 2026 |
-| TEXT_FCH | Font changed | Cambia la tipografia: famiglia, peso, stile o dimensione del testo. | ELM, PAR · Emilio, da LAYOUT | Tesi 2025 (LSE_FCH e parte testuale di LSE_ESE) |
+| TEXT_FCH | Font changed | Cambia la tipografia: famiglia, peso, stile o dimensione del testo. | ELM, PAR · tesi, da LAYOUT | Tesi 2025 (LSE_FCH e parte testuale di LSE_ESE) |
 
 ### 4.8 QUALITY · Image quality
 
@@ -217,7 +217,7 @@ Luogo: effetto collaterale. Domanda invariata: *Did the image lose quality (blur
 
 | Codice | Etichetta EN | Definizione operativa ed esempio | Grana · stato | Fonti |
 |---|---|---|---|---|
-| QUALITY_LOL | Overall quality loss | Perdita di qualità diffusa: sfocatura, risoluzione minore, pixel visibili, compressione, rumore, eccesso di nitidezza. | IMG, ELM, PAR · Emilio | Tesi 2025; Yosef et al. 2025 (Blur/Fuzziness, Resolution, Texture) |
+| QUALITY_LOL | Overall quality loss | Perdita di qualità diffusa: sfocatura, risoluzione minore, pixel visibili, compressione, rumore, eccesso di nitidezza. | IMG, ELM, PAR · tesi | Tesi 2025; Yosef et al. 2025 (Blur/Fuzziness, Resolution, Texture) |
 | QUALITY_ART | Local artifacts or residue | Artefatti locali: macchie, aloni, contorni fantasma o residui di ciò che è stato rimosso o modificato, glitch. Nel judge v1 era ARTIFACT. | ELM, PAR · nuovo | Yosef et al. 2025; Liang et al. 2024; Zhang et al. 2022; Lan e Liu 2025 (glitch); Lo et al. 2022 (Plotting Error) |
 
 ## 5. Regole di codifica
@@ -251,9 +251,9 @@ Luogo: effetto collaterale. Domanda invariata: *Did the image lose quality (blur
 
 ## 6. Continuità con i codici esistenti
 
-### 6.1 Dai 17 sottotipi di Emilio ai 29
+### 6.1 Dai 17 sottotipi della tesi ai 29
 
-| Emilio (v1) | Nuovo (v2) | Nota |
+| tesi (v1) | Nuovo (v2) | Nota |
 |---|---|---|
 | URE_NCE · URE_NDE | UNREQ_NCE · UNREQ_NDE | solo la radice cambia |
 | URE_NTA | UNREQ_NTA oppure LGND_ALT | le voci di legenda in più vanno in LGND_ALT |
@@ -269,7 +269,7 @@ Luogo: effetto collaterale. Domanda invariata: *Did the image lose quality (blur
 | NOA_NMA · OVE_TME | NOACT_NMA · OVERGEN_TME | solo la radice cambia |
 | QIS_LOL | QUALITY_LOL oppure QUALITY_ART | ART se il difetto è locale |
 
-Le corrispondenze uno-a-molti (CSE, ESE, MO, LDM, LOL) richiedono di riguardare gli item di Emilio che le contengono (al più 11, per CSE) e i 16 esempi del few-shot pack.
+Le corrispondenze uno-a-molti (CSE, ESE, MO, LDM, LOL) richiedono di riguardare gli item della tesi che le contengono (al più 11, per CSE) e i 16 esempi del few-shot pack.
 
 ### 6.2 Dai 10 codici del judge v1
 
@@ -338,7 +338,7 @@ Il database è stato rigenerato (`data/crowd_v2.db`): era vuoto, quindi il costo
 
 Il dettaglio sta in `docs/DIMENSIONAMENTO_CROWD.md`, rigenerabile con `python crowd_sizing.py --write`. In breve:
 
-- Il numero di coppie non lo decide il gold set, lo decide **la famiglia più rara**. Con la prevalenza della codifica umana di Emilio, LGND sta al 6%: servono circa **330 coppie** perché LGND raggiunga 20 casi positivi, il minimo sotto cui un kappa per famiglia non regge.
+- Il numero di coppie non lo decide il gold set, lo decide **la famiglia più rara**. Con la prevalenza della codifica umana della tesi, LGND sta al 6%: servono circa **330 coppie** perché LGND raggiunga 20 casi positivi, il minimo sotto cui un kappa per famiglia non regge.
 - Sotto i **3 giudizi per coppia** non esistono né una maggioranza né un tetto umano con cui confrontare il judge. È un pavimento.
 - Con un blocco base di 8 coppie (circa 19 minuti annunciati) una persona reclutata rende circa 8 giudizi, contando abbandoni e blocchi opzionali. Quindi: 144 coppie chiedono ~55 rater, 216 ne chiedono ~80, il gold intero ne chiede ~160.
 - Conseguenza operativa: lo strumento lavora su un **pool attivo** (`POOL_SIZE`, oggi 216). Senza, 40 rater spalmano 320 giudizi su 432 coppie, cioè 0,7 giudizi per coppia e zero coppie utilizzabili. Il pool si allarga a raccolta in corso senza invalidare nulla.
@@ -372,11 +372,11 @@ La tassonomia è il vocabolario dei problemi; CAF è il vocabolario delle azioni
 
 Tre osservazioni per l'audit CAF:
 
-- Il foglio Errors table del workbook di Emilio (estratto in `fewshot_pack/error_subtypes_rules.csv`) contiene già le regole Control, Avoid e Fix **per sottotipo**, per tutti i 17 sottotipi. Le quattro righe marcate "proposta" nella tabella famiglia-regola del deck sono quindi già documentate a livello di sottotipo, ed è a quel livello che il mapping va fatto.
+- Il foglio Errors table del workbook della tesi (estratto in `fewshot_pack/error_subtypes_rules.csv`) contiene già le regole Control, Avoid e Fix **per sottotipo**, per tutti i 17 sottotipi. Le quattro righe marcate "proposta" nella tabella famiglia-regola del deck sono quindi già documentate a livello di sottotipo, ed è a quel livello che il mapping va fatto.
 - Lo stesso foglio cita una regola CNA-003 che non compare nel catalogo delle 22 regole della tesi (Tabelle 4.1-4.3).
 - Mancano due famiglie di Fix evidenti rispetto ai nuovi sottotipi: una **verifica di fedeltà ai dati** (confronto dei valori estratti da BEFORE e AFTER, per LAYOUT_VAL e TEXT_VAL) e un **riallineamento geometrico** (VVC-001 normalizza la tela ma non corregge traslazioni e rotazioni, LAYOUT_TRN). È la risposta alla domanda del charter sulla "famiglia di fix evidentissima" che rischiavamo di dimenticare.
 
-Azioni candidate per sottotipo. Le regole senza segno vengono dal workbook di Emilio; (p) indica una nostra proposta da discutere.
+Azioni candidate per sottotipo. Le regole senza segno vengono dal workbook della tesi; (p) indica una nostra proposta da discutere.
 
 | Sottotipo | Rilevazione automatica possibile | Control | Avoid | Fix |
 |---|---|---|---|---|
@@ -523,9 +523,9 @@ Corrispondenza fra le etichette usate nei corpus annotati e i nostri sottotipi. 
 | Chefer et al. 2023 | catastrophic neglect · incorrect attribute binding | NOACT_IGN · COLOR_WHP, COLOR_ECE |
 | Keck e Stöckl 2026 | fabricated data · inconsistent encodings · incomplete charts | UNREQ_NCE, TEXT_VAL · LGND_ALT, COLOR_WHP · LAYOUT_MRM, TEXT_MIS, LGND_MIS |
 
-## Appendice B · Conteggi di Emilio per operazione
+## Appendice B · Conteggi della tesi per operazione
 
-Codici v1, quelli della tesi (la conversione alle radici nuove è in §6.1). Item (su 11 per operazione) in cui il sottotipo è segnato nel foglio Errors table. Rigenerabili da `fewshot_pack/errors_matrix.csv`, prodotto da `extract_emilio_annotations.py`, con un conteggio dei flag `True` per sottotipo e operazione.
+Codici v1, quelli della tesi (la conversione alle radici nuove è in §6.1). Item (su 11 per operazione) in cui il sottotipo è segnato nel foglio Errors table. Rigenerabili da `fewshot_pack/errors_matrix.csv`, prodotto da `extract_thesis_annotations.py`, con un conteggio dei flag `True` per sottotipo e operazione.
 
 | Sottotipo | Color Change | Generate | Delete | Totale |
 |---|---|---|---|---|

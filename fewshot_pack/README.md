@@ -1,6 +1,6 @@
-# fewshot_pack — materiale estratto dal workbook di Emilio (CHECKLIST 2c)
+# fewshot_pack — materiale estratto dal workbook della tesi (CHECKLIST 2c)
 
-Generato da `extract_emilio_annotations.py` (root) — deterministico, rieseguibile,
+Generato da `extract_thesis_annotations.py` (root) — deterministico, rieseguibile,
 nessuna API. Fonte: `Gemini 2.0 Flash (Image Generation) Experimental.xlsx` +
 `gemini_manifest.csv` (immagini in `AI evaluation manual/`).
 
@@ -45,10 +45,10 @@ Lo skeleton auto-generato è archiviato in `fewshot_examples.skeleton.bak.json`;
    nome (`gemini_content_check.csv`); `gemini_manifest.csv` ora corregge con
    `stim_source=content` e la "contraddizione LEG" era in realtà un file
    (`linechart/colour/0-shot/2-2.png`) col contenuto dello stimolo 3.
-2. **`i-*.png` = stimolo 1 di scatterplot** — risolto senza Emilio: `i.png`
+2. **`i-*.png` = stimolo 1 di scatterplot** — risolto senza tesi: `i.png`
    (3-shot) dista 0.4 dallo stimolo 1 (quasi identico) + è l'unico gruppo senza
    corrispondenza. Nel manifest: `stim_source=inferred`, voti agganciati ✓.
 3. **Prompt colour/generate ricostruiti** (`reconstructed_prompts.md`), approvati
    dall'utente 2026-07-13.
 4. Restano **6 item del workbook senza immagini su disco** (vedi output di
-   `link_gemini_images.py`) — non bloccante; eventualmente chiedere a Emilio.
+   `link_gemini_images.py`) — non bloccante; eventualmente chiedere a tesi.

@@ -1,5 +1,5 @@
-# extract_emilio_annotations.py
-# Estrae dal workbook di Emilio (Gemini 2.0 Flash ... Experimental.xlsx) tutto il
+# extract_thesis_annotations.py
+# Estrae dal workbook della tesi (Gemini 2.0 Flash ... Experimental.xlsx) tutto il
 # materiale testuale/quantitativo che serve al few-shot pack del judge (CHECKLIST 2c):
 #
 #   fewshot_pack/annotations_items.csv   - 33 item (11 stimoli x 3 operazioni):

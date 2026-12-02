@@ -7,7 +7,7 @@
 #   (validate_takes.html -> fewshot_selections.json) rilanciare con --selections
 #   per sostituire i take scelti (e scartare i candidati rifiutati).
 # - request: wording RICOSTRUITO (vedi fewshot_pack/reconstructed_prompts.md) -
-#   correggere a mano se Emilio fornisce gli originali.
+#   correggere a mano se la tesi fornisce gli originali.
 # - expected: verdetto atteso nel formato del judge v2 (famiglie dall'errors
 #   matrix a livello di ITEM, accuracy dai voti, rationale dal summary).
 

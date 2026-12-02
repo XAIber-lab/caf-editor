@@ -1,4 +1,4 @@
-# Prompt RICOSTRUITI — Color Change e Generate (esperimento Gemini di Emilio)
+# Prompt RICOSTRUITI — Color Change e Generate (esperimento Gemini della tesi)
 
 > ⚠ **RICOSTRUZIONE PLAUSIBILE, NON ORIGINALE.** I prompt esatti di colour/generate
 > non furono salvati (conferma: commento in `AI evaluation manual/main.py`; in
