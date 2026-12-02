@@ -3,7 +3,7 @@
 Questions, subtypes, grains, the Accuracy 1-4 anchors and the rules shown under
 the request (single execution in three-shot, rule B on the safety clause and on
 N, pie-DELETE) are read from `crowd_app/taxonomy.py` and `crowd_app/i18n.py`,
-the single source of truth for instrument, export and judge (CLAUDE.md). If
+the single source of truth for instrument, export and judge. If
 the taxonomy changes, the judge changes with it; `python judge_v3.py` prints the
 prompt of one pair per operation for inspection.
 

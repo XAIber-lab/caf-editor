@@ -1,6 +1,6 @@
 # Dimensionamento dell'esperimento dei rater
 
-**Progetto AiAM** · Matteo Filosa · 28 settembre 2026
+**Progetto AiAM** · 28 settembre 2026
 
 > **Numeri di lancio superati da `DECISIONE_CROWD.md`** (6-8 ottobre): 60 utenti, 12 coppie a testa (blocco completo encoding × operazione), 5 giudizi per coppia, pool di 144 coppie. Questo documento resta il ragionamento di partenza (prevalenze, kappa, modello di abbandono); dove parla di blocco base da 8 e di 3 giudizi per coppia vale la decisione.
 

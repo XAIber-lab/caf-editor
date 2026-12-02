@@ -10,7 +10,7 @@
 param([string]$JudgeHost = "http://192.168.33.21:8000", [int]$Workers = 24, [switch]$Include42k,
       [double]$RetryMaxErrorRate = 0.10, [switch]$SelfTest)
 # The 42k steps run ONLY with -Include42k, and only AFTER the judge has been validated
-# against the crowd (CLAUDE.md: validation before any mass scoring). Without the switch
+# against the crowd (validation before any mass scoring). Without the switch
 # this script judges the gold only.
 
 $ErrorActionPreference = "Continue"

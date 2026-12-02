@@ -108,7 +108,7 @@ Se la deriva c'è, il baseline si rigenera tutto (altri 14 $) invece di riusare 
 - Tasso di esecuzione (`executed`) per braccio: è il contrappeso di H1.
 - Tasso per famiglia di errore, 8 famiglie, per braccio: dice *quali* errori il Control
   previene e quali no.
-- **Heatmap Accuracy prima e dopo Fix per famiglia** (modello: tesi di Emilio, Sez. 7.3.4),
+- **Heatmap Accuracy prima e dopo Fix per famiglia** (modello: tesi, Sez. 7.3.4),
   con la riga dei fix `local` separata.
 - **Iterazioni fino al passaggio**: distribuzione e quota di item che non convergono in 3.
 - Tutto per cella bilanciata, 18 item per cella: con tre bracci sono 54 osservazioni per
@@ -145,7 +145,7 @@ I giudizi del baseline esistono già: li produce la griglia P0, gratis per l'abl
 - [ ] Filtro per similarità di VVC-002, che oggi è solo un prompt (`changed_outside`
       esiste già in `caf/fix.py::pixel_signals`).
 - [ ] Adattatore `families` fra judge v3 e `fix.detect`.
-- [ ] Ok dell'autore e del prof sui 38 $ e su questo disegno a tre bracci.
+- [ ] Ok del gruppo sui 38 $ e su questo disegno a tre bracci.
 
 ## 11. Braccio esecuzione: CAP-005, deciso il 20 novembre 2026
 
@@ -154,7 +154,7 @@ prevenzione Control: NOACT, cioe' il modello che restituisce il mockup intatto. 
 mappa su CAP-001, che vieta il cambiamento in piu' senza imporre quello richiesto, e tutte
 le clausole del gruppo CAP preservano qualcosa. NOACT e' anche la famiglia piu' frequente
 nel nostro materiale (119 coppie su 432, judge locale sul gold, non ancora validato). Le
-due vie erano: correggere la mappatura, o aggiungere la clausola e dichiararla. L'autore ha
+due vie erano: correggere la mappatura, o aggiungere la clausola e dichiararla. Un autore ha
 scelto la seconda il 20 novembre, con la condizione di misurarla.
 
 **La clausola.** `CAP-005 Execution Mandate`, in `caf_engine/rules.py`, senza parametri,
@@ -200,7 +200,7 @@ salvaguardia del generatore, non su richieste neutre.
 
 ## 12. Dal gold al corpus: il braccio CAF su tutte le coppie zero-shot (25 nov 2026)
 
-Chiesto dal prof il 25 novembre: il giro di CAF va fatto sul corpus, non sui 216 item del
+Chiesto dal gruppo il 25 novembre: il giro di CAF va fatto sul corpus, non sui 216 item del
 gold, e il risultato e' una coppia di heatmap, senza CAF e con CAF, nella forma della figura
 dello studio preliminare. I crediti OpenAI scadono a febbraio, quindi il vincolo non e' il
 prezzo: la regola e' spendere dove la spesa compra un claim del paper.
@@ -234,7 +234,7 @@ leggibile su una run interrotta e l'n raggiunto si dichiara.
 | loop Fix, tre giri al massimo sulle coppie sotto soglia | circa 19.580 | circa 1.263 $ |
 | | **totale** | **circa 40.680** | **circa 2.624 $** |
 
-Le clausole entrano **tutte insieme in un prompt solo**, come chiede il prof: 11 su 12 su
+Le clausole entrano **tutte insieme in un prompt solo**, come chiede il gruppo: 11 su 12 su
 tutti i 21.100 item. CNA-001 non entra mai, come sul gold, perche' nessuna richiesta del
 corpus nomina un colore, e la precisione sugli attributi di colore resta non misurata su
 questo materiale.
@@ -521,7 +521,7 @@ porta a ridisegnare e a rompere cio' che c'era.
 A 72 item per operazione l'intervallo e' +-0,26 fino a +-0,33, cioe' appena sotto l'effetto.
 Sul corpus ci sono **1.758 coppie per cella**: lo stesso intervallo si restringe di circa 4,9
 volte, intorno a **+-0,06**. Un effetto che **cambia segno fra le celle** si misura solo per
-cella, e la figura giusta per mostrarlo e' esattamente la coppia di heatmap chiesta dal prof.
+cella, e la figura giusta per mostrarlo e' esattamente la coppia di heatmap chiesta dal gruppo.
 Senza il braccio grande il risultato resterebbe un aggregato nullo con due anedotti dentro.
 
 ### 16.4 Limiti da dichiarare
@@ -570,7 +570,7 @@ domanda non cambia fra i pannelli.
 
 **Una passata, con tutte le correzioni applicabili insieme.** `caf_engine.fix` propone le
 correzioni una alla volta, una variante per fix. Qui si compongono in un unico prompt, nello
-ordine delle famiglie della tassonomia. E' la richiesta esplicita dell'autore senior ("di
+ordine delle famiglie della tassonomia. E' la richiesta esplicita del gruppo ("di
 quelle applicabili vengono applicate tutte in batteria e si valuta l'errore") ed e' l'unica
 forma che sta nel tempo rimasto; la versione una alla volta resta possibile sugli stessi
 item, perche' i verdetti sono grezzi.
@@ -840,8 +840,7 @@ intero, dove il braccio CAF non e' selezionato sui propri fallimenti.
 
 ### 19.5 Limiti, oltre a quelli della sez. 17.5
 
-- **Una passata sola, con tutte le correzioni insieme**: era la forma chiesta dall'autore
-  senior, e mescola una regola che non fa niente su quasi tutte le coppie (RAC-001) con il
+- **Una passata sola, con tutte le correzioni insieme**: era la forma chiesta dal gruppo, e mescola una regola che non fa niente su quasi tutte le coppie (RAC-001) con il
   resto. Una versione selettiva e' un'altra cosa e andrebbe preregistrata prima di provarla,
   su coppie non usate qui.
 - **Zero fix locali applicati** (0 su 1.060): il braccio e' interamente una passata di prompt.
@@ -1164,7 +1163,7 @@ La chiusura pulita non e' un'analisi, e' una generazione, e costa poco:
    invece di +/- 0,363, e la sez. 20 si corregge con quella.
 
 **29 $ in tutto**, meno dello 0,6% di quanto l'esperimento e' costato finora, per togliere il
-confondimento dal numero centrale del paper. Decisione dell'autore, e finche' non e' fatta
+confondimento dal numero centrale del paper. Decisione del gruppo, e finche' non e' fatta
 **ogni numero contro l'archivio porta la deriva accanto**.
 
 ## 24. Il controllo dello stesso giorno: la mappa regge, il trasferimento no (27 nov 2026)

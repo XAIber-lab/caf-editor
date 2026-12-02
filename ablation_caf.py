@@ -19,7 +19,7 @@ prompt esatto e gli id delle clausole applicate, piu' un riepilogo di quante vol
 clausola e' entrata.
 
 Che cosa NON fa: non chiama nessuna API e non genera immagini. La generazione costa
-(preventivo nel protocollo, 38 $ per i tre bracci) e parte solo con il si' dell'autore.
+(preventivo nel protocollo, 38 $ per i tre bracci) e parte solo con il si' del gruppo.
 """
 from __future__ import annotations
 
@@ -132,7 +132,7 @@ def main() -> int:
     print(f"\nprompt scritti in {os.path.relpath(path, ROOT)}")
     print(f"preventivo del braccio {a.arm}: {len(rows)} generazioni x "
           f"{COST_PER_IMAGE:.4f} $ = {len(rows) * COST_PER_IMAGE:.2f} $")
-    print("nessuna chiamata API fatta. La generazione parte solo col si' dell'autore,\n"
+    print("nessuna chiamata API fatta. La generazione parte solo col si' del gruppo,\n"
           "e il braccio Fix aspetta la validazione del judge (piano 13, decisione 4).")
     return 0
 

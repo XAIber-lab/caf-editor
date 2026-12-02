@@ -43,7 +43,7 @@ say "change this" or "keep this", see the versions, approve.
 | Avoid | `cafstudio/caf/avoid.py` | lints the request: vague terms (AVA-001), implicit legend updates (AVA-002), aesthetic keywords (AVA-003), unbounded references (CBE-001), implicit text removal (CBE-002), over-simplification (CBE-003). |
 | Fix | `cafstudio/caf/fix.py` | detects the eight error families (pixel signals + VLM check with the same questions used to validate the judge) and maps each family to fixed corrections, applied **one at a time** (one fix = one new variant). Canvas normalization (VVC-001) runs locally. |
 
-Rule IDs and names follow E. Martino's thesis (2025). The eight error families
+Rule IDs and names follow a 2025 master's thesis. The eight error families
 are the taxonomy used in the human validation study.
 
 ## Study support

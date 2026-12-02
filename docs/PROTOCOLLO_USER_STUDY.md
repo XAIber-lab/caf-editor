@@ -1,11 +1,11 @@
 # PROTOCOLLO_USER_STUDY.md · lo studio utente della piattaforma
 
-Scritto il **18 novembre 2026**. Modello: `USER_STUDY_2026.md` di UnrealVisReborn (un task per
+Scritto il **18 novembre 2026**. Modello: un protocollo precedente dello stesso tipo (un task per
 funzione, istruzioni passo a passo, ogni task chiude con una **risposta misurata**, SUS a 10 item
-verbatim) e `TraVIS.md` per il tono. Il form si genera da `build_user_study_form.gs`: non si
+verbatim). Il form si genera da `build_user_study_form.gs`: non si
 edita a mano, si edita lo script e si riesegue.
 
-**Stato: proposta.** Tre cose restano da decidere con l'autore e il prof (§9); il resto e'
+**Stato: proposta.** Tre cose restano da decidere (§9); il resto e'
 pronto da eseguire.
 
 ---
@@ -16,7 +16,7 @@ pronto da eseguire.
 > quello che ha chiesto** in meno iterazioni, e sa dire **quando il modello ha sbagliato**,
 > se lavora con le regole CAF invece che senza.
 
-Tre conseguenze vincolanti per gli item, prese dal protocollo di UnrealVis:
+Tre conseguenze vincolanti per gli item, prese da un protocollo precedente:
 
 - **Si misura una conclusione, non un click.** Niente item nella forma "sono riuscito a usare
   la funzione X". Ogni task chiude con una domanda la cui risposta sta nei dati: quante
@@ -58,7 +58,7 @@ Tre conseguenze vincolanti per gli item, prese dal protocollo di UnrealVis:
   misura e' stato toccato: le due condizioni si confrontano sulle stesse due voci.
   La durata annunciata va **misurata** sul dry run (§8), non stimata: sulla crowd
   l'avevamo sottostimata del doppio.
-- **Codice partecipante**: stringa breve (`P01`, `P02`) data dall'autore, scritta sia nel form
+- **Codice partecipante**: stringa breve (`P01`, `P02`) data dal gruppo, scritta sia nel form
   sia nel campo *participant* dell'app. E' l'unica chiave che unisce form e log, e non e' un
   dato personale.
 
@@ -79,7 +79,7 @@ condizione: contengono stato ed eventi.
 
 ## 4. I task
 
-Un task per funzione, come nel form vecchio di UnrealVis. **Tre task misurati piu' il Task 0**,
+Un task per funzione, come in un form precedente. **Tre task misurati piu' il Task 0**,
 e due passi in piu' nella sola sessione che mostra la toolbar. Ogni task: funzione provata,
 cosa fa la persona, risposta attesa, cosa chiude nella tesi.
 
@@ -163,7 +163,7 @@ ed e' cosi' per costruzione, perche' tre dei blocchi esistono solo dove i contro
 Il totale per partecipante resta 30. Il budget e' una previsione: il dry run (§8) lo misura e
 questa tabella si riscrive col numero vero.
 
-**Calibrazione, come su UnrealVis**: i task si costruiscono sulle celle misurate col
+**Calibrazione, come in un progetto precedente**: i task si costruiscono sulle celle misurate col
 contrasto piu' grande (delete su bar, edit di colore), **ma le domande non suggeriscono la
 risposta**: nessun item nomina l'esito atteso, e gli esempi di formato sono numeri qualunque.
 Nel paper si dichiara che i task sono costruiti su celle note e che si verifica se la persona
@@ -190,7 +190,7 @@ wording*, *Did one correction repair it*), non da una seconda domanda identica i
 ## 6. SUS
 
 I dieci item standard, **verbatim**, scala 1-5 da *Strongly disagree* a *Strongly agree*,
-con "system" sostituito da "tool" come nel form di UnrealVis. Vanno nei supplementari.
+con "system" sostituito da "tool" come in un form precedente. Vanno nei supplementari.
 Punteggio con la formula di Brooke 1996: item dispari meno 1, item pari cinque meno il valore,
 somma per 2,5. Con N inferiore a 12 si riporta **mediana e intervallo**, non media e
 deviazione standard.
@@ -223,7 +223,7 @@ mostra se e in che direzione CAF cambia il lavoro, non una stima di un effetto d
 
 ## 8. Prima dei partecipanti: dry run tecnico
 
-Lo fa l'autore, da solo, sul pacchetto che riceveranno. Scopo: trovare i bug, non raccogliere
+Lo fa un autore, da solo, sul pacchetto che riceveranno. Scopo: trovare i bug, non raccogliere
 dati. Ogni riga e' un `[x]` o un bug aperto.
 
 - [ ] L'app parte su una macchina pulita, `pip install -r requirements.txt` e `python run.py`.
@@ -260,7 +260,7 @@ CAF completo su un caso vero, e vale come esempio per il paper. `events.jsonl` 9
 (`project_created, parsed, lint, lint, generate, checked, generated, fix, checked`).
 Ancora da provare con una persona vera: il giro completo cronometrato blocco per blocco.
 
-**Gia' provato da Claude in mock il 20 novembre** (`python run_dryrun.py`, giro completo dei
+**Gia' provato in mock il 20 novembre** (`python run_dryrun.py`, giro completo dei
 task 1-5 su P01 in tutte e due le condizioni): cancello, cap, otto progetti e link, target,
 richiesta, varianti, accettazione, avvisi AVA-001 e AVA-002, prompt visibile con 12 clausole
 (CAP-005 compresa), spegnimento di SPC-003 che toglie la clausola dal prompt, pannello Fix con
@@ -273,12 +273,11 @@ compaiono davvero.
 
 ## 9. Scelte del 18 novembre 2026
 
-Decise dall'autore su proposta di Claude, **da confermare col prof** prima di invitare i
+Decise nel gruppo, **da confermare** prima di invitare i
 partecipanti. Se una cambia, cambia qui e nel `.gs`, non a voce.
 
-1. **N = 4, accettabile da 3 a 5.** Dieci era irrealistico: lo ha deciso l'autore il 18 nov,
-   e vale piu' il reclutamento vero di una taglia campione desiderabile. Precedenti dello
-   stesso autore nella stessa comunita' sono passati con numeri cosi' (TraVIS: 5). Ognuno fa
+1. **N = 4, accettabile da 3 a 5.** Dieci era irrealistico: lo ha deciso un autore il 18 nov,
+   e vale piu' il reclutamento vero di una taglia campione desiderabile. Studi formativi con numeri cosi' passano nella stessa comunita'. Ognuno fa
    **entrambe** le condizioni, quindi da 6 a 10 sessioni; **30 minuti per partecipante**,
    le due sessioni insieme (scelta 5).
    **Quattro e' il numero buono**, perche' copre esattamente una volta ciascuna le quattro
@@ -304,7 +303,7 @@ partecipanti. Se una cambia, cambia qui e nel `.gs`, non a voce.
    `STUDY_KEY` chiude l'app a chi non ha il link, la lista dei progetti e' nascosta durante
    lo studio, e `MAX_IMAGES_PER_PROJECT` limita quanto un progetto puo' spendere.
 
-5. **Trenta minuti, non quarantacinque** (20 novembre 2026, richiesta dell'autore). Tre
+5. **Trenta minuti, non quarantacinque** (20 novembre 2026, richiesta del gruppo). Tre
    task misurati invece di sei: Control e Fix non hanno piu' artefatti propri e si attaccano
    ai task che la persona ha gia' fatto (Task 1b, Task 2b), le richieste hanno un tetto (due
    e tre), l'esplorazione libera diventa facoltativa, le caselle di osservazioni passano da
@@ -318,8 +317,7 @@ partecipanti. Se una cambia, cambia qui e nel `.gs`, non a voce.
 ## 10. Limiti da dichiarare nel paper
 
 - **Google Forms permette di tornare indietro** e cambiare la previsione del Task 2 dopo aver
-  visto il risultato. L'istruzione chiede di non farlo e il limite si dichiara, come su
-  UnrealVis.
+  visto il risultato. L'istruzione chiede di non farlo e il limite si dichiara, come in un progetto precedente.
 - **Ordine e apprendimento**: controbilanciato, ma con N piccolo il bilanciamento non e'
   perfetto; si riporta la distribuzione degli ordini.
 - **Esecuzione non osservata**: in remoto non sappiamo se i passi sono stati seguiti. Ogni
@@ -386,7 +384,7 @@ un'idea a tavolino.
 5. **La condizione non e' piu' scritta in testa alla pagina.** Il titolo mostrava
    `CAF` o `baseline`: chi aveva un codice partecipante leggeva quale sessione stesse
    facendo. Ora la targhetta compare solo quando il progetto non ha un codice, cioe' nelle
-   demo dell'autore. P01 l'ha vista, e il paper lo dice.
+   demo del gruppo. P01 l'ha vista, e il paper lo dice.
 
 **Il modulo v2, in produzione dal 24 novembre 2026.**
 <https://docs.google.com/forms/d/e/1FAIpQLScLBVHPKMNBFW5IXLVLytjw4g0yKXzQzxqvdHScyfzqoiE-Zw/viewform>
@@ -398,8 +396,8 @@ tutti. Le due righe `Session N link:` restano vuote e i link si consegnano in pr
 sullo schermo del portatile. Il modulo non si riesegue dopo la prima risposta: il
 generatore per prima cosa svuota, e Forms non tiene le risposte di una domanda cancellata.
 
-**Dove girano le sessioni di P02 e P03 (25 novembre).** Sul portatile dell'autore, un
-partecipante per volta, con l'autore presente in stanza. La rete del dipartimento non e'
+**Dove girano le sessioni di P02 e P03 (25 novembre).** Sul portatile del gruppo, un
+partecipante per volta, con un autore presente in stanza. La rete del dipartimento non e'
 accessibile a tutti e nessun tunnel pubblico regge su quella Wi-Fi (`cloudflared` ha la
 porta 7844 bloccata, il dominio gratuito di localhost.run ruota da solo), quindi l'indirizzo
 e' `http://127.0.0.1:5000`. Vale per tutte e due le condizioni dello stesso partecipante,

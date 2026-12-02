@@ -6,7 +6,7 @@
  * alla riesecuzione. Stessa regola del resto della repo: si rigenera, non si tocca.
  *
  * Contenuto, razionale e limiti: docs/PROTOCOLLO_USER_STUDY.md.
- * Modello: scripts/build_user_study_form.gs di UnrealVisReborn (un task per funzione,
+ * Modello: un form precedente dello stesso tipo (un task per funzione,
  * istruzioni passo a passo, ogni task con una risposta MISURATA, SUS verbatim).
  *
  * Come si esegue:
@@ -16,7 +16,7 @@
  *
  * Disegno: within-subject, due sessioni per partecipante (una per condizione, baseline e caf),
  * ordine controbilanciato dal codice partecipante. Il form NON dice quale sessione e' quale:
- * parla di "Session 1" e "Session 2", e la mappa la tiene l'autore.
+ * parla di "Session 1" e "Session 2", e la mappa la tiene un autore.
  *
  * VERSIONE DA 30 MINUTI (20 novembre 2026). Prima erano 45 annunciati su sei task. Tre tagli,
  * tutti dichiarati nel protocollo (sez. 2 e sez. 10):

@@ -288,7 +288,7 @@ evidenza piu' forte di un kappa alto.
 
 ## 5. Cosa ne consegue per la submission
 
-Proposte, non decisioni: la prosa e l'impostazione sono dell'autore.
+Proposte, non decisioni: la prosa e l'impostazione sono del gruppo.
 
 1. **Il contributo 1 cambia verso.** Non "abbiamo validato un judge VLM" ma: *un judge VLM
    di frontiera e i designer non concordano sulla qualita' delle modifiche ai chart, e il
@@ -359,7 +359,7 @@ python analisi_commenti_crowd.py --crowd risultati_crowd/2026-11-26_chiusura \
 
 **Nessun rater e' arrivato dopo il 26 novembre.** Allo scatto dell'analisi, 36 rater entrati,
 **20 che hanno finito il blocco base**, 247 risposte gold, 729 occorrenze, 48 coppie su 96 con
-k >= 5. La chiusura preregistrata restava il 27 alle 23:59 e l'autore ha deciso di considerare
+k >= 5. La chiusura preregistrata restava il 27 alle 23:59 e un autore ha deciso di considerare
 chiusa la raccolta in anticipo, visto che il flusso era a zero da ventiquattro ore: l'analisi
 primaria e' girata sull'export del **27 novembre alle 13:28**
 (`risultati_crowd/2026-11-27_chiusura/export.csv`, fuori da git), con

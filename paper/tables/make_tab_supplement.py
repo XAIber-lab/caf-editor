@@ -29,7 +29,7 @@ def tex(s):
 
 
 def main():
-    rows = [r"\begin{tabular}{@{}l>{\raggedright\arraybackslash}p{0.72\linewidth}@{}}",
+    rows = [r"\begin{tabular}{@{}l>{\raggedright\arraybackslash}p{0.68\linewidth}@{}}",
             r"\toprule", r"Family & Yes/no question asked to raters and judge \\", r"\midrule"]
     for f in T.FAMILIES:
         rows.append(f"\\errfam{{{f['code']}}} & {tex(f['question_en'])} \\\\")
@@ -40,8 +40,8 @@ def main():
         fh.write("\n".join(rows) + "\n")
     print("written", out)
 
-    rows = [r"\begin{longtable}{@{}l>{\raggedright\arraybackslash}p{0.22\linewidth}"
-            r"l>{\raggedright\arraybackslash}p{0.46\linewidth}@{}}",
+    rows = [r"\begin{longtable}{@{}l>{\raggedright\arraybackslash}p{0.20\linewidth}"
+            r"l>{\raggedright\arraybackslash}p{0.43\linewidth}@{}}",
             r"\toprule", r"Subtype & Label & Grains & Help shown to raters \\", r"\midrule",
             r"\endhead"]
     for f in T.FAMILIES:

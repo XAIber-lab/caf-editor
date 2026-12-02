@@ -4,14 +4,14 @@ export e (a valle) prompt del judge v3.
 Riferimento: `docs/TASSONOMIA_ERRORI.md` / `.docx` (metodo Nickerson et al.
 2013). 8 famiglie, 29 sottotipi, grana come seconda dimensione ortogonale.
 
-RADICI RINOMINATE (sync 28/09, richiesta del prof: "la radice si può fare
+RADICI RINOMINATE (sync 28/09, richiesta del gruppo: "la radice si può fare
 più evocativa, anche aggiungendo caratteri e non limitandola a 3"):
 
     NOA -> NOACT     OVE -> OVERGEN   URE -> UNREQ    INC -> COLOR
     LSE -> LAYOUT    LEG -> LGND      TEX -> TEXT     QIS -> QUALITY
 
-Le sigle dei sottotipi (3 lettere) restano quelle della tesi di Emilio dove
-esistevano: il prof ha chiesto di lavorare sulla radice, che è ciò che il
+Le sigle dei sottotipi (3 lettere) restano quelle della tesi dove
+esistevano: il gruppo ha chiesto di lavorare sulla radice, che è ciò che il
 rater e il lettore vedono per primo. Il rater NON vede mai un codice: vede la
 domanda di famiglia e l'etichetta EN del sottotipo.
 
@@ -319,7 +319,7 @@ FAMILY_BY_CODE = {f["code"]: f for f in FAMILIES}
 # NOACT = "la modifica non c'è": nulla da pennellare sull'AFTER.
 PAINTABLE_CODES = [c for c in FAMILY_CODES if c != "NOACT"]
 
-# Codici v1 (tesi di Emilio, judge v2, DB pre-28/09) -> radici nuove.
+# Codici v1 (tesi, judge v2, DB pre-28/09) -> radici nuove.
 # Serve per rileggere i dati vecchi, non per scriverne di nuovi.
 LEGACY_FAMILY_MAP = {"NOA": "NOACT", "OVE": "OVERGEN", "URE": "UNREQ",
                      "INC": "COLOR", "LSE": "LAYOUT", "LEG": "LGND",

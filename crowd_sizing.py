@@ -66,8 +66,8 @@ FACTORS = {"encoding": 4, "operazione": 3, "shot": 2}
 K = 3                        # giudizi per coppia (pavimento, §4)
 AGREE = 0.80                 # accordo judge-umani atteso: ipotesi per il margine
 SESSION_CAP = 25.0           # tetto di sessione dichiarato, minuti (scelta)
-U_FIXED = 40                 # utenti: 60 col prof il 6 ott 2026, 40 il 5 nov 2026
-K_OPTIONS = (3, 5, 7, 9)     # giudizi per coppia sul tavolo (il prof: almeno 5)
+U_FIXED = 40                 # utenti: 60 nel gruppo il 6 ott 2026, 40 il 5 nov 2026
+K_OPTIONS = (3, 5, 7, 9)     # giudizi per coppia sul tavolo (il gruppo: almeno 5)
 P_RATER = 0.80               # accuratezza del singolo rater: ipotesi illustrativa
 
 
@@ -296,7 +296,7 @@ def build():
     p = []
     w = p.append
     w("# Dimensionamento dell'esperimento dei rater\n")
-    w("**Progetto AiAM** · Matteo Filosa · 28 settembre 2026\n")
+    w("**Progetto AiAM** · 28 settembre 2026\n")
     w("> **Numeri di lancio superati da `DECISIONE_CROWD.md`** (6-8 ottobre, "
       "rivisti il 5 novembre): "
       "40 utenti, 12 coppie a testa (blocco completo encoding × operazione), "
@@ -521,7 +521,7 @@ def build_decision():
     qs, rs, r_star, q_alt = [8, 9, full], [5, 7, 9, 10, 14, GOLD_N // CELLS], 10, 8
     budget = U_FIXED * full                       # giudizi a utenti fissi
     k_star = 5                                    # deciso l'8 ottobre
-    k_alt = 7                                     # "meglio" per il prof
+    k_alt = 7                                     # "meglio" per il gruppo
 
     def users(n_judg, q):
         return n_judg / q, math.ceil(n_judg / yield_per_person(q)[0])
@@ -532,7 +532,7 @@ def build_decision():
     p = []
     w = p.append
     w("# Crowd: quante coppie, quanti utenti, quanto dura\n")
-    w(f"**Progetto AiAM** · Matteo Filosa · 8 ottobre 2026, rivisto il 5 "
+    w(f"**Progetto AiAM** · 8 ottobre 2026, rivisto il 5 "
       "novembre · deciso: "
       f"{U_FIXED} utenti, {full} coppie a testa, {k_star} giudizi per "
       "coppia\n")
@@ -562,7 +562,7 @@ def build_decision():
       f"r ≤ {GOLD_N // CELLS}.")
     w(f"- **k = giudizi per coppia**: {K} è il pavimento (con 2 un "
       "disaccordo resta un pareggio, con 3 c'è sempre una maggioranza); il "
-      "prof ne chiede almeno 5 (Tabella 3).")
+      "gruppo ne chiede almeno 5 (Tabella 3).")
     w(f"- **Q = coppie per utente**, dal disegno: con Q = {full} ogni utente "
       "vede ogni encoding × operazione una volta (blocco completo, shot "
       f"{full // 2}/{full // 2}). Ogni 2 utenti = una replica completa delle "
@@ -637,7 +637,7 @@ def build_decision():
     r_k = budget // (CELLS * k_star)
     n_k = CELLS * r_k
     w("## Scelta\n")
-    w(f"k = {k_star} (il minimo indicato dal prof, 8 ottobre), r = {r_k}, "
+    w(f"k = {k_star} (il minimo indicato dal gruppo, 8 ottobre), r = {r_k}, "
       f"Q = {full}: {n_k} coppie, {n_k * k_star} "
       f"giudizi, {U_FIXED} utenti, circa {screen_minutes(full, t_hi):.0f} "
       f"minuti a sessione ({screen_minutes(full, t_lo):.0f} se una coppia ne "

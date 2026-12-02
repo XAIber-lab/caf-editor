@@ -18,7 +18,7 @@ PAIRS_PER_RATER = 12           # Q: blocco completo encoding x operazione, shot 
 EXTRA_BLOCK = 5                # coppie di ogni blocco opzionale
 MAX_BLOCKS = 3                 # base + 2 opzionali al massimo
 TARGET_JUDGMENTS = 5           # k: giudizi per coppia (almeno 5; 5 proposto, da
-                               # confermare col prof). r = 30 / k coppie per cella
+                               # confermare nel gruppo). r = 30 / k coppie per cella
 # Pool attivo: su quante delle 432 coppie gold concentrare i giudizi. None =
 # tutte. Con pochi rater serve un pool piccolo, altrimenti nessuna coppia
 # arriva a TARGET_JUDGMENTS giudizi (vedi crowd_sizing.py). Qualunque
@@ -41,7 +41,7 @@ MINUTES_PER_PAIR = 2.08        # annunciato nel consenso (13 x 2,08 + 3 = 30 min
                                # (pilota, n = 1); la sera stessa i primi 2
                                # completamenti danno mediano 3,1 min/coppia e
                                # sessioni di 40 e 55 min. 30 min annunciati per
-                               # scelta dell'autore (17 nov), sotto il misurato:
+                               # scelta del gruppo (17 nov), sotto il misurato:
                                # nel paper si riporta il tempo vero dalla crowd.
 FIXED_MINUTES = 3.0            # consenso + demographics + lettura istruzioni
 

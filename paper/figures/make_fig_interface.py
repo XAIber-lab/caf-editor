@@ -85,7 +85,7 @@ def shoot(port):
         # The mock badge says how the screenshot was taken, not what the application
         # is: it exists only because the figure runs without a key, and the deployed
         # app never shows it. Hidden in the page, not removed from the template, so
-        # gui_worktree/ stays as the author committed it.
+        # gui_worktree/ stays as committed.
         page.add_init_script("""
             document.addEventListener('DOMContentLoaded', () => {
                 const s = document.createElement('style');

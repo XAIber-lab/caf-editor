@@ -66,7 +66,7 @@ coppie già giudicate non si ripagano, quelle finite in "judge error" si ritenta
 `--no-annotate` evita 42k PNG affiancati. Si lancia con la config **senza** few-shot
 (nessuna dipendenza dal pack); se il QWK sceglie il few-shot, si rilancia quella.
 
-**Regola** (`CLAUDE.md`, charter §4): la validazione contro le etichette umane viene PRIMA
+**Regola** (charter §4): la validazione contro le etichette umane viene PRIMA
 di qualsiasi scoring di massa. I 42k si lanciano solo dopo che `analisi_agreement.py` ha
 scelto la configurazione (ed eventualmente il prompt corretto) e fissato la politica di
 fiducia: `powershell -ExecutionPolicy Bypass -File judge_v3_batch.ps1 -Include42k`.

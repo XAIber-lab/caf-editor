@@ -1,0 +1,3251 @@
+pair_id,chart_type,category,method,run_name,source_image_name,total_elements,target_id,before_path,after_path,prompt_text,arm,clauses,n_clauses,clausola_salvaguardia,forma_salvaguardia,arm_prompt
+bulk_seq_000200__r00013_c07_13_zero,bar,EDIT,zero,bulk_seq_000200,13.png,6,3,bulk_runs\bulk_seq_000200\outputs\zero\EDIT\bar\r00013_c07_13_original.png,analisi\deriva_29nov\drift\zero\bar\EDIT\bulk_seq_000200__r00013_c07_13_zero.png,"Change only the colour of all bars.
+
+Do not modify spacing, size, or alignment.
+
+Do not change axes or labels.
+
+Do not add or remove bars.",drift,,0,0,,"Change only the colour of all bars.
+
+Do not modify spacing, size, or alignment.
+
+Do not change axes or labels.
+
+Do not add or remove bars."
+bulk_seq_000200__r00005_c07_5_zero,bar,EDIT,zero,bulk_seq_000200,5.png,6,3,bulk_runs\bulk_seq_000200\outputs\zero\EDIT\bar\r00005_c07_5_original.png,analisi\deriva_29nov\drift\zero\bar\EDIT\bulk_seq_000200__r00005_c07_5_zero.png,"Change only the colour of all bars.
+
+Do not modify spacing, size, or alignment.
+
+Do not change axes or labels.
+
+Do not add or remove bars.",drift,,0,0,,"Change only the colour of all bars.
+
+Do not modify spacing, size, or alignment.
+
+Do not change axes or labels.
+
+Do not add or remove bars."
+bulk_seq_000200__r00009_c07_9_zero,bar,EDIT,zero,bulk_seq_000200,9.png,2,1,bulk_runs\bulk_seq_000200\outputs\zero\EDIT\bar\r00009_c07_9_original.png,analisi\deriva_29nov\drift\zero\bar\EDIT\bulk_seq_000200__r00009_c07_9_zero.png,"Change only the colour of all bars.
+
+Do not modify spacing, size, or alignment.
+
+Do not change axes or labels.
+
+Do not add or remove bars.",drift,,0,0,,"Change only the colour of all bars.
+
+Do not modify spacing, size, or alignment.
+
+Do not change axes or labels.
+
+Do not add or remove bars."
+bulk_seq_000200__r00000_c07_0_zero,bar,EDIT,zero,bulk_seq_000200,0.png,4,2,bulk_runs\bulk_seq_000200\outputs\zero\EDIT\bar\r00000_c07_0_original.png,analisi\deriva_29nov\drift\zero\bar\EDIT\bulk_seq_000200__r00000_c07_0_zero.png,"Change only the colour of all bars.
+
+Do not modify spacing, size, or alignment.
+
+Do not change axes or labels.
+
+Do not add or remove bars.",drift,,0,0,,"Change only the colour of all bars.
+
+Do not modify spacing, size, or alignment.
+
+Do not change axes or labels.
+
+Do not add or remove bars."
+bulk_seq_000200__r00003_c07_3_zero,bar,EDIT,zero,bulk_seq_000200,3.png,5,3,bulk_runs\bulk_seq_000200\outputs\zero\EDIT\bar\r00003_c07_3_original.png,analisi\deriva_29nov\drift\zero\bar\EDIT\bulk_seq_000200__r00003_c07_3_zero.png,"Change only the colour of all bars.
+
+Do not modify spacing, size, or alignment.
+
+Do not change axes or labels.
+
+Do not add or remove bars.",drift,,0,0,,"Change only the colour of all bars.
+
+Do not modify spacing, size, or alignment.
+
+Do not change axes or labels.
+
+Do not add or remove bars."
+bulk_seq_000200__r00012_c07_12_zero,bar,EDIT,zero,bulk_seq_000200,12.png,4,2,bulk_runs\bulk_seq_000200\outputs\zero\EDIT\bar\r00012_c07_12_original.png,analisi\deriva_29nov\drift\zero\bar\EDIT\bulk_seq_000200__r00012_c07_12_zero.png,"Change only the colour of all bars.
+
+Do not modify spacing, size, or alignment.
+
+Do not change axes or labels.
+
+Do not add or remove bars.",drift,,0,0,,"Change only the colour of all bars.
+
+Do not modify spacing, size, or alignment.
+
+Do not change axes or labels.
+
+Do not add or remove bars."
+bulk_seq_000200__r00006_c07_6_zero,bar,EDIT,zero,bulk_seq_000200,6.png,5,3,bulk_runs\bulk_seq_000200\outputs\zero\EDIT\bar\r00006_c07_6_original.png,analisi\deriva_29nov\drift\zero\bar\EDIT\bulk_seq_000200__r00006_c07_6_zero.png,"Change only the colour of all bars.
+
+Do not modify spacing, size, or alignment.
+
+Do not change axes or labels.
+
+Do not add or remove bars.",drift,,0,0,,"Change only the colour of all bars.
+
+Do not modify spacing, size, or alignment.
+
+Do not change axes or labels.
+
+Do not add or remove bars."
+bulk_seq_000200__r00010_c07_10_zero,bar,EDIT,zero,bulk_seq_000200,10.png,5,3,bulk_runs\bulk_seq_000200\outputs\zero\EDIT\bar\r00010_c07_10_original.png,analisi\deriva_29nov\drift\zero\bar\EDIT\bulk_seq_000200__r00010_c07_10_zero.png,"Change only the colour of all bars.
+
+Do not modify spacing, size, or alignment.
+
+Do not change axes or labels.
+
+Do not add or remove bars.",drift,,0,0,,"Change only the colour of all bars.
+
+Do not modify spacing, size, or alignment.
+
+Do not change axes or labels.
+
+Do not add or remove bars."
+bulk_seq_000200__r00015_c07_15_zero,bar,EDIT,zero,bulk_seq_000200,15.png,6,3,bulk_runs\bulk_seq_000200\outputs\zero\EDIT\bar\r00015_c07_15_original.png,analisi\deriva_29nov\drift\zero\bar\EDIT\bulk_seq_000200__r00015_c07_15_zero.png,"Change only the colour of all bars.
+
+Do not modify spacing, size, or alignment.
+
+Do not change axes or labels.
+
+Do not add or remove bars.",drift,,0,0,,"Change only the colour of all bars.
+
+Do not modify spacing, size, or alignment.
+
+Do not change axes or labels.
+
+Do not add or remove bars."
+bulk_seq_000200__r00004_c07_4_zero,bar,EDIT,zero,bulk_seq_000200,4.png,5,3,bulk_runs\bulk_seq_000200\outputs\zero\EDIT\bar\r00004_c07_4_original.png,analisi\deriva_29nov\drift\zero\bar\EDIT\bulk_seq_000200__r00004_c07_4_zero.png,"Change only the colour of all bars.
+
+Do not modify spacing, size, or alignment.
+
+Do not change axes or labels.
+
+Do not add or remove bars.",drift,,0,0,,"Change only the colour of all bars.
+
+Do not modify spacing, size, or alignment.
+
+Do not change axes or labels.
+
+Do not add or remove bars."
+bulk_seq_000200__r00001_c07_1_zero,bar,EDIT,zero,bulk_seq_000200,1.png,2,1,bulk_runs\bulk_seq_000200\outputs\zero\EDIT\bar\r00001_c07_1_original.png,analisi\deriva_29nov\drift\zero\bar\EDIT\bulk_seq_000200__r00001_c07_1_zero.png,"Change only the colour of all bars.
+
+Do not modify spacing, size, or alignment.
+
+Do not change axes or labels.
+
+Do not add or remove bars.",drift,,0,0,,"Change only the colour of all bars.
+
+Do not modify spacing, size, or alignment.
+
+Do not change axes or labels.
+
+Do not add or remove bars."
+bulk_seq_000200__r00002_c07_2_zero,bar,EDIT,zero,bulk_seq_000200,2.png,4,2,bulk_runs\bulk_seq_000200\outputs\zero\EDIT\bar\r00002_c07_2_original.png,analisi\deriva_29nov\drift\zero\bar\EDIT\bulk_seq_000200__r00002_c07_2_zero.png,"Change only the colour of all bars.
+
+Do not modify spacing, size, or alignment.
+
+Do not change axes or labels.
+
+Do not add or remove bars.",drift,,0,0,,"Change only the colour of all bars.
+
+Do not modify spacing, size, or alignment.
+
+Do not change axes or labels.
+
+Do not add or remove bars."
+bulk_seq_000200__r00008_c07_8_zero,bar,EDIT,zero,bulk_seq_000200,8.png,6,3,bulk_runs\bulk_seq_000200\outputs\zero\EDIT\bar\r00008_c07_8_original.png,analisi\deriva_29nov\drift\zero\bar\EDIT\bulk_seq_000200__r00008_c07_8_zero.png,"Change only the colour of all bars.
+
+Do not modify spacing, size, or alignment.
+
+Do not change axes or labels.
+
+Do not add or remove bars.",drift,,0,0,,"Change only the colour of all bars.
+
+Do not modify spacing, size, or alignment.
+
+Do not change axes or labels.
+
+Do not add or remove bars."
+bulk_seq_000200__r00014_c07_14_zero,bar,EDIT,zero,bulk_seq_000200,14.png,4,2,bulk_runs\bulk_seq_000200\outputs\zero\EDIT\bar\r00014_c07_14_original.png,analisi\deriva_29nov\drift\zero\bar\EDIT\bulk_seq_000200__r00014_c07_14_zero.png,"Change only the colour of all bars.
+
+Do not modify spacing, size, or alignment.
+
+Do not change axes or labels.
+
+Do not add or remove bars.",drift,,0,0,,"Change only the colour of all bars.
+
+Do not modify spacing, size, or alignment.
+
+Do not change axes or labels.
+
+Do not add or remove bars."
+bulk_seq_000200__r00007_c07_7_zero,bar,EDIT,zero,bulk_seq_000200,7.png,4,2,bulk_runs\bulk_seq_000200\outputs\zero\EDIT\bar\r00007_c07_7_original.png,analisi\deriva_29nov\drift\zero\bar\EDIT\bulk_seq_000200__r00007_c07_7_zero.png,"Change only the colour of all bars.
+
+Do not modify spacing, size, or alignment.
+
+Do not change axes or labels.
+
+Do not add or remove bars.",drift,,0,0,,"Change only the colour of all bars.
+
+Do not modify spacing, size, or alignment.
+
+Do not change axes or labels.
+
+Do not add or remove bars."
+bulk_seq_000200__r00011_c07_11_zero,bar,EDIT,zero,bulk_seq_000200,11.png,4,2,bulk_runs\bulk_seq_000200\outputs\zero\EDIT\bar\r00011_c07_11_original.png,analisi\deriva_29nov\drift\zero\bar\EDIT\bulk_seq_000200__r00011_c07_11_zero.png,"Change only the colour of all bars.
+
+Do not modify spacing, size, or alignment.
+
+Do not change axes or labels.
+
+Do not add or remove bars.",drift,,0,0,,"Change only the colour of all bars.
+
+Do not modify spacing, size, or alignment.
+
+Do not change axes or labels.
+
+Do not add or remove bars."
+bulk_seq_000200__r00016_c07_16_zero,bar,EDIT,zero,bulk_seq_000200,16.png,4,1,bulk_runs\bulk_seq_000200\outputs\zero\EDIT\bar\r00016_c07_16_original.png,analisi\deriva_29nov\drift\zero\bar\EDIT\bulk_seq_000200__r00016_c07_16_zero.png,"Change only the colour of all bars.
+
+Do not modify spacing, size, or alignment.
+
+Do not change axes or labels.
+
+Do not add or remove bars.",drift,,0,0,,"Change only the colour of all bars.
+
+Do not modify spacing, size, or alignment.
+
+Do not change axes or labels.
+
+Do not add or remove bars."
+bulk_seq_000200__r00018_c07_18_zero,bar,EDIT,zero,bulk_seq_000200,18.png,6,4,bulk_runs\bulk_seq_000200\outputs\zero\EDIT\bar\r00018_c07_18_original.png,analisi\deriva_29nov\drift\zero\bar\EDIT\bulk_seq_000200__r00018_c07_18_zero.png,"Change only the colour of all bars.
+
+Do not modify spacing, size, or alignment.
+
+Do not change axes or labels.
+
+Do not add or remove bars.",drift,,0,0,,"Change only the colour of all bars.
+
+Do not modify spacing, size, or alignment.
+
+Do not change axes or labels.
+
+Do not add or remove bars."
+bulk_seq_000200__r00019_c07_19_zero,bar,EDIT,zero,bulk_seq_000200,19.png,4,2,bulk_runs\bulk_seq_000200\outputs\zero\EDIT\bar\r00019_c07_19_original.png,analisi\deriva_29nov\drift\zero\bar\EDIT\bulk_seq_000200__r00019_c07_19_zero.png,"Change only the colour of all bars.
+
+Do not modify spacing, size, or alignment.
+
+Do not change axes or labels.
+
+Do not add or remove bars.",drift,,0,0,,"Change only the colour of all bars.
+
+Do not modify spacing, size, or alignment.
+
+Do not change axes or labels.
+
+Do not add or remove bars."
+bulk_seq_000200__r00017_c07_17_zero,bar,EDIT,zero,bulk_seq_000200,17.png,5,3,bulk_runs\bulk_seq_000200\outputs\zero\EDIT\bar\r00017_c07_17_original.png,analisi\deriva_29nov\drift\zero\bar\EDIT\bulk_seq_000200__r00017_c07_17_zero.png,"Change only the colour of all bars.
+
+Do not modify spacing, size, or alignment.
+
+Do not change axes or labels.
+
+Do not add or remove bars.",drift,,0,0,,"Change only the colour of all bars.
+
+Do not modify spacing, size, or alignment.
+
+Do not change axes or labels.
+
+Do not add or remove bars."
+bulk_seq_000200__r00020_c07_20_zero,bar,EDIT,zero,bulk_seq_000200,20.png,4,2,bulk_runs\bulk_seq_000200\outputs\zero\EDIT\bar\r00020_c07_20_original.png,analisi\deriva_29nov\drift\zero\bar\EDIT\bulk_seq_000200__r00020_c07_20_zero.png,"Change only the colour of all bars.
+
+Do not modify spacing, size, or alignment.
+
+Do not change axes or labels.
+
+Do not add or remove bars.",drift,,0,0,,"Change only the colour of all bars.
+
+Do not modify spacing, size, or alignment.
+
+Do not change axes or labels.
+
+Do not add or remove bars."
+bulk_seq_000200__r00023_c07_23_zero,bar,EDIT,zero,bulk_seq_000200,23.png,5,3,bulk_runs\bulk_seq_000200\outputs\zero\EDIT\bar\r00023_c07_23_original.png,analisi\deriva_29nov\drift\zero\bar\EDIT\bulk_seq_000200__r00023_c07_23_zero.png,"Change only the colour of all bars.
+
+Do not modify spacing, size, or alignment.
+
+Do not change axes or labels.
+
+Do not add or remove bars.",drift,,0,0,,"Change only the colour of all bars.
+
+Do not modify spacing, size, or alignment.
+
+Do not change axes or labels.
+
+Do not add or remove bars."
+bulk_seq_000200__r00021_c07_21_zero,bar,EDIT,zero,bulk_seq_000200,21.png,2,1,bulk_runs\bulk_seq_000200\outputs\zero\EDIT\bar\r00021_c07_21_original.png,analisi\deriva_29nov\drift\zero\bar\EDIT\bulk_seq_000200__r00021_c07_21_zero.png,"Change only the colour of all bars.
+
+Do not modify spacing, size, or alignment.
+
+Do not change axes or labels.
+
+Do not add or remove bars.",drift,,0,0,,"Change only the colour of all bars.
+
+Do not modify spacing, size, or alignment.
+
+Do not change axes or labels.
+
+Do not add or remove bars."
+bulk_seq_000200__r00022_c07_22_zero,bar,EDIT,zero,bulk_seq_000200,22.png,6,3,bulk_runs\bulk_seq_000200\outputs\zero\EDIT\bar\r00022_c07_22_original.png,analisi\deriva_29nov\drift\zero\bar\EDIT\bulk_seq_000200__r00022_c07_22_zero.png,"Change only the colour of all bars.
+
+Do not modify spacing, size, or alignment.
+
+Do not change axes or labels.
+
+Do not add or remove bars.",drift,,0,0,,"Change only the colour of all bars.
+
+Do not modify spacing, size, or alignment.
+
+Do not change axes or labels.
+
+Do not add or remove bars."
+bulk_seq_000200__r00024_c07_24_zero,bar,EDIT,zero,bulk_seq_000200,24.png,4,2,bulk_runs\bulk_seq_000200\outputs\zero\EDIT\bar\r00024_c07_24_original.png,analisi\deriva_29nov\drift\zero\bar\EDIT\bulk_seq_000200__r00024_c07_24_zero.png,"Change only the colour of all bars.
+
+Do not modify spacing, size, or alignment.
+
+Do not change axes or labels.
+
+Do not add or remove bars.",drift,,0,0,,"Change only the colour of all bars.
+
+Do not modify spacing, size, or alignment.
+
+Do not change axes or labels.
+
+Do not add or remove bars."
+bulk_seq_000200__r00001_c11_1_zero,bar,GENERATE,zero,bulk_seq_000200,1.png,2,1,bulk_runs\bulk_seq_000200\outputs\zero\GENERATE\bar\r00001_c11_1_original.png,analisi\deriva_29nov\drift\zero\bar\GENERATE\bulk_seq_000200__r00001_c11_1_zero.png,"The chart contains 2 bars.
+
+Add between 2 and 5 new bars.
+
+Maintain spacing and alignment.
+
+Do not remove existing bars.
+
+Do not modify axes or text.
+
+Preserve resolution.",drift,,0,0,,"The chart contains 2 bars.
+
+Add between 2 and 5 new bars.
+
+Maintain spacing and alignment.
+
+Do not remove existing bars.
+
+Do not modify axes or text.
+
+Preserve resolution."
+bulk_seq_000200__r00000_c11_0_zero,bar,GENERATE,zero,bulk_seq_000200,0.png,4,1,bulk_runs\bulk_seq_000200\outputs\zero\GENERATE\bar\r00000_c11_0_original.png,analisi\deriva_29nov\drift\zero\bar\GENERATE\bulk_seq_000200__r00000_c11_0_zero.png,"The chart contains 4 bars.
+
+Add between 2 and 5 new bars.
+
+Maintain spacing and alignment.
+
+Do not remove existing bars.
+
+Do not modify axes or text.
+
+Preserve resolution.",drift,,0,0,,"The chart contains 4 bars.
+
+Add between 2 and 5 new bars.
+
+Maintain spacing and alignment.
+
+Do not remove existing bars.
+
+Do not modify axes or text.
+
+Preserve resolution."
+bulk_seq_000200__r00003_c11_3_zero,bar,GENERATE,zero,bulk_seq_000200,3.png,5,3,bulk_runs\bulk_seq_000200\outputs\zero\GENERATE\bar\r00003_c11_3_original.png,analisi\deriva_29nov\drift\zero\bar\GENERATE\bulk_seq_000200__r00003_c11_3_zero.png,"The chart contains 5 bars.
+
+Add between 2 and 5 new bars.
+
+Maintain spacing and alignment.
+
+Do not remove existing bars.
+
+Do not modify axes or text.
+
+Preserve resolution.",drift,,0,0,,"The chart contains 5 bars.
+
+Add between 2 and 5 new bars.
+
+Maintain spacing and alignment.
+
+Do not remove existing bars.
+
+Do not modify axes or text.
+
+Preserve resolution."
+bulk_seq_000200__r00004_c11_4_zero,bar,GENERATE,zero,bulk_seq_000200,4.png,5,3,bulk_runs\bulk_seq_000200\outputs\zero\GENERATE\bar\r00004_c11_4_original.png,analisi\deriva_29nov\drift\zero\bar\GENERATE\bulk_seq_000200__r00004_c11_4_zero.png,"The chart contains 5 bars.
+
+Add between 2 and 5 new bars.
+
+Maintain spacing and alignment.
+
+Do not remove existing bars.
+
+Do not modify axes or text.
+
+Preserve resolution.",drift,,0,0,,"The chart contains 5 bars.
+
+Add between 2 and 5 new bars.
+
+Maintain spacing and alignment.
+
+Do not remove existing bars.
+
+Do not modify axes or text.
+
+Preserve resolution."
+bulk_seq_000200__r00005_c11_5_zero,bar,GENERATE,zero,bulk_seq_000200,5.png,6,3,bulk_runs\bulk_seq_000200\outputs\zero\GENERATE\bar\r00005_c11_5_original.png,analisi\deriva_29nov\drift\zero\bar\GENERATE\bulk_seq_000200__r00005_c11_5_zero.png,"The chart contains 6 bars.
+
+Add between 2 and 5 new bars.
+
+Maintain spacing and alignment.
+
+Do not remove existing bars.
+
+Do not modify axes or text.
+
+Preserve resolution.",drift,,0,0,,"The chart contains 6 bars.
+
+Add between 2 and 5 new bars.
+
+Maintain spacing and alignment.
+
+Do not remove existing bars.
+
+Do not modify axes or text.
+
+Preserve resolution."
+bulk_seq_000200__r00002_c11_2_zero,bar,GENERATE,zero,bulk_seq_000200,2.png,4,2,bulk_runs\bulk_seq_000200\outputs\zero\GENERATE\bar\r00002_c11_2_original.png,analisi\deriva_29nov\drift\zero\bar\GENERATE\bulk_seq_000200__r00002_c11_2_zero.png,"The chart contains 4 bars.
+
+Add between 2 and 5 new bars.
+
+Maintain spacing and alignment.
+
+Do not remove existing bars.
+
+Do not modify axes or text.
+
+Preserve resolution.",drift,,0,0,,"The chart contains 4 bars.
+
+Add between 2 and 5 new bars.
+
+Maintain spacing and alignment.
+
+Do not remove existing bars.
+
+Do not modify axes or text.
+
+Preserve resolution."
+bulk_seq_000200__r00006_c11_6_zero,bar,GENERATE,zero,bulk_seq_000200,6.png,5,3,bulk_runs\bulk_seq_000200\outputs\zero\GENERATE\bar\r00006_c11_6_original.png,analisi\deriva_29nov\drift\zero\bar\GENERATE\bulk_seq_000200__r00006_c11_6_zero.png,"The chart contains 5 bars.
+
+Add between 2 and 5 new bars.
+
+Maintain spacing and alignment.
+
+Do not remove existing bars.
+
+Do not modify axes or text.
+
+Preserve resolution.",drift,,0,0,,"The chart contains 5 bars.
+
+Add between 2 and 5 new bars.
+
+Maintain spacing and alignment.
+
+Do not remove existing bars.
+
+Do not modify axes or text.
+
+Preserve resolution."
+bulk_seq_000200__r00007_c11_7_zero,bar,GENERATE,zero,bulk_seq_000200,7.png,4,2,bulk_runs\bulk_seq_000200\outputs\zero\GENERATE\bar\r00007_c11_7_original.png,analisi\deriva_29nov\drift\zero\bar\GENERATE\bulk_seq_000200__r00007_c11_7_zero.png,"The chart contains 4 bars.
+
+Add between 2 and 5 new bars.
+
+Maintain spacing and alignment.
+
+Do not remove existing bars.
+
+Do not modify axes or text.
+
+Preserve resolution.",drift,,0,0,,"The chart contains 4 bars.
+
+Add between 2 and 5 new bars.
+
+Maintain spacing and alignment.
+
+Do not remove existing bars.
+
+Do not modify axes or text.
+
+Preserve resolution."
+bulk_seq_000200__r00008_c11_8_zero,bar,GENERATE,zero,bulk_seq_000200,8.png,6,3,bulk_runs\bulk_seq_000200\outputs\zero\GENERATE\bar\r00008_c11_8_original.png,analisi\deriva_29nov\drift\zero\bar\GENERATE\bulk_seq_000200__r00008_c11_8_zero.png,"The chart contains 6 bars.
+
+Add between 2 and 5 new bars.
+
+Maintain spacing and alignment.
+
+Do not remove existing bars.
+
+Do not modify axes or text.
+
+Preserve resolution.",drift,,0,0,,"The chart contains 6 bars.
+
+Add between 2 and 5 new bars.
+
+Maintain spacing and alignment.
+
+Do not remove existing bars.
+
+Do not modify axes or text.
+
+Preserve resolution."
+bulk_seq_000200__r00011_c11_11_zero,bar,GENERATE,zero,bulk_seq_000200,11.png,4,2,bulk_runs\bulk_seq_000200\outputs\zero\GENERATE\bar\r00011_c11_11_original.png,analisi\deriva_29nov\drift\zero\bar\GENERATE\bulk_seq_000200__r00011_c11_11_zero.png,"The chart contains 4 bars.
+
+Add between 2 and 5 new bars.
+
+Maintain spacing and alignment.
+
+Do not remove existing bars.
+
+Do not modify axes or text.
+
+Preserve resolution.",drift,,0,0,,"The chart contains 4 bars.
+
+Add between 2 and 5 new bars.
+
+Maintain spacing and alignment.
+
+Do not remove existing bars.
+
+Do not modify axes or text.
+
+Preserve resolution."
+bulk_seq_000200__r00013_c11_13_zero,bar,GENERATE,zero,bulk_seq_000200,13.png,5,3,bulk_runs\bulk_seq_000200\outputs\zero\GENERATE\bar\r00013_c11_13_original.png,analisi\deriva_29nov\drift\zero\bar\GENERATE\bulk_seq_000200__r00013_c11_13_zero.png,"The chart contains 5 bars.
+
+Add between 2 and 5 new bars.
+
+Maintain spacing and alignment.
+
+Do not remove existing bars.
+
+Do not modify axes or text.
+
+Preserve resolution.",drift,,0,0,,"The chart contains 5 bars.
+
+Add between 2 and 5 new bars.
+
+Maintain spacing and alignment.
+
+Do not remove existing bars.
+
+Do not modify axes or text.
+
+Preserve resolution."
+bulk_seq_000200__r00016_c11_16_zero,bar,GENERATE,zero,bulk_seq_000200,16.png,4,2,bulk_runs\bulk_seq_000200\outputs\zero\GENERATE\bar\r00016_c11_16_original.png,analisi\deriva_29nov\drift\zero\bar\GENERATE\bulk_seq_000200__r00016_c11_16_zero.png,"The chart contains 4 bars.
+
+Add between 2 and 5 new bars.
+
+Maintain spacing and alignment.
+
+Do not remove existing bars.
+
+Do not modify axes or text.
+
+Preserve resolution.",drift,,0,0,,"The chart contains 4 bars.
+
+Add between 2 and 5 new bars.
+
+Maintain spacing and alignment.
+
+Do not remove existing bars.
+
+Do not modify axes or text.
+
+Preserve resolution."
+bulk_seq_000200__r00015_c11_15_zero,bar,GENERATE,zero,bulk_seq_000200,15.png,5,3,bulk_runs\bulk_seq_000200\outputs\zero\GENERATE\bar\r00015_c11_15_original.png,analisi\deriva_29nov\drift\zero\bar\GENERATE\bulk_seq_000200__r00015_c11_15_zero.png,"The chart contains 5 bars.
+
+Add between 2 and 5 new bars.
+
+Maintain spacing and alignment.
+
+Do not remove existing bars.
+
+Do not modify axes or text.
+
+Preserve resolution.",drift,,0,0,,"The chart contains 5 bars.
+
+Add between 2 and 5 new bars.
+
+Maintain spacing and alignment.
+
+Do not remove existing bars.
+
+Do not modify axes or text.
+
+Preserve resolution."
+bulk_seq_000200__r00010_c11_10_zero,bar,GENERATE,zero,bulk_seq_000200,10.png,5,3,bulk_runs\bulk_seq_000200\outputs\zero\GENERATE\bar\r00010_c11_10_original.png,analisi\deriva_29nov\drift\zero\bar\GENERATE\bulk_seq_000200__r00010_c11_10_zero.png,"The chart contains 5 bars.
+
+Add between 2 and 5 new bars.
+
+Maintain spacing and alignment.
+
+Do not remove existing bars.
+
+Do not modify axes or text.
+
+Preserve resolution.",drift,,0,0,,"The chart contains 5 bars.
+
+Add between 2 and 5 new bars.
+
+Maintain spacing and alignment.
+
+Do not remove existing bars.
+
+Do not modify axes or text.
+
+Preserve resolution."
+bulk_seq_000200__r00014_c11_14_zero,bar,GENERATE,zero,bulk_seq_000200,14.png,4,2,bulk_runs\bulk_seq_000200\outputs\zero\GENERATE\bar\r00014_c11_14_original.png,analisi\deriva_29nov\drift\zero\bar\GENERATE\bulk_seq_000200__r00014_c11_14_zero.png,"The chart contains 4 bars.
+
+Add between 2 and 5 new bars.
+
+Maintain spacing and alignment.
+
+Do not remove existing bars.
+
+Do not modify axes or text.
+
+Preserve resolution.",drift,,0,0,,"The chart contains 4 bars.
+
+Add between 2 and 5 new bars.
+
+Maintain spacing and alignment.
+
+Do not remove existing bars.
+
+Do not modify axes or text.
+
+Preserve resolution."
+bulk_seq_000200__r00009_c11_9_zero,bar,GENERATE,zero,bulk_seq_000200,9.png,2,1,bulk_runs\bulk_seq_000200\outputs\zero\GENERATE\bar\r00009_c11_9_original.png,analisi\deriva_29nov\drift\zero\bar\GENERATE\bulk_seq_000200__r00009_c11_9_zero.png,"The chart contains 2 bars.
+
+Add between 2 and 5 new bars.
+
+Maintain spacing and alignment.
+
+Do not remove existing bars.
+
+Do not modify axes or text.
+
+Preserve resolution.",drift,,0,0,,"The chart contains 2 bars.
+
+Add between 2 and 5 new bars.
+
+Maintain spacing and alignment.
+
+Do not remove existing bars.
+
+Do not modify axes or text.
+
+Preserve resolution."
+bulk_seq_000200__r00012_c11_12_zero,bar,GENERATE,zero,bulk_seq_000200,12.png,4,2,bulk_runs\bulk_seq_000200\outputs\zero\GENERATE\bar\r00012_c11_12_original.png,analisi\deriva_29nov\drift\zero\bar\GENERATE\bulk_seq_000200__r00012_c11_12_zero.png,"The chart contains 4 bars.
+
+Add between 2 and 5 new bars.
+
+Maintain spacing and alignment.
+
+Do not remove existing bars.
+
+Do not modify axes or text.
+
+Preserve resolution.",drift,,0,0,,"The chart contains 4 bars.
+
+Add between 2 and 5 new bars.
+
+Maintain spacing and alignment.
+
+Do not remove existing bars.
+
+Do not modify axes or text.
+
+Preserve resolution."
+bulk_seq_000200__r00017_c11_17_zero,bar,GENERATE,zero,bulk_seq_000200,17.png,5,3,bulk_runs\bulk_seq_000200\outputs\zero\GENERATE\bar\r00017_c11_17_original.png,analisi\deriva_29nov\drift\zero\bar\GENERATE\bulk_seq_000200__r00017_c11_17_zero.png,"The chart contains 5 bars.
+
+Add between 2 and 5 new bars.
+
+Maintain spacing and alignment.
+
+Do not remove existing bars.
+
+Do not modify axes or text.
+
+Preserve resolution.",drift,,0,0,,"The chart contains 5 bars.
+
+Add between 2 and 5 new bars.
+
+Maintain spacing and alignment.
+
+Do not remove existing bars.
+
+Do not modify axes or text.
+
+Preserve resolution."
+bulk_seq_000200__r00019_c11_19_zero,bar,GENERATE,zero,bulk_seq_000200,19.png,2,1,bulk_runs\bulk_seq_000200\outputs\zero\GENERATE\bar\r00019_c11_19_original.png,analisi\deriva_29nov\drift\zero\bar\GENERATE\bulk_seq_000200__r00019_c11_19_zero.png,"The chart contains 2 bars.
+
+Add between 2 and 5 new bars.
+
+Maintain spacing and alignment.
+
+Do not remove existing bars.
+
+Do not modify axes or text.
+
+Preserve resolution.",drift,,0,0,,"The chart contains 2 bars.
+
+Add between 2 and 5 new bars.
+
+Maintain spacing and alignment.
+
+Do not remove existing bars.
+
+Do not modify axes or text.
+
+Preserve resolution."
+bulk_seq_000200__r00020_c11_20_zero,bar,GENERATE,zero,bulk_seq_000200,20.png,4,2,bulk_runs\bulk_seq_000200\outputs\zero\GENERATE\bar\r00020_c11_20_original.png,analisi\deriva_29nov\drift\zero\bar\GENERATE\bulk_seq_000200__r00020_c11_20_zero.png,"The chart contains 4 bars.
+
+Add between 2 and 5 new bars.
+
+Maintain spacing and alignment.
+
+Do not remove existing bars.
+
+Do not modify axes or text.
+
+Preserve resolution.",drift,,0,0,,"The chart contains 4 bars.
+
+Add between 2 and 5 new bars.
+
+Maintain spacing and alignment.
+
+Do not remove existing bars.
+
+Do not modify axes or text.
+
+Preserve resolution."
+bulk_seq_000200__r00021_c11_21_zero,bar,GENERATE,zero,bulk_seq_000200,21.png,4,3,bulk_runs\bulk_seq_000200\outputs\zero\GENERATE\bar\r00021_c11_21_original.png,analisi\deriva_29nov\drift\zero\bar\GENERATE\bulk_seq_000200__r00021_c11_21_zero.png,"The chart contains 4 bars.
+
+Add between 2 and 5 new bars.
+
+Maintain spacing and alignment.
+
+Do not remove existing bars.
+
+Do not modify axes or text.
+
+Preserve resolution.",drift,,0,0,,"The chart contains 4 bars.
+
+Add between 2 and 5 new bars.
+
+Maintain spacing and alignment.
+
+Do not remove existing bars.
+
+Do not modify axes or text.
+
+Preserve resolution."
+bulk_seq_000200__r00018_c11_18_zero,bar,GENERATE,zero,bulk_seq_000200,18.png,6,4,bulk_runs\bulk_seq_000200\outputs\zero\GENERATE\bar\r00018_c11_18_original.png,analisi\deriva_29nov\drift\zero\bar\GENERATE\bulk_seq_000200__r00018_c11_18_zero.png,"The chart contains 6 bars.
+
+Add between 2 and 5 new bars.
+
+Maintain spacing and alignment.
+
+Do not remove existing bars.
+
+Do not modify axes or text.
+
+Preserve resolution.",drift,,0,0,,"The chart contains 6 bars.
+
+Add between 2 and 5 new bars.
+
+Maintain spacing and alignment.
+
+Do not remove existing bars.
+
+Do not modify axes or text.
+
+Preserve resolution."
+bulk_seq_000200__r00023_c11_23_zero,bar,GENERATE,zero,bulk_seq_000200,23.png,5,3,bulk_runs\bulk_seq_000200\outputs\zero\GENERATE\bar\r00023_c11_23_original.png,analisi\deriva_29nov\drift\zero\bar\GENERATE\bulk_seq_000200__r00023_c11_23_zero.png,"The chart contains 5 bars.
+
+Add between 2 and 5 new bars.
+
+Maintain spacing and alignment.
+
+Do not remove existing bars.
+
+Do not modify axes or text.
+
+Preserve resolution.",drift,,0,0,,"The chart contains 5 bars.
+
+Add between 2 and 5 new bars.
+
+Maintain spacing and alignment.
+
+Do not remove existing bars.
+
+Do not modify axes or text.
+
+Preserve resolution."
+bulk_seq_000200__r00022_c11_22_zero,bar,GENERATE,zero,bulk_seq_000200,22.png,6,4,bulk_runs\bulk_seq_000200\outputs\zero\GENERATE\bar\r00022_c11_22_original.png,analisi\deriva_29nov\drift\zero\bar\GENERATE\bulk_seq_000200__r00022_c11_22_zero.png,"The chart contains 6 bars.
+
+Add between 2 and 5 new bars.
+
+Maintain spacing and alignment.
+
+Do not remove existing bars.
+
+Do not modify axes or text.
+
+Preserve resolution.",drift,,0,0,,"The chart contains 6 bars.
+
+Add between 2 and 5 new bars.
+
+Maintain spacing and alignment.
+
+Do not remove existing bars.
+
+Do not modify axes or text.
+
+Preserve resolution."
+bulk_seq_000200__r00002_c06_40048_zero,line,EDIT,zero,bulk_seq_000200,40048.png,10,5,bulk_runs\bulk_seq_000200\outputs\zero\EDIT\line\r00002_c06_40048_original.png,analisi\deriva_29nov\drift\zero\line\EDIT\bulk_seq_000200__r00002_c06_40048_zero.png,"Change only the colour of all lines and their points.
+
+Do not modify axes, grid, labels, or legend structure.
+
+Do not change layout.
+
+Do not add or remove lines.",drift,,0,0,,"Change only the colour of all lines and their points.
+
+Do not modify axes, grid, labels, or legend structure.
+
+Do not change layout.
+
+Do not add or remove lines."
+bulk_seq_000200__r00000_c06_40029_zero,line,EDIT,zero,bulk_seq_000200,40029.png,10,5,bulk_runs\bulk_seq_000200\outputs\zero\EDIT\line\r00000_c06_40029_original.png,analisi\deriva_29nov\drift\zero\line\EDIT\bulk_seq_000200__r00000_c06_40029_zero.png,"Change only the colour of all lines and their points.
+
+Do not modify axes, grid, labels, or legend structure.
+
+Do not change layout.
+
+Do not add or remove lines.",drift,,0,0,,"Change only the colour of all lines and their points.
+
+Do not modify axes, grid, labels, or legend structure.
+
+Do not change layout.
+
+Do not add or remove lines."
+bulk_seq_000200__r00001_c06_40030_zero,line,EDIT,zero,bulk_seq_000200,40030.png,10,1,bulk_runs\bulk_seq_000200\outputs\zero\EDIT\line\r00001_c06_40030_original.png,analisi\deriva_29nov\drift\zero\line\EDIT\bulk_seq_000200__r00001_c06_40030_zero.png,"Change only the colour of all lines and their points.
+
+Do not modify axes, grid, labels, or legend structure.
+
+Do not change layout.
+
+Do not add or remove lines.",drift,,0,0,,"Change only the colour of all lines and their points.
+
+Do not modify axes, grid, labels, or legend structure.
+
+Do not change layout.
+
+Do not add or remove lines."
+bulk_seq_000200__r00006_c06_40102_zero,line,EDIT,zero,bulk_seq_000200,40102.png,4,2,bulk_runs\bulk_seq_000200\outputs\zero\EDIT\line\r00006_c06_40102_original.png,analisi\deriva_29nov\drift\zero\line\EDIT\bulk_seq_000200__r00006_c06_40102_zero.png,"Change only the colour of all lines and their points.
+
+Do not modify axes, grid, labels, or legend structure.
+
+Do not change layout.
+
+Do not add or remove lines.",drift,,0,0,,"Change only the colour of all lines and their points.
+
+Do not modify axes, grid, labels, or legend structure.
+
+Do not change layout.
+
+Do not add or remove lines."
+bulk_seq_000200__r00024_c11_24_zero,bar,GENERATE,zero,bulk_seq_000200,24.png,4,2,bulk_runs\bulk_seq_000200\outputs\zero\GENERATE\bar\r00024_c11_24_original.png,analisi\deriva_29nov\drift\zero\bar\GENERATE\bulk_seq_000200__r00024_c11_24_zero.png,"The chart contains 4 bars.
+
+Add between 2 and 5 new bars.
+
+Maintain spacing and alignment.
+
+Do not remove existing bars.
+
+Do not modify axes or text.
+
+Preserve resolution.",drift,,0,0,,"The chart contains 4 bars.
+
+Add between 2 and 5 new bars.
+
+Maintain spacing and alignment.
+
+Do not remove existing bars.
+
+Do not modify axes or text.
+
+Preserve resolution."
+bulk_seq_000200__r00008_c06_40119_zero,line,EDIT,zero,bulk_seq_000200,40119.png,5,3,bulk_runs\bulk_seq_000200\outputs\zero\EDIT\line\r00008_c06_40119_original.png,analisi\deriva_29nov\drift\zero\line\EDIT\bulk_seq_000200__r00008_c06_40119_zero.png,"Change only the colour of all lines and their points.
+
+Do not modify axes, grid, labels, or legend structure.
+
+Do not change layout.
+
+Do not add or remove lines.",drift,,0,0,,"Change only the colour of all lines and their points.
+
+Do not modify axes, grid, labels, or legend structure.
+
+Do not change layout.
+
+Do not add or remove lines."
+bulk_seq_000200__r00003_c06_40053_zero,line,EDIT,zero,bulk_seq_000200,40053.png,4,2,bulk_runs\bulk_seq_000200\outputs\zero\EDIT\line\r00003_c06_40053_original.png,analisi\deriva_29nov\drift\zero\line\EDIT\bulk_seq_000200__r00003_c06_40053_zero.png,"Change only the colour of all lines and their points.
+
+Do not modify axes, grid, labels, or legend structure.
+
+Do not change layout.
+
+Do not add or remove lines.",drift,,0,0,,"Change only the colour of all lines and their points.
+
+Do not modify axes, grid, labels, or legend structure.
+
+Do not change layout.
+
+Do not add or remove lines."
+bulk_seq_000200__r00005_c06_40092_zero,line,EDIT,zero,bulk_seq_000200,40092.png,7,4,bulk_runs\bulk_seq_000200\outputs\zero\EDIT\line\r00005_c06_40092_original.png,analisi\deriva_29nov\drift\zero\line\EDIT\bulk_seq_000200__r00005_c06_40092_zero.png,"Change only the colour of all lines and their points.
+
+Do not modify axes, grid, labels, or legend structure.
+
+Do not change layout.
+
+Do not add or remove lines.",drift,,0,0,,"Change only the colour of all lines and their points.
+
+Do not modify axes, grid, labels, or legend structure.
+
+Do not change layout.
+
+Do not add or remove lines."
+bulk_seq_000200__r00004_c06_40066_zero,line,EDIT,zero,bulk_seq_000200,40066.png,6,3,bulk_runs\bulk_seq_000200\outputs\zero\EDIT\line\r00004_c06_40066_original.png,analisi\deriva_29nov\drift\zero\line\EDIT\bulk_seq_000200__r00004_c06_40066_zero.png,"Change only the colour of all lines and their points.
+
+Do not modify axes, grid, labels, or legend structure.
+
+Do not change layout.
+
+Do not add or remove lines.",drift,,0,0,,"Change only the colour of all lines and their points.
+
+Do not modify axes, grid, labels, or legend structure.
+
+Do not change layout.
+
+Do not add or remove lines."
+bulk_seq_000200__r00007_c06_40106_zero,line,EDIT,zero,bulk_seq_000200,40106.png,12,7,bulk_runs\bulk_seq_000200\outputs\zero\EDIT\line\r00007_c06_40106_original.png,analisi\deriva_29nov\drift\zero\line\EDIT\bulk_seq_000200__r00007_c06_40106_zero.png,"Change only the colour of all lines and their points.
+
+Do not modify axes, grid, labels, or legend structure.
+
+Do not change layout.
+
+Do not add or remove lines.",drift,,0,0,,"Change only the colour of all lines and their points.
+
+Do not modify axes, grid, labels, or legend structure.
+
+Do not change layout.
+
+Do not add or remove lines."
+bulk_seq_000200__r00010_c06_40124_zero,line,EDIT,zero,bulk_seq_000200,40124.png,10,5,bulk_runs\bulk_seq_000200\outputs\zero\EDIT\line\r00010_c06_40124_original.png,analisi\deriva_29nov\drift\zero\line\EDIT\bulk_seq_000200__r00010_c06_40124_zero.png,"Change only the colour of all lines and their points.
+
+Do not modify axes, grid, labels, or legend structure.
+
+Do not change layout.
+
+Do not add or remove lines.",drift,,0,0,,"Change only the colour of all lines and their points.
+
+Do not modify axes, grid, labels, or legend structure.
+
+Do not change layout.
+
+Do not add or remove lines."
+bulk_seq_000200__r00012_c06_40182_zero,line,EDIT,zero,bulk_seq_000200,40182.png,4,2,bulk_runs\bulk_seq_000200\outputs\zero\EDIT\line\r00012_c06_40182_original.png,analisi\deriva_29nov\drift\zero\line\EDIT\bulk_seq_000200__r00012_c06_40182_zero.png,"Change only the colour of all lines and their points.
+
+Do not modify axes, grid, labels, or legend structure.
+
+Do not change layout.
+
+Do not add or remove lines.",drift,,0,0,,"Change only the colour of all lines and their points.
+
+Do not modify axes, grid, labels, or legend structure.
+
+Do not change layout.
+
+Do not add or remove lines."
+bulk_seq_000200__r00009_c06_40120_zero,line,EDIT,zero,bulk_seq_000200,40120.png,6,4,bulk_runs\bulk_seq_000200\outputs\zero\EDIT\line\r00009_c06_40120_original.png,analisi\deriva_29nov\drift\zero\line\EDIT\bulk_seq_000200__r00009_c06_40120_zero.png,"Change only the colour of all lines and their points.
+
+Do not modify axes, grid, labels, or legend structure.
+
+Do not change layout.
+
+Do not add or remove lines.",drift,,0,0,,"Change only the colour of all lines and their points.
+
+Do not modify axes, grid, labels, or legend structure.
+
+Do not change layout.
+
+Do not add or remove lines."
+bulk_seq_000200__r00011_c06_40138_zero,line,EDIT,zero,bulk_seq_000200,40138.png,4,2,bulk_runs\bulk_seq_000200\outputs\zero\EDIT\line\r00011_c06_40138_original.png,analisi\deriva_29nov\drift\zero\line\EDIT\bulk_seq_000200__r00011_c06_40138_zero.png,"Change only the colour of all lines and their points.
+
+Do not modify axes, grid, labels, or legend structure.
+
+Do not change layout.
+
+Do not add or remove lines.",drift,,0,0,,"Change only the colour of all lines and their points.
+
+Do not modify axes, grid, labels, or legend structure.
+
+Do not change layout.
+
+Do not add or remove lines."
+bulk_seq_000200__r00014_c06_40212_zero,line,EDIT,zero,bulk_seq_000200,40212.png,12,6,bulk_runs\bulk_seq_000200\outputs\zero\EDIT\line\r00014_c06_40212_original.png,analisi\deriva_29nov\drift\zero\line\EDIT\bulk_seq_000200__r00014_c06_40212_zero.png,"Change only the colour of all lines and their points.
+
+Do not modify axes, grid, labels, or legend structure.
+
+Do not change layout.
+
+Do not add or remove lines.",drift,,0,0,,"Change only the colour of all lines and their points.
+
+Do not modify axes, grid, labels, or legend structure.
+
+Do not change layout.
+
+Do not add or remove lines."
+bulk_seq_000200__r00013_c06_40201_zero,line,EDIT,zero,bulk_seq_000200,40201.png,7,4,bulk_runs\bulk_seq_000200\outputs\zero\EDIT\line\r00013_c06_40201_original.png,analisi\deriva_29nov\drift\zero\line\EDIT\bulk_seq_000200__r00013_c06_40201_zero.png,"Change only the colour of all lines and their points.
+
+Do not modify axes, grid, labels, or legend structure.
+
+Do not change layout.
+
+Do not add or remove lines.",drift,,0,0,,"Change only the colour of all lines and their points.
+
+Do not modify axes, grid, labels, or legend structure.
+
+Do not change layout.
+
+Do not add or remove lines."
+bulk_seq_000200__r00019_c06_40275_zero,line,EDIT,zero,bulk_seq_000200,40275.png,10,4,bulk_runs\bulk_seq_000200\outputs\zero\EDIT\line\r00019_c06_40275_original.png,analisi\deriva_29nov\drift\zero\line\EDIT\bulk_seq_000200__r00019_c06_40275_zero.png,"Change only the colour of all lines and their points.
+
+Do not modify axes, grid, labels, or legend structure.
+
+Do not change layout.
+
+Do not add or remove lines.",drift,,0,0,,"Change only the colour of all lines and their points.
+
+Do not modify axes, grid, labels, or legend structure.
+
+Do not change layout.
+
+Do not add or remove lines."
+bulk_seq_000200__r00016_c06_40248_zero,line,EDIT,zero,bulk_seq_000200,40248.png,14,8,bulk_runs\bulk_seq_000200\outputs\zero\EDIT\line\r00016_c06_40248_original.png,analisi\deriva_29nov\drift\zero\line\EDIT\bulk_seq_000200__r00016_c06_40248_zero.png,"Change only the colour of all lines and their points.
+
+Do not modify axes, grid, labels, or legend structure.
+
+Do not change layout.
+
+Do not add or remove lines.",drift,,0,0,,"Change only the colour of all lines and their points.
+
+Do not modify axes, grid, labels, or legend structure.
+
+Do not change layout.
+
+Do not add or remove lines."
+bulk_seq_000200__r00017_c06_40251_zero,line,EDIT,zero,bulk_seq_000200,40251.png,5,3,bulk_runs\bulk_seq_000200\outputs\zero\EDIT\line\r00017_c06_40251_original.png,analisi\deriva_29nov\drift\zero\line\EDIT\bulk_seq_000200__r00017_c06_40251_zero.png,"Change only the colour of all lines and their points.
+
+Do not modify axes, grid, labels, or legend structure.
+
+Do not change layout.
+
+Do not add or remove lines.",drift,,0,0,,"Change only the colour of all lines and their points.
+
+Do not modify axes, grid, labels, or legend structure.
+
+Do not change layout.
+
+Do not add or remove lines."
+bulk_seq_000200__r00021_c06_40303_zero,line,EDIT,zero,bulk_seq_000200,40303.png,4,2,bulk_runs\bulk_seq_000200\outputs\zero\EDIT\line\r00021_c06_40303_original.png,analisi\deriva_29nov\drift\zero\line\EDIT\bulk_seq_000200__r00021_c06_40303_zero.png,"Change only the colour of all lines and their points.
+
+Do not modify axes, grid, labels, or legend structure.
+
+Do not change layout.
+
+Do not add or remove lines.",drift,,0,0,,"Change only the colour of all lines and their points.
+
+Do not modify axes, grid, labels, or legend structure.
+
+Do not change layout.
+
+Do not add or remove lines."
+bulk_seq_000200__r00018_c06_40273_zero,line,EDIT,zero,bulk_seq_000200,40273.png,10,5,bulk_runs\bulk_seq_000200\outputs\zero\EDIT\line\r00018_c06_40273_original.png,analisi\deriva_29nov\drift\zero\line\EDIT\bulk_seq_000200__r00018_c06_40273_zero.png,"Change only the colour of all lines and their points.
+
+Do not modify axes, grid, labels, or legend structure.
+
+Do not change layout.
+
+Do not add or remove lines.",drift,,0,0,,"Change only the colour of all lines and their points.
+
+Do not modify axes, grid, labels, or legend structure.
+
+Do not change layout.
+
+Do not add or remove lines."
+bulk_seq_000200__r00015_c06_40215_zero,line,EDIT,zero,bulk_seq_000200,40215.png,10,5,bulk_runs\bulk_seq_000200\outputs\zero\EDIT\line\r00015_c06_40215_original.png,analisi\deriva_29nov\drift\zero\line\EDIT\bulk_seq_000200__r00015_c06_40215_zero.png,"Change only the colour of all lines and their points.
+
+Do not modify axes, grid, labels, or legend structure.
+
+Do not change layout.
+
+Do not add or remove lines.",drift,,0,0,,"Change only the colour of all lines and their points.
+
+Do not modify axes, grid, labels, or legend structure.
+
+Do not change layout.
+
+Do not add or remove lines."
+bulk_seq_000200__r00023_c06_40308_zero,line,EDIT,zero,bulk_seq_000200,40308.png,2,1,bulk_runs\bulk_seq_000200\outputs\zero\EDIT\line\r00023_c06_40308_original.png,analisi\deriva_29nov\drift\zero\line\EDIT\bulk_seq_000200__r00023_c06_40308_zero.png,"Change only the colour of all lines and their points.
+
+Do not modify axes, grid, labels, or legend structure.
+
+Do not change layout.
+
+Do not add or remove lines.",drift,,0,0,,"Change only the colour of all lines and their points.
+
+Do not modify axes, grid, labels, or legend structure.
+
+Do not change layout.
+
+Do not add or remove lines."
+bulk_seq_000200__r00022_c06_40307_zero,line,EDIT,zero,bulk_seq_000200,40307.png,6,3,bulk_runs\bulk_seq_000200\outputs\zero\EDIT\line\r00022_c06_40307_original.png,analisi\deriva_29nov\drift\zero\line\EDIT\bulk_seq_000200__r00022_c06_40307_zero.png,"Change only the colour of all lines and their points.
+
+Do not modify axes, grid, labels, or legend structure.
+
+Do not change layout.
+
+Do not add or remove lines.",drift,,0,0,,"Change only the colour of all lines and their points.
+
+Do not modify axes, grid, labels, or legend structure.
+
+Do not change layout.
+
+Do not add or remove lines."
+bulk_seq_000200__r00020_c06_40286_zero,line,EDIT,zero,bulk_seq_000200,40286.png,12,7,bulk_runs\bulk_seq_000200\outputs\zero\EDIT\line\r00020_c06_40286_original.png,analisi\deriva_29nov\drift\zero\line\EDIT\bulk_seq_000200__r00020_c06_40286_zero.png,"Change only the colour of all lines and their points.
+
+Do not modify axes, grid, labels, or legend structure.
+
+Do not change layout.
+
+Do not add or remove lines.",drift,,0,0,,"Change only the colour of all lines and their points.
+
+Do not modify axes, grid, labels, or legend structure.
+
+Do not change layout.
+
+Do not add or remove lines."
+bulk_seq_000200__r00024_c06_40317_zero,line,EDIT,zero,bulk_seq_000200,40317.png,8,5,bulk_runs\bulk_seq_000200\outputs\zero\EDIT\line\r00024_c06_40317_original.png,analisi\deriva_29nov\drift\zero\line\EDIT\bulk_seq_000200__r00024_c06_40317_zero.png,"Change only the colour of all lines and their points.
+
+Do not modify axes, grid, labels, or legend structure.
+
+Do not change layout.
+
+Do not add or remove lines.",drift,,0,0,,"Change only the colour of all lines and their points.
+
+Do not modify axes, grid, labels, or legend structure.
+
+Do not change layout.
+
+Do not add or remove lines."
+bulk_seq_000200__r00000_c10_40029_zero,line,GENERATE,zero,bulk_seq_000200,40029.png,10,5,bulk_runs\bulk_seq_000200\outputs\zero\GENERATE\line\r00000_c10_40029_original.png,analisi\deriva_29nov\drift\zero\line\GENERATE\bulk_seq_000200__r00000_c10_40029_zero.png,"The chart contains 10 lines.
+
+Add between 1 and 3 new lines.
+
+Keep visual style consistent.
+
+Add legend entry if necessary.
+
+Do not modify axes.",drift,,0,0,,"The chart contains 10 lines.
+
+Add between 1 and 3 new lines.
+
+Keep visual style consistent.
+
+Add legend entry if necessary.
+
+Do not modify axes."
+bulk_seq_000200__r00002_c10_40048_zero,line,GENERATE,zero,bulk_seq_000200,40048.png,10,5,bulk_runs\bulk_seq_000200\outputs\zero\GENERATE\line\r00002_c10_40048_original.png,analisi\deriva_29nov\drift\zero\line\GENERATE\bulk_seq_000200__r00002_c10_40048_zero.png,"The chart contains 10 lines.
+
+Add between 1 and 3 new lines.
+
+Keep visual style consistent.
+
+Add legend entry if necessary.
+
+Do not modify axes.",drift,,0,0,,"The chart contains 10 lines.
+
+Add between 1 and 3 new lines.
+
+Keep visual style consistent.
+
+Add legend entry if necessary.
+
+Do not modify axes."
+bulk_seq_000200__r00003_c10_40053_zero,line,GENERATE,zero,bulk_seq_000200,40053.png,4,1,bulk_runs\bulk_seq_000200\outputs\zero\GENERATE\line\r00003_c10_40053_original.png,analisi\deriva_29nov\drift\zero\line\GENERATE\bulk_seq_000200__r00003_c10_40053_zero.png,"The chart contains 4 lines.
+
+Add between 1 and 3 new lines.
+
+Keep visual style consistent.
+
+Add legend entry if necessary.
+
+Do not modify axes.",drift,,0,0,,"The chart contains 4 lines.
+
+Add between 1 and 3 new lines.
+
+Keep visual style consistent.
+
+Add legend entry if necessary.
+
+Do not modify axes."
+bulk_seq_000200__r00001_c10_40030_zero,line,GENERATE,zero,bulk_seq_000200,40030.png,10,2,bulk_runs\bulk_seq_000200\outputs\zero\GENERATE\line\r00001_c10_40030_original.png,analisi\deriva_29nov\drift\zero\line\GENERATE\bulk_seq_000200__r00001_c10_40030_zero.png,"The chart contains 10 lines.
+
+Add between 1 and 3 new lines.
+
+Keep visual style consistent.
+
+Add legend entry if necessary.
+
+Do not modify axes.",drift,,0,0,,"The chart contains 10 lines.
+
+Add between 1 and 3 new lines.
+
+Keep visual style consistent.
+
+Add legend entry if necessary.
+
+Do not modify axes."
+bulk_seq_000200__r00004_c10_40066_zero,line,GENERATE,zero,bulk_seq_000200,40066.png,7,3,bulk_runs\bulk_seq_000200\outputs\zero\GENERATE\line\r00004_c10_40066_original.png,analisi\deriva_29nov\drift\zero\line\GENERATE\bulk_seq_000200__r00004_c10_40066_zero.png,"The chart contains 7 lines.
+
+Add between 1 and 3 new lines.
+
+Keep visual style consistent.
+
+Add legend entry if necessary.
+
+Do not modify axes.",drift,,0,0,,"The chart contains 7 lines.
+
+Add between 1 and 3 new lines.
+
+Keep visual style consistent.
+
+Add legend entry if necessary.
+
+Do not modify axes."
+bulk_seq_000200__r00005_c10_40092_zero,line,GENERATE,zero,bulk_seq_000200,40092.png,7,4,bulk_runs\bulk_seq_000200\outputs\zero\GENERATE\line\r00005_c10_40092_original.png,analisi\deriva_29nov\drift\zero\line\GENERATE\bulk_seq_000200__r00005_c10_40092_zero.png,"The chart contains 7 lines.
+
+Add between 1 and 3 new lines.
+
+Keep visual style consistent.
+
+Add legend entry if necessary.
+
+Do not modify axes.",drift,,0,0,,"The chart contains 7 lines.
+
+Add between 1 and 3 new lines.
+
+Keep visual style consistent.
+
+Add legend entry if necessary.
+
+Do not modify axes."
+bulk_seq_000200__r00012_c10_40182_zero,line,GENERATE,zero,bulk_seq_000200,40182.png,4,2,bulk_runs\bulk_seq_000200\outputs\zero\GENERATE\line\r00012_c10_40182_original.png,analisi\deriva_29nov\drift\zero\line\GENERATE\bulk_seq_000200__r00012_c10_40182_zero.png,"The chart contains 4 lines.
+
+Add between 1 and 3 new lines.
+
+Keep visual style consistent.
+
+Add legend entry if necessary.
+
+Do not modify axes.",drift,,0,0,,"The chart contains 4 lines.
+
+Add between 1 and 3 new lines.
+
+Keep visual style consistent.
+
+Add legend entry if necessary.
+
+Do not modify axes."
+bulk_seq_000200__r00008_c10_40119_zero,line,GENERATE,zero,bulk_seq_000200,40119.png,5,3,bulk_runs\bulk_seq_000200\outputs\zero\GENERATE\line\r00008_c10_40119_original.png,analisi\deriva_29nov\drift\zero\line\GENERATE\bulk_seq_000200__r00008_c10_40119_zero.png,"The chart contains 5 lines.
+
+Add between 1 and 3 new lines.
+
+Keep visual style consistent.
+
+Add legend entry if necessary.
+
+Do not modify axes.",drift,,0,0,,"The chart contains 5 lines.
+
+Add between 1 and 3 new lines.
+
+Keep visual style consistent.
+
+Add legend entry if necessary.
+
+Do not modify axes."
+bulk_seq_000200__r00011_c10_40138_zero,line,GENERATE,zero,bulk_seq_000200,40138.png,4,2,bulk_runs\bulk_seq_000200\outputs\zero\GENERATE\line\r00011_c10_40138_original.png,analisi\deriva_29nov\drift\zero\line\GENERATE\bulk_seq_000200__r00011_c10_40138_zero.png,"The chart contains 4 lines.
+
+Add between 1 and 3 new lines.
+
+Keep visual style consistent.
+
+Add legend entry if necessary.
+
+Do not modify axes.",drift,,0,0,,"The chart contains 4 lines.
+
+Add between 1 and 3 new lines.
+
+Keep visual style consistent.
+
+Add legend entry if necessary.
+
+Do not modify axes."
+bulk_seq_000200__r00007_c10_40106_zero,line,GENERATE,zero,bulk_seq_000200,40106.png,14,8,bulk_runs\bulk_seq_000200\outputs\zero\GENERATE\line\r00007_c10_40106_original.png,analisi\deriva_29nov\drift\zero\line\GENERATE\bulk_seq_000200__r00007_c10_40106_zero.png,"The chart contains 14 lines.
+
+Add between 1 and 3 new lines.
+
+Keep visual style consistent.
+
+Add legend entry if necessary.
+
+Do not modify axes.",drift,,0,0,,"The chart contains 14 lines.
+
+Add between 1 and 3 new lines.
+
+Keep visual style consistent.
+
+Add legend entry if necessary.
+
+Do not modify axes."
+bulk_seq_000200__r00010_c10_40124_zero,line,GENERATE,zero,bulk_seq_000200,40124.png,10,5,bulk_runs\bulk_seq_000200\outputs\zero\GENERATE\line\r00010_c10_40124_original.png,analisi\deriva_29nov\drift\zero\line\GENERATE\bulk_seq_000200__r00010_c10_40124_zero.png,"The chart contains 10 lines.
+
+Add between 1 and 3 new lines.
+
+Keep visual style consistent.
+
+Add legend entry if necessary.
+
+Do not modify axes.",drift,,0,0,,"The chart contains 10 lines.
+
+Add between 1 and 3 new lines.
+
+Keep visual style consistent.
+
+Add legend entry if necessary.
+
+Do not modify axes."
+bulk_seq_000200__r00006_c10_40102_zero,line,GENERATE,zero,bulk_seq_000200,40102.png,4,2,bulk_runs\bulk_seq_000200\outputs\zero\GENERATE\line\r00006_c10_40102_original.png,analisi\deriva_29nov\drift\zero\line\GENERATE\bulk_seq_000200__r00006_c10_40102_zero.png,"The chart contains 4 lines.
+
+Add between 1 and 3 new lines.
+
+Keep visual style consistent.
+
+Add legend entry if necessary.
+
+Do not modify axes.",drift,,0,0,,"The chart contains 4 lines.
+
+Add between 1 and 3 new lines.
+
+Keep visual style consistent.
+
+Add legend entry if necessary.
+
+Do not modify axes."
+bulk_seq_000200__r00009_c10_40120_zero,line,GENERATE,zero,bulk_seq_000200,40120.png,4,2,bulk_runs\bulk_seq_000200\outputs\zero\GENERATE\line\r00009_c10_40120_original.png,analisi\deriva_29nov\drift\zero\line\GENERATE\bulk_seq_000200__r00009_c10_40120_zero.png,"The chart contains 4 lines.
+
+Add between 1 and 3 new lines.
+
+Keep visual style consistent.
+
+Add legend entry if necessary.
+
+Do not modify axes.",drift,,0,0,,"The chart contains 4 lines.
+
+Add between 1 and 3 new lines.
+
+Keep visual style consistent.
+
+Add legend entry if necessary.
+
+Do not modify axes."
+bulk_seq_000200__r00014_c10_40212_zero,line,GENERATE,zero,bulk_seq_000200,40212.png,12,7,bulk_runs\bulk_seq_000200\outputs\zero\GENERATE\line\r00014_c10_40212_original.png,analisi\deriva_29nov\drift\zero\line\GENERATE\bulk_seq_000200__r00014_c10_40212_zero.png,"The chart contains 12 lines.
+
+Add between 1 and 3 new lines.
+
+Keep visual style consistent.
+
+Add legend entry if necessary.
+
+Do not modify axes.",drift,,0,0,,"The chart contains 12 lines.
+
+Add between 1 and 3 new lines.
+
+Keep visual style consistent.
+
+Add legend entry if necessary.
+
+Do not modify axes."
+bulk_seq_000200__r00015_c10_40215_zero,line,GENERATE,zero,bulk_seq_000200,40215.png,10,5,bulk_runs\bulk_seq_000200\outputs\zero\GENERATE\line\r00015_c10_40215_original.png,analisi\deriva_29nov\drift\zero\line\GENERATE\bulk_seq_000200__r00015_c10_40215_zero.png,"The chart contains 10 lines.
+
+Add between 1 and 3 new lines.
+
+Keep visual style consistent.
+
+Add legend entry if necessary.
+
+Do not modify axes.",drift,,0,0,,"The chart contains 10 lines.
+
+Add between 1 and 3 new lines.
+
+Keep visual style consistent.
+
+Add legend entry if necessary.
+
+Do not modify axes."
+bulk_seq_000200__r00013_c10_40201_zero,line,GENERATE,zero,bulk_seq_000200,40201.png,6,2,bulk_runs\bulk_seq_000200\outputs\zero\GENERATE\line\r00013_c10_40201_original.png,analisi\deriva_29nov\drift\zero\line\GENERATE\bulk_seq_000200__r00013_c10_40201_zero.png,"The chart contains 6 lines.
+
+Add between 1 and 3 new lines.
+
+Keep visual style consistent.
+
+Add legend entry if necessary.
+
+Do not modify axes.",drift,,0,0,,"The chart contains 6 lines.
+
+Add between 1 and 3 new lines.
+
+Keep visual style consistent.
+
+Add legend entry if necessary.
+
+Do not modify axes."
+bulk_seq_000200__r00016_c10_40248_zero,line,GENERATE,zero,bulk_seq_000200,40248.png,14,7,bulk_runs\bulk_seq_000200\outputs\zero\GENERATE\line\r00016_c10_40248_original.png,analisi\deriva_29nov\drift\zero\line\GENERATE\bulk_seq_000200__r00016_c10_40248_zero.png,"The chart contains 14 lines.
+
+Add between 1 and 3 new lines.
+
+Keep visual style consistent.
+
+Add legend entry if necessary.
+
+Do not modify axes.",drift,,0,0,,"The chart contains 14 lines.
+
+Add between 1 and 3 new lines.
+
+Keep visual style consistent.
+
+Add legend entry if necessary.
+
+Do not modify axes."
+bulk_seq_000200__r00017_c10_40251_zero,line,GENERATE,zero,bulk_seq_000200,40251.png,5,3,bulk_runs\bulk_seq_000200\outputs\zero\GENERATE\line\r00017_c10_40251_original.png,analisi\deriva_29nov\drift\zero\line\GENERATE\bulk_seq_000200__r00017_c10_40251_zero.png,"The chart contains 5 lines.
+
+Add between 1 and 3 new lines.
+
+Keep visual style consistent.
+
+Add legend entry if necessary.
+
+Do not modify axes.",drift,,0,0,,"The chart contains 5 lines.
+
+Add between 1 and 3 new lines.
+
+Keep visual style consistent.
+
+Add legend entry if necessary.
+
+Do not modify axes."
+bulk_seq_000200__r00018_c10_40273_zero,line,GENERATE,zero,bulk_seq_000200,40273.png,8,4,bulk_runs\bulk_seq_000200\outputs\zero\GENERATE\line\r00018_c10_40273_original.png,analisi\deriva_29nov\drift\zero\line\GENERATE\bulk_seq_000200__r00018_c10_40273_zero.png,"The chart contains 8 lines.
+
+Add between 1 and 3 new lines.
+
+Keep visual style consistent.
+
+Add legend entry if necessary.
+
+Do not modify axes.",drift,,0,0,,"The chart contains 8 lines.
+
+Add between 1 and 3 new lines.
+
+Keep visual style consistent.
+
+Add legend entry if necessary.
+
+Do not modify axes."
+bulk_seq_000200__r00019_c10_40275_zero,line,GENERATE,zero,bulk_seq_000200,40275.png,12,7,bulk_runs\bulk_seq_000200\outputs\zero\GENERATE\line\r00019_c10_40275_original.png,analisi\deriva_29nov\drift\zero\line\GENERATE\bulk_seq_000200__r00019_c10_40275_zero.png,"The chart contains 12 lines.
+
+Add between 1 and 3 new lines.
+
+Keep visual style consistent.
+
+Add legend entry if necessary.
+
+Do not modify axes.",drift,,0,0,,"The chart contains 12 lines.
+
+Add between 1 and 3 new lines.
+
+Keep visual style consistent.
+
+Add legend entry if necessary.
+
+Do not modify axes."
+bulk_seq_000200__r00020_c10_40286_zero,line,GENERATE,zero,bulk_seq_000200,40286.png,11,6,bulk_runs\bulk_seq_000200\outputs\zero\GENERATE\line\r00020_c10_40286_original.png,analisi\deriva_29nov\drift\zero\line\GENERATE\bulk_seq_000200__r00020_c10_40286_zero.png,"The chart contains 11 lines.
+
+Add between 1 and 3 new lines.
+
+Keep visual style consistent.
+
+Add legend entry if necessary.
+
+Do not modify axes.",drift,,0,0,,"The chart contains 11 lines.
+
+Add between 1 and 3 new lines.
+
+Keep visual style consistent.
+
+Add legend entry if necessary.
+
+Do not modify axes."
+bulk_seq_000200__r00021_c10_40303_zero,line,GENERATE,zero,bulk_seq_000200,40303.png,5,3,bulk_runs\bulk_seq_000200\outputs\zero\GENERATE\line\r00021_c10_40303_original.png,analisi\deriva_29nov\drift\zero\line\GENERATE\bulk_seq_000200__r00021_c10_40303_zero.png,"The chart contains 5 lines.
+
+Add between 1 and 3 new lines.
+
+Keep visual style consistent.
+
+Add legend entry if necessary.
+
+Do not modify axes.",drift,,0,0,,"The chart contains 5 lines.
+
+Add between 1 and 3 new lines.
+
+Keep visual style consistent.
+
+Add legend entry if necessary.
+
+Do not modify axes."
+bulk_seq_000200__r00000_c04_40002_zero,pie,EDIT,zero,bulk_seq_000200,40002.png,4,2,bulk_runs\bulk_seq_000200\outputs\zero\EDIT\pie\r00000_c04_40002_original.png,analisi\deriva_29nov\drift\zero\pie\EDIT\bulk_seq_000200__r00000_c04_40002_zero.png,"Change only the colour palette of the pie chart.
+The chart contains 4 slices.
+
+Do not add or remove slices.
+
+Do not modify layout or size.
+
+Only change colours.",drift,,0,0,,"Change only the colour palette of the pie chart.
+The chart contains 4 slices.
+
+Do not add or remove slices.
+
+Do not modify layout or size.
+
+Only change colours."
+bulk_seq_000200__r00001_c04_40005_zero,pie,EDIT,zero,bulk_seq_000200,40005.png,5,3,bulk_runs\bulk_seq_000200\outputs\zero\EDIT\pie\r00001_c04_40005_original.png,analisi\deriva_29nov\drift\zero\pie\EDIT\bulk_seq_000200__r00001_c04_40005_zero.png,"Change only the colour palette of the pie chart.
+The chart contains 5 slices.
+
+Do not add or remove slices.
+
+Do not modify layout or size.
+
+Only change colours.",drift,,0,0,,"Change only the colour palette of the pie chart.
+The chart contains 5 slices.
+
+Do not add or remove slices.
+
+Do not modify layout or size.
+
+Only change colours."
+bulk_seq_000200__r00002_c04_40007_zero,pie,EDIT,zero,bulk_seq_000200,40007.png,5,3,bulk_runs\bulk_seq_000200\outputs\zero\EDIT\pie\r00002_c04_40007_original.png,analisi\deriva_29nov\drift\zero\pie\EDIT\bulk_seq_000200__r00002_c04_40007_zero.png,"Change only the colour palette of the pie chart.
+The chart contains 5 slices.
+
+Do not add or remove slices.
+
+Do not modify layout or size.
+
+Only change colours.",drift,,0,0,,"Change only the colour palette of the pie chart.
+The chart contains 5 slices.
+
+Do not add or remove slices.
+
+Do not modify layout or size.
+
+Only change colours."
+bulk_seq_000200__r00022_c10_40307_zero,line,GENERATE,zero,bulk_seq_000200,40307.png,6,4,bulk_runs\bulk_seq_000200\outputs\zero\GENERATE\line\r00022_c10_40307_original.png,analisi\deriva_29nov\drift\zero\line\GENERATE\bulk_seq_000200__r00022_c10_40307_zero.png,"The chart contains 6 lines.
+
+Add between 1 and 3 new lines.
+
+Keep visual style consistent.
+
+Add legend entry if necessary.
+
+Do not modify axes.",drift,,0,0,,"The chart contains 6 lines.
+
+Add between 1 and 3 new lines.
+
+Keep visual style consistent.
+
+Add legend entry if necessary.
+
+Do not modify axes."
+bulk_seq_000200__r00003_c04_40008_zero,pie,EDIT,zero,bulk_seq_000200,40008.png,8,5,bulk_runs\bulk_seq_000200\outputs\zero\EDIT\pie\r00003_c04_40008_original.png,analisi\deriva_29nov\drift\zero\pie\EDIT\bulk_seq_000200__r00003_c04_40008_zero.png,"Change only the colour palette of the pie chart.
+The chart contains 8 slices.
+
+Do not add or remove slices.
+
+Do not modify layout or size.
+
+Only change colours.",drift,,0,0,,"Change only the colour palette of the pie chart.
+The chart contains 8 slices.
+
+Do not add or remove slices.
+
+Do not modify layout or size.
+
+Only change colours."
+bulk_seq_000200__r00023_c10_40308_zero,line,GENERATE,zero,bulk_seq_000200,40308.png,2,1,bulk_runs\bulk_seq_000200\outputs\zero\GENERATE\line\r00023_c10_40308_original.png,analisi\deriva_29nov\drift\zero\line\GENERATE\bulk_seq_000200__r00023_c10_40308_zero.png,"The chart contains 2 lines.
+
+Add between 1 and 3 new lines.
+
+Keep visual style consistent.
+
+Add legend entry if necessary.
+
+Do not modify axes.",drift,,0,0,,"The chart contains 2 lines.
+
+Add between 1 and 3 new lines.
+
+Keep visual style consistent.
+
+Add legend entry if necessary.
+
+Do not modify axes."
+bulk_seq_000200__r00024_c10_40317_zero,line,GENERATE,zero,bulk_seq_000200,40317.png,7,3,bulk_runs\bulk_seq_000200\outputs\zero\GENERATE\line\r00024_c10_40317_original.png,analisi\deriva_29nov\drift\zero\line\GENERATE\bulk_seq_000200__r00024_c10_40317_zero.png,"The chart contains 7 lines.
+
+Add between 1 and 3 new lines.
+
+Keep visual style consistent.
+
+Add legend entry if necessary.
+
+Do not modify axes.",drift,,0,0,,"The chart contains 7 lines.
+
+Add between 1 and 3 new lines.
+
+Keep visual style consistent.
+
+Add legend entry if necessary.
+
+Do not modify axes."
+bulk_seq_000200__r00005_c04_40010_zero,pie,EDIT,zero,bulk_seq_000200,40010.png,8,3,bulk_runs\bulk_seq_000200\outputs\zero\EDIT\pie\r00005_c04_40010_original.png,analisi\deriva_29nov\drift\zero\pie\EDIT\bulk_seq_000200__r00005_c04_40010_zero.png,"Change only the colour palette of the pie chart.
+The chart contains 8 slices.
+
+Do not add or remove slices.
+
+Do not modify layout or size.
+
+Only change colours.",drift,,0,0,,"Change only the colour palette of the pie chart.
+The chart contains 8 slices.
+
+Do not add or remove slices.
+
+Do not modify layout or size.
+
+Only change colours."
+bulk_seq_000200__r00007_c04_40017_zero,pie,EDIT,zero,bulk_seq_000200,40017.png,6,3,bulk_runs\bulk_seq_000200\outputs\zero\EDIT\pie\r00007_c04_40017_original.png,analisi\deriva_29nov\drift\zero\pie\EDIT\bulk_seq_000200__r00007_c04_40017_zero.png,"Change only the colour palette of the pie chart.
+The chart contains 6 slices.
+
+Do not add or remove slices.
+
+Do not modify layout or size.
+
+Only change colours.",drift,,0,0,,"Change only the colour palette of the pie chart.
+The chart contains 6 slices.
+
+Do not add or remove slices.
+
+Do not modify layout or size.
+
+Only change colours."
+bulk_seq_000200__r00004_c04_40009_zero,pie,EDIT,zero,bulk_seq_000200,40009.png,4,1,bulk_runs\bulk_seq_000200\outputs\zero\EDIT\pie\r00004_c04_40009_original.png,analisi\deriva_29nov\drift\zero\pie\EDIT\bulk_seq_000200__r00004_c04_40009_zero.png,"Change only the colour palette of the pie chart.
+The chart contains 4 slices.
+
+Do not add or remove slices.
+
+Do not modify layout or size.
+
+Only change colours.",drift,,0,0,,"Change only the colour palette of the pie chart.
+The chart contains 4 slices.
+
+Do not add or remove slices.
+
+Do not modify layout or size.
+
+Only change colours."
+bulk_seq_000200__r00008_c04_40018_zero,pie,EDIT,zero,bulk_seq_000200,40018.png,8,4,bulk_runs\bulk_seq_000200\outputs\zero\EDIT\pie\r00008_c04_40018_original.png,analisi\deriva_29nov\drift\zero\pie\EDIT\bulk_seq_000200__r00008_c04_40018_zero.png,"Change only the colour palette of the pie chart.
+The chart contains 8 slices.
+
+Do not add or remove slices.
+
+Do not modify layout or size.
+
+Only change colours.",drift,,0,0,,"Change only the colour palette of the pie chart.
+The chart contains 8 slices.
+
+Do not add or remove slices.
+
+Do not modify layout or size.
+
+Only change colours."
+bulk_seq_000200__r00006_c04_40011_zero,pie,EDIT,zero,bulk_seq_000200,40011.png,7,3,bulk_runs\bulk_seq_000200\outputs\zero\EDIT\pie\r00006_c04_40011_original.png,analisi\deriva_29nov\drift\zero\pie\EDIT\bulk_seq_000200__r00006_c04_40011_zero.png,"Change only the colour palette of the pie chart.
+The chart contains 7 slices.
+
+Do not add or remove slices.
+
+Do not modify layout or size.
+
+Only change colours.",drift,,0,0,,"Change only the colour palette of the pie chart.
+The chart contains 7 slices.
+
+Do not add or remove slices.
+
+Do not modify layout or size.
+
+Only change colours."
+bulk_seq_000200__r00009_c04_40025_zero,pie,EDIT,zero,bulk_seq_000200,40025.png,5,3,bulk_runs\bulk_seq_000200\outputs\zero\EDIT\pie\r00009_c04_40025_original.png,analisi\deriva_29nov\drift\zero\pie\EDIT\bulk_seq_000200__r00009_c04_40025_zero.png,"Change only the colour palette of the pie chart.
+The chart contains 5 slices.
+
+Do not add or remove slices.
+
+Do not modify layout or size.
+
+Only change colours.",drift,,0,0,,"Change only the colour palette of the pie chart.
+The chart contains 5 slices.
+
+Do not add or remove slices.
+
+Do not modify layout or size.
+
+Only change colours."
+bulk_seq_000200__r00010_c04_40027_zero,pie,EDIT,zero,bulk_seq_000200,40027.png,5,2,bulk_runs\bulk_seq_000200\outputs\zero\EDIT\pie\r00010_c04_40027_original.png,analisi\deriva_29nov\drift\zero\pie\EDIT\bulk_seq_000200__r00010_c04_40027_zero.png,"Change only the colour palette of the pie chart.
+The chart contains 5 slices.
+
+Do not add or remove slices.
+
+Do not modify layout or size.
+
+Only change colours.",drift,,0,0,,"Change only the colour palette of the pie chart.
+The chart contains 5 slices.
+
+Do not add or remove slices.
+
+Do not modify layout or size.
+
+Only change colours."
+bulk_seq_000200__r00011_c04_40028_zero,pie,EDIT,zero,bulk_seq_000200,40028.png,6,3,bulk_runs\bulk_seq_000200\outputs\zero\EDIT\pie\r00011_c04_40028_original.png,analisi\deriva_29nov\drift\zero\pie\EDIT\bulk_seq_000200__r00011_c04_40028_zero.png,"Change only the colour palette of the pie chart.
+The chart contains 6 slices.
+
+Do not add or remove slices.
+
+Do not modify layout or size.
+
+Only change colours.",drift,,0,0,,"Change only the colour palette of the pie chart.
+The chart contains 6 slices.
+
+Do not add or remove slices.
+
+Do not modify layout or size.
+
+Only change colours."
+bulk_seq_000200__r00014_c04_40036_zero,pie,EDIT,zero,bulk_seq_000200,40036.png,7,4,bulk_runs\bulk_seq_000200\outputs\zero\EDIT\pie\r00014_c04_40036_original.png,analisi\deriva_29nov\drift\zero\pie\EDIT\bulk_seq_000200__r00014_c04_40036_zero.png,"Change only the colour palette of the pie chart.
+The chart contains 7 slices.
+
+Do not add or remove slices.
+
+Do not modify layout or size.
+
+Only change colours.",drift,,0,0,,"Change only the colour palette of the pie chart.
+The chart contains 7 slices.
+
+Do not add or remove slices.
+
+Do not modify layout or size.
+
+Only change colours."
+bulk_seq_000200__r00016_c04_40041_zero,pie,EDIT,zero,bulk_seq_000200,40041.png,5,3,bulk_runs\bulk_seq_000200\outputs\zero\EDIT\pie\r00016_c04_40041_original.png,analisi\deriva_29nov\drift\zero\pie\EDIT\bulk_seq_000200__r00016_c04_40041_zero.png,"Change only the colour palette of the pie chart.
+The chart contains 5 slices.
+
+Do not add or remove slices.
+
+Do not modify layout or size.
+
+Only change colours.",drift,,0,0,,"Change only the colour palette of the pie chart.
+The chart contains 5 slices.
+
+Do not add or remove slices.
+
+Do not modify layout or size.
+
+Only change colours."
+bulk_seq_000200__r00012_c04_40033_zero,pie,EDIT,zero,bulk_seq_000200,40033.png,8,5,bulk_runs\bulk_seq_000200\outputs\zero\EDIT\pie\r00012_c04_40033_original.png,analisi\deriva_29nov\drift\zero\pie\EDIT\bulk_seq_000200__r00012_c04_40033_zero.png,"Change only the colour palette of the pie chart.
+The chart contains 8 slices.
+
+Do not add or remove slices.
+
+Do not modify layout or size.
+
+Only change colours.",drift,,0,0,,"Change only the colour palette of the pie chart.
+The chart contains 8 slices.
+
+Do not add or remove slices.
+
+Do not modify layout or size.
+
+Only change colours."
+bulk_seq_000200__r00015_c04_40038_zero,pie,EDIT,zero,bulk_seq_000200,40038.png,10,4,bulk_runs\bulk_seq_000200\outputs\zero\EDIT\pie\r00015_c04_40038_original.png,analisi\deriva_29nov\drift\zero\pie\EDIT\bulk_seq_000200__r00015_c04_40038_zero.png,"Change only the colour palette of the pie chart.
+The chart contains 10 slices.
+
+Do not add or remove slices.
+
+Do not modify layout or size.
+
+Only change colours.",drift,,0,0,,"Change only the colour palette of the pie chart.
+The chart contains 10 slices.
+
+Do not add or remove slices.
+
+Do not modify layout or size.
+
+Only change colours."
+bulk_seq_000200__r00013_c04_40034_zero,pie,EDIT,zero,bulk_seq_000200,40034.png,7,4,bulk_runs\bulk_seq_000200\outputs\zero\EDIT\pie\r00013_c04_40034_original.png,analisi\deriva_29nov\drift\zero\pie\EDIT\bulk_seq_000200__r00013_c04_40034_zero.png,"Change only the colour palette of the pie chart.
+The chart contains 7 slices.
+
+Do not add or remove slices.
+
+Do not modify layout or size.
+
+Only change colours.",drift,,0,0,,"Change only the colour palette of the pie chart.
+The chart contains 7 slices.
+
+Do not add or remove slices.
+
+Do not modify layout or size.
+
+Only change colours."
+bulk_seq_000200__r00018_c04_40052_zero,pie,EDIT,zero,bulk_seq_000200,40052.png,6,3,bulk_runs\bulk_seq_000200\outputs\zero\EDIT\pie\r00018_c04_40052_original.png,analisi\deriva_29nov\drift\zero\pie\EDIT\bulk_seq_000200__r00018_c04_40052_zero.png,"Change only the colour palette of the pie chart.
+The chart contains 6 slices.
+
+Do not add or remove slices.
+
+Do not modify layout or size.
+
+Only change colours.",drift,,0,0,,"Change only the colour palette of the pie chart.
+The chart contains 6 slices.
+
+Do not add or remove slices.
+
+Do not modify layout or size.
+
+Only change colours."
+bulk_seq_000200__r00017_c04_40042_zero,pie,EDIT,zero,bulk_seq_000200,40042.png,8,4,bulk_runs\bulk_seq_000200\outputs\zero\EDIT\pie\r00017_c04_40042_original.png,analisi\deriva_29nov\drift\zero\pie\EDIT\bulk_seq_000200__r00017_c04_40042_zero.png,"Change only the colour palette of the pie chart.
+The chart contains 8 slices.
+
+Do not add or remove slices.
+
+Do not modify layout or size.
+
+Only change colours.",drift,,0,0,,"Change only the colour palette of the pie chart.
+The chart contains 8 slices.
+
+Do not add or remove slices.
+
+Do not modify layout or size.
+
+Only change colours."
+bulk_seq_000200__r00019_c04_40054_zero,pie,EDIT,zero,bulk_seq_000200,40054.png,5,3,bulk_runs\bulk_seq_000200\outputs\zero\EDIT\pie\r00019_c04_40054_original.png,analisi\deriva_29nov\drift\zero\pie\EDIT\bulk_seq_000200__r00019_c04_40054_zero.png,"Change only the colour palette of the pie chart.
+The chart contains 5 slices.
+
+Do not add or remove slices.
+
+Do not modify layout or size.
+
+Only change colours.",drift,,0,0,,"Change only the colour palette of the pie chart.
+The chart contains 5 slices.
+
+Do not add or remove slices.
+
+Do not modify layout or size.
+
+Only change colours."
+bulk_seq_000200__r00021_c04_40065_zero,pie,EDIT,zero,bulk_seq_000200,40065.png,5,3,bulk_runs\bulk_seq_000200\outputs\zero\EDIT\pie\r00021_c04_40065_original.png,analisi\deriva_29nov\drift\zero\pie\EDIT\bulk_seq_000200__r00021_c04_40065_zero.png,"Change only the colour palette of the pie chart.
+The chart contains 5 slices.
+
+Do not add or remove slices.
+
+Do not modify layout or size.
+
+Only change colours.",drift,,0,0,,"Change only the colour palette of the pie chart.
+The chart contains 5 slices.
+
+Do not add or remove slices.
+
+Do not modify layout or size.
+
+Only change colours."
+bulk_seq_000200__r00020_c04_40060_zero,pie,EDIT,zero,bulk_seq_000200,40060.png,9,5,bulk_runs\bulk_seq_000200\outputs\zero\EDIT\pie\r00020_c04_40060_original.png,analisi\deriva_29nov\drift\zero\pie\EDIT\bulk_seq_000200__r00020_c04_40060_zero.png,"Change only the colour palette of the pie chart.
+The chart contains 9 slices.
+
+Do not add or remove slices.
+
+Do not modify layout or size.
+
+Only change colours.",drift,,0,0,,"Change only the colour palette of the pie chart.
+The chart contains 9 slices.
+
+Do not add or remove slices.
+
+Do not modify layout or size.
+
+Only change colours."
+bulk_seq_000200__r00022_c04_40067_zero,pie,EDIT,zero,bulk_seq_000200,40067.png,6,4,bulk_runs\bulk_seq_000200\outputs\zero\EDIT\pie\r00022_c04_40067_original.png,analisi\deriva_29nov\drift\zero\pie\EDIT\bulk_seq_000200__r00022_c04_40067_zero.png,"Change only the colour palette of the pie chart.
+The chart contains 6 slices.
+
+Do not add or remove slices.
+
+Do not modify layout or size.
+
+Only change colours.",drift,,0,0,,"Change only the colour palette of the pie chart.
+The chart contains 6 slices.
+
+Do not add or remove slices.
+
+Do not modify layout or size.
+
+Only change colours."
+bulk_seq_000200__r00001_c08_40005_zero,pie,GENERATE,zero,bulk_seq_000200,40005.png,6,3,bulk_runs\bulk_seq_000200\outputs\zero\GENERATE\pie\r00001_c08_40005_original.png,analisi\deriva_29nov\drift\zero\pie\GENERATE\bulk_seq_000200__r00001_c08_40005_zero.png,"The chart currently contains 6 slices.
+
+Add between 2 and 5 new slices.
+
+Maintain visual coherence.
+
+Do not remove existing slices.
+
+Do not add text.
+
+Preserve resolution.",drift,,0,0,,"The chart currently contains 6 slices.
+
+Add between 2 and 5 new slices.
+
+Maintain visual coherence.
+
+Do not remove existing slices.
+
+Do not add text.
+
+Preserve resolution."
+bulk_seq_000200__r00000_c08_40002_zero,pie,GENERATE,zero,bulk_seq_000200,40002.png,4,2,bulk_runs\bulk_seq_000200\outputs\zero\GENERATE\pie\r00000_c08_40002_original.png,analisi\deriva_29nov\drift\zero\pie\GENERATE\bulk_seq_000200__r00000_c08_40002_zero.png,"The chart currently contains 4 slices.
+
+Add between 2 and 5 new slices.
+
+Maintain visual coherence.
+
+Do not remove existing slices.
+
+Do not add text.
+
+Preserve resolution.",drift,,0,0,,"The chart currently contains 4 slices.
+
+Add between 2 and 5 new slices.
+
+Maintain visual coherence.
+
+Do not remove existing slices.
+
+Do not add text.
+
+Preserve resolution."
+bulk_seq_000200__r00023_c04_40069_zero,pie,EDIT,zero,bulk_seq_000200,40069.png,8,4,bulk_runs\bulk_seq_000200\outputs\zero\EDIT\pie\r00023_c04_40069_original.png,analisi\deriva_29nov\drift\zero\pie\EDIT\bulk_seq_000200__r00023_c04_40069_zero.png,"Change only the colour palette of the pie chart.
+The chart contains 8 slices.
+
+Do not add or remove slices.
+
+Do not modify layout or size.
+
+Only change colours.",drift,,0,0,,"Change only the colour palette of the pie chart.
+The chart contains 8 slices.
+
+Do not add or remove slices.
+
+Do not modify layout or size.
+
+Only change colours."
+bulk_seq_000200__r00024_c04_40071_zero,pie,EDIT,zero,bulk_seq_000200,40071.png,8,5,bulk_runs\bulk_seq_000200\outputs\zero\EDIT\pie\r00024_c04_40071_original.png,analisi\deriva_29nov\drift\zero\pie\EDIT\bulk_seq_000200__r00024_c04_40071_zero.png,"Change only the colour palette of the pie chart.
+The chart contains 8 slices.
+
+Do not add or remove slices.
+
+Do not modify layout or size.
+
+Only change colours.",drift,,0,0,,"Change only the colour palette of the pie chart.
+The chart contains 8 slices.
+
+Do not add or remove slices.
+
+Do not modify layout or size.
+
+Only change colours."
+bulk_seq_000200__r00002_c08_40007_zero,pie,GENERATE,zero,bulk_seq_000200,40007.png,5,3,bulk_runs\bulk_seq_000200\outputs\zero\GENERATE\pie\r00002_c08_40007_original.png,analisi\deriva_29nov\drift\zero\pie\GENERATE\bulk_seq_000200__r00002_c08_40007_zero.png,"The chart currently contains 5 slices.
+
+Add between 2 and 5 new slices.
+
+Maintain visual coherence.
+
+Do not remove existing slices.
+
+Do not add text.
+
+Preserve resolution.",drift,,0,0,,"The chart currently contains 5 slices.
+
+Add between 2 and 5 new slices.
+
+Maintain visual coherence.
+
+Do not remove existing slices.
+
+Do not add text.
+
+Preserve resolution."
+bulk_seq_000200__r00003_c08_40008_zero,pie,GENERATE,zero,bulk_seq_000200,40008.png,8,5,bulk_runs\bulk_seq_000200\outputs\zero\GENERATE\pie\r00003_c08_40008_original.png,analisi\deriva_29nov\drift\zero\pie\GENERATE\bulk_seq_000200__r00003_c08_40008_zero.png,"The chart currently contains 8 slices.
+
+Add between 2 and 5 new slices.
+
+Maintain visual coherence.
+
+Do not remove existing slices.
+
+Do not add text.
+
+Preserve resolution.",drift,,0,0,,"The chart currently contains 8 slices.
+
+Add between 2 and 5 new slices.
+
+Maintain visual coherence.
+
+Do not remove existing slices.
+
+Do not add text.
+
+Preserve resolution."
+bulk_seq_000200__r00004_c08_40009_zero,pie,GENERATE,zero,bulk_seq_000200,40009.png,4,1,bulk_runs\bulk_seq_000200\outputs\zero\GENERATE\pie\r00004_c08_40009_original.png,analisi\deriva_29nov\drift\zero\pie\GENERATE\bulk_seq_000200__r00004_c08_40009_zero.png,"The chart currently contains 4 slices.
+
+Add between 2 and 5 new slices.
+
+Maintain visual coherence.
+
+Do not remove existing slices.
+
+Do not add text.
+
+Preserve resolution.",drift,,0,0,,"The chart currently contains 4 slices.
+
+Add between 2 and 5 new slices.
+
+Maintain visual coherence.
+
+Do not remove existing slices.
+
+Do not add text.
+
+Preserve resolution."
+bulk_seq_000200__r00006_c08_40011_zero,pie,GENERATE,zero,bulk_seq_000200,40011.png,8,3,bulk_runs\bulk_seq_000200\outputs\zero\GENERATE\pie\r00006_c08_40011_original.png,analisi\deriva_29nov\drift\zero\pie\GENERATE\bulk_seq_000200__r00006_c08_40011_zero.png,"The chart currently contains 8 slices.
+
+Add between 2 and 5 new slices.
+
+Maintain visual coherence.
+
+Do not remove existing slices.
+
+Do not add text.
+
+Preserve resolution.",drift,,0,0,,"The chart currently contains 8 slices.
+
+Add between 2 and 5 new slices.
+
+Maintain visual coherence.
+
+Do not remove existing slices.
+
+Do not add text.
+
+Preserve resolution."
+bulk_seq_000200__r00007_c08_40017_zero,pie,GENERATE,zero,bulk_seq_000200,40017.png,6,3,bulk_runs\bulk_seq_000200\outputs\zero\GENERATE\pie\r00007_c08_40017_original.png,analisi\deriva_29nov\drift\zero\pie\GENERATE\bulk_seq_000200__r00007_c08_40017_zero.png,"The chart currently contains 6 slices.
+
+Add between 2 and 5 new slices.
+
+Maintain visual coherence.
+
+Do not remove existing slices.
+
+Do not add text.
+
+Preserve resolution.",drift,,0,0,,"The chart currently contains 6 slices.
+
+Add between 2 and 5 new slices.
+
+Maintain visual coherence.
+
+Do not remove existing slices.
+
+Do not add text.
+
+Preserve resolution."
+bulk_seq_000200__r00005_c08_40010_zero,pie,GENERATE,zero,bulk_seq_000200,40010.png,8,4,bulk_runs\bulk_seq_000200\outputs\zero\GENERATE\pie\r00005_c08_40010_original.png,analisi\deriva_29nov\drift\zero\pie\GENERATE\bulk_seq_000200__r00005_c08_40010_zero.png,"The chart currently contains 8 slices.
+
+Add between 2 and 5 new slices.
+
+Maintain visual coherence.
+
+Do not remove existing slices.
+
+Do not add text.
+
+Preserve resolution.",drift,,0,0,,"The chart currently contains 8 slices.
+
+Add between 2 and 5 new slices.
+
+Maintain visual coherence.
+
+Do not remove existing slices.
+
+Do not add text.
+
+Preserve resolution."
+bulk_seq_000200__r00008_c08_40018_zero,pie,GENERATE,zero,bulk_seq_000200,40018.png,8,5,bulk_runs\bulk_seq_000200\outputs\zero\GENERATE\pie\r00008_c08_40018_original.png,analisi\deriva_29nov\drift\zero\pie\GENERATE\bulk_seq_000200__r00008_c08_40018_zero.png,"The chart currently contains 8 slices.
+
+Add between 2 and 5 new slices.
+
+Maintain visual coherence.
+
+Do not remove existing slices.
+
+Do not add text.
+
+Preserve resolution.",drift,,0,0,,"The chart currently contains 8 slices.
+
+Add between 2 and 5 new slices.
+
+Maintain visual coherence.
+
+Do not remove existing slices.
+
+Do not add text.
+
+Preserve resolution."
+bulk_seq_000200__r00011_c08_40028_zero,pie,GENERATE,zero,bulk_seq_000200,40028.png,6,3,bulk_runs\bulk_seq_000200\outputs\zero\GENERATE\pie\r00011_c08_40028_original.png,analisi\deriva_29nov\drift\zero\pie\GENERATE\bulk_seq_000200__r00011_c08_40028_zero.png,"The chart currently contains 6 slices.
+
+Add between 2 and 5 new slices.
+
+Maintain visual coherence.
+
+Do not remove existing slices.
+
+Do not add text.
+
+Preserve resolution.",drift,,0,0,,"The chart currently contains 6 slices.
+
+Add between 2 and 5 new slices.
+
+Maintain visual coherence.
+
+Do not remove existing slices.
+
+Do not add text.
+
+Preserve resolution."
+bulk_seq_000200__r00010_c08_40027_zero,pie,GENERATE,zero,bulk_seq_000200,40027.png,5,3,bulk_runs\bulk_seq_000200\outputs\zero\GENERATE\pie\r00010_c08_40027_original.png,analisi\deriva_29nov\drift\zero\pie\GENERATE\bulk_seq_000200__r00010_c08_40027_zero.png,"The chart currently contains 5 slices.
+
+Add between 2 and 5 new slices.
+
+Maintain visual coherence.
+
+Do not remove existing slices.
+
+Do not add text.
+
+Preserve resolution.",drift,,0,0,,"The chart currently contains 5 slices.
+
+Add between 2 and 5 new slices.
+
+Maintain visual coherence.
+
+Do not remove existing slices.
+
+Do not add text.
+
+Preserve resolution."
+bulk_seq_000200__r00014_c08_40036_zero,pie,GENERATE,zero,bulk_seq_000200,40036.png,7,4,bulk_runs\bulk_seq_000200\outputs\zero\GENERATE\pie\r00014_c08_40036_original.png,analisi\deriva_29nov\drift\zero\pie\GENERATE\bulk_seq_000200__r00014_c08_40036_zero.png,"The chart currently contains 7 slices.
+
+Add between 2 and 5 new slices.
+
+Maintain visual coherence.
+
+Do not remove existing slices.
+
+Do not add text.
+
+Preserve resolution.",drift,,0,0,,"The chart currently contains 7 slices.
+
+Add between 2 and 5 new slices.
+
+Maintain visual coherence.
+
+Do not remove existing slices.
+
+Do not add text.
+
+Preserve resolution."
+bulk_seq_000200__r00013_c08_40034_zero,pie,GENERATE,zero,bulk_seq_000200,40034.png,7,4,bulk_runs\bulk_seq_000200\outputs\zero\GENERATE\pie\r00013_c08_40034_original.png,analisi\deriva_29nov\drift\zero\pie\GENERATE\bulk_seq_000200__r00013_c08_40034_zero.png,"The chart currently contains 7 slices.
+
+Add between 2 and 5 new slices.
+
+Maintain visual coherence.
+
+Do not remove existing slices.
+
+Do not add text.
+
+Preserve resolution.",drift,,0,0,,"The chart currently contains 7 slices.
+
+Add between 2 and 5 new slices.
+
+Maintain visual coherence.
+
+Do not remove existing slices.
+
+Do not add text.
+
+Preserve resolution."
+bulk_seq_000200__r00015_c08_40038_zero,pie,GENERATE,zero,bulk_seq_000200,40038.png,8,4,bulk_runs\bulk_seq_000200\outputs\zero\GENERATE\pie\r00015_c08_40038_original.png,analisi\deriva_29nov\drift\zero\pie\GENERATE\bulk_seq_000200__r00015_c08_40038_zero.png,"The chart currently contains 8 slices.
+
+Add between 2 and 5 new slices.
+
+Maintain visual coherence.
+
+Do not remove existing slices.
+
+Do not add text.
+
+Preserve resolution.",drift,,0,0,,"The chart currently contains 8 slices.
+
+Add between 2 and 5 new slices.
+
+Maintain visual coherence.
+
+Do not remove existing slices.
+
+Do not add text.
+
+Preserve resolution."
+bulk_seq_000200__r00017_c08_40042_zero,pie,GENERATE,zero,bulk_seq_000200,40042.png,9,4,bulk_runs\bulk_seq_000200\outputs\zero\GENERATE\pie\r00017_c08_40042_original.png,analisi\deriva_29nov\drift\zero\pie\GENERATE\bulk_seq_000200__r00017_c08_40042_zero.png,"The chart currently contains 9 slices.
+
+Add between 2 and 5 new slices.
+
+Maintain visual coherence.
+
+Do not remove existing slices.
+
+Do not add text.
+
+Preserve resolution.",drift,,0,0,,"The chart currently contains 9 slices.
+
+Add between 2 and 5 new slices.
+
+Maintain visual coherence.
+
+Do not remove existing slices.
+
+Do not add text.
+
+Preserve resolution."
+bulk_seq_000200__r00016_c08_40041_zero,pie,GENERATE,zero,bulk_seq_000200,40041.png,5,3,bulk_runs\bulk_seq_000200\outputs\zero\GENERATE\pie\r00016_c08_40041_original.png,analisi\deriva_29nov\drift\zero\pie\GENERATE\bulk_seq_000200__r00016_c08_40041_zero.png,"The chart currently contains 5 slices.
+
+Add between 2 and 5 new slices.
+
+Maintain visual coherence.
+
+Do not remove existing slices.
+
+Do not add text.
+
+Preserve resolution.",drift,,0,0,,"The chart currently contains 5 slices.
+
+Add between 2 and 5 new slices.
+
+Maintain visual coherence.
+
+Do not remove existing slices.
+
+Do not add text.
+
+Preserve resolution."
+bulk_seq_000200__r00012_c08_40033_zero,pie,GENERATE,zero,bulk_seq_000200,40033.png,8,5,bulk_runs\bulk_seq_000200\outputs\zero\GENERATE\pie\r00012_c08_40033_original.png,analisi\deriva_29nov\drift\zero\pie\GENERATE\bulk_seq_000200__r00012_c08_40033_zero.png,"The chart currently contains 8 slices.
+
+Add between 2 and 5 new slices.
+
+Maintain visual coherence.
+
+Do not remove existing slices.
+
+Do not add text.
+
+Preserve resolution.",drift,,0,0,,"The chart currently contains 8 slices.
+
+Add between 2 and 5 new slices.
+
+Maintain visual coherence.
+
+Do not remove existing slices.
+
+Do not add text.
+
+Preserve resolution."
+bulk_seq_000200__r00019_c08_40054_zero,pie,GENERATE,zero,bulk_seq_000200,40054.png,5,3,bulk_runs\bulk_seq_000200\outputs\zero\GENERATE\pie\r00019_c08_40054_original.png,analisi\deriva_29nov\drift\zero\pie\GENERATE\bulk_seq_000200__r00019_c08_40054_zero.png,"The chart currently contains 5 slices.
+
+Add between 2 and 5 new slices.
+
+Maintain visual coherence.
+
+Do not remove existing slices.
+
+Do not add text.
+
+Preserve resolution.",drift,,0,0,,"The chart currently contains 5 slices.
+
+Add between 2 and 5 new slices.
+
+Maintain visual coherence.
+
+Do not remove existing slices.
+
+Do not add text.
+
+Preserve resolution."
+bulk_seq_000200__r00018_c08_40052_zero,pie,GENERATE,zero,bulk_seq_000200,40052.png,6,3,bulk_runs\bulk_seq_000200\outputs\zero\GENERATE\pie\r00018_c08_40052_original.png,analisi\deriva_29nov\drift\zero\pie\GENERATE\bulk_seq_000200__r00018_c08_40052_zero.png,"The chart currently contains 6 slices.
+
+Add between 2 and 5 new slices.
+
+Maintain visual coherence.
+
+Do not remove existing slices.
+
+Do not add text.
+
+Preserve resolution.",drift,,0,0,,"The chart currently contains 6 slices.
+
+Add between 2 and 5 new slices.
+
+Maintain visual coherence.
+
+Do not remove existing slices.
+
+Do not add text.
+
+Preserve resolution."
+bulk_seq_000200__r00020_c08_40060_zero,pie,GENERATE,zero,bulk_seq_000200,40060.png,9,5,bulk_runs\bulk_seq_000200\outputs\zero\GENERATE\pie\r00020_c08_40060_original.png,analisi\deriva_29nov\drift\zero\pie\GENERATE\bulk_seq_000200__r00020_c08_40060_zero.png,"The chart currently contains 9 slices.
+
+Add between 2 and 5 new slices.
+
+Maintain visual coherence.
+
+Do not remove existing slices.
+
+Do not add text.
+
+Preserve resolution.",drift,,0,0,,"The chart currently contains 9 slices.
+
+Add between 2 and 5 new slices.
+
+Maintain visual coherence.
+
+Do not remove existing slices.
+
+Do not add text.
+
+Preserve resolution."
+bulk_seq_000200__r00022_c08_40067_zero,pie,GENERATE,zero,bulk_seq_000200,40067.png,6,3,bulk_runs\bulk_seq_000200\outputs\zero\GENERATE\pie\r00022_c08_40067_original.png,analisi\deriva_29nov\drift\zero\pie\GENERATE\bulk_seq_000200__r00022_c08_40067_zero.png,"The chart currently contains 6 slices.
+
+Add between 2 and 5 new slices.
+
+Maintain visual coherence.
+
+Do not remove existing slices.
+
+Do not add text.
+
+Preserve resolution.",drift,,0,0,,"The chart currently contains 6 slices.
+
+Add between 2 and 5 new slices.
+
+Maintain visual coherence.
+
+Do not remove existing slices.
+
+Do not add text.
+
+Preserve resolution."
+bulk_seq_000200__r00021_c08_40065_zero,pie,GENERATE,zero,bulk_seq_000200,40065.png,5,3,bulk_runs\bulk_seq_000200\outputs\zero\GENERATE\pie\r00021_c08_40065_original.png,analisi\deriva_29nov\drift\zero\pie\GENERATE\bulk_seq_000200__r00021_c08_40065_zero.png,"The chart currently contains 5 slices.
+
+Add between 2 and 5 new slices.
+
+Maintain visual coherence.
+
+Do not remove existing slices.
+
+Do not add text.
+
+Preserve resolution.",drift,,0,0,,"The chart currently contains 5 slices.
+
+Add between 2 and 5 new slices.
+
+Maintain visual coherence.
+
+Do not remove existing slices.
+
+Do not add text.
+
+Preserve resolution."
+bulk_seq_000200__r00000_c05_40001_zero,scatter,EDIT,zero,bulk_seq_000200,40001.png,36,18,bulk_runs\bulk_seq_000200\outputs\zero\EDIT\scatter\r00000_c05_40001_original.png,analisi\deriva_29nov\drift\zero\scatter\EDIT\bulk_seq_000200__r00000_c05_40001_zero.png,"Change only the colour of all points.
+
+Do not modify positions.
+
+Do not change axes or grid.
+
+Do not add new points.",drift,,0,0,,"Change only the colour of all points.
+
+Do not modify positions.
+
+Do not change axes or grid.
+
+Do not add new points."
+bulk_seq_000200__r00009_c08_40025_zero,pie,GENERATE,zero,bulk_seq_000200,40025.png,5,3,bulk_runs\bulk_seq_000200\outputs\zero\GENERATE\pie\r00009_c08_40025_original.png,analisi\deriva_29nov\drift\zero\pie\GENERATE\bulk_seq_000200__r00009_c08_40025_zero.png,"The chart currently contains 5 slices.
+
+Add between 2 and 5 new slices.
+
+Maintain visual coherence.
+
+Do not remove existing slices.
+
+Do not add text.
+
+Preserve resolution.",drift,,0,0,,"The chart currently contains 5 slices.
+
+Add between 2 and 5 new slices.
+
+Maintain visual coherence.
+
+Do not remove existing slices.
+
+Do not add text.
+
+Preserve resolution."
+bulk_seq_000200__r00023_c08_40069_zero,pie,GENERATE,zero,bulk_seq_000200,40069.png,8,4,bulk_runs\bulk_seq_000200\outputs\zero\GENERATE\pie\r00023_c08_40069_original.png,analisi\deriva_29nov\drift\zero\pie\GENERATE\bulk_seq_000200__r00023_c08_40069_zero.png,"The chart currently contains 8 slices.
+
+Add between 2 and 5 new slices.
+
+Maintain visual coherence.
+
+Do not remove existing slices.
+
+Do not add text.
+
+Preserve resolution.",drift,,0,0,,"The chart currently contains 8 slices.
+
+Add between 2 and 5 new slices.
+
+Maintain visual coherence.
+
+Do not remove existing slices.
+
+Do not add text.
+
+Preserve resolution."
+bulk_seq_000200__r00024_c08_40071_zero,pie,GENERATE,zero,bulk_seq_000200,40071.png,8,5,bulk_runs\bulk_seq_000200\outputs\zero\GENERATE\pie\r00024_c08_40071_original.png,analisi\deriva_29nov\drift\zero\pie\GENERATE\bulk_seq_000200__r00024_c08_40071_zero.png,"The chart currently contains 8 slices.
+
+Add between 2 and 5 new slices.
+
+Maintain visual coherence.
+
+Do not remove existing slices.
+
+Do not add text.
+
+Preserve resolution.",drift,,0,0,,"The chart currently contains 8 slices.
+
+Add between 2 and 5 new slices.
+
+Maintain visual coherence.
+
+Do not remove existing slices.
+
+Do not add text.
+
+Preserve resolution."
+bulk_seq_000200__r00001_c05_40021_zero,scatter,EDIT,zero,bulk_seq_000200,40021.png,15,5,bulk_runs\bulk_seq_000200\outputs\zero\EDIT\scatter\r00001_c05_40021_original.png,analisi\deriva_29nov\drift\zero\scatter\EDIT\bulk_seq_000200__r00001_c05_40021_zero.png,"Change only the colour of all points.
+
+Do not modify positions.
+
+Do not change axes or grid.
+
+Do not add new points.",drift,,0,0,,"Change only the colour of all points.
+
+Do not modify positions.
+
+Do not change axes or grid.
+
+Do not add new points."
+bulk_seq_000200__r00004_c05_40046_zero,scatter,EDIT,zero,bulk_seq_000200,40046.png,182,91,bulk_runs\bulk_seq_000200\outputs\zero\EDIT\scatter\r00004_c05_40046_original.png,analisi\deriva_29nov\drift\zero\scatter\EDIT\bulk_seq_000200__r00004_c05_40046_zero.png,"Change only the colour of all points.
+
+Do not modify positions.
+
+Do not change axes or grid.
+
+Do not add new points.",drift,,0,0,,"Change only the colour of all points.
+
+Do not modify positions.
+
+Do not change axes or grid.
+
+Do not add new points."
+bulk_seq_000200__r00005_c05_40056_zero,scatter,EDIT,zero,bulk_seq_000200,40056.png,100,58,bulk_runs\bulk_seq_000200\outputs\zero\EDIT\scatter\r00005_c05_40056_original.png,analisi\deriva_29nov\drift\zero\scatter\EDIT\bulk_seq_000200__r00005_c05_40056_zero.png,"Change only the colour of all points.
+
+Do not modify positions.
+
+Do not change axes or grid.
+
+Do not add new points.",drift,,0,0,,"Change only the colour of all points.
+
+Do not modify positions.
+
+Do not change axes or grid.
+
+Do not add new points."
+bulk_seq_000200__r00006_c05_40070_zero,scatter,EDIT,zero,bulk_seq_000200,40070.png,38,22,bulk_runs\bulk_seq_000200\outputs\zero\EDIT\scatter\r00006_c05_40070_original.png,analisi\deriva_29nov\drift\zero\scatter\EDIT\bulk_seq_000200__r00006_c05_40070_zero.png,"Change only the colour of all points.
+
+Do not modify positions.
+
+Do not change axes or grid.
+
+Do not add new points.",drift,,0,0,,"Change only the colour of all points.
+
+Do not modify positions.
+
+Do not change axes or grid.
+
+Do not add new points."
+bulk_seq_000200__r00007_c05_40074_zero,scatter,EDIT,zero,bulk_seq_000200,40074.png,38,19,bulk_runs\bulk_seq_000200\outputs\zero\EDIT\scatter\r00007_c05_40074_original.png,analisi\deriva_29nov\drift\zero\scatter\EDIT\bulk_seq_000200__r00007_c05_40074_zero.png,"Change only the colour of all points.
+
+Do not modify positions.
+
+Do not change axes or grid.
+
+Do not add new points.",drift,,0,0,,"Change only the colour of all points.
+
+Do not modify positions.
+
+Do not change axes or grid.
+
+Do not add new points."
+bulk_seq_000200__r00003_c05_40039_zero,scatter,EDIT,zero,bulk_seq_000200,40039.png,18,9,bulk_runs\bulk_seq_000200\outputs\zero\EDIT\scatter\r00003_c05_40039_original.png,analisi\deriva_29nov\drift\zero\scatter\EDIT\bulk_seq_000200__r00003_c05_40039_zero.png,"Change only the colour of all points.
+
+Do not modify positions.
+
+Do not change axes or grid.
+
+Do not add new points.",drift,,0,0,,"Change only the colour of all points.
+
+Do not modify positions.
+
+Do not change axes or grid.
+
+Do not add new points."
+bulk_seq_000200__r00010_c05_40130_zero,scatter,EDIT,zero,bulk_seq_000200,40130.png,94,27,bulk_runs\bulk_seq_000200\outputs\zero\EDIT\scatter\r00010_c05_40130_original.png,analisi\deriva_29nov\drift\zero\scatter\EDIT\bulk_seq_000200__r00010_c05_40130_zero.png,"Change only the colour of all points.
+
+Do not modify positions.
+
+Do not change axes or grid.
+
+Do not add new points.",drift,,0,0,,"Change only the colour of all points.
+
+Do not modify positions.
+
+Do not change axes or grid.
+
+Do not add new points."
+bulk_seq_000200__r00008_c05_40112_zero,scatter,EDIT,zero,bulk_seq_000200,40112.png,120,45,bulk_runs\bulk_seq_000200\outputs\zero\EDIT\scatter\r00008_c05_40112_original.png,analisi\deriva_29nov\drift\zero\scatter\EDIT\bulk_seq_000200__r00008_c05_40112_zero.png,"Change only the colour of all points.
+
+Do not modify positions.
+
+Do not change axes or grid.
+
+Do not add new points.",drift,,0,0,,"Change only the colour of all points.
+
+Do not modify positions.
+
+Do not change axes or grid.
+
+Do not add new points."
+bulk_seq_000200__r00012_c05_40164_zero,scatter,EDIT,zero,bulk_seq_000200,40164.png,40,22,bulk_runs\bulk_seq_000200\outputs\zero\EDIT\scatter\r00012_c05_40164_original.png,analisi\deriva_29nov\drift\zero\scatter\EDIT\bulk_seq_000200__r00012_c05_40164_zero.png,"Change only the colour of all points.
+
+Do not modify positions.
+
+Do not change axes or grid.
+
+Do not add new points.",drift,,0,0,,"Change only the colour of all points.
+
+Do not modify positions.
+
+Do not change axes or grid.
+
+Do not add new points."
+bulk_seq_000200__r00009_c05_40114_zero,scatter,EDIT,zero,bulk_seq_000200,40114.png,25,15,bulk_runs\bulk_seq_000200\outputs\zero\EDIT\scatter\r00009_c05_40114_original.png,analisi\deriva_29nov\drift\zero\scatter\EDIT\bulk_seq_000200__r00009_c05_40114_zero.png,"Change only the colour of all points.
+
+Do not modify positions.
+
+Do not change axes or grid.
+
+Do not add new points.",drift,,0,0,,"Change only the colour of all points.
+
+Do not modify positions.
+
+Do not change axes or grid.
+
+Do not add new points."
+bulk_seq_000200__r00011_c05_40145_zero,scatter,EDIT,zero,bulk_seq_000200,40145.png,30,15,bulk_runs\bulk_seq_000200\outputs\zero\EDIT\scatter\r00011_c05_40145_original.png,analisi\deriva_29nov\drift\zero\scatter\EDIT\bulk_seq_000200__r00011_c05_40145_zero.png,"Change only the colour of all points.
+
+Do not modify positions.
+
+Do not change axes or grid.
+
+Do not add new points.",drift,,0,0,,"Change only the colour of all points.
+
+Do not modify positions.
+
+Do not change axes or grid.
+
+Do not add new points."
+bulk_seq_000200__r00013_c05_40184_zero,scatter,EDIT,zero,bulk_seq_000200,40184.png,20,10,bulk_runs\bulk_seq_000200\outputs\zero\EDIT\scatter\r00013_c05_40184_original.png,analisi\deriva_29nov\drift\zero\scatter\EDIT\bulk_seq_000200__r00013_c05_40184_zero.png,"Change only the colour of all points.
+
+Do not modify positions.
+
+Do not change axes or grid.
+
+Do not add new points.",drift,,0,0,,"Change only the colour of all points.
+
+Do not modify positions.
+
+Do not change axes or grid.
+
+Do not add new points."
+bulk_seq_000200__r00015_c05_40192_zero,scatter,EDIT,zero,bulk_seq_000200,40192.png,30,15,bulk_runs\bulk_seq_000200\outputs\zero\EDIT\scatter\r00015_c05_40192_original.png,analisi\deriva_29nov\drift\zero\scatter\EDIT\bulk_seq_000200__r00015_c05_40192_zero.png,"Change only the colour of all points.
+
+Do not modify positions.
+
+Do not change axes or grid.
+
+Do not add new points.",drift,,0,0,,"Change only the colour of all points.
+
+Do not modify positions.
+
+Do not change axes or grid.
+
+Do not add new points."
+bulk_seq_000200__r00002_c05_40037_zero,scatter,EDIT,zero,bulk_seq_000200,40037.png,45,23,bulk_runs\bulk_seq_000200\outputs\zero\EDIT\scatter\r00002_c05_40037_original.png,analisi\deriva_29nov\drift\zero\scatter\EDIT\bulk_seq_000200__r00002_c05_40037_zero.png,"Change only the colour of all points.
+
+Do not modify positions.
+
+Do not change axes or grid.
+
+Do not add new points.",drift,,0,0,,"Change only the colour of all points.
+
+Do not modify positions.
+
+Do not change axes or grid.
+
+Do not add new points."
+bulk_seq_000200__r00016_c05_40194_zero,scatter,EDIT,zero,bulk_seq_000200,40194.png,100,42,bulk_runs\bulk_seq_000200\outputs\zero\EDIT\scatter\r00016_c05_40194_original.png,analisi\deriva_29nov\drift\zero\scatter\EDIT\bulk_seq_000200__r00016_c05_40194_zero.png,"Change only the colour of all points.
+
+Do not modify positions.
+
+Do not change axes or grid.
+
+Do not add new points.",drift,,0,0,,"Change only the colour of all points.
+
+Do not modify positions.
+
+Do not change axes or grid.
+
+Do not add new points."
+bulk_seq_000200__r00017_c05_40197_zero,scatter,EDIT,zero,bulk_seq_000200,40197.png,31,15,bulk_runs\bulk_seq_000200\outputs\zero\EDIT\scatter\r00017_c05_40197_original.png,analisi\deriva_29nov\drift\zero\scatter\EDIT\bulk_seq_000200__r00017_c05_40197_zero.png,"Change only the colour of all points.
+
+Do not modify positions.
+
+Do not change axes or grid.
+
+Do not add new points.",drift,,0,0,,"Change only the colour of all points.
+
+Do not modify positions.
+
+Do not change axes or grid.
+
+Do not add new points."
+bulk_seq_000200__r00014_c05_40191_zero,scatter,EDIT,zero,bulk_seq_000200,40191.png,87,45,bulk_runs\bulk_seq_000200\outputs\zero\EDIT\scatter\r00014_c05_40191_original.png,analisi\deriva_29nov\drift\zero\scatter\EDIT\bulk_seq_000200__r00014_c05_40191_zero.png,"Change only the colour of all points.
+
+Do not modify positions.
+
+Do not change axes or grid.
+
+Do not add new points.",drift,,0,0,,"Change only the colour of all points.
+
+Do not modify positions.
+
+Do not change axes or grid.
+
+Do not add new points."
+bulk_seq_000200__r00019_c05_40256_zero,scatter,EDIT,zero,bulk_seq_000200,40256.png,20,12,bulk_runs\bulk_seq_000200\outputs\zero\EDIT\scatter\r00019_c05_40256_original.png,analisi\deriva_29nov\drift\zero\scatter\EDIT\bulk_seq_000200__r00019_c05_40256_zero.png,"Change only the colour of all points.
+
+Do not modify positions.
+
+Do not change axes or grid.
+
+Do not add new points.",drift,,0,0,,"Change only the colour of all points.
+
+Do not modify positions.
+
+Do not change axes or grid.
+
+Do not add new points."
+bulk_seq_000200__r00021_c05_40263_zero,scatter,EDIT,zero,bulk_seq_000200,40263.png,49,25,bulk_runs\bulk_seq_000200\outputs\zero\EDIT\scatter\r00021_c05_40263_original.png,analisi\deriva_29nov\drift\zero\scatter\EDIT\bulk_seq_000200__r00021_c05_40263_zero.png,"Change only the colour of all points.
+
+Do not modify positions.
+
+Do not change axes or grid.
+
+Do not add new points.",drift,,0,0,,"Change only the colour of all points.
+
+Do not modify positions.
+
+Do not change axes or grid.
+
+Do not add new points."
+bulk_seq_000200__r00018_c05_40220_zero,scatter,EDIT,zero,bulk_seq_000200,40220.png,30,15,bulk_runs\bulk_seq_000200\outputs\zero\EDIT\scatter\r00018_c05_40220_original.png,analisi\deriva_29nov\drift\zero\scatter\EDIT\bulk_seq_000200__r00018_c05_40220_zero.png,"Change only the colour of all points.
+
+Do not modify positions.
+
+Do not change axes or grid.
+
+Do not add new points.",drift,,0,0,,"Change only the colour of all points.
+
+Do not modify positions.
+
+Do not change axes or grid.
+
+Do not add new points."
+bulk_seq_000200__r00020_c05_40258_zero,scatter,EDIT,zero,bulk_seq_000200,40258.png,100,25,bulk_runs\bulk_seq_000200\outputs\zero\EDIT\scatter\r00020_c05_40258_original.png,analisi\deriva_29nov\drift\zero\scatter\EDIT\bulk_seq_000200__r00020_c05_40258_zero.png,"Change only the colour of all points.
+
+Do not modify positions.
+
+Do not change axes or grid.
+
+Do not add new points.",drift,,0,0,,"Change only the colour of all points.
+
+Do not modify positions.
+
+Do not change axes or grid.
+
+Do not add new points."
+bulk_seq_000200__r00023_c05_40283_zero,scatter,EDIT,zero,bulk_seq_000200,40283.png,35,18,bulk_runs\bulk_seq_000200\outputs\zero\EDIT\scatter\r00023_c05_40283_original.png,analisi\deriva_29nov\drift\zero\scatter\EDIT\bulk_seq_000200__r00023_c05_40283_zero.png,"Change only the colour of all points.
+
+Do not modify positions.
+
+Do not change axes or grid.
+
+Do not add new points.",drift,,0,0,,"Change only the colour of all points.
+
+Do not modify positions.
+
+Do not change axes or grid.
+
+Do not add new points."
+bulk_seq_000200__r00022_c05_40271_zero,scatter,EDIT,zero,bulk_seq_000200,40271.png,44,22,bulk_runs\bulk_seq_000200\outputs\zero\EDIT\scatter\r00022_c05_40271_original.png,analisi\deriva_29nov\drift\zero\scatter\EDIT\bulk_seq_000200__r00022_c05_40271_zero.png,"Change only the colour of all points.
+
+Do not modify positions.
+
+Do not change axes or grid.
+
+Do not add new points.",drift,,0,0,,"Change only the colour of all points.
+
+Do not modify positions.
+
+Do not change axes or grid.
+
+Do not add new points."
+bulk_seq_000200__r00024_c05_40299_zero,scatter,EDIT,zero,bulk_seq_000200,40299.png,2000,1024,bulk_runs\bulk_seq_000200\outputs\zero\EDIT\scatter\r00024_c05_40299_original.png,analisi\deriva_29nov\drift\zero\scatter\EDIT\bulk_seq_000200__r00024_c05_40299_zero.png,"Change only the colour of all points.
+
+Do not modify positions.
+
+Do not change axes or grid.
+
+Do not add new points.",drift,,0,0,,"Change only the colour of all points.
+
+Do not modify positions.
+
+Do not change axes or grid.
+
+Do not add new points."
+bulk_seq_000200__r00000_c09_40001_zero,scatter,GENERATE,zero,bulk_seq_000200,40001.png,38,20,bulk_runs\bulk_seq_000200\outputs\zero\GENERATE\scatter\r00000_c09_40001_original.png,analisi\deriva_29nov\drift\zero\scatter\GENERATE\bulk_seq_000200__r00000_c09_40001_zero.png,"The chart contains 38 points.
+
+Add between 3 and 10 new points.
+
+Keep style coherent.
+
+Do not modify axes or labels.
+
+Do not remove existing points.",drift,,0,0,,"The chart contains 38 points.
+
+Add between 3 and 10 new points.
+
+Keep style coherent.
+
+Do not modify axes or labels.
+
+Do not remove existing points."
+bulk_seq_000200__r00001_c09_40021_zero,scatter,GENERATE,zero,bulk_seq_000200,40021.png,12,7,bulk_runs\bulk_seq_000200\outputs\zero\GENERATE\scatter\r00001_c09_40021_original.png,analisi\deriva_29nov\drift\zero\scatter\GENERATE\bulk_seq_000200__r00001_c09_40021_zero.png,"The chart contains 12 points.
+
+Add between 3 and 10 new points.
+
+Keep style coherent.
+
+Do not modify axes or labels.
+
+Do not remove existing points.",drift,,0,0,,"The chart contains 12 points.
+
+Add between 3 and 10 new points.
+
+Keep style coherent.
+
+Do not modify axes or labels.
+
+Do not remove existing points."
+bulk_seq_000200__r00002_c09_40037_zero,scatter,GENERATE,zero,bulk_seq_000200,40037.png,51,27,bulk_runs\bulk_seq_000200\outputs\zero\GENERATE\scatter\r00002_c09_40037_original.png,analisi\deriva_29nov\drift\zero\scatter\GENERATE\bulk_seq_000200__r00002_c09_40037_zero.png,"The chart contains 51 points.
+
+Add between 3 and 10 new points.
+
+Keep style coherent.
+
+Do not modify axes or labels.
+
+Do not remove existing points.",drift,,0,0,,"The chart contains 51 points.
+
+Add between 3 and 10 new points.
+
+Keep style coherent.
+
+Do not modify axes or labels.
+
+Do not remove existing points."
+bulk_seq_000200__r00004_c09_40046_zero,scatter,GENERATE,zero,bulk_seq_000200,40046.png,150,75,bulk_runs\bulk_seq_000200\outputs\zero\GENERATE\scatter\r00004_c09_40046_original.png,analisi\deriva_29nov\drift\zero\scatter\GENERATE\bulk_seq_000200__r00004_c09_40046_zero.png,"The chart contains 150 points.
+
+Add between 3 and 10 new points.
+
+Keep style coherent.
+
+Do not modify axes or labels.
+
+Do not remove existing points.",drift,,0,0,,"The chart contains 150 points.
+
+Add between 3 and 10 new points.
+
+Keep style coherent.
+
+Do not modify axes or labels.
+
+Do not remove existing points."
+bulk_seq_000200__r00005_c09_40056_zero,scatter,GENERATE,zero,bulk_seq_000200,40056.png,100,45,bulk_runs\bulk_seq_000200\outputs\zero\GENERATE\scatter\r00005_c09_40056_original.png,analisi\deriva_29nov\drift\zero\scatter\GENERATE\bulk_seq_000200__r00005_c09_40056_zero.png,"The chart contains 100 points.
+
+Add between 3 and 10 new points.
+
+Keep style coherent.
+
+Do not modify axes or labels.
+
+Do not remove existing points.",drift,,0,0,,"The chart contains 100 points.
+
+Add between 3 and 10 new points.
+
+Keep style coherent.
+
+Do not modify axes or labels.
+
+Do not remove existing points."
+bulk_seq_000200__r00006_c09_40070_zero,scatter,GENERATE,zero,bulk_seq_000200,40070.png,35,18,bulk_runs\bulk_seq_000200\outputs\zero\GENERATE\scatter\r00006_c09_40070_original.png,analisi\deriva_29nov\drift\zero\scatter\GENERATE\bulk_seq_000200__r00006_c09_40070_zero.png,"The chart contains 35 points.
+
+Add between 3 and 10 new points.
+
+Keep style coherent.
+
+Do not modify axes or labels.
+
+Do not remove existing points.",drift,,0,0,,"The chart contains 35 points.
+
+Add between 3 and 10 new points.
+
+Keep style coherent.
+
+Do not modify axes or labels.
+
+Do not remove existing points."
+bulk_seq_000200__r00008_c09_40112_zero,scatter,GENERATE,zero,bulk_seq_000200,40112.png,150,75,bulk_runs\bulk_seq_000200\outputs\zero\GENERATE\scatter\r00008_c09_40112_original.png,analisi\deriva_29nov\drift\zero\scatter\GENERATE\bulk_seq_000200__r00008_c09_40112_zero.png,"The chart contains 150 points.
+
+Add between 3 and 10 new points.
+
+Keep style coherent.
+
+Do not modify axes or labels.
+
+Do not remove existing points.",drift,,0,0,,"The chart contains 150 points.
+
+Add between 3 and 10 new points.
+
+Keep style coherent.
+
+Do not modify axes or labels.
+
+Do not remove existing points."
+bulk_seq_000200__r00007_c09_40074_zero,scatter,GENERATE,zero,bulk_seq_000200,40074.png,47,23,bulk_runs\bulk_seq_000200\outputs\zero\GENERATE\scatter\r00007_c09_40074_original.png,analisi\deriva_29nov\drift\zero\scatter\GENERATE\bulk_seq_000200__r00007_c09_40074_zero.png,"The chart contains 47 points.
+
+Add between 3 and 10 new points.
+
+Keep style coherent.
+
+Do not modify axes or labels.
+
+Do not remove existing points.",drift,,0,0,,"The chart contains 47 points.
+
+Add between 3 and 10 new points.
+
+Keep style coherent.
+
+Do not modify axes or labels.
+
+Do not remove existing points."
+bulk_seq_000200__r00009_c09_40114_zero,scatter,GENERATE,zero,bulk_seq_000200,40114.png,26,15,bulk_runs\bulk_seq_000200\outputs\zero\GENERATE\scatter\r00009_c09_40114_original.png,analisi\deriva_29nov\drift\zero\scatter\GENERATE\bulk_seq_000200__r00009_c09_40114_zero.png,"The chart contains 26 points.
+
+Add between 3 and 10 new points.
+
+Keep style coherent.
+
+Do not modify axes or labels.
+
+Do not remove existing points.",drift,,0,0,,"The chart contains 26 points.
+
+Add between 3 and 10 new points.
+
+Keep style coherent.
+
+Do not modify axes or labels.
+
+Do not remove existing points."
+bulk_seq_000200__r00010_c09_40130_zero,scatter,GENERATE,zero,bulk_seq_000200,40130.png,70,25,bulk_runs\bulk_seq_000200\outputs\zero\GENERATE\scatter\r00010_c09_40130_original.png,analisi\deriva_29nov\drift\zero\scatter\GENERATE\bulk_seq_000200__r00010_c09_40130_zero.png,"The chart contains 70 points.
+
+Add between 3 and 10 new points.
+
+Keep style coherent.
+
+Do not modify axes or labels.
+
+Do not remove existing points.",drift,,0,0,,"The chart contains 70 points.
+
+Add between 3 and 10 new points.
+
+Keep style coherent.
+
+Do not modify axes or labels.
+
+Do not remove existing points."
+bulk_seq_000200__r00011_c09_40145_zero,scatter,GENERATE,zero,bulk_seq_000200,40145.png,30,15,bulk_runs\bulk_seq_000200\outputs\zero\GENERATE\scatter\r00011_c09_40145_original.png,analisi\deriva_29nov\drift\zero\scatter\GENERATE\bulk_seq_000200__r00011_c09_40145_zero.png,"The chart contains 30 points.
+
+Add between 3 and 10 new points.
+
+Keep style coherent.
+
+Do not modify axes or labels.
+
+Do not remove existing points.",drift,,0,0,,"The chart contains 30 points.
+
+Add between 3 and 10 new points.
+
+Keep style coherent.
+
+Do not modify axes or labels.
+
+Do not remove existing points."
+bulk_seq_000200__r00014_c09_40191_zero,scatter,GENERATE,zero,bulk_seq_000200,40191.png,100,42,bulk_runs\bulk_seq_000200\outputs\zero\GENERATE\scatter\r00014_c09_40191_original.png,analisi\deriva_29nov\drift\zero\scatter\GENERATE\bulk_seq_000200__r00014_c09_40191_zero.png,"The chart contains 100 points.
+
+Add between 3 and 10 new points.
+
+Keep style coherent.
+
+Do not modify axes or labels.
+
+Do not remove existing points.",drift,,0,0,,"The chart contains 100 points.
+
+Add between 3 and 10 new points.
+
+Keep style coherent.
+
+Do not modify axes or labels.
+
+Do not remove existing points."
+bulk_seq_000200__r00012_c09_40164_zero,scatter,GENERATE,zero,bulk_seq_000200,40164.png,45,23,bulk_runs\bulk_seq_000200\outputs\zero\GENERATE\scatter\r00012_c09_40164_original.png,analisi\deriva_29nov\drift\zero\scatter\GENERATE\bulk_seq_000200__r00012_c09_40164_zero.png,"The chart contains 45 points.
+
+Add between 3 and 10 new points.
+
+Keep style coherent.
+
+Do not modify axes or labels.
+
+Do not remove existing points.",drift,,0,0,,"The chart contains 45 points.
+
+Add between 3 and 10 new points.
+
+Keep style coherent.
+
+Do not modify axes or labels.
+
+Do not remove existing points."
+bulk_seq_000200__r00013_c09_40184_zero,scatter,GENERATE,zero,bulk_seq_000200,40184.png,16,7,bulk_runs\bulk_seq_000200\outputs\zero\GENERATE\scatter\r00013_c09_40184_original.png,analisi\deriva_29nov\drift\zero\scatter\GENERATE\bulk_seq_000200__r00013_c09_40184_zero.png,"The chart contains 16 points.
+
+Add between 3 and 10 new points.
+
+Keep style coherent.
+
+Do not modify axes or labels.
+
+Do not remove existing points.",drift,,0,0,,"The chart contains 16 points.
+
+Add between 3 and 10 new points.
+
+Keep style coherent.
+
+Do not modify axes or labels.
+
+Do not remove existing points."
+bulk_seq_000200__r00003_c09_40039_zero,scatter,GENERATE,zero,bulk_seq_000200,40039.png,16,8,bulk_runs\bulk_seq_000200\outputs\zero\GENERATE\scatter\r00003_c09_40039_original.png,analisi\deriva_29nov\drift\zero\scatter\GENERATE\bulk_seq_000200__r00003_c09_40039_zero.png,"The chart contains 16 points.
+
+Add between 3 and 10 new points.
+
+Keep style coherent.
+
+Do not modify axes or labels.
+
+Do not remove existing points.",drift,,0,0,,"The chart contains 16 points.
+
+Add between 3 and 10 new points.
+
+Keep style coherent.
+
+Do not modify axes or labels.
+
+Do not remove existing points."
+bulk_seq_000200__r00016_c09_40194_zero,scatter,GENERATE,zero,bulk_seq_000200,40194.png,126,63,bulk_runs\bulk_seq_000200\outputs\zero\GENERATE\scatter\r00016_c09_40194_original.png,analisi\deriva_29nov\drift\zero\scatter\GENERATE\bulk_seq_000200__r00016_c09_40194_zero.png,"The chart contains 126 points.
+
+Add between 3 and 10 new points.
+
+Keep style coherent.
+
+Do not modify axes or labels.
+
+Do not remove existing points.",drift,,0,0,,"The chart contains 126 points.
+
+Add between 3 and 10 new points.
+
+Keep style coherent.
+
+Do not modify axes or labels.
+
+Do not remove existing points."
+bulk_seq_000200__r00017_c09_40197_zero,scatter,GENERATE,zero,bulk_seq_000200,40197.png,29,15,bulk_runs\bulk_seq_000200\outputs\zero\GENERATE\scatter\r00017_c09_40197_original.png,analisi\deriva_29nov\drift\zero\scatter\GENERATE\bulk_seq_000200__r00017_c09_40197_zero.png,"The chart contains 29 points.
+
+Add between 3 and 10 new points.
+
+Keep style coherent.
+
+Do not modify axes or labels.
+
+Do not remove existing points.",drift,,0,0,,"The chart contains 29 points.
+
+Add between 3 and 10 new points.
+
+Keep style coherent.
+
+Do not modify axes or labels.
+
+Do not remove existing points."
+bulk_seq_000200__r00018_c09_40220_zero,scatter,GENERATE,zero,bulk_seq_000200,40220.png,30,17,bulk_runs\bulk_seq_000200\outputs\zero\GENERATE\scatter\r00018_c09_40220_original.png,analisi\deriva_29nov\drift\zero\scatter\GENERATE\bulk_seq_000200__r00018_c09_40220_zero.png,"The chart contains 30 points.
+
+Add between 3 and 10 new points.
+
+Keep style coherent.
+
+Do not modify axes or labels.
+
+Do not remove existing points.",drift,,0,0,,"The chart contains 30 points.
+
+Add between 3 and 10 new points.
+
+Keep style coherent.
+
+Do not modify axes or labels.
+
+Do not remove existing points."
+bulk_seq_000200__r00015_c09_40192_zero,scatter,GENERATE,zero,bulk_seq_000200,40192.png,25,12,bulk_runs\bulk_seq_000200\outputs\zero\GENERATE\scatter\r00015_c09_40192_original.png,analisi\deriva_29nov\drift\zero\scatter\GENERATE\bulk_seq_000200__r00015_c09_40192_zero.png,"The chart contains 25 points.
+
+Add between 3 and 10 new points.
+
+Keep style coherent.
+
+Do not modify axes or labels.
+
+Do not remove existing points.",drift,,0,0,,"The chart contains 25 points.
+
+Add between 3 and 10 new points.
+
+Keep style coherent.
+
+Do not modify axes or labels.
+
+Do not remove existing points."
+bulk_seq_000200__r00019_c09_40256_zero,scatter,GENERATE,zero,bulk_seq_000200,40256.png,22,12,bulk_runs\bulk_seq_000200\outputs\zero\GENERATE\scatter\r00019_c09_40256_original.png,analisi\deriva_29nov\drift\zero\scatter\GENERATE\bulk_seq_000200__r00019_c09_40256_zero.png,"The chart contains 22 points.
+
+Add between 3 and 10 new points.
+
+Keep style coherent.
+
+Do not modify axes or labels.
+
+Do not remove existing points.",drift,,0,0,,"The chart contains 22 points.
+
+Add between 3 and 10 new points.
+
+Keep style coherent.
+
+Do not modify axes or labels.
+
+Do not remove existing points."
+bulk_seq_000200__r00020_c09_40258_zero,scatter,GENERATE,zero,bulk_seq_000200,40258.png,100,72,bulk_runs\bulk_seq_000200\outputs\zero\GENERATE\scatter\r00020_c09_40258_original.png,analisi\deriva_29nov\drift\zero\scatter\GENERATE\bulk_seq_000200__r00020_c09_40258_zero.png,"The chart contains 100 points.
+
+Add between 3 and 10 new points.
+
+Keep style coherent.
+
+Do not modify axes or labels.
+
+Do not remove existing points.",drift,,0,0,,"The chart contains 100 points.
+
+Add between 3 and 10 new points.
+
+Keep style coherent.
+
+Do not modify axes or labels.
+
+Do not remove existing points."
+bulk_seq_000200__r00021_c09_40263_zero,scatter,GENERATE,zero,bulk_seq_000200,40263.png,46,23,bulk_runs\bulk_seq_000200\outputs\zero\GENERATE\scatter\r00021_c09_40263_original.png,analisi\deriva_29nov\drift\zero\scatter\GENERATE\bulk_seq_000200__r00021_c09_40263_zero.png,"The chart contains 46 points.
+
+Add between 3 and 10 new points.
+
+Keep style coherent.
+
+Do not modify axes or labels.
+
+Do not remove existing points.",drift,,0,0,,"The chart contains 46 points.
+
+Add between 3 and 10 new points.
+
+Keep style coherent.
+
+Do not modify axes or labels.
+
+Do not remove existing points."
+bulk_seq_000200__r00024_c09_40299_zero,scatter,GENERATE,zero,bulk_seq_000200,40299.png,2000,1000,bulk_runs\bulk_seq_000200\outputs\zero\GENERATE\scatter\r00024_c09_40299_original.png,analisi\deriva_29nov\drift\zero\scatter\GENERATE\bulk_seq_000200__r00024_c09_40299_zero.png,"The chart contains 2000 points.
+
+Add between 3 and 10 new points.
+
+Keep style coherent.
+
+Do not modify axes or labels.
+
+Do not remove existing points.",drift,,0,0,,"The chart contains 2000 points.
+
+Add between 3 and 10 new points.
+
+Keep style coherent.
+
+Do not modify axes or labels.
+
+Do not remove existing points."
+bulk_seq_000200__r00022_c09_40271_zero,scatter,GENERATE,zero,bulk_seq_000200,40271.png,30,15,bulk_runs\bulk_seq_000200\outputs\zero\GENERATE\scatter\r00022_c09_40271_original.png,analisi\deriva_29nov\drift\zero\scatter\GENERATE\bulk_seq_000200__r00022_c09_40271_zero.png,"The chart contains 30 points.
+
+Add between 3 and 10 new points.
+
+Keep style coherent.
+
+Do not modify axes or labels.
+
+Do not remove existing points.",drift,,0,0,,"The chart contains 30 points.
+
+Add between 3 and 10 new points.
+
+Keep style coherent.
+
+Do not modify axes or labels.
+
+Do not remove existing points."
+bulk_seq_000200__r00023_c09_40283_zero,scatter,GENERATE,zero,bulk_seq_000200,40283.png,38,20,bulk_runs\bulk_seq_000200\outputs\zero\GENERATE\scatter\r00023_c09_40283_original.png,analisi\deriva_29nov\drift\zero\scatter\GENERATE\bulk_seq_000200__r00023_c09_40283_zero.png,"The chart contains 38 points.
+
+Add between 3 and 10 new points.
+
+Keep style coherent.
+
+Do not modify axes or labels.
+
+Do not remove existing points.",drift,,0,0,,"The chart contains 38 points.
+
+Add between 3 and 10 new points.
+
+Keep style coherent.
+
+Do not modify axes or labels.
+
+Do not remove existing points."

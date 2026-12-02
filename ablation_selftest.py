@@ -29,7 +29,7 @@ I5 non fa fallire niente: conta un residuo dichiarato. Senza bersagli, SPC-003
 resta nel prompt con un insieme di bersagli vuoto. E' quello che la GUI applica
 quando il designer non seleziona nulla, quindi il braccio lo tiene; la via per
 togliere anche questo e' una regola Avoid sul prompt composto, non una modifica
-al motore, e la decide l'autore (riquadro T29).
+al motore, e la decide un autore (riquadro T29).
 """
 from __future__ import annotations
 

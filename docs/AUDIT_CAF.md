@@ -1,7 +1,7 @@
 # Audit CAF regola per regola
 
-Scritto il 16 novembre 2026, item C del `TODO.md`, richiesto dal prof
-(`docs/TESI_MARTINO.md` §6). Per ogni regola delle tabelle 4.1-4.3 della tesi di Emilio:
+Scritto il 16 novembre 2026, item C del `TODO.md`, richiesto dal gruppo
+. Per ogni regola delle tabelle 4.1-4.3 della tesi:
 è definita? è implementata, e come? serve un modello generativo? è automatizzabile?
 E manca una famiglia di fix rispetto alle 8 famiglie di errore?
 
@@ -14,7 +14,7 @@ judge v3).
 
 **Tutte e 22 le regole della tesi sono definite nel codice** (11 Control, 6 Avoid, 5 Fix) e
 nessuna regola Fix è orfana. **Tutte e 8 le famiglie di errore hanno almeno un fix**: la
-famiglia di fix "evidentissima" che il prof temeva mancasse non manca. Il buco sta
+famiglia di fix "evidentissima" che il gruppo temeva mancasse non manca. Il buco sta
 dall'altro lato: **NOACT non ha nessuna regola Control che la prevenga**, e tre regole su
 ventidue sono implementate più debolmente di come la tesi le definisce.
 
@@ -99,7 +99,7 @@ Secondo effetto, meno visibile: le clausole conservative e NOACT tirano in direz
 opposte. Più si insiste sul preservare, più si invita il modello a non toccare niente.
 L'ablation deve poter misurare questo, non assumerlo.
 
-**Chiuso il 20 novembre 2026.** L'autore ha scelto di aggiungere la clausola invece di
+**Chiuso il 20 novembre 2026.** Un autore ha scelto di aggiungere la clausola invece di
 cambiare la mappatura: `CAP-005 Execution Mandate` entra in `caf_engine/rules.py` ("the
 requested change must be present in the output: returning the input image unchanged is not
 an acceptable output"), il catalogo passa a 23 regole (12 Control) e la clausola si misura

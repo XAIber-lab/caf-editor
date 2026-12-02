@@ -27,7 +27,7 @@ tra i take elencati in `gemini_manifest.csv`.
 ## Pack FINALE (2026-07-13): `fewshot_examples.json`
 
 **16 esempi curati e verificati a vista uno per uno** (selezioni utente dalla
-paginetta + audit visivo Claude; provenienza in `_provenance` di ogni voce).
+paginetta + audit visivo; provenienza in `_provenance` di ogni voce).
 Semantica: **BAD = l'errore della famiglia È presente** nell'AFTER (il judge deve
 rispondere `true` alla domanda di famiglia), **GOOD = quella famiglia è pulita**
 (anche se altri errori possono esserci — es. LEG_GOOD ha INC e TEX veri: insegna

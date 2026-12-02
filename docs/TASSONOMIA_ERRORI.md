@@ -1,8 +1,8 @@
 # Tassonomia degli errori di editing su grafici: proposta di chiusura
 
-**Progetto AiAM (AI-Assisted Mockupping)** · Matteo Filosa · 28 settembre 2026, aggiornato il 30 ottobre 2026 dopo la dry run (clausola di salvaguardia e pie-DELETE in §5.2, legenda nuova in §5.1, integrità dei dati in §3.2, decisioni in §10)
+**Progetto AiAM (AI-Assisted Mockupping)** · 28 settembre 2026, aggiornato il 30 ottobre 2026 dopo la dry run (clausola di salvaguardia e pie-DELETE in §5.2, legenda nuova in §5.1, integrità dei dati in §3.2, decisioni in §10)
 
-Documento di lavoro, versione 3. La versione 2 (22 settembre) è stata approvata nel sync: la tassonomia è confermata. Questa versione porta le **radici parlanti** chieste nel sync (§3) ed è allineata allo strumento, dove la tassonomia è ora caricata per intero (§8). Fonti interne: tesi di Emilio Martino (Tabella A1 e Tabelle 4.1-4.3), workbook dell'esperimento Gemini 2.0 Flash, prompt dei 42k (`prompt_book.json`). Letteratura: DOI verificati il 22 settembre 2026, elenco in bibliografia.
+Documento di lavoro, versione 3. La versione 2 (22 settembre) è stata approvata nel sync: la tassonomia è confermata. Questa versione porta le **radici parlanti** chieste nel sync (§3) ed è allineata allo strumento, dove la tassonomia è ora caricata per intero (§8). Fonti interne: tesi Martino (Tabella A1 e Tabelle 4.1-4.3), workbook dell'esperimento Gemini 2.0 Flash, prompt dei 42k (`prompt_book.json`). Letteratura: DOI verificati il 22 settembre 2026, elenco in bibliografia.
 
 ## In sintesi
 
@@ -81,7 +81,7 @@ La tassonomia classifica gli scostamenti **introdotti dalla modifica**, non i di
 
 ### 3.0 Le radici dei codici
 
-Richiesta del sync: *"la radice si può fare più evocativa, anche aggiungendo caratteri e non limitandola a 3"*, con LGND citato come esempio. Le radici a tre lettere erano opache proprio dove servono chiare: la radice è la prima cosa che il rater legge accanto alla domanda, ed è la chiave con cui in riunione si dice "questo è un errore di X". Le sigle dei sottotipi restano invece quelle della tesi di Emilio dove esistevano: sono interne, il rater non le vede mai (vede l'etichetta EN della checkbox).
+Richiesta del sync: *"la radice si può fare più evocativa, anche aggiungendo caratteri e non limitandola a 3"*, con LGND citato come esempio. Le radici a tre lettere erano opache proprio dove servono chiare: la radice è la prima cosa che il rater legge accanto alla domanda, ed è la chiave con cui in riunione si dice "questo è un errore di X". Le sigle dei sottotipi restano invece quelle della tesi dove esistevano: sono interne, il rater non le vede mai (vede l'etichetta EN della checkbox).
 
 | Radice v1 | Radice v2 | Nome esteso | Perché |
 |---|---|---|---|
@@ -137,7 +137,7 @@ Luogo: esecuzione. Domanda: *Is the requested change missing (AFTER ~ BEFORE, or
 
 | Codice | Etichetta EN | Definizione operativa ed esempio | Grana · stato | Fonti |
 |---|---|---|---|---|
-| NOACT_NMA | Nothing changed | AFTER praticamente identica a BEFORE. Rilevabile senza VLM dal pre-filtro pixel-diff (NO_OP). | IMG · Emilio | Martino 2025 |
+| NOACT_NMA | Nothing changed | AFTER praticamente identica a BEFORE. Rilevabile senza VLM dal pre-filtro pixel-diff (NO_OP). | IMG · Emilio | Tesi 2025 |
 | NOACT_IGN | Requested change missing, other things changed | L'immagine è cambiata (rigenerata, spostata, ricolorata altrove) ma la modifica richiesta manca sul bersaglio. Es.: EDIT su bar, barre del colore di prima e sfondo virato al crema. | ELM, PAR · nuovo | Chefer et al. 2023 (catastrophic neglect); Yosef et al. 2025 (Inaccurate) |
 
 ### 4.2 OVERGEN · Overgeneration
@@ -146,7 +146,7 @@ Luogo: esecuzione. Domanda: *Were MORE elements added than requested?* Precedent
 
 | Codice | Etichetta EN | Definizione operativa ed esempio | Grana · stato | Fonti |
 |---|---|---|---|---|
-| OVERGEN_TME | More elements added than requested | In GENERATE, elementi del tipo richiesto oltre il massimo del prompt (bar e pie 5, line 3, scatter 10). Aggiungerne meno del minimo non è errore: i prompt lo permettono. | ELM, PAR · Emilio | Martino 2025 |
+| OVERGEN_TME | More elements added than requested | In GENERATE, elementi del tipo richiesto oltre il massimo del prompt (bar e pie 5, line 3, scatter 10). Aggiungerne meno del minimo non è errore: i prompt lo permettono. | ELM, PAR · Emilio | Tesi 2025 |
 
 ### 4.3 UNREQ · Unrequested additions
 
@@ -154,9 +154,9 @@ Luogo: effetto collaterale. Domanda invariata: *Were new elements, text, or deta
 
 | Codice | Etichetta EN | Definizione operativa ed esempio | Grana · stato | Fonti |
 |---|---|---|---|---|
-| UNREQ_NCE | New chart elements | Elementi grafici o di dati non richiesti: barre, fette, punti, linee, serie, forme. In GENERATE vale per elementi di tipo diverso da quello richiesto. Integrità dei dati. | ELM, PAR · Emilio | Martino 2025; Keck e Stöckl 2026; Yosef et al. 2025 (Missing/Extra Objects) |
-| UNREQ_NTA | New text or annotations | Testo non richiesto fuori dalla legenda: etichette, numeri, titoli, note; anche una legenda comparsa dove prima non c'era, se corrisponde al grafico. Le voci in più in una legenda che c'era già passano a LGND_ALT. | ELM, PAR · Emilio modificato | Martino 2025 |
-| UNREQ_NDE | New decorations or details | Effetto 3D, ombre, gradienti, texture, icone, cornici o griglie aggiunte; a grana IMG, restyling dell'intera immagine (schizzo, fotorealismo). | ELM, PAR, IMG · Emilio | Martino 2025; Bateman et al. 2010; Lo et al. 2022 (3D); Lan e Liu 2025 (stylized effect on data marks) |
+| UNREQ_NCE | New chart elements | Elementi grafici o di dati non richiesti: barre, fette, punti, linee, serie, forme. In GENERATE vale per elementi di tipo diverso da quello richiesto. Integrità dei dati. | ELM, PAR · Emilio | Tesi 2025; Keck e Stöckl 2026; Yosef et al. 2025 (Missing/Extra Objects) |
+| UNREQ_NTA | New text or annotations | Testo non richiesto fuori dalla legenda: etichette, numeri, titoli, note; anche una legenda comparsa dove prima non c'era, se corrisponde al grafico. Le voci in più in una legenda che c'era già passano a LGND_ALT. | ELM, PAR · Emilio modificato | Tesi 2025 |
+| UNREQ_NDE | New decorations or details | Effetto 3D, ombre, gradienti, texture, icone, cornici o griglie aggiunte; a grana IMG, restyling dell'intera immagine (schizzo, fotorealismo). | ELM, PAR, IMG · Emilio | Tesi 2025; Bateman et al. 2010; Lo et al. 2022 (3D); Lan e Liu 2025 (stylized effect on data marks) |
 
 ### 4.4 COLOR · Colour errors
 
@@ -164,9 +164,9 @@ Luogo: esecuzione, tranne ECE (effetto collaterale). Domanda: *Is any colouring 
 
 | Codice | Etichetta EN | Definizione operativa ed esempio | Grana · stato | Fonti |
 |---|---|---|---|---|
-| COLOR_WHP | Wrong hue or palette | Il bersaglio ha una tinta o una palette diversa da quella richiesta; in GENERATE, i nuovi elementi non seguono la palette esistente. Vedi la nota di protocollo in §5.2. | ELM, PAR · Emilio | Martino 2025; Chefer et al. 2023 (attribute binding) |
-| COLOR_ICA | Colour applied only partially | Solo parte del bersaglio è ricolorata: per esempio 4 barre su 10 (PAR), oppure una sola barra colorata a metà (ELM). | ELM, PAR · Emilio | Martino 2025 |
-| COLOR_ECE | Elements outside the target recoloured | Cambia colore qualcosa fuori dal bersaglio: assi, sfondo, testi, altri marchi. A grana IMG include la dominante cromatica globale (il bianco che vira al crema). | ELM, PAR, IMG · Emilio modificato | Martino 2025; Yan et al. 2025 (dominante calda, preprint) |
+| COLOR_WHP | Wrong hue or palette | Il bersaglio ha una tinta o una palette diversa da quella richiesta; in GENERATE, i nuovi elementi non seguono la palette esistente. Vedi la nota di protocollo in §5.2. | ELM, PAR · Emilio | Tesi 2025; Chefer et al. 2023 (attribute binding) |
+| COLOR_ICA | Colour applied only partially | Solo parte del bersaglio è ricolorata: per esempio 4 barre su 10 (PAR), oppure una sola barra colorata a metà (ELM). | ELM, PAR · Emilio | Tesi 2025 |
+| COLOR_ECE | Elements outside the target recoloured | Cambia colore qualcosa fuori dal bersaglio: assi, sfondo, testi, altri marchi. A grana IMG include la dominante cromatica globale (il bianco che vira al crema). | ELM, PAR, IMG · Emilio modificato | Tesi 2025; Yan et al. 2025 (dominante calda, preprint) |
 | COLOR_IND | Categories no longer distinguishable | Dopo la modifica due categorie o serie diverse hanno colori troppo simili per essere distinte: si perde la corrispondenza colore-categoria. Controllabile in automatico con la differenza di colore fra categorie. | PAR · nuovo | Lo et al. 2022 (Indistinguishable Colors); Lan e Liu 2025; Szafir 2018 |
 
 ### 4.5 LAYOUT · Layout and geometry
@@ -177,15 +177,15 @@ CIS, CSE ed ESE sono fusi in LAYOUT_SIZ (deciso il 22 settembre): con la grana, 
 
 | Codice | Etichetta EN | Definizione operativa ed esempio | Grana · stato | Fonti |
 |---|---|---|---|---|
-| LAYOUT_SIZ | Size or proportions changed | Cambia la scala senza cambiare i valori: tela ridimensionata, zoom, proporzioni alterate (IMG, era CIS); barre più larghe, marker o spessori diversi, riquadro della legenda ridimensionato (ELM o PAR, erano CSE ed ESE non testuali). | IMG, ELM, PAR · Emilio, fusione | Martino 2025; Lo et al. 2022 (Inappropriate Aspect Ratio); Lan e Liu 2025 (stretched imagery); Yan et al. 2025 (proporzioni, preprint) |
+| LAYOUT_SIZ | Size or proportions changed | Cambia la scala senza cambiare i valori: tela ridimensionata, zoom, proporzioni alterate (IMG, era CIS); barre più larghe, marker o spessori diversi, riquadro della legenda ridimensionato (ELM o PAR, erano CSE ed ESE non testuali). | IMG, ELM, PAR · Emilio, fusione | Tesi 2025; Lo et al. 2022 (Inappropriate Aspect Ratio); Lan e Liu 2025 (stretched imagery); Yan et al. 2025 (proporzioni, preprint) |
 | LAYOUT_TRN | Shifted, rotated or mirrored | Trasformazione rigida senza ridimensionamento: tutto il contenuto traslato, ruotato o specchiato (IMG); un elemento spostato o disallineato (ELM), oppure alcuni (PAR). Se lo spostamento cambia un valore letto vale LAYOUT_VAL; se riguarda testo, TEXT_MOV. | IMG, ELM, PAR · nuovo | Zitová e Flusser 2003; Yosef et al. 2025 (Placement); Lo et al. 2022 (Misalignment); Yan et al. 2025 (preservazione del contenuto, preprint) |
 | LAYOUT_CRP | Cropped or cut off at the border | Parte del grafico tagliata al bordo della tela (IMG), oppure uno o più elementi che escono dalla tela o dall'area del grafico (ELM, PAR). | IMG, ELM, PAR · nuovo | Lan e Liu 2025 (exceeding the canvas, cut-off imagery); Lo et al. 2022 (Plotting Out of Chart); Chen et al. 2025 (overflow); Yan et al. 2025 (ritaglio automatico, preprint) |
 | LAYOUT_OVL | Elements overlap or hide each other | Elementi che ora si sovrappongono e si nascondono: barra nuova sopra una esistente, etichette sopra i marchi, legenda sopra i dati. Prevale su TRN e TEXT_MOV quando lo spostamento produce occlusione. | ELM, PAR · nuovo | Lan e Liu 2025 (overlapping data marks); Lo et al. 2022 (Overplotting, Cluttering, Illegible Text); Chen et al. 2025; Pan et al. 2025 (preprint); Ellis e Dix 2007 |
-| LAYOUT_SCH | Shape or mark type changed | Cambia la forma o il tipo di marchio: barre arrotondate o cilindriche, simbolo dei punti diverso, spezzata che diventa curva, torta che diventa ciambella. | ELM, PAR · Emilio | Martino 2025; Munzner 2014 (la forma come canale) |
+| LAYOUT_SCH | Shape or mark type changed | Cambia la forma o il tipo di marchio: barre arrotondate o cilindriche, simbolo dei punti diverso, spezzata che diventa curva, torta che diventa ciambella. | ELM, PAR · Emilio | Tesi 2025; Munzner 2014 (la forma come canale) |
 | LAYOUT_WOB | Wobbly or distorted geometry | Stessa forma, geometria irregolare: bordi ondulati o tremolanti, linee non più dritte, contorni deformati, spesso solo su una parte dell'elemento. Non è solo estetica: la resa irregolare peggiora il confronto fra aree (Wood et al. 2012). | ELM, PAR, IMG · nuovo | Wood et al. 2012; Yosef et al. 2025 (Shape/Proportion, Edges); Lan e Liu 2025 (irregular segmentation/shaping) |
 | LAYOUT_VAL | Plotted values changed | Cambia la geometria che codifica i valori: lunghezza delle barre, angolo delle fette, posizione dei punti, vertici delle linee. Il grafico ora dice numeri diversi. Prevale su SIZ, TRN e SCH. Integrità dei dati. | ELM, PAR · nuovo | Lo et al. 2022 (Misrepresentation); Lan e Liu 2025 (data-visual disproportion); Kindlmann e Scheidegger 2014; Munzner 2014; Li et al. 2025 (preprint) |
 | LAYOUT_MRM | Data marks missing | Marchi di dati spariti senza richiesta (EDIT, GENERATE) o in numero superiore al richiesto (DELETE). Integrità dei dati. | ELM, PAR · nuovo | Yosef et al. 2025 (Missing/Extra Objects); Keck e Stöckl 2026 (grafici incompleti) |
-| LAYOUT_GFR | Axes, gridlines or frame removed | Rimosse le strutture di riferimento: linee degli assi, tacche, griglia, cornice. | ELM, PAR · Emilio | Martino 2025; Lo et al. 2022 (Missing Axis, Missing Axis Ticks); Lan e Liu 2025 (lack of scales) |
+| LAYOUT_GFR | Axes, gridlines or frame removed | Rimosse le strutture di riferimento: linee degli assi, tacche, griglia, cornice. | ELM, PAR · Emilio | Tesi 2025; Lo et al. 2022 (Missing Axis, Missing Axis Ticks); Lan e Liu 2025 (lack of scales) |
 
 ### 4.6 LGND · Legend
 
@@ -194,7 +194,7 @@ Luogo: effetto collaterale, tranne OUT (esecuzione: l'aggiornamento implicito no
 | Codice | Etichetta EN | Definizione operativa ed esempio | Grana · stato | Fonti |
 |---|---|---|---|---|
 | LGND_MIS | Legend missing | La legenda presente in BEFORE manca in AFTER. | ELM · Emilio, da MO | Lo et al. 2022 (Missing Legend); Lan e Liu 2025 (lack of legends) |
-| LGND_OUT | Legend not updated | La legenda non riflette la modifica: nuova serie assente, campione ancora del vecchio colore, categoria cancellata ancora elencata. Integrità dei dati. | ELM · Emilio, da MO | Martino 2025 (LEG_MO, regola AVA-002); Lan e Liu 2025 (legend-visualization inconsistency); Li et al. 2025 (preprint) |
+| LGND_OUT | Legend not updated | La legenda non riflette la modifica: nuova serie assente, campione ancora del vecchio colore, categoria cancellata ancora elencata. Integrità dei dati. | ELM · Emilio, da MO | Tesi 2025 (LEG_MO, regola AVA-002); Lan e Liu 2025 (legend-visualization inconsistency); Li et al. 2025 (preprint) |
 | LGND_ALT | Legend changed, no longer matches | La legenda cambia per conto suo: voci cambiate, aggiunte, duplicate, riordinate o colori scambiati, e non corrisponde più ai marchi. Integrità dei dati. | ELM · nuovo | Lo et al. 2022 (Confusing Legend); Lan e Liu 2025 (legend-visualization inconsistency) |
 
 ### 4.7 TEXT · Text
@@ -205,11 +205,11 @@ FCH passa da LAYOUT a TEXT (deciso il 22 settembre): così TEXT raccoglie tutte 
 
 | Codice | Etichetta EN | Definizione operativa ed esempio | Grana · stato | Fonti |
 |---|---|---|---|---|
-| TEXT_MIS | Text missing | Testo sparito: etichette, valori, titoli, numeri delle tacche. | ELM, PAR · Emilio, da LDM | Martino 2025; Lo et al. 2022 (Missing Value Labels, Missing Axis Title); Lan e Liu 2025 (lack of labels) |
-| TEXT_MOV | Text moved or detached | Testo spostato o staccato dal suo elemento, oppure attaccato all'elemento sbagliato. | ELM, PAR · Emilio, da LDM | Martino 2025; Lan e Liu 2025 (wrong label placement); Lo et al. 2022 (Misalignment) |
+| TEXT_MIS | Text missing | Testo sparito: etichette, valori, titoli, numeri delle tacche. | ELM, PAR · Emilio, da LDM | Tesi 2025; Lo et al. 2022 (Missing Value Labels, Missing Axis Title); Lan e Liu 2025 (lack of labels) |
+| TEXT_MOV | Text moved or detached | Testo spostato o staccato dal suo elemento, oppure attaccato all'elemento sbagliato. | ELM, PAR · Emilio, da LDM | Tesi 2025; Lan e Liu 2025 (wrong label placement); Lo et al. 2022 (Misalignment) |
 | TEXT_COR | Text garbled or misspelled | Caratteri alterati: lettere inventate, refusi, pseudo-scrittura, glifi mezzi cancellati. Nel judge v1 finiva in ARTIFACT. | ELM, PAR · nuovo | Liu et al. 2023; Lan e Liu 2025 (typo/grammatical error); Lo et al. 2022 (Illegible Text) |
 | TEXT_VAL | Text readable but content changed | Testo leggibile ma diverso: numeri delle tacche, valori, nomi di categoria, titolo. Integrità dei dati. | ELM, PAR · nuovo | Lo et al. 2022 (Inconsistent Tick Labels, Inconsistent Value Labels); Keck e Stöckl 2026 |
-| TEXT_FCH | Font changed | Cambia la tipografia: famiglia, peso, stile o dimensione del testo. | ELM, PAR · Emilio, da LAYOUT | Martino 2025 (LSE_FCH e parte testuale di LSE_ESE) |
+| TEXT_FCH | Font changed | Cambia la tipografia: famiglia, peso, stile o dimensione del testo. | ELM, PAR · Emilio, da LAYOUT | Tesi 2025 (LSE_FCH e parte testuale di LSE_ESE) |
 
 ### 4.8 QUALITY · Image quality
 
@@ -217,7 +217,7 @@ Luogo: effetto collaterale. Domanda invariata: *Did the image lose quality (blur
 
 | Codice | Etichetta EN | Definizione operativa ed esempio | Grana · stato | Fonti |
 |---|---|---|---|---|
-| QUALITY_LOL | Overall quality loss | Perdita di qualità diffusa: sfocatura, risoluzione minore, pixel visibili, compressione, rumore, eccesso di nitidezza. | IMG, ELM, PAR · Emilio | Martino 2025; Yosef et al. 2025 (Blur/Fuzziness, Resolution, Texture) |
+| QUALITY_LOL | Overall quality loss | Perdita di qualità diffusa: sfocatura, risoluzione minore, pixel visibili, compressione, rumore, eccesso di nitidezza. | IMG, ELM, PAR · Emilio | Tesi 2025; Yosef et al. 2025 (Blur/Fuzziness, Resolution, Texture) |
 | QUALITY_ART | Local artifacts or residue | Artefatti locali: macchie, aloni, contorni fantasma o residui di ciò che è stato rimosso o modificato, glitch. Nel judge v1 era ARTIFACT. | ELM, PAR · nuovo | Yosef et al. 2025; Liang et al. 2024; Zhang et al. 2022; Lan e Liu 2025 (glitch); Lo et al. 2022 (Plotting Error) |
 
 ## 5. Regole di codifica
@@ -430,7 +430,7 @@ Il 30 ottobre, dalla dry run:
 - **Clausola di salvaguardia di DELETE e GENERATE**: si giudica sull'operazione principale, NOACT si codifica anche quando un N sbagliato autorizzava a non fare nulla; le coppie con clausola attiva sono una covariata (§5.2). Ai rater lo dice un riquadro sotto la richiesta.
 - **Regola pie-DELETE confermata** (§5.2), con le percentuali sulle fette; ai rater lo dice il riquadro sotto la richiesta, solo sulle coppie pie-DELETE.
 - **Legenda comparsa dove non c'era**: UNREQ_NTA se corrisponde ai marchi, LGND_ALT se non corrisponde (§5.1, regola 4; aiuti di UNREQ_NTA e LGND nello strumento).
-- **Sigle dei sottotipi**: restano quelle della tesi di Emilio. Il rater non le vede, e tenerle conserva il confronto diretto con il suo esperimento.
+- **Sigle dei sottotipi**: restano quelle della tesi. Il rater non le vede, e tenerle conserva il confronto diretto con il suo esperimento.
 - **Integrità dei dati**: indice derivato dai sei sottotipi di §3.2, non nona famiglia. Una nona famiglia conterebbe due volte gli stessi difetti, romperebbe la mutua esclusività e allungherebbe la sessione. Colonna `data_integrity` nell'export.
 
 Chiuse da decisioni prese altrove:
@@ -466,7 +466,7 @@ DOI verificati il 22 settembre 2026 via Crossref o doi.org (titolo, autori, anno
 - Liang Y., He J., Li G., et al. (2024). Rich Human Feedback for Text-to-Image Generation. *CVPR 2024*, 19401-19411. doi:10.1109/CVPR52733.2024.01835
 - Liu R., Garrette D., Saharia C., Chan W., Roberts A., Narang S., Blok I., Mical R., Norouzi M., Constant N. (2023). Character-Aware Models Improve Visual Text Rendering. *Proceedings of ACL 2023*, 16270-16297. doi:10.18653/v1/2023.acl-long.900
 - Lo L. Y.-H., Gupta A., Shigyo K., Wu A., Bertini E., Qu H. (2022). Misinformed by Visualization: What Do We Learn From Misinformative Visualizations? *Computer Graphics Forum* 41(3), 515-525. doi:10.1111/cgf.14559
-- Martino E. (2025). *Control, Avoid, Fix! A Framework to support Visual Dashboard Mockup Design and Editing through Generative AI*. Tesi magistrale, Sapienza Università di Roma (relatore M. Angelini). Tabella A1 e Tabelle 4.1-4.3. Fonte interna.
+- Tesi magistrale (2025), riferimento omesso per la revisione in doppio cieco. Tabella A1 e Tabelle 4.1-4.3. Fonte interna.
 - Munzner T. (2014). *Visualization Analysis and Design*. CRC Press. doi:10.1201/b17511
 - Nickerson R. C., Varshney U., Muntermann J. (2013). A method for taxonomy development and its application in information systems. *European Journal of Information Systems* 22(3), 336-359. doi:10.1057/ejis.2012.26
 - Oppenheimer D. M., Meyvis T., Davidenko N. (2009). Instructional manipulation checks: Detecting satisficing to increase statistical power. *Journal of Experimental Social Psychology* 45(4), 867-872. doi:10.1016/j.jesp.2009.03.009
@@ -525,7 +525,7 @@ Corrispondenza fra le etichette usate nei corpus annotati e i nostri sottotipi. 
 
 ## Appendice B · Conteggi di Emilio per operazione
 
-Codici v1, quelli della tesi di Emilio (la conversione alle radici nuove è in §6.1). Item (su 11 per operazione) in cui il sottotipo è segnato nel foglio Errors table. Rigenerabili da `fewshot_pack/errors_matrix.csv`, prodotto da `extract_emilio_annotations.py`, con un conteggio dei flag `True` per sottotipo e operazione.
+Codici v1, quelli della tesi (la conversione alle radici nuove è in §6.1). Item (su 11 per operazione) in cui il sottotipo è segnato nel foglio Errors table. Rigenerabili da `fewshot_pack/errors_matrix.csv`, prodotto da `extract_emilio_annotations.py`, con un conteggio dei flag `True` per sottotipo e operazione.
 
 | Sottotipo | Color Change | Generate | Delete | Totale |
 |---|---|---|---|---|

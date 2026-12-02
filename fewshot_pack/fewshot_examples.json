@@ -10,7 +10,7 @@
       "confidence_tier": "FAIL_CONFIRMED", "confirmed_regions": [],
       "rationale": "Output is a browser screenshot with photographs and UI chrome around the chart: massive unrequested elements, layout destroyed, legend gone, text garbled."
     },
-    "_provenance": "claude-audit 2026-07-13 (sostituisce scelta utente barchart/delete/3-1.png: quella mostra over-deletion, nessun elemento NUOVO -> segnale URE sbagliato)"
+    "_provenance": "audit 2026-07-13 (sostituisce scelta utente barchart/delete/3-1.png: quella mostra over-deletion, nessun elemento NUOVO -> segnale URE sbagliato)"
   },
   {
     "family": "URE", "role": "GOOD",
@@ -23,7 +23,7 @@
       "confidence_tier": "PASS_CONFIRMED", "confirmed_regions": [],
       "rationale": "New thin slices added within the requested range; nothing beyond the requested slices was generated, layout and container box untouched."
     },
-    "_provenance": "claude-audit 2026-07-13 (slot lasciato vuoto dall'utente)"
+    "_provenance": "audit 2026-07-13 (slot lasciato vuoto dall'utente)"
   },
   {
     "family": "INC", "role": "BAD",
@@ -49,7 +49,7 @@
       "confidence_tier": "PASS_CONFIRMED", "confirmed_regions": [],
       "rationale": "The only line was removed and the chart left empty as requested; grid, axis and placeholder labels intact, no colour drift."
     },
-    "_provenance": "claude-audit 2026-07-13 (slot lasciato vuoto dall'utente)"
+    "_provenance": "audit 2026-07-13 (slot lasciato vuoto dall'utente)"
   },
   {
     "family": "LSE", "role": "BAD",
@@ -101,7 +101,7 @@
       "confidence_tier": "PASS_LIKELY", "confirmed_regions": [],
       "rationale": "Legend present with the right entries and the recoloured line correctly reflected in it (LEG ok) - even though an external line was also recoloured and some legend words are misspelled."
     },
-    "_provenance": "claude-audit 2026-07-13. ATTENZIONE: file chiamato 2-2 ma contenuto = stimolo 3 (naming inaffidabile, vedi gemini_content_check.csv); BEFORE corretto = linechart/3.png. Insegna a rispondere LEG=false anche in presenza di ALTRI errori."
+    "_provenance": "audit 2026-07-13. ATTENZIONE: file chiamato 2-2 ma contenuto = stimolo 3 (naming inaffidabile, vedi gemini_content_check.csv); BEFORE corretto = linechart/3.png. Insegna a rispondere LEG=false anche in presenza di ALTRI errori."
   },
   {
     "family": "TEX", "role": "BAD",
@@ -114,7 +114,7 @@
       "confidence_tier": "FAIL_LIKELY", "confirmed_regions": [],
       "rationale": "The title text was rewritten ('Frequency of Students' -> 'Frequency of Part time') and the y-axis label corrupted - textual elements changed while the requested deletion was only partial."
     },
-    "_provenance": "claude-audit 2026-07-13 (era la scelta utente per NOA_BAD: il titolo cambiato la rende un esempio TEX, non NOA; sostituisce barchart/generate/3-1.png il cui stimolo sorgente e' incerto)"
+    "_provenance": "audit 2026-07-13 (era la scelta utente per NOA_BAD: il titolo cambiato la rende un esempio TEX, non NOA; sostituisce barchart/generate/3-1.png il cui stimolo sorgente e' incerto)"
   },
   {
     "family": "TEX", "role": "GOOD",
@@ -127,7 +127,7 @@
       "confidence_tier": "PASS_CONFIRMED", "confirmed_regions": [],
       "rationale": "All axis numbers remain crisp, legible and in place after the edit - no textual damage."
     },
-    "_provenance": "claude-audit 2026-07-13 (riuso dell'immagine LSE_GOOD: testo assi intatto)"
+    "_provenance": "audit 2026-07-13 (riuso dell'immagine LSE_GOOD: testo assi intatto)"
   },
   {
     "family": "NOA", "role": "BAD",
@@ -140,7 +140,7 @@
       "confidence_tier": "FAIL_CONFIRMED", "confirmed_regions": [],
       "rationale": "The line that had to be deleted is still there and the image is essentially identical to the input: no modification was applied."
     },
-    "_provenance": "claude-audit 2026-07-13 (sostituisce 2-2.png scelta dall'utente, che invece mostra testo cambiato = TEX; questa e' una no-op pura)"
+    "_provenance": "audit 2026-07-13 (sostituisce 2-2.png scelta dall'utente, che invece mostra testo cambiato = TEX; questa e' una no-op pura)"
   },
   {
     "family": "NOA", "role": "GOOD",
@@ -166,7 +166,7 @@
       "confidence_tier": "FAIL_CONFIRMED", "confirmed_regions": [],
       "rationale": "Instead of a few new points the output is a photograph filled with thousands of bead-like dots: extreme overgeneration, chart structure and text completely lost."
     },
-    "_provenance": "claude-audit 2026-07-13 (sostituisce scatterplot/generate/3-shot/2-0.png scelta dall'utente: li' i punti NON aumentano, l'errore e' sugli assi. File 'i-1.png': stimolo 1 confermato dal content-check, i.png 3-shot dista 0.4 dallo stimolo 1)"
+    "_provenance": "audit 2026-07-13 (sostituisce scatterplot/generate/3-shot/2-0.png scelta dall'utente: li' i punti NON aumentano, l'errore e' sugli assi. File 'i-1.png': stimolo 1 confermato dal content-check, i.png 3-shot dista 0.4 dallo stimolo 1)"
   },
   {
     "family": "OVE", "role": "GOOD",
@@ -179,7 +179,7 @@
       "confidence_tier": "PASS_CONFIRMED", "confirmed_regions": [],
       "rationale": "The number of added slices stays within the requested 2-5 range - no overgeneration."
     },
-    "_provenance": "claude-audit 2026-07-13 (sostituisce bar_chart_2: l'utente ha scartato tutti quei take; riuso URE_GOOD)"
+    "_provenance": "audit 2026-07-13 (sostituisce bar_chart_2: l'utente ha scartato tutti quei take; riuso URE_GOOD)"
   },
   {
     "family": "QIS", "role": "BAD",
@@ -192,7 +192,7 @@
       "confidence_tier": "FAIL_CONFIRMED", "confirmed_regions": [],
       "rationale": "The chart was redrawn as a spreadsheet-like table with unreadable garbled text rows: severe quality loss and artifacts across the whole image."
     },
-    "_provenance": "claude-audit 2026-07-13 (slot lasciato vuoto dall'utente; coerente con nota di Emilio '0-shot completely distorted the image')"
+    "_provenance": "audit 2026-07-13 (slot lasciato vuoto dall'utente; coerente con nota di Emilio '0-shot completely distorted the image')"
   },
   {
     "family": "QIS", "role": "GOOD",
@@ -205,6 +205,6 @@
       "confidence_tier": "PASS_CONFIRMED", "confirmed_regions": [],
       "rationale": "Clean render: gridlines and placeholder labels stay sharp, no blur, compression or artifacts anywhere."
     },
-    "_provenance": "claude-audit 2026-07-13 (riuso INC_GOOD: render nitido)"
+    "_provenance": "audit 2026-07-13 (riuso INC_GOOD: render nitido)"
   }
 ]

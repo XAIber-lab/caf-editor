@@ -9,8 +9,7 @@ https://github.com/user-attachments/assets/19e71696-11e7-40c8-863b-1f110d3cd06d
 
 Replication material for the study on natural language editing of data visualization
 mockups and the CAF loop (Control, Avoid, Fix), and for CAFE, the editor that puts the
-loop in the hands of a designer. Submitted to EuroVis 2027, where the paper cites this
-repository as `github.com/xaiberlab/caf-editor`.
+loop in the hands of a designer.
 
 This repository is generated from the private working repository. Do not edit files
 here by hand: changes are overwritten at the next sync.
@@ -69,5 +68,4 @@ server, or `--backend openai` with `OPENAI_API_KEY` in the environment.
 
 ## Status
 
-Work in progress until the submission. Numbers in the paper come from the scripts in
-this repository; every claim has its CSV.
+Numbers in the paper come from the scripts in this repository; every claim has its CSV.

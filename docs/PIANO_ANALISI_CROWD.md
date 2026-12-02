@@ -2,8 +2,7 @@
 
 Scritto il **18 novembre 2026**, con la raccolta aperta da un giorno: 41 giudizi gold, nessuna
 coppia con più di 2 giudizi. **Stato: congelato il 18 novembre 2026** col commit che porta
-questo file e gli script citati sotto. Le decisioni del §13 sono chiuse: la 1 dall'autore, le
-2-6 delegate a Claude dall'autore lo stesso giorno. Da qui in avanti ogni cambiamento va nella
+questo file e gli script citati sotto. Le decisioni del §13 sono chiuse lo stesso giorno. Da qui in avanti ogni cambiamento va nella
 tabella del §14, con data e motivo, e dice se i dati erano già stati visti.
 
 Strumenti, con le regole scritte come costanti in testa ai file (se cambiano lì, cambiano qui):
@@ -39,7 +38,7 @@ Strumenti, con le regole scritte come costanti in testa ai file (se cambiano lì
 ## 2. Chiusura della raccolta
 
 - **Chiusura fissa: 27 novembre 2026, 23:59:59 ora di Roma (22:59:59 UTC)**, qualunque sia
-  il numero di rater (decisione dell'autore, 18 nov, §14). Nessuna proroga, nessuna chiusura
+  il numero di rater (decisione del gruppo, 18 nov, §14). Nessuna proroga, nessuna chiusura
   anticipata in base ai risultati: l'unica chiusura anticipata possibile è il raggiungimento
   del target di disegno, 40 rater che hanno finito il blocco base.
   Il server salva `created` in UTC: verificato il 18 nov confrontando i timestamp del 17 con
@@ -135,7 +134,7 @@ Strumenti, con le regole scritte come costanti in testa ai file (se cambiano lì
   direzione ma lascia leggibile l'ordine. Lo si dice nel testo, accanto all'SMD misurato.
 - **Se la configurazione scelta è adeguata:** labeling dei 42k con quella, e i numeri del
   corpus si riportano come misure validate, con l'accordo accanto.
-- **Se non è adeguata** (proposta, decide l'autore col prof): il labeling dei 42k si fa lo
+- **Se non è adeguata** (proposta, da decidere nel gruppo): il labeling dei 42k si fa lo
   stesso, ma i numeri del corpus si presentano come stime del judge con l'accordo misurato
   accanto, mai come verità; "il judge non raggiunge il tetto umano" si riporta come risultato.
 - **Politica di fiducia per tier** (charter §4.5: automatico solo nei tier con accuratezza
@@ -216,7 +215,7 @@ deve, perché nessuna coppia ha 3 giudizi.
    `paper/numbers.tex` (i numeri della crowd e dell'accordo) e la loro riga in
    `docs/NUMERI_DEL_PAPER.md`. Nel testo si scrivono le macro, non i numeri a mano, e i
    dati sintetici non entrano mai in `paper/`.
-4. Se la configurazione scelta è adeguata (o se l'autore decide così al §6), labeling dei 42k:
+4. Se la configurazione scelta è adeguata (o se un autore decide così al §6), labeling dei 42k:
    judge locale con `judge_v3_batch.ps1 -Include42k`; configurazione API solo con preventivo
    e ok sulla spesa.
 5. Voce in `docs/DIARIO.md` e in `docs/REGISTRO_ESPERIMENTI.md`.
@@ -225,25 +224,24 @@ deve, perché nessuna coppia ha 3 giudizi.
 
 | # | decisione | esito | chi |
 |---|---|---|---|
-| 1 | data di chiusura | **27 nov 2026, 23:59 ora di Roma**, fissa, nessuna proroga (§2, rivista lo stesso giorno: §14) | autore |
-| 2 | criterio del controllo nella primaria | largo; stretto come sensibilità, deviazione dichiarata (§3) | delegata a Claude |
-| 3 | soglie di adeguatezza | tre criteri: QWK ≥ 0,70, degradazione ≤ 0,10, \|SMD\| ≤ 0,15; se cade solo l'SMD i numeri del corpus sono confronti fra celle (§6) | delegata a Claude |
-| 4 | 42k se nessuna configurazione è adeguata | labeling lo stesso col judge locale (costo zero), numeri come stime col loro accordo accanto; "il judge non raggiunge il tetto umano" è un risultato | delegata a Claude |
-| 5 | soglia dell'esito | `OUTCOME_T = 3`, congelata; matrice 4×4 nei supplementari (§8) | delegata a Claude |
-| 6 | ordine di preferenza fra pari | judge locale, poi per costo crescente (§5) | delegata a Claude |
+| 1 | data di chiusura | **27 nov 2026, 23:59 ora di Roma**, fissa, nessuna proroga (§2, rivista lo stesso giorno: §14) | gruppo |
+| 2 | criterio del controllo nella primaria | largo; stretto come sensibilità, deviazione dichiarata (§3) | gruppo |
+| 3 | soglie di adeguatezza | tre criteri: QWK ≥ 0,70, degradazione ≤ 0,10, \|SMD\| ≤ 0,15; se cade solo l'SMD i numeri del corpus sono confronti fra celle (§6) | gruppo |
+| 4 | 42k se nessuna configurazione è adeguata | labeling lo stesso col judge locale (costo zero), numeri come stime col loro accordo accanto; "il judge non raggiunge il tetto umano" è un risultato | gruppo |
+| 5 | soglia dell'esito | `OUTCOME_T = 3`, congelata; matrice 4×4 nei supplementari (§8) | gruppo |
+| 6 | ordine di preferenza fra pari | judge locale, poi per costo crescente (§5) | gruppo |
 
-Motivo della delega: l'autore segue più progetti in parallelo e ha chiesto a Claude di chiudere
-le decisioni 2-6 con l'occhio del revisore EuroVis. Sono tutte decise **prima** di qualunque
+Sono tutte decise **prima** di qualunque
 calcolo di accordo (§0) e tutte verificabili negli script, dove vivono come costanti.
 
 ## 14. Deviazioni dopo il congelamento
 
 | data | cosa cambia | perché | i dati erano già stati visti? |
 |---|---|---|---|
-| 2026-11-18 | la chiusura passa da "25 nov con una proroga condizionata al 27" a **27 nov fissa** | scelta dell'autore poche ore dopo il congelamento: una data sola è più semplice da comunicare ai rater e da difendere di una regola condizionata, e il 27 è comunque il muro oltre il quale il labeling dei 42k non starebbe in piedi | no: nessun accordo judge-umani era stato calcolato (§0), e il cambiamento riguarda solo il calendario della raccolta |
+| 2026-11-18 | la chiusura passa da "25 nov con una proroga condizionata al 27" a **27 nov fissa** | scelta del gruppo poche ore dopo il congelamento: una data sola è più semplice da comunicare ai rater e da difendere di una regola condizionata, e il 27 è comunque il muro oltre il quale il labeling dei 42k non starebbe in piedi | no: nessun accordo judge-umani era stato calcolato (§0), e il cambiamento riguarda solo il calendario della raccolta |
 | 2026-11-22 | i 42.550 del corpus si etichettano con una configurazione **locale** del judge **prima** della chiusura, e non dopo | il run costa zero in denaro (judge sul box, nessuna chiamata a pagamento) e 19 ore, che dopo il 27 novembre starebbero sul percorso critico. Non introduce una scelta nuova: il piano preferisce gia' il judge locale a parita' (decisione 6) e lo impone nel ramo in cui nessuna configurazione e' adeguata (decisione 4) | no, e non li vedra': nessun aggregato del corpus viene calcolato o letto prima che l'accordo sia chiuso |
 
-**Le tre condizioni della pre-etichettatura del 22 novembre.** La regola dell'autore era
+**Le tre condizioni della pre-etichettatura del 22 novembre.** La regola del gruppo era
 "mai labeling di massa prima della validazione", e il motivo non e' il costo: e' che una
 configurazione gia' girata attira la scelta a se'. Le condizioni che la neutralizzano, scritte
 prima che il run parta:

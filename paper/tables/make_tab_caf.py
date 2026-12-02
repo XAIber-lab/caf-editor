@@ -53,7 +53,8 @@ def acts_as(mode, rule, fix_kinds):
     if kinds == {"local"}:
         return "local, no image model"
     if kinds == {"prompt"}:
-        return "follow-up prompt"
+        # TCV-001 keeps its catalog name, but the prototype has no OCR stage (paper Sec. 4.3)
+        return "follow-up prompt" + (", no OCR stage" if rule["id"] == "TCV-001" else "")
     return " and ".join(sorted({"local": "local", "prompt": "follow-up prompt"}[k] for k in kinds))
 
 

@@ -6,7 +6,7 @@ personale di ripresa), assegnazione BREADTH-FIRST (sempre le coppie col minor
 numero di giudizi, variando le 24 celle encoding x operazione x shot dentro il
 blocco), 3 giudizi per coppia come obiettivo.
 
-Rework 2026-09-28 (sync col prof + chiusura della tassonomia):
+Rework 2026-09-28 (sync nel gruppo + chiusura della tassonomia):
   - tassonomia v2 da `taxonomy.py`: radici parlanti (NOACT, OVERGEN, UNREQ,
     COLOR, LAYOUT, LGND, TEXT, QUALITY), 29 sottotipi, grana IMG/ELM/PAR;
   - a ogni famiglia Yes si aprono le checkbox dei sottotipi, e a ogni

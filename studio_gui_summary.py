@@ -78,7 +78,7 @@ def avoid_lint(richiesta):
 
 # Eventi che non sono gesti della persona: il progetto si prepara ore prima della sessione.
 # Eventi che non sono gesti del partecipante: la preparazione dello studio e
-# l'esportazione dei log, che l'autore scarica a seduta chiusa. Tenendo dentro
+# l'esportazione dei log, che un autore scarica a seduta chiusa. Tenendo dentro
 # l'export, la sessione baseline di P02 risultava di 131,8 minuti invece di 5,1.
 PREPARAZIONE = {"project_created", "parsed", "study_prepared", "export"}
 
@@ -246,7 +246,7 @@ def tabella_tex(righe, sus, path):
            r"outcome.}",
            r"\label{tab:study}",
            r"\footnotesize",
-           # 29 nov: minutes dropped at the author's request. The sessions were interrupted
+           # Minutes dropped: the sessions were interrupted
            # by external events, so wall-clock time does not measure the work.
            r"\begin{tabular}{lccrr}", r"\toprule",
            r"participant & accepted acc. & iterations & warn. & SUS \\",

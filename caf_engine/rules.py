@@ -1,6 +1,6 @@
 """CAF rule catalog (Control, Avoid, Fix).
 
-Rule IDs, families and names follow E. Martino's thesis (2025), Tables 4.1-4.3.
+Rule IDs, families and names follow a 2025 master's thesis, Tables 4.1-4.3.
 `clause` is the text that Control appends to the designer's request; Avoid
 rules are linters (see avoid.py); Fix rules are corrective actions (see fix.py).
 `default` = enabled when a project starts in the CAF condition.

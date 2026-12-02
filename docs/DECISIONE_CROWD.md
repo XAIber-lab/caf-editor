@@ -1,6 +1,6 @@
 # Crowd: quante coppie, quanti utenti, quanto dura
 
-**Progetto AiAM** · Matteo Filosa · 8 ottobre 2026, rivisto il 5 novembre · deciso: 40 utenti, 12 coppie a testa, 5 giudizi per coppia
+**Progetto AiAM** · 8 ottobre 2026, rivisto il 5 novembre · deciso: 40 utenti, 12 coppie a testa, 5 giudizi per coppia
 
 Rigenerabile con `python crowd_sizing.py --decision`. Dettaglio e fonti: `DIMENSIONAMENTO_CROWD.md`.
 
@@ -14,7 +14,7 @@ Fino all'8 ottobre: 9 schermate = 8 coppie gold + 1 controllo di attenzione. L'8
 
 - **classi = 24 celle** (4 encoding × 3 operazioni × 2 shot). La famiglia di errore non è una classe: è l'esito, non si campiona. Copertura *pura delle sottoclassi*: ogni encoding, operazione e famiglia coperti da soli, non ogni incrocio (encoding × LGND con 10 positivi ciascuno vorrebbe 660 coppie, il gold ne ha 432).
 - **r = coppie per cella**, dalla statistica: r = 10 dà ±0,10 sull'accordo per encoding (la sottoclasse più piccola, 6r coppie); LGND (6,1%) vuole r ≥ 7 per 10 positivi, r ≥ 14 per 20 (kappa); il gold pone r ≤ 18.
-- **k = giudizi per coppia**: 3 è il pavimento (con 2 un disaccordo resta un pareggio, con 3 c'è sempre una maggioranza); il prof ne chiede almeno 5 (Tabella 3).
+- **k = giudizi per coppia**: 3 è il pavimento (con 2 un disaccordo resta un pareggio, con 3 c'è sempre una maggioranza); il gruppo ne chiede almeno 5 (Tabella 3).
 - **Q = coppie per utente**, dal disegno: con Q = 12 ogni utente vede ogni encoding × operazione una volta (blocco completo, shot 6/6). Ogni 2 utenti = una replica completa delle 24 celle, quindi utenti = 2 × r × k.
 
 ## Tabella 1 · coppie per utente (Q)
@@ -56,7 +56,7 @@ Deciso il 6 ottobre con 60 utenti, ridotto a 40 il 5 novembre per i tempi della 
 
 ## Scelta
 
-k = 5 (il minimo indicato dal prof, 8 ottobre), r = 4, Q = 12: 96 coppie, 480 giudizi, 40 utenti, circa 29 minuti a sessione (22 se una coppia ne costa 1,5). Costo rispetto a k = 3: ±0,16 per encoding invece di ±0,12, LGND a circa 6 positivi (sotto 10: famiglia rara solo descrittiva).
+k = 5 (il minimo indicato dal gruppo, 8 ottobre), r = 4, Q = 12: 96 coppie, 480 giudizi, 40 utenti, circa 29 minuti a sessione (22 se una coppia ne costa 1,5). Costo rispetto a k = 3: ±0,16 per encoding invece di ±0,12, LGND a circa 6 positivi (sotto 10: famiglia rara solo descrittiva).
 
 ## k = 7 invece di 5: cosa cambia
 

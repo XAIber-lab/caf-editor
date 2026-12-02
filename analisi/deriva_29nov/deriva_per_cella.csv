@@ -1,0 +1,9 @@
+chart_type,category,n,deriva,ic95
+bar,EDIT,25,-0.08,0.2753
+bar,GENERATE,25,0.2,0.3201
+line,EDIT,25,-0.44,0.4677
+line,GENERATE,25,-0.24,0.4969
+pie,EDIT,25,-0.24,0.3965
+pie,GENERATE,25,0.12,0.3062
+scatter,EDIT,25,0.04,0.5712
+scatter,GENERATE,25,0.16,0.6567
