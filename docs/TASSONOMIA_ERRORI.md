@@ -2,7 +2,7 @@
 
 **Progetto AiAM (AI-Assisted Mockupping)** · 28 settembre 2026, aggiornato il 30 ottobre 2026 dopo la dry run (clausola di salvaguardia e pie-DELETE in §5.2, legenda nuova in §5.1, integrità dei dati in §3.2, decisioni in §10)
 
-Documento di lavoro, versione 3. La versione 2 (22 settembre) è stata approvata nel sync: la tassonomia è confermata. Questa versione porta le **radici parlanti** chieste nel sync (§3) ed è allineata allo strumento, dove la tassonomia è ora caricata per intero (§8). Fonti interne: tesi Martino (Tabella A1 e Tabelle 4.1-4.3), workbook dell'esperimento Gemini 2.0 Flash, prompt dei 42k (`prompt_book.json`). Letteratura: DOI verificati il 22 settembre 2026, elenco in bibliografia.
+Documento di lavoro, versione 3. La versione 2 (22 settembre) è stata approvata nel sync: la tassonomia è confermata. Questa versione porta le **radici parlanti** chieste nel sync (§3) ed è allineata allo strumento, dove la tassonomia è ora caricata per intero (§8). Fonti interne: tesi (Tabella A1 e Tabelle 4.1-4.3), workbook dell'esperimento Gemini 2.0 Flash, prompt dei 42k (`prompt_book.json`). Letteratura: DOI verificati il 22 settembre 2026, elenco in bibliografia.
 
 ## In sintesi
 

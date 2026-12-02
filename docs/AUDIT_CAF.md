@@ -5,7 +5,7 @@ Scritto il 16 novembre 2026, item C del `TODO.md`, richiesto dal gruppo
 è definita? è implementata, e come? serve un modello generativo? è automatizzabile?
 E manca una famiglia di fix rispetto alle 8 famiglie di errore?
 
-Fonti confrontate: `docs/TESI_MARTINO.md` §1 (tabelle estratte via OCR dalla tesi),
+Fonti confrontate: la tesi §1 (tabelle estratte via OCR dalla tesi),
 `gui_worktree/cafstudio/caf/` (`rules.py`, `control.py`, `avoid.py`, `fix.py`) e
 `crowd_app/taxonomy.py` (le 8 famiglie, unica fonte di verità per strumento, export e
 judge v3).
@@ -161,7 +161,7 @@ e sul corpus l'ablation ha tre bracci, non quattro
 
 ## 7. Da verificare sull'originale, non sull'estrazione
 
-Le tabelle di `docs/TESI_MARTINO.md` §1 vengono da OCR del PDF. Prima di congelare questo
+Le tabelle della tesi §1 vengono da OCR del PDF. Prima di congelare questo
 audit in una tabella del paper va ricontrollato sull'originale se esistono sottoregole
-aggiuntive, in particolare sotto VVC-002, come già segnalato in `TESI_MARTINO.md` §6.
+aggiuntive, in particolare sotto VVC-002, come già segnalato nella tesi §6.
 Questo audit è coerente con l'estrazione, non con il PDF.

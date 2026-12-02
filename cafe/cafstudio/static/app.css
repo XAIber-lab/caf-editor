@@ -134,7 +134,7 @@ pre#enriched .clause { color: var(--control); }
   .workspace, .userpage { grid-template-columns: 1fr; }
 }
 
-/* --- Thesis-inspired polish (E. Martino, Ch. 5): zoned layout with named zones,
+/* --- Thesis-inspired polish (thesis, Ch. 5): zoned layout with named zones,
    feedback read as a thread, Control instructions shown as a numbered list. --- */
 .brand { display: inline-flex; flex-direction: column; line-height: 1.15; }
 .brand small { font-weight: 400; font-size: 11px; color: var(--muted); }
