@@ -3,7 +3,7 @@
 
 
 
-https://github.com/user-attachments/assets/19e71696-11e7-40c8-863b-1f110d3cd06d
+Demo video, 2.5 minutes: [`media/cafe_demo.mp4`](media/cafe_demo.mp4), one design review with both roles (paper, Section 5.3).
 
 
 
